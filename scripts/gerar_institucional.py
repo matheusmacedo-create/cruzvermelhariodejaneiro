@@ -54,6 +54,12 @@ aceito) e manual_baixar (toque no botão). Desde 20/11/2026, junto com o evento 
 pedido aceito manda também material_pedido (origem = pagina, tipo = o campo material): um nome só para todos os
 materiais, que é o que o Google Ads importa como conversão (docs/rastreamento.md).
 
+WhatsApp nas caixas de material (29/11/2026): toda caixa inst-material ganha, na geração (campo_whatsapp), um campo
+opcional "Seu WhatsApp, com DDD" e uma autorização própria, separada da do e-mail. O texto dela tem de ser, letra por
+letra, o TEXTO_DO_CONSENTIMENTO_WHATSAPP de lib/newsletter/inscricao.ts, na Redação. Não está no institucional.json: é
+igual em todas as caixas. Com JavaScript, a autorização só aparece quando a pessoa começa a digitar o número. Número
+deixado com o pedido aceito manda também o evento whatsapp_deixado (origem = pagina).
+
 Convite para apoiar (19/11/2026): nos guias de saúde e emergência (lista CONVITE_APOIO), uma linha discreta logo
 depois do índice ("Doe a partir de R$ 5") e um bloco curto depois da seção "baixar" (a do PDF), com "Doe agora" e
 "Seja voluntário no Rio". O bloco "Ajude a Cruz Vermelha" do fim continua igual. Os botões contam o clique pelo
@@ -259,9 +265,30 @@ def resposta_html(q: dict) -> str:
     return esc(q["resposta"])
 
 
+ACEITE_WHATSAPP = ("Autorizo a Cruz Vermelha Brasileira — Filial Rio de Janeiro a enviar mensagens para este número pelo WhatsApp, "
+                   "com avisos de cursos, campanhas e orientações. Sei que posso pedir para parar a qualquer momento, respondendo à mensagem.")
+CAMPO_WHATSAPP = ('<label class="inst-material-rotulo" for="inst-material-email-zap">Seu WhatsApp, com DDD <span class="inst-material-opcional">(opcional)</span></label>'
+                  '<input id="inst-material-email-zap" type="tel" name="whatsapp" autocomplete="tel-national" inputmode="tel" placeholder="(21) 99999-9999" maxlength="20">'
+                  '<label class="inst-material-aceite inst-material-aceite-zap"><input type="checkbox" name="consentimento_whatsapp" value="1">'
+                  f'<span>{ACEITE_WHATSAPP}</span></label>')
+BOTAO_DA_CAIXA = '<button type="submit" class="btn btn-red">'
+
+
+def campo_whatsapp(html: str) -> str:
+    """Põe o campo opcional de WhatsApp e a autorização dele em cada caixa de material, antes do botão (29/11/2026)."""
+    partes = html.split('<form class="inst-material-form"')
+    for i in range(1, len(partes)):
+        assert partes[i].count(BOTAO_DA_CAIXA) >= 1 and 'name="whatsapp"' not in partes[i], "a caixa do material mudou de formato"
+        partes[i] = partes[i].replace(BOTAO_DA_CAIXA, CAMPO_WHATSAPP + BOTAO_DA_CAIXA, 1)
+    return '<form class="inst-material-form"'.join(partes)
+
+
 def carregar() -> dict:
     dados = json.loads(CONTEUDO.read_text(encoding="utf-8"))
     paginas = {p["slug"]: p for p in dados["paginas"]}
+    for p in paginas.values():
+        for s in p.get("secoes", []):
+            s["html"] = campo_whatsapp(s["html"])
     faltam = [s for s in ORDEM if s not in paginas]
     if faltam:
         raise SystemExit(f"institucional.json sem as páginas: {', '.join(faltam)}")
@@ -339,9 +366,10 @@ MATERIAL_CSS = """  <style>
     .inst-secao .inst-material-ficha { margin: 0 0 14px; font-size: .9rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
     .inst-material-form { display: grid; gap: 12px; }
     .inst-material-rotulo { margin-bottom: -6px; font-size: 1rem; font-weight: 700; color: var(--black); }
-    .inst-material input[type=email] { width: 100%; min-height: 52px; padding: 12px 14px; border: 1.5px solid #6b7480; border-radius: 8px; background: #fff; color: var(--black); font: inherit; font-size: 17px; box-sizing: border-box; }
-    .inst-material input[type=email]:focus-visible { outline: 3px solid var(--red); outline-offset: 1px; }
+    .inst-material input[type=email], .inst-material input[type=tel] { width: 100%; min-height: 52px; padding: 12px 14px; border: 1.5px solid #6b7480; border-radius: 8px; background: #fff; color: var(--black); font: inherit; font-size: 17px; box-sizing: border-box; }
+    .inst-material input[type=email]:focus-visible, .inst-material input[type=tel]:focus-visible { outline: 3px solid var(--red); outline-offset: 1px; }
     .inst-material-aceite { display: flex; gap: 12px; align-items: flex-start; font-size: .95rem; line-height: 1.55; color: var(--text); cursor: pointer; }
+    .inst-material-opcional { font-weight: 400; color: var(--muted); }
     .inst-material-aceite input { flex: 0 0 auto; width: 24px; height: 24px; margin: 1px 0 0; accent-color: var(--red); }
     .inst-material button.btn, .inst-material-baixar .btn { min-height: 52px; width: 100%; justify-content: center; font-size: 1.05rem; border: 0; cursor: pointer; }
     .inst-material button[disabled] { opacity: .7; cursor: progress; }
@@ -383,12 +411,20 @@ MATERIAL_JS = """<script>
     if (!window.fetch) return;
     caixas.forEach(function (caixa) {
     var f = caixa.querySelector('form'), r = caixa.querySelector('.inst-material-recado'), baixar = caixa.querySelector('.inst-material-baixar');
+    // WhatsApp (opcional): a autorização dele só aparece quando há número, e só então é obrigatória.
+    var zap = f.querySelector('input[name=whatsapp]'), zapAceite = f.querySelector('.inst-material-aceite-zap');
+    if (zap && zapAceite) {
+      var zapCaixa = zapAceite.querySelector('input');
+      var verZap = function () { var tem = zap.value.replace(/\\D/g, '').length > 0; zapAceite.hidden = !tem; zapCaixa.required = tem; if (!tem) zapCaixa.checked = false; };
+      zap.addEventListener('input', verZap); verZap();
+    }
     f.addEventListener('submit', function (ev) {
       ev.preventDefault();
       var b = f.querySelector('button[type=submit]'), rotulo = b.textContent, d = new FormData(f);
       b.disabled = true; b.textContent = 'Enviando…'; r.removeAttribute('data-erro'); r.textContent = '';
       fetch(f.action, { method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: d.get('email'), site: d.get('site'), consentimento: d.get('consentimento') === '1', material: d.get('material'), origem: 'materia' }) })
+        body: JSON.stringify({ email: d.get('email'), site: d.get('site'), consentimento: d.get('consentimento') === '1', material: d.get('material'), origem: 'materia',
+          whatsapp: String(d.get('whatsapp') || ''), consentimento_whatsapp: d.get('consentimento_whatsapp') === '1' }) })
         .then(function (x) { return x.json().catch(function () { return {}; }); })
         .then(function (resp) {
           if (resp && resp.ok) {
@@ -397,6 +433,7 @@ MATERIAL_JS = """<script>
             try { if (typeof gtag === 'function') gtag('event', caixa.getAttribute('data-evento'), { origem: 'pagina' }); } catch (e) {}
             // Um evento só para todos os materiais (20/11/2026): é o que o Google Ads importa, em vez de um por guia.
             try { if (typeof gtag === 'function') gtag('event', 'material_pedido', { origem: 'pagina', tipo: String(d.get('material') || '') }); } catch (e) {}
+            try { if (typeof gtag === 'function' && String(d.get('whatsapp') || '').replace(/\\D/g, '')) gtag('event', 'whatsapp_deixado', { origem: 'pagina' }); } catch (e) {}
             var a = baixar.querySelector('a'); if (a) a.focus();
           } else {
             r.setAttribute('data-erro', '1'); r.textContent = (resp && resp.erro) || 'Não foi possível concluir agora. Tente de novo.';

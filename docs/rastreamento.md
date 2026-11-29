@@ -380,6 +380,26 @@ navegador em 19/11/2026 (servidor local).
 `origem` já é dimensão registrada. Os dois eventos são novos: não marcar como evento principal (são cliques, não
 doação nem ficha).
 
+## WhatsApp nas caixas de material (29/11/2026, não publicado)
+
+As 29 páginas com a caixa `inst-material` ganham, antes do botão, o campo opcional "Seu WhatsApp, com DDD" e uma
+autorização própria, separada da do e-mail (o gerador põe os dois em toda caixa: `campo_whatsapp`, em
+`scripts/gerar_institucional.py`). A autorização só aparece quando a pessoa começa a digitar o número, e só então é
+obrigatória. O texto dela é, letra por letra, o `TEXTO_DO_CONSENTIMENTO_WHATSAPP` de `lib/newsletter/inscricao.ts`, na
+Redação, que grava o número, o texto aceito, a hora e o IP.
+
+| Momento | GA4 |
+| --- | --- |
+| Pedido aceito com o WhatsApp preenchido | além do evento próprio e do `material_pedido`, `whatsapp_deixado` (origem = `pagina`). Evento novo: não marcar como principal (o contato já conta no `material_pedido`) |
+
+- **Ordem de publicação:** primeiro a Redação (migração `cvrj_newsletter_whatsapp` aplicada e o código no ar), depois
+  estas páginas. Publicadas antes, o pedido funciona, mas a rota antiga ignora o número e ele se perde.
+- Sem JavaScript, o campo e a autorização aparecem juntos e a rota confere os dois no servidor.
+- Conferido em 29/11/2026 num Chromium de 390 px, servidor local, com o pedido à Redação simulado, em
+  `/kit-de-emergencia/`, `/queimaduras/` e `/manual-de-identidade/`: autorização escondida sem número; com número e sem
+  a autorização, o envio é barrado; com os dois, o pedido leva `whatsapp` e `consentimento_whatsapp`; sem número, nada
+  muda. Sem ids repetidos, sem erro de JavaScript nem rolagem lateral. Publicação: `scripts/publicacao-whatsapp-caixas.txt`.
+
 ## Kit de emergência: o e-mail antes do PDF (29/11/2026, não publicado)
 
 A página `/kit-de-emergencia/` era a única das páginas com PDF que entregava o arquivo sem pedir e-mail. É o destino da
