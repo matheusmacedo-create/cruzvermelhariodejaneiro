@@ -380,7 +380,7 @@ navegador em 19/11/2026 (servidor local).
 `origem` já é dimensão registrada. Os dois eventos são novos: não marcar como evento principal (são cliques, não
 doação nem ficha).
 
-## WhatsApp nas caixas de material (29/11/2026, não publicado)
+## WhatsApp nas caixas de material (publicado em 29/11/2026)
 
 As 29 páginas com a caixa `inst-material` ganham, antes do botão, o campo opcional "Seu WhatsApp, com DDD" e uma
 autorização própria, separada da do e-mail (o gerador põe os dois em toda caixa: `campo_whatsapp`, em
@@ -400,7 +400,7 @@ Redação, que grava o número, o texto aceito, a hora e o IP.
   a autorização, o envio é barrado; com os dois, o pedido leva `whatsapp` e `consentimento_whatsapp`; sem número, nada
   muda. Sem ids repetidos, sem erro de JavaScript nem rolagem lateral. Publicação: `scripts/publicacao-whatsapp-caixas.txt`.
 
-## Kit de emergência: o e-mail antes do PDF (29/11/2026, não publicado)
+## Kit de emergência: o e-mail antes do PDF (publicado em 29/11/2026)
 
 A página `/kit-de-emergencia/` era a única das páginas com PDF que entregava o arquivo sem pedir e-mail. É o destino da
 campanha que mais gasta: de 30/10 a 28/11/2026, 2.088 cliques de anúncio e 30 toques no botão, nenhum contato. A seção

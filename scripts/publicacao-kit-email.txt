@@ -1,7 +1,7 @@
 # Kit de emergência: o e-mail antes do PDF (29/11/2026, pedido do responsável). A seção #baixar e o alto da página
 # passam a pedir o e-mail (caixa inst-material, material kit-de-emergencia) antes de mostrar o botão do PDF, como nos
 # outros guias. Motivo e medição: docs/rastreamento.md ("Kit de emergência: o e-mail antes do PDF").
-# ESTADO: NÃO PUBLICADO. Falta a autorização do responsável.
+# ESTADO: PUBLICADO em 29/11/2026, junto com scripts/publicacao-whatsapp-caixas.txt (o registro está lá).
 # O PDF não muda nem sai do lugar. Nada muda na Redação: o material kit-de-emergencia já existe lá.
 # Gerar antes (só confirma): python3 scripts/gerar_institucional.py kit-de-emergencia e git status limpo.
 # ORDEM: a capa primeiro (a página aponta para ela), depois a página.
