@@ -380,6 +380,29 @@ navegador em 19/11/2026 (servidor local).
 `origem` já é dimensão registrada. Os dois eventos são novos: não marcar como evento principal (são cliques, não
 doação nem ficha).
 
+## Kit de emergência: o e-mail antes do PDF (29/11/2026, não publicado)
+
+A página `/kit-de-emergencia/` era a única das páginas com PDF que entregava o arquivo sem pedir e-mail. É o destino da
+campanha que mais gasta: de 30/10 a 28/11/2026, 2.088 cliques de anúncio e 30 toques no botão, nenhum contato. A seção
+`#baixar` passa a ter a mesma caixa dos outros guias (`inst-material`, material `kit-de-emergencia`, que já existia na
+Redação para a caixa das matérias), e a caixa do alto entra sozinha (`material_do_alto`). O aceite é, letra por letra, o
+`consentimento` de `KIT_DE_EMERGENCIA` em `lib/newsletter/materiais.ts`.
+
+| Momento | GA4 |
+| --- | --- |
+| Pedido da lista aceito, na página | `kit_pedir` (origem = `pagina`; até aqui só vinha com origem = `materia`) **e** `material_pedido` (origem = `pagina`, tipo = `kit-de-emergencia`) |
+| Toque em "Baixar a lista em PDF", depois do pedido | `kit_baixar` (origem = `botao`, como antes) |
+
+- O link "Prefere no papel?" da tabela deixou de mandar `kit_baixar` com origem = `lista`: leva à seção `#baixar`.
+- **Google Ads:** importar só `material_pedido`. O `kit_baixar` passa a acontecer depois do pedido: importado junto,
+  contaria a mesma pessoa duas vezes. O número de `kit_baixar` cai a partir da publicação (só baixa quem deixou o e-mail).
+- O PDF continua público, no mesmo endereço (decisão 3 de `materiais.ts`): os botões das mensagens já enviadas e a caixa
+  das matérias seguem funcionando.
+- Arquivo novo: `site/kit-de-emergencia/capa-kit-de-emergencia.webp` (a folha 1 do PDF, 480 x 679).
+- Conferido em 29/11/2026 num Chromium de 390 px, servidor local, com o pedido à Redação simulado: nenhum link visível
+  para o PDF antes do pedido; pedido com `material = kit-de-emergencia`; os dois botões liberados; `kit_pedir` e
+  `material_pedido` na fila; sem erro de JavaScript nem rolagem lateral. Publicação: `scripts/publicacao-kit-email.txt`.
+
 ## Um evento só para os pedidos de material: `material_pedido` (publicado em 21/11/2026)
 
 As 20 páginas que entregam um material depois do e-mail (a caixa `inst-material` de `scripts/gerar_institucional.py`:
