@@ -380,7 +380,7 @@ navegador em 19/11/2026 (servidor local).
 `origem` já é dimensão registrada. Os dois eventos são novos: não marcar como evento principal (são cliques, não
 doação nem ficha).
 
-## Lista do kit para a família e WhatsApp na home (29/11/2026, não publicado)
+## Lista do kit para a família e WhatsApp na home (publicado em 29/11/2026)
 
 **Lista do kit para a família, em `/kit-de-emergencia/`.** Com o PDF livre, só 1,4% de quem chegava pelo anúncio baixava
 a lista: o PDF não era o que essa pessoa queria. Logo abaixo do título entra um questionário de um toque por resposta
@@ -403,8 +403,8 @@ deixam o e-mail. Meta para duas semanas: manter acima de 3% de e-mails por cliqu
 
 **WhatsApp na home.** O bloco "Receba novidades" ganha o campo opcional de WhatsApp e a autorização própria, como as
 outras caixas. O bloco é escrito pela Redação (`lib/site/formulario-newsletter.ts`, que não reescreve uma home já
-ligada): o mesmo trecho foi aplicado aqui. **A home no ar está mais nova que a deste repositório**: a publicação parte
-da cópia do ar com o trecho novo, e não de `site/index.html`.
+ligada): o mesmo trecho foi aplicado aqui. A home no ar estava mais nova que a deste repositório: a publicação partiu da cópia do ar
+com o trecho novo, e `site/index.html` passou a ser essa mesma cópia (igual ao ar, byte a byte, em 29/11/2026).
 
 - **Ordem de publicação:** primeiro a Redação (PR 421: o campo `lista` e as caixas das matérias), depois a página do kit
   e a home.
