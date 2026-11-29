@@ -1702,6 +1702,7 @@
         .newsletter-aceite{flex:1 0 100%;display:flex;gap:8px;align-items:flex-start;max-width:480px;margin:14px auto 0;text-align:left;font-size:13px;line-height:1.5;color:rgba(255,255,255,.92)}
         .newsletter-aceite input[type=checkbox]{flex:0 0 auto;width:16px;height:16px;min-width:0;margin:2px 0 0;padding:0;border-radius:3px;-webkit-appearance:checkbox;appearance:checkbox}
         .newsletter-armadilha{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+        .newsletter-form [hidden]{display:none}
         .newsletter-recado{max-width:480px;margin:16px auto 0;font-size:14.5px;line-height:1.55;color:#fff;min-height:1.2em}
         .newsletter-recado[data-erro]{color:#ffe08a}
       </style>
@@ -1714,10 +1715,15 @@
             <input type="text" name="site" tabindex="-1" autocomplete="off"></label>
           <input type="text" name="nome" placeholder="Seu nome" autocomplete="name" required>
           <input type="email" name="email" placeholder="Seu e-mail" autocomplete="email" required>
+          <input type="tel" name="whatsapp" placeholder="Seu WhatsApp com DDD (opcional)" autocomplete="tel-national" inputmode="tel" maxlength="20">
           <button type="submit" class="btn">Quero Receber</button>
           <label class="newsletter-aceite">
             <input type="checkbox" name="consentimento" value="1" required>
             <span>Autorizo a Cruz Vermelha Brasileira — Filial Rio de Janeiro a enviar para o meu e-mail notícias, campanhas e informações sobre cursos. Sei que posso sair da lista a qualquer momento pelo link presente em todas as mensagens.</span>
+          </label>
+          <label class="newsletter-aceite newsletter-aceite-zap">
+            <input type="checkbox" name="consentimento_whatsapp" value="1">
+            <span>Autorizo a Cruz Vermelha Brasileira — Filial Rio de Janeiro a enviar mensagens para este número pelo WhatsApp, com avisos de cursos, campanhas e orientações. Sei que posso pedir para parar a qualquer momento, respondendo à mensagem.</span>
           </label>
         </form>
         <p class="newsletter-recado" id="newsletter-recado" role="status" aria-live="polite"></p>
@@ -1725,6 +1731,9 @@
       <script>
       (function(){
         var f=document.getElementById('newsletter-form'),r=document.getElementById('newsletter-recado')
+        var z=f&&f.querySelector('input[name=whatsapp]'),za=f&&f.querySelector('.newsletter-aceite-zap'),zc=za&&za.querySelector('input')
+        function verZap(){if(!z||!za)return;var tem=/[0-9]/.test(z.value);za.hidden=!tem;zc.required=tem;if(!tem)zc.checked=false}
+        if(z)z.addEventListener('input',verZap);verZap()
         if(!f||!r||!window.fetch)return
         f.addEventListener('submit',function(ev){
           ev.preventDefault()
@@ -1732,10 +1741,10 @@
           b.disabled=true;b.textContent='Enviando…';r.removeAttribute('data-erro');r.textContent=''
           var d=new FormData(f)
           fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json'},
-            body:JSON.stringify({nome:d.get('nome'),email:d.get('email'),site:d.get('site'),consentimento:d.get('consentimento')==='1'})})
+            body:JSON.stringify({nome:d.get('nome'),email:d.get('email'),site:d.get('site'),consentimento:d.get('consentimento')==='1',whatsapp:String(d.get('whatsapp')||''),consentimento_whatsapp:d.get('consentimento_whatsapp')==='1'})})
             .then(function(x){return x.json().catch(function(){return{}})})
             .then(function(resp){
-              if(resp&&resp.ok){r.textContent=resp.recado||'Quase lá! Confira seu e-mail para confirmar.';f.reset()}
+              if(resp&&resp.ok){r.textContent=resp.recado||'Quase lá! Confira seu e-mail para confirmar.';f.reset();verZap()}
               else{r.setAttribute('data-erro','1');r.textContent=(resp&&resp.erro)||'Não foi possível concluir agora. Tente de novo.'}
             })
             .catch(function(){r.setAttribute('data-erro','1');r.textContent='Não foi possível concluir agora. Confira sua conexão e tente de novo.'})

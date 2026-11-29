@@ -1,0 +1,11 @@
+# Lista do kit para a família e WhatsApp na home (29/11/2026, pedido do responsável). Motivo e medição:
+# docs/rastreamento.md ("Lista do kit para a família e WhatsApp na home").
+# ESTADO: NÃO PUBLICADO. Falta a autorização do responsável e o PR 421 da Redação no ar (o campo `lista`).
+# A HOME NÃO SAI DESTE REPOSITÓRIO: a do ar está mais nova. Tirar a cópia do ar, aplicar nela o trecho do WhatsApp
+# (o mesmo de lib/site/formulario-newsletter.ts, na Redação) e publicar a cópia com RAIZ apontando para a pasta dela.
+# Antes, a cópia do ar:
+#   scripts/publicar_hostinger.sh --copiar-do-ar /tmp/no-ar-familia site/kit-de-emergencia/index.html site/index.html
+# Publicar o kit: scripts/publicar_hostinger.sh site/kit-de-emergencia/index.html
+# Depois: limpar o cache e, no celular, montar uma lista, deixar um e-mail de verdade e abrir o link da mensagem.
+# Desfazer: publicar de novo as duas páginas da cópia do ar e limpar o cache.
+site/kit-de-emergencia/index.html

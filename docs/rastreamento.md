@@ -380,6 +380,40 @@ navegador em 19/11/2026 (servidor local).
 `origem` já é dimensão registrada. Os dois eventos são novos: não marcar como evento principal (são cliques, não
 doação nem ficha).
 
+## Lista do kit para a família e WhatsApp na home (29/11/2026, não publicado)
+
+**Lista do kit para a família, em `/kit-de-emergencia/`.** Com o PDF livre, só 1,4% de quem chegava pelo anúncio baixava
+a lista: o PDF não era o que essa pessoa queria. Logo abaixo do título entra um questionário de um toque por resposta
+(quantas pessoas moram na casa; bebê ou criança pequena; idoso ou pessoa com deficiência; animal de estimação) e a
+página monta a lista da casa, com as quantidades (água: 6 litros por pessoa para 3 dias, e a conta de 4 litros por dia
+ao lado). Itens e quantidades são os da tabela da seção `lista-emergencia`; os acréscimos, os da seção `cada-casa`
+(`ITENS_DA_FAMILIA` e `EXTRAS_DA_FAMILIA`, em `scripts/gerar_institucional.py`; a geração para se a tabela mudar). Só
+depois da lista aparece a caixa do e-mail, com outro título ("Guarde esta lista no seu e-mail, grátis"). O pedido leva
+o campo `lista` (`4-1-0-1`), e a mensagem da Redação traz um link que reabre a página com a mesma lista
+(`?lista=4-1-0-1#minha-lista`). As respostas não são gravadas em lugar nenhum. Sem JavaScript, o questionário não
+aparece e a caixa fica como nos outros guias.
+
+| Momento | GA4 |
+| --- | --- |
+| A lista aparece na tela | `kit_lista_montada` (origem = `pagina`; `email` quando a lista veio do link da mensagem). Evento novo: não marcar como principal (o contato é o `material_pedido`) |
+| Pedido aceito, com a lista montada | `kit_pedir` e `material_pedido`, como antes |
+
+Comparar `kit_lista_montada` com `material_pedido` (tipo = `kit-de-emergencia`) diz quantos montam a lista e quantos
+deixam o e-mail. Meta para duas semanas: manter acima de 3% de e-mails por clique de anúncio; rever abaixo de 1,5%.
+
+**WhatsApp na home.** O bloco "Receba novidades" ganha o campo opcional de WhatsApp e a autorização própria, como as
+outras caixas. O bloco é escrito pela Redação (`lib/site/formulario-newsletter.ts`, que não reescreve uma home já
+ligada): o mesmo trecho foi aplicado aqui. **A home no ar está mais nova que a deste repositório**: a publicação parte
+da cópia do ar com o trecho novo, e não de `site/index.html`.
+
+- **Ordem de publicação:** primeiro a Redação (PR 421: o campo `lista` e as caixas das matérias), depois a página do kit
+  e a home.
+- Conferido em 29/11/2026 num Chromium de 390 px, servidor local, com o pedido à Redação simulado. Kit: questionário
+  visível e caixa do e-mail escondida no começo; 4 pessoas com bebê e animal dão 18 itens e 24 litros de água; o pedido
+  leva `lista = 4-1-0-1`; o link `?lista=1-0-1-0` abre a lista montada; link inválido abre o questionário; sem
+  JavaScript, só a caixa. Home (cópia do ar com o trecho): autorização escondida sem número, envio barrado sem ela,
+  pedido com `whatsapp` e `consentimento_whatsapp`. Sem erro de JavaScript nem rolagem lateral.
+
 ## WhatsApp nas caixas de material (publicado em 29/11/2026)
 
 As 29 páginas com a caixa `inst-material` ganham, antes do botão, o campo opcional "Seu WhatsApp, com DDD" e uma
