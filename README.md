@@ -117,7 +117,7 @@ as três telas do checkout (`noindex`) e a API; e `/verificar/`, escondida de pr
    o sitemap da escola.
 3. Publicar no Instagram/Facebook e na bio o atalho `cruzvermelhariodejaneiro.org/escola`.
 
-## Quem recebe o PIX: ÚnicoPag no checkout (30/11/2026, NÃO publicado)
+## Quem recebe o PIX: ÚnicoPag no checkout (publicado em 30/11/2026)
 
 Pedido do Matheus: dizer em todos os checkouts que o PIX é processado pela ÚnicoPag, a intermediária do pagamento, para
 quem paga não estranhar o nome que aparece no app do banco.
@@ -139,7 +139,14 @@ quem paga não estranhar o nome que aparece no app do banco.
   confirmar esses dados, dá para acrescentar.
 - **Testes**: `testar_checkout.php` 895/0, `testar_doacao.php` 70/0; telas conferidas em 390 px com a API simulada
   (sem rolagem lateral, sem erro de JavaScript). A versão do aceite muda sozinha (é o hash do `checkout.js`).
-- **Publicar**: `scripts/publicacao-quem-recebe-pix.txt` (`email.php` antes de `recuperacao.php`, estáticos antes das telas).
+- **Publicado em 30/11/2026** (20h36 UTC), com o OK do Matheus, na ordem de `scripts/publicacao-quem-recebe-pix.txt`. Cache
+  limpo; `conferir_publicacao.sh` "Tudo certo."; as três telas do ar abertas em 390 px com a caixa e a linha à vista.
+- **Desvio no `email.php`**: o do ar não tinha a mudança do commit `b888a6e` (18/11, "Desliga o questionário de dias e
+  horários"), que **nunca foi publicado inteiro**: `mcp_horarios_ativo()` não existe no `api/lib/horarios.php` do ar, e
+  `api/horarios.php`, `api/lib/secretaria.php` e `api/painel.php` também diferem do Git. Publicar o `email.php` do Git
+  derrubaria o e-mail de pagamento confirmado. Foi publicado o do ar com só esta mudança, então **no ar o `email.php` é o
+  do Git sem as 3 linhas `if (!mcp_horarios_ativo())`**. Antes de publicar o `email.php` do Git de novo, publique o
+  `b888a6e` inteiro (`lib/horarios.php` primeiro). Como desfazer está no cabeçalho da lista.
 
 ## Checkout reformulado para converter mais (publicado em 24/11/2026)
 

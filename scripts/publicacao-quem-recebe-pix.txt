@@ -1,7 +1,16 @@
 # Quem recebe o PIX da inscrição (30/11/2026, pedido do Matheus): explicar, no checkout, que o PIX é processado pela
 # ÚnicoPag, a instituição de pagamento que intermedeia as inscrições, e que por isso o app do banco pode mostrar a ÚnicoPag
 # como recebedora, e não a Cruz Vermelha. Registro: README, "Quem recebe o PIX: ÚnicoPag no checkout".
-# ESTADO: NÃO publicado. Em 30/11/2026 o ar estava igual ao Git (36baf65) em checkout.js, matricula.js e nas telas.
+# ESTADO: PUBLICADO em 30/11/2026, às 20h36 UTC, com o OK do Matheus ("pode publicar"). Antes, cópia do ar: os 11 iguais
+#   ao Git (36baf65), MENOS o email.php: o do ar não tem as 3 linhas `if (!mcp_horarios_ativo())` de
+#   mcp_email_bloco_horarios, porque o commit b888a6e (18/11, desliga o questionário de horários) nunca foi publicado
+#   inteiro, e mcp_horarios_ativo() (api/lib/horarios.php) NÃO existe no ar. Publicar o email.php do Git derrubaria o
+#   e-mail de pagamento confirmado. Foi publicado o email.php DO AR + só esta mudança (patch de 36baf65..c35735e).
+#   Ou seja: no ar, email.php = o do Git sem essas 3 linhas. Os outros 10 são iguais ao Git.
+#   Cache limpo; conferir_publicacao.sh "Tudo certo."; telas do ar abertas em 390 px (caixa e linha à vista, sem
+#   rolagem lateral, sem erro de JS; só a resposta do pagamento simulada, nenhuma cobrança criada).
+# ATENÇÃO para a próxima publicação do email.php a partir do Git: publique antes api/lib/horarios.php com
+#   mcp_horarios_ativo() (o b888a6e inteiro), senão o e-mail de pagamento confirmado quebra.
 # Onde aparece:
 #   - painel do QR code: checkout, tela "Processando…" (pendente) e "Pagar a matrícula" (caixa "Quem recebe este PIX");
 #   - rodapé do formulário do checkout e de "Pagar a matrícula" (uma linha);
@@ -15,7 +24,10 @@
 # Publicar: scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-quem-recebe-pix.txt)
 # Depois: limpar o cache, scripts/conferir_publicacao.sh scripts/publicacao-quem-recebe-pix.txt e abrir o checkout no
 #   celular (390 px): a linha embaixo de "Venda e recebimento" e, ao gerar um QR code, a caixa "Quem recebe este PIX".
-# Desfazer: scripts/desfazer_publicacao.sh 36baf65 scripts/publicacao-quem-recebe-pix.txt e limpar o cache.
+# Desfazer: NÃO rode desfazer_publicacao.sh com o email.php na lista (o do 36baf65 chama mcp_horarios_ativo(), que
+#   não existe no ar). Os outros 10: scripts/desfazer_publicacao.sh 36baf65 com uma lista sem o email.php. O email.php:
+#   o do 36baf65 sem as 3 linhas do `if (!mcp_horarios_ativo())`, publicado com RAIZ apontando para a pasta dele.
+#   Depois, limpar o cache.
 site/matricula-cursos-presenciais/api/lib/email.php
 site/matricula-cursos-presenciais/api/lib/recuperacao.php
 site/matricula-cursos-presenciais/static/checkout.js
