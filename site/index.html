@@ -1783,7 +1783,9 @@
             body:JSON.stringify({nome:d.get('nome'),email:d.get('email'),site:d.get('site'),consentimento:d.get('consentimento')==='1',whatsapp:String(d.get('whatsapp')||''),consentimento_whatsapp:d.get('consentimento_whatsapp')==='1'})})
             .then(function(x){return x.json().catch(function(){return{}})})
             .then(function(resp){
-              if(resp&&resp.ok){r.textContent=resp.recado||'Quase lá! Confira seu e-mail para confirmar.';f.reset();verZap()}
+              if(resp&&resp.ok){
+                try{if(typeof window.gtag==='function'){window.gtag('event','material_pedido',{origem:'home',tipo:'newsletter'});if(/[0-9]/.test(String(d.get('whatsapp')||'')))window.gtag('event','whatsapp_deixado',{origem:'home'})}}catch(e){}
+                r.textContent=resp.recado||'Quase lá! Confira seu e-mail para confirmar.';f.reset();verZap()}
               else{r.setAttribute('data-erro','1');r.textContent=(resp&&resp.erro)||'Não foi possível concluir agora. Tente de novo.'}
             })
             .catch(function(){r.setAttribute('data-erro','1');r.textContent='Não foi possível concluir agora. Confira sua conexão e tente de novo.'})

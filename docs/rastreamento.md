@@ -457,6 +457,34 @@ Redação para a caixa das matérias), e a caixa do alto entra sozinha (`materia
   para o PDF antes do pedido; pedido com `material = kit-de-emergencia`; os dois botões liberados; `kit_pedir` e
   `material_pedido` na fila; sem erro de JavaScript nem rolagem lateral. Publicação: `scripts/publicacao-kit-email.txt`.
 
+## Todo cadastro de e-mail e WhatsApp manda `material_pedido` (30/11/2026, não publicado)
+
+Em 30/11/2026 a lista da newsletter tinha 73 pessoas confirmadas (6 vindas da home, 67 de pedidos de material) e o
+Google Ads não contava nenhuma: o `material_pedido` nunca foi importado (aparece lá como ação oculta) e duas caixas não
+o mandavam. Agora **toda** caixa que grava um contato manda o mesmo evento, com o pedido aceito pela rota:
+
+| Caixa | Onde mora o código | `material_pedido` |
+| --- | --- | --- |
+| Guias e materiais do site (`inst-material`) | `scripts/gerar_institucional.py` | já mandava (origem = `pagina`, tipo = o material) |
+| Caixa de material das matérias | Redação, `lib/site/caixa-de-material.ts` | **novo**: origem = `materia`, tipo = o material |
+| "Receba as notícias" das matérias (`newsletter_inscrever`) | Redação, mesmo script | **novo**: origem = `materia`, tipo = `newsletter` |
+| Bloco da newsletter na home | `site/index.html` (modelo na Redação, `lib/site/formulario-newsletter.ts`) | **novo**: origem = `home`, tipo = `newsletter`; com número, também `whatsapp_deixado` (origem = `home`) |
+
+O WhatsApp é opcional e vai na mesma inscrição do e-mail: conta uma vez só, pelo `material_pedido`. O
+`whatsapp_deixado` serve para ver no GA4 quantos deixaram o número; não é conversão.
+
+**No Google Ads (clique do responsável; a API não importa evento do GA4):** importar **só** `material_pedido` e
+deixá-lo como ação **principal**, na meta "Enviar formulário de lead", contagem **Uma**. Não importar `…_pedir`,
+`kit_baixar`, `whatsapp_deixado` nem `newsletter_inscrever`: contariam o mesmo cadastro de novo. O `newsletter_signup`
+(principal hoje; 7 no GA4 em 30 dias, todos na home) passa a contar a mesma inscrição da home e deve virar
+**secundária**. As 19 campanhas usam as metas da conta, então nenhuma precisa de ajuste próprio.
+
+O que o Google Ads vai ver: um a um, só quem aceitou os cookies. Em 12 a 29/11 foram 4.132 cliques nos anúncios e 544
+visitas vindas deles no GA4 (13%). O resto chega como sinal sem cookie (consentimento avançado, seção abaixo), que o
+Google usa para estimar as conversões quando há volume. A contagem do Palácio continua sendo a real.
+
+Para publicar: `site/index.html` (FTP) e, na Redação, o merge do PR e a regeração das matérias.
+
 ## Um evento só para os pedidos de material: `material_pedido` (publicado em 21/11/2026)
 
 As 20 páginas que entregam um material depois do e-mail (a caixa `inst-material` de `scripts/gerar_institucional.py`:
@@ -476,12 +504,11 @@ material em separado no GA4; `origem` e `tipo` já são dimensões registradas.
 
 - **GA4:** `material_pedido` marcado como evento principal em 21/11/2026 (propriedade 544248603). Na lista de
   importação do Google Ads ele só aparece depois de o Google propagar a marcação (a ajuda fala em 24 a 48 horas).
-- **Google Ads:** importar `material_pedido` e `kit_baixar` (a página do kit de emergência entrega o PDF sem pedir
-  e-mail, por isso tem evento à parte). **Não** importar junto os `…_pedir` de cada material (`mochila_pedir`,
-  `leilucas_pedir`, `contingencia_pedir`): contaria o mesmo pedido duas vezes. O `kit_pedir` é só da caixa das
-  matérias e não vem de anúncio.
-- A caixa das matérias (gerada pelo Palácio Virtual, `origem = materia`) **não** manda `material_pedido`: lá segue só o
-  evento próprio.
+- **Google Ads:** importar só `material_pedido` (seção acima, de 30/11/2026). O `kit_baixar` ficou de fora: desde
+  29/11 o kit de emergência pede o e-mail antes do PDF. **Não** importar junto os `…_pedir` de cada material
+  (`mochila_pedir`, `leilucas_pedir`, `contingencia_pedir`): contaria o mesmo pedido duas vezes.
+- A caixa das matérias (gerada pelo Palácio Virtual, `origem = materia`) não mandava `material_pedido` até 30/11/2026;
+  agora manda (seção acima).
 - Sem JavaScript o pedido funciona igual, pela página de resposta da Redação, e nenhum dos dois eventos sai.
 
 Conferido num Chromium com tela de celular, em 20/11/2026 no servidor local e em 21/11/2026 no ar, com o pedido à
