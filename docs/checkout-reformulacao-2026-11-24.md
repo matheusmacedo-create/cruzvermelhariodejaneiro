@@ -183,7 +183,16 @@ servidor avisa a secretaria se o cartão cobrar mais que o total mostrado).
 
 ## Parcelado recusado pela Unicopag, sem transação (30/11/2026)
 
-**ESTADO: NO GIT, NÃO PUBLICADO.** Lista: `scripts/publicacao-parcelado-recusa.txt`.
+**ESTADO: PUBLICADO em 30/11/2026, por volta das 18h05 de Brasília**, com o OK do Matheus ("sim, pode publicar"), na
+ordem de `scripts/publicacao-parcelado-recusa.txt`. Antes, cópia do ar (os dois arquivos eram os do `main`). Cache limpo
+pela API da Hostinger (`DELETE /api/hosting/v1/accounts/u448697994/websites/cruzvermelhariodejaneiro.org/cache/clear`;
+o conector da Hostinger pedia login de novo). `scripts/conferir_publicacao.sh` "Tudo certo." e os dois arquivos do ar
+idênticos aos do Git.
+
+**Depois de publicar, o diagnóstico mudou:** a simulação do ar, inclusive para um valor nunca consultado (R$ 286,35,
+sem cache), continua com as 12 opções. Os limites da conta não cortam os valores dos cursos, então **não eram a causa**
+das recusas de 28 e 29/11. A causa continua desconhecida (a mensagem da Unicopag está só em `mcp_eventos`). O que
+resolve para a aluna é a mudança 2: o parcelado recusado vira pagamento à vista na mesma tela.
 
 Uma aluna reclamou que não conseguiu pagar no cartão. O que se viu, sem acesso ao banco do site:
 
