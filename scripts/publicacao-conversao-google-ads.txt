@@ -1,0 +1,42 @@
+# Conversão do Google Ads direto pela caixa dos guias (30/11/2026, pedido do responsável: "sim, pode criar e publicar",
+# depois de não conseguir importar o material_pedido pela tela do Google Ads). Conversão "Cadastro no site (e-mail e
+# WhatsApp)", ação 7923107007, AW-18530820790/iEQbCL-JhMIdELbFl4RF, principal, meta "Enviar formulário de lead", uma por
+# clique, criada pela API (AdCopilot). As 29 páginas com a caixa inst-material, regeradas por scripts/gerar_institucional.py:
+# a única diferença para a versão anterior são as 3 linhas da conversão. Motivo e medição: docs/rastreamento.md ("Todo
+# cadastro de e-mail e WhatsApp manda material_pedido e conta no Google Ads"). Na Redação, o mesmo nas caixas das matérias.
+# ESTADO: ver o fim deste cabeçalho.
+# Antes, a cópia do ar (conferir que cada página no ar é igual ao Git antes desta mudança, 499fb7c):
+#   scripts/publicar_hostinger.sh --copiar-do-ar /tmp/no-ar-conversao $(grep -vE '^(#|$)' scripts/publicacao-conversao-google-ads.txt)
+# Publicar: scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-conversao-google-ads.txt)
+# Depois: limpar o cache e conferir com scripts/conferir_publicacao.sh scripts/publicacao-conversao-google-ads.txt.
+# Desfazer: scripts/desfazer_publicacao.sh 499fb7c scripts/publicacao-conversao-google-ads.txt e limpar o cache. A
+#   conversão no Google Ads fica sem dado novo; para tirá-la da conta, deixá-la secundária na tela (a API não muda ação).
+site/acidentes-em-casa/index.html
+site/brigada-de-incendio/index.html
+site/cartaz-da-cruz-vermelha/index.html
+site/checklist-dengue/index.html
+site/como-ser-socorrista/index.html
+site/cuidador-de-idosos/index.html
+site/curso-de-baba/index.html
+site/curso-de-bombeiro-civil/index.html
+site/curso-de-cuidador-de-idosos/index.html
+site/curso-de-primeiros-socorros/index.html
+site/el-nino/index.html
+site/febre-em-crianca/index.html
+site/guia-do-bombeiro-civil/index.html
+site/guia-dos-cursos/index.html
+site/intoxicacao-alimentar/index.html
+site/kit-de-emergencia/index.html
+site/kit-de-primeiros-socorros/index.html
+site/lei-lucas-para-escolas/index.html
+site/manual-de-identidade/index.html
+site/mochila-de-emergencia/index.html
+site/onde-buscar-ajuda/index.html
+site/plano-de-contingencia/index.html
+site/plano-familiar-de-emergencia/index.html
+site/pressao-alta-e-pressao-baixa/index.html
+site/profissao-cuidador-de-idosos/index.html
+site/quando-ligar-192/index.html
+site/queimaduras/index.html
+site/rcp-e-manobra-de-heimlich/index.html
+site/verao-seguro/index.html

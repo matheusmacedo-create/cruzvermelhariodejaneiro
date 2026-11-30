@@ -457,7 +457,7 @@ Redação para a caixa das matérias), e a caixa do alto entra sozinha (`materia
   para o PDF antes do pedido; pedido com `material = kit-de-emergencia`; os dois botões liberados; `kit_pedir` e
   `material_pedido` na fila; sem erro de JavaScript nem rolagem lateral. Publicação: `scripts/publicacao-kit-email.txt`.
 
-## Todo cadastro de e-mail e WhatsApp manda `material_pedido` (30/11/2026; home publicada, matérias com a Redação)
+## Todo cadastro de e-mail e WhatsApp manda `material_pedido` e conta no Google Ads (30/11/2026)
 
 Em 30/11/2026 a lista da newsletter tinha 73 pessoas confirmadas (6 vindas da home, 67 de pedidos de material) e o
 Google Ads não contava nenhuma: o `material_pedido` nunca foi importado (aparece lá como ação oculta) e duas caixas não
@@ -473,20 +473,45 @@ o mandavam. Agora **toda** caixa que grava um contato manda o mesmo evento, com 
 O WhatsApp é opcional e vai na mesma inscrição do e-mail: conta uma vez só, pelo `material_pedido`. O
 `whatsapp_deixado` serve para ver no GA4 quantos deixaram o número; não é conversão.
 
-**No Google Ads (clique do responsável; a API não importa evento do GA4):** importar **só** `material_pedido` e
-deixá-lo como ação **principal**, na meta "Enviar formulário de lead", contagem **Uma**. Não importar `…_pedir`,
-`kit_baixar`, `whatsapp_deixado` nem `newsletter_inscrever`: contariam o mesmo cadastro de novo. O `newsletter_signup`
-(principal hoje; 7 no GA4 em 30 dias, todos na home) sai na mesma inscrição aceita da home e deve virar
-**secundária**. Ele vem de `/assets/medicao-eventos.js`, que o `consentimento.js` do ar carrega desde 02/11/2026 em
-todas as páginas (também mede `whatsapp_click`, `email_click`, `curso_interesse`, `guia_lido` etc.); **nenhum dos
-dois arquivos do ar está no Git**: quem publicar o `consentimento.js` do repositório desliga esses eventos. As 19 campanhas usam as metas da conta, então nenhuma precisa de ajuste próprio.
+**No Google Ads: conversão direta pela tag, sem importar nada do GA4 (30/11/2026).** O responsável não conseguiu
+importar o `material_pedido` pela tela, e a API do Google Ads não importa evento do GA4. Por isso a conversão foi
+criada pela API e é enviada pelas próprias caixas:
 
-O que o Google Ads vai ver: um a um, só quem aceitou os cookies. Em 12 a 29/11 foram 4.132 cliques nos anúncios e 544
-visitas vindas deles no GA4 (13%). O resto chega como sinal sem cookie (consentimento avançado, seção abaixo), que o
-Google usa para estimar as conversões quando há volume. A contagem do Palácio continua sendo a real.
+- **Nome e ajustes:** "Cadastro no site (e-mail e WhatsApp)", ação `7923107007`, `send_to`
+  `AW-18530820790/iEQbCL-JhMIdELbFl4RF`. Ação **principal**, meta "Enviar formulário de lead", contagem **uma por
+  clique**.
+- **De onde sai:** só com o pedido aceito pela rota (nunca ao abrir a página nem no erro), na caixa dos 29 guias
+  (`scripts/gerar_institucional.py`) e nas caixas das matérias (Redação, `CONVERSAO_DO_GOOGLE_ADS` em
+  `lib/site/caixa-de-material.ts`).
+- **A home não manda:** lá a inscrição já conta pelo `newsletter_signup`, que é principal. Ele vem de
+  `/assets/medicao-eventos.js`, que o `consentimento.js` do ar carrega desde 02/11/2026 em todas as páginas (também
+  mede `whatsapp_click`, `email_click`, `curso_interesse`, `guia_lido` etc.). **Nenhum dos dois arquivos do ar está no
+  Git**: quem publicar o `consentimento.js` do repositório desliga esses eventos.
+- **Não importar** no Google Ads o `material_pedido`, os `…_pedir`, o `kit_baixar`, o `whatsapp_deixado` nem o
+  `newsletter_inscrever`: contariam o mesmo cadastro de novo.
 
-Publicação: a home foi ao ar em 30/11/2026 (`scripts/publicacao-cadastro-google-ads.txt`). As matérias dependem do
-merge do PR da Redação e da regeração das páginas.
+As 19 campanhas usam as metas da conta, então nenhuma precisa de ajuste próprio.
+
+A tag do Google do site (`G-HDYZZ5JZHF`) já leva a conta do Google Ads `AW-18530820790` (o `page_view` sai para as
+duas). A caixa chama `gtag('config', 'AW-18530820790', { send_page_view: false })` antes da conversão mesmo assim,
+para não depender dessa ligação.
+
+O que o Google Ads vai ver:
+- **Guias:** usam o consentimento avançado (seção abaixo), então a conversão sai também sem escolha de cookies, como
+  sinal sem cookie, que o Google usa para estimar as conversões quando há volume. Um a um, conta só quem aceitou: em 12
+  a 29/11 foram 4.132 cliques nos anúncios e 544 visitas vindas deles no GA4 (13%).
+- **Matérias:** o `gtag.js` só é baixado com "sim" (`lib/site/analytics.ts` na Redação), então só conta quem aceitou.
+
+A contagem do Palácio continua sendo a real.
+
+Conferido num Chromium de 390 px, com o `gtag.js` de verdade e os envios ao Google barrados no fim, para nada ser
+contado:
+- guia sem escolha de cookies, matéria com o kit e matéria com a caixa de notícias (essas duas com cookies aceitos):
+  pedido aceito, **um** envio de conversão; recusado, nenhum.
+
+Publicação: a home foi ao ar em 30/11/2026 (`scripts/publicacao-cadastro-google-ads.txt`); os 29 guias com a
+conversão, no mesmo dia (`scripts/publicacao-conversao-google-ads.txt`). As matérias dependem do merge do PR da
+Redação e da regeração das páginas.
 
 ## Um evento só para os pedidos de material: `material_pedido` (publicado em 21/11/2026)
 
@@ -507,9 +532,10 @@ material em separado no GA4; `origem` e `tipo` já são dimensões registradas.
 
 - **GA4:** `material_pedido` marcado como evento principal em 21/11/2026 (propriedade 544248603). Na lista de
   importação do Google Ads ele só aparece depois de o Google propagar a marcação (a ajuda fala em 24 a 48 horas).
-- **Google Ads:** importar só `material_pedido` (seção acima, de 30/11/2026). O `kit_baixar` ficou de fora: desde
-  29/11 o kit de emergência pede o e-mail antes do PDF. **Não** importar junto os `…_pedir` de cada material
-  (`mochila_pedir`, `leilucas_pedir`, `contingencia_pedir`): contaria o mesmo pedido duas vezes.
+- **Google Ads:** desde 30/11/2026 nada do GA4 é importado para os cadastros: a conversão vai direto pela tag (seção
+  acima). **Não** importar o `material_pedido` nem os `…_pedir` de cada material (`mochila_pedir`, `leilucas_pedir`,
+  `contingencia_pedir`): contariam o mesmo pedido duas vezes. O `kit_baixar` também fica de fora: desde 29/11 o kit
+  de emergência pede o e-mail antes do PDF.
 - A caixa das matérias (gerada pelo Palácio Virtual, `origem = materia`) não mandava `material_pedido` até 30/11/2026;
   agora manda (seção acima).
 - Sem JavaScript o pedido funciona igual, pela página de resposta da Redação, e nenhum dos dois eventos sai.

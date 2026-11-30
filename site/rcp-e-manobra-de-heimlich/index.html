@@ -851,6 +851,9 @@
             // Um evento só para todos os materiais (20/11/2026): é o que o Google Ads importa, em vez de um por guia.
             try { if (typeof gtag === 'function') gtag('event', 'material_pedido', { origem: 'pagina', tipo: String(d.get('material') || '') }); } catch (e) {}
             try { if (typeof gtag === 'function' && String(d.get('whatsapp') || '').replace(/\D/g, '')) gtag('event', 'whatsapp_deixado', { origem: 'pagina' }); } catch (e) {}
+            // Conversão do Google Ads direto pela tag (30/11/2026): "Cadastro no site (e-mail e WhatsApp)", principal.
+            // Não depende da importação do GA4; por isso o material_pedido NÃO deve ser importado (contaria duas vezes).
+            try { if (typeof gtag === 'function') { gtag('config', 'AW-18530820790', { send_page_view: false }); gtag('event', 'conversion', { send_to: 'AW-18530820790/iEQbCL-JhMIdELbFl4RF' }); } } catch (e) {}
             var a = baixar.querySelector('a'); if (a) a.focus();
           } else {
             r.setAttribute('data-erro', '1'); r.textContent = (resp && resp.erro) || 'Não foi possível concluir agora. Tente de novo.';
