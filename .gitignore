@@ -14,6 +14,9 @@ site/assets/*
 site/assets/otim/*
 # A imagem principal do celular acompanha a home e a publicação.
 !site/assets/otim/hero-turma-cbfi-640.webp
+# Eventos de medição que o consentimento.js carrega em todas as páginas: é código, não foto, e fica no Git
+# (no ar desde 02/11/2026, versionado em 30/11/2026; docs/rastreamento.md).
+!site/assets/medicao-eventos.js
 
 # Vocabulário do Schema.org baixado por scripts/validar_jsonld.py (1,5 MB, refaz sozinho)
 scripts/.cache-schemaorg.jsonld

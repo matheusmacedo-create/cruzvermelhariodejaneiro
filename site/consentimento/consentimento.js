@@ -338,6 +338,16 @@
 
   window.cvrjConsentimento = { ler: ler, abrir: abrirPainel };
 
+  // Eventos de medição (02/11/2026): os cliques e leituras que viram conversão no Google Ads ficam em
+  // /assets/medicao-eventos.js, carregado daqui para valer em todas as páginas (institucionais e Redação)
+  // sem mexer nos dois geradores. Só onde há o bloco de medição (window.gtag); nada de dado pessoal lá.
+  if (typeof window.gtag === 'function') {
+    var eventos = document.createElement('script');
+    eventos.async = true;
+    eventos.src = 'https://cruzvermelhariodejaneiro.org/assets/medicao-eventos.js?v=20261102a';
+    document.head.appendChild(eventos);
+  }
+
   function iniciar() {
     if (perguntar(ler())) mostrarAviso();
   }
