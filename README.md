@@ -144,9 +144,26 @@ quem paga não estranhar o nome que aparece no app do banco.
 - **Desvio no `email.php`**: o do ar não tinha a mudança do commit `b888a6e` (18/11, "Desliga o questionário de dias e
   horários"), que **nunca foi publicado inteiro**: `mcp_horarios_ativo()` não existe no `api/lib/horarios.php` do ar, e
   `api/horarios.php`, `api/lib/secretaria.php` e `api/painel.php` também diferem do Git. Publicar o `email.php` do Git
-  derrubaria o e-mail de pagamento confirmado. Foi publicado o do ar com só esta mudança, então **no ar o `email.php` é o
-  do Git sem as 3 linhas `if (!mcp_horarios_ativo())`**. Antes de publicar o `email.php` do Git de novo, publique o
-  `b888a6e` inteiro (`lib/horarios.php` primeiro). Como desfazer está no cabeçalho da lista.
+  derrubaria o e-mail de pagamento confirmado. Foi publicado o do ar com só esta mudança. **Resolvido no mesmo dia**: o
+  `b888a6e` foi publicado inteiro às 20h46 UTC (seção abaixo) e o `email.php` do ar voltou a ser igual ao Git.
+
+## Questionário de horários desligado no ar (publicado em 30/11/2026)
+
+O commit `b888a6e` (18/11/2026, "Desliga o questionário de dias e horários do aluno") estava só pela metade no ar: o
+`checkout.js` e as telas foram junto com o checkout reformulado de 24/11, mas a parte do servidor não. Publicada em
+30/11/2026, às 20h46 UTC, com o OK do Matheus ("pode publicar o questionário desligado também"), na ordem de
+`scripts/publicacao-horarios-desligado.txt` (`lib/horarios.php` primeiro).
+
+- **Antes**: `api/lib/horarios.php`, `api/lib/secretaria.php`, `api/painel.php` e `api/horarios.php` do ar eram
+  exatamente a versão de `b888a6e^`; o `email.php` era o do Git sem o interruptor. Agora os cinco são iguais ao Git.
+- **O que mudou para o aluno**: o e-mail de pagamento sai sem o convite "Responda em 30 segundos", não há lembrete de
+  horários (rotina nem botão da ficha) e o link antigo `horarios/?t=` mostra "Não é preciso responder mais nada aqui. A
+  secretaria da Escola fala com você por e-mail sobre turma, data e horário." com o botão "Ver minha inscrição".
+- **No portal da secretaria**: o contador "sem horários" some e a ficha diz que o questionário está desligado. As
+  respostas antigas continuam em "Horários dos alunos".
+- **Religar sem deploy**: `'HORARIOS_ATIVO' => true` no `api/config.php` do servidor.
+- **Conferido**: os cinco no servidor iguais ao Git; cache limpo; `conferir_publicacao.sh` "Tudo certo." (que agora
+  espera 410 em `api/horarios.php`); a tela `horarios/` do ar em 390 px com o recado, sem erro de JavaScript.
 
 ## Checkout reformulado para converter mais (publicado em 24/11/2026)
 

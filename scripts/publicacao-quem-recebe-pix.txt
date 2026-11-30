@@ -9,8 +9,8 @@
 #   Ou seja: no ar, email.php = o do Git sem essas 3 linhas. Os outros 10 são iguais ao Git.
 #   Cache limpo; conferir_publicacao.sh "Tudo certo."; telas do ar abertas em 390 px (caixa e linha à vista, sem
 #   rolagem lateral, sem erro de JS; só a resposta do pagamento simulada, nenhuma cobrança criada).
-# ATENÇÃO para a próxima publicação do email.php a partir do Git: publique antes api/lib/horarios.php com
-#   mcp_horarios_ativo() (o b888a6e inteiro), senão o e-mail de pagamento confirmado quebra.
+# RESOLVIDO às 20h46 UTC do mesmo dia: o b888a6e foi publicado inteiro (scripts/publicacao-horarios-desligado.txt) e o
+#   email.php do ar voltou a ser igual ao Git. O "Desfazer" abaixo vale só para o intervalo entre as duas publicações.
 # Onde aparece:
 #   - painel do QR code: checkout, tela "Processando…" (pendente) e "Pagar a matrícula" (caixa "Quem recebe este PIX");
 #   - rodapé do formulário do checkout e de "Pagar a matrícula" (uma linha);

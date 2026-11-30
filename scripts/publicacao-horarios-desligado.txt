@@ -1,0 +1,24 @@
+# Questionário de dias e horários desligado (commit b888a6e, 18/11/2026): a parte do servidor, que nunca tinha ido ao ar.
+# ESTADO: PUBLICADO em 30/11/2026, às 20h46 UTC, com o OK do Matheus ("pode publicar o questionário desligado também").
+#   Os cinco no servidor iguais ao Git; cache limpo; conferir_publicacao.sh "Tudo certo." (api/horarios.php → 410).
+# Os estáticos do mesmo commit (checkout.js e as telas) já estavam no ar desde o checkout reformulado de 24/11/2026.
+# Com mcp_horarios_ativo() falso (chave HORARIOS_ATIVO ausente no api/config.php do servidor = desligado): a tela Parabéns
+#   sem o alerta e o resumo, os e-mails de pagamento sem o convite "Responda em 30 segundos", nenhum lembrete (cron e
+#   botão da ficha), o painel sem o contador "sem horários" e o link antigo horarios/?t= respondendo 410 com um recado.
+#   As respostas já dadas continuam no painel. Religar sem deploy: 'HORARIOS_ATIVO' => true no api/config.php do servidor.
+# Antes (30/11/2026): os 4 primeiros do ar eram exatamente a versão de b888a6e^ (nenhum outro commit no meio); o email.php
+#   do ar era o do Git sem as 3 linhas do interruptor (publicacao-quem-recebe-pix.txt). lib/config.php do ar já tem
+#   mcp_cfg_ligada(), de que o interruptor depende.
+# ORDEM: lib/horarios.php PRIMEIRO (define mcp_horarios_ativo(); os outros quatro a chamam). Fora do minuto 7 de cada
+#   hora (rotina dos lembretes de horários) e dos múltiplos de 15 (rotina do ponto).
+# Antes: scripts/publicar_hostinger.sh --copiar-do-ar /tmp/no-ar $(grep -vE '^(#|$)' scripts/publicacao-horarios-desligado.txt)
+# Publicar: scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-horarios-desligado.txt)
+# Depois: limpar o cache e scripts/conferir_publicacao.sh scripts/publicacao-horarios-desligado.txt
+#   (api/horarios.php passa a responder 410 com "Não é preciso responder mais nada aqui").
+# Desfazer: publicar de novo os quatro de b888a6e^ e, por último, o email.php sem as 3 linhas do interruptor (nunca o
+#   email.php com o interruptor sem o lib/horarios.php novo no ar). Ou, sem deploy: 'HORARIOS_ATIVO' => true no config.
+site/matricula-cursos-presenciais/api/lib/horarios.php
+site/matricula-cursos-presenciais/api/lib/email.php
+site/matricula-cursos-presenciais/api/lib/secretaria.php
+site/matricula-cursos-presenciais/api/painel.php
+site/matricula-cursos-presenciais/api/horarios.php
