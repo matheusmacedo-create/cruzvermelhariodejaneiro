@@ -457,7 +457,7 @@ Redação para a caixa das matérias), e a caixa do alto entra sozinha (`materia
   para o PDF antes do pedido; pedido com `material = kit-de-emergencia`; os dois botões liberados; `kit_pedir` e
   `material_pedido` na fila; sem erro de JavaScript nem rolagem lateral. Publicação: `scripts/publicacao-kit-email.txt`.
 
-## Todo cadastro de e-mail e WhatsApp manda `material_pedido` (30/11/2026, não publicado)
+## Todo cadastro de e-mail e WhatsApp manda `material_pedido` (30/11/2026; home publicada, matérias com a Redação)
 
 Em 30/11/2026 a lista da newsletter tinha 73 pessoas confirmadas (6 vindas da home, 67 de pedidos de material) e o
 Google Ads não contava nenhuma: o `material_pedido` nunca foi importado (aparece lá como ação oculta) e duas caixas não
@@ -476,14 +476,17 @@ O WhatsApp é opcional e vai na mesma inscrição do e-mail: conta uma vez só, 
 **No Google Ads (clique do responsável; a API não importa evento do GA4):** importar **só** `material_pedido` e
 deixá-lo como ação **principal**, na meta "Enviar formulário de lead", contagem **Uma**. Não importar `…_pedir`,
 `kit_baixar`, `whatsapp_deixado` nem `newsletter_inscrever`: contariam o mesmo cadastro de novo. O `newsletter_signup`
-(principal hoje; 7 no GA4 em 30 dias, todos na home) passa a contar a mesma inscrição da home e deve virar
-**secundária**. As 19 campanhas usam as metas da conta, então nenhuma precisa de ajuste próprio.
+(principal hoje; 7 no GA4 em 30 dias, todos na home) sai na mesma inscrição aceita da home e deve virar
+**secundária**. Ele vem de `/assets/medicao-eventos.js`, que o `consentimento.js` do ar carrega desde 02/11/2026 em
+todas as páginas (também mede `whatsapp_click`, `email_click`, `curso_interesse`, `guia_lido` etc.); **nenhum dos
+dois arquivos do ar está no Git**: quem publicar o `consentimento.js` do repositório desliga esses eventos. As 19 campanhas usam as metas da conta, então nenhuma precisa de ajuste próprio.
 
 O que o Google Ads vai ver: um a um, só quem aceitou os cookies. Em 12 a 29/11 foram 4.132 cliques nos anúncios e 544
 visitas vindas deles no GA4 (13%). O resto chega como sinal sem cookie (consentimento avançado, seção abaixo), que o
 Google usa para estimar as conversões quando há volume. A contagem do Palácio continua sendo a real.
 
-Para publicar: `site/index.html` (FTP) e, na Redação, o merge do PR e a regeração das matérias.
+Publicação: a home foi ao ar em 30/11/2026 (`scripts/publicacao-cadastro-google-ads.txt`). As matérias dependem do
+merge do PR da Redação e da regeração das páginas.
 
 ## Um evento só para os pedidos de material: `material_pedido` (publicado em 21/11/2026)
 

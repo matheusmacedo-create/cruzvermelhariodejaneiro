@@ -1,0 +1,17 @@
+# Home manda material_pedido com a inscrição aceita na newsletter (30/11/2026, pedido do responsável: "precisamos fazer
+# o google marcar todas as nossas conversões de emails e whatsapp"). Motivo e medição: docs/rastreamento.md ("Todo
+# cadastro de e-mail e WhatsApp manda material_pedido"). Na Redação, a mesma mudança nas caixas das matérias (PR do
+# branch claude/eager-planck-ba7rs5), que só chega às matérias no ar depois de regeradas.
+# ESTADO: PUBLICADO em 30/11/2026, às 00h26 UTC (21h26 de 29/11 em Brasília), com a autorização do responsável ("pode
+# publicar"). Cópia do ar tirada antes: a home era igual a 300245d, byte a byte. Cache limpo pela API da hospedagem.
+# Conferido no ar: conferir_publicacao.sh "Tudo certo" (home igual ao repositório); num Chromium de 390 px, com a rota
+# da Redação simulada (nada gravado): aceita com WhatsApp manda material_pedido e whatsapp_deixado, sem WhatsApp só
+# material_pedido, recusada nada. No ar, a mesma inscrição manda também newsletter_signup, que vem de
+# /assets/medicao-eventos.js (carregado pelo consentimento.js do ar; os dois não estão no Git): por isso ele tem de ser
+# secundário no Google Ads. NÃO conferido: uma inscrição de verdade chegando ao GA4 e ao Google Ads.
+# Antes, a cópia do ar (conferir que a home no ar é igual ao Git antes desta mudança, 300245d):
+#   scripts/publicar_hostinger.sh --copiar-do-ar /tmp/no-ar-cadastro $(grep -vE '^(#|$)' scripts/publicacao-cadastro-google-ads.txt)
+# Publicar: scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-cadastro-google-ads.txt)
+# Depois: limpar o cache e conferir com scripts/conferir_publicacao.sh scripts/publicacao-cadastro-google-ads.txt.
+# Desfazer: scripts/desfazer_publicacao.sh 300245d scripts/publicacao-cadastro-google-ads.txt e limpar o cache.
+site/index.html
