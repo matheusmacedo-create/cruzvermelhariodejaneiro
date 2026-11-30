@@ -1,0 +1,57 @@
+# Origem da visita nas caixas de e-mail dos guias e da home, e a política de privacidade que a descreve (30/11/2026,
+# pedido do responsável: "sim, pode preparar", depois da conferência de 30/11 entre o Palácio e o Google Ads). Com "sim"
+# para estatística no aviso de cookies, o pedido à rota de inscrição do Palácio leva medicao: true e a visita (utm_source,
+# utm_medium, utm_campaign, utm_content e clique = google ou meta, sem o gclid/fbclid); sem o "sim", só medicao: false.
+# A função é cópia, texto por texto, de FUNCAO_ORIGEM_DA_VISITA (Redação, lib/newsletter/origem-da-visita.ts). As 29
+# páginas com a caixa inst-material foram regeradas por scripts/gerar_institucional.py: a única diferença para 62c948c é
+# o script da caixa (as 3 páginas que o gerador mudaria por data, sem caixa, ficaram de fora). A home (feita à mão) muda
+# só no script da newsletter. A política de privacidade (politicas.json, gerar_politicas.py) atualiza nas três línguas a
+# linha "Newsletter" (WhatsApp opcional, materiais gratuitos, entrada direta na lista, registro do "sim" para
+# estatística) e a linha "Origem da visita". Motivo e medição: docs/rastreamento.md ("Origem da visita nas caixas de
+# e-mail").
+# ESTADO: NÃO publicado. Ordem combinada: (1) a migração 20261130204000 aplicada no Palácio e o PR da Redação no ar
+#   (a rota grava a origem); (2) esta lista; (3) "Regerar as páginas das matérias" no Palácio. Publicar o site antes do
+#   Palácio não quebra nada (a rota ignora campo que não conhece), mas a política diria que guarda o que ainda não guarda.
+# Conferido antes de publicar: num Chromium de 390 px, com as páginas do disco, a rota simulada (nada gravado) e todo
+#   envio ao Google e à Meta barrado: no guia /quando-ligar-192/, na home e numa matéria gerada pelo Palácio, sem escolha
+#   e com "não", o pedido leva só medicao false; com "sim" e o endereço de um anúncio, leva a campanha e clique google, e
+#   o gclid não sai; sem rolagem lateral e sem erro de JavaScript. validar_jsonld.py sem erro; conferir_links.py --local
+#   igual ao de antes da mudança (os mesmos 876 avisos de arquivos que não ficam no Git).
+# Antes, a cópia do ar (conferir que cada página no ar é igual ao Git antes desta mudança, 62c948c):
+#   scripts/publicar_hostinger.sh --copiar-do-ar /tmp/no-ar-origem $(grep -vE '^(#|$)' scripts/publicacao-origem-da-visita.txt)
+# Publicar: scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-origem-da-visita.txt)
+# Depois: limpar o cache e conferir com scripts/conferir_publicacao.sh scripts/publicacao-origem-da-visita.txt.
+# Desfazer: scripts/desfazer_publicacao.sh 62c948c scripts/publicacao-origem-da-visita.txt e limpar o cache.
+site/privacidade/index.html
+site/en/privacy/index.html
+site/es/privacidad/index.html
+site/index.html
+site/acidentes-em-casa/index.html
+site/brigada-de-incendio/index.html
+site/cartaz-da-cruz-vermelha/index.html
+site/checklist-dengue/index.html
+site/como-ser-socorrista/index.html
+site/cuidador-de-idosos/index.html
+site/curso-de-baba/index.html
+site/curso-de-bombeiro-civil/index.html
+site/curso-de-cuidador-de-idosos/index.html
+site/curso-de-primeiros-socorros/index.html
+site/el-nino/index.html
+site/febre-em-crianca/index.html
+site/guia-do-bombeiro-civil/index.html
+site/guia-dos-cursos/index.html
+site/intoxicacao-alimentar/index.html
+site/kit-de-emergencia/index.html
+site/kit-de-primeiros-socorros/index.html
+site/lei-lucas-para-escolas/index.html
+site/manual-de-identidade/index.html
+site/mochila-de-emergencia/index.html
+site/onde-buscar-ajuda/index.html
+site/plano-de-contingencia/index.html
+site/plano-familiar-de-emergencia/index.html
+site/pressao-alta-e-pressao-baixa/index.html
+site/profissao-cuidador-de-idosos/index.html
+site/quando-ligar-192/index.html
+site/queimaduras/index.html
+site/rcp-e-manobra-de-heimlich/index.html
+site/verao-seguro/index.html

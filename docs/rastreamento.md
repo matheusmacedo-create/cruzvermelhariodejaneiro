@@ -549,6 +549,36 @@ certa. O que separa os dois números é do desenho, e não vai sumir:
 O número comparável ao do Google Ads é "inscrições vindas de anúncio, de quem aceitou os cookies". O Palácio não grava
 a origem da visita na inscrição, então hoje esse número só sai cruzando com o GA4, como acima.
 
+## Origem da visita nas caixas de e-mail (preparado em 30/11/2026; ainda não publicado)
+
+Para o número comparável ao do Google Ads sair do próprio Palácio, sem cruzar com o GA4, toda caixa que grava um
+contato manda junto a origem da visita, com a mesma regra do chat e do cadastro de voluntário: **só com "sim" para
+estatística** no aviso de cookies (`window.cvrjMedicao.ler()`).
+
+| Escolha no aviso | O que o pedido à rota leva a mais |
+| --- | --- |
+| página sem o aviso | nada (o Palácio grava "não informou") |
+| sem escolha, ou "não" para estatística | `medicao: false` |
+| "sim" para estatística | `medicao: true` e `visita`: `utm_source`, `utm_medium`, `utm_campaign`, `utm_content` do endereço (ou da `mcp_origem` que o checkout guardou na sessão) e `clique` = `google` (gclid, gbraid ou wbraid no endereço) ou `meta` (fbclid) |
+
+O identificador do clique não sai do navegador: vai só "google" ou "meta". A função é uma só, `FUNCAO_ORIGEM_DA_VISITA`
+(Redação, `lib/newsletter/origem-da-visita.ts`), e o site tem cópias dela, texto por texto, na caixa dos guias
+(`scripts/gerar_institucional.py`) e na home (`site/index.html`): mudou lá, muda aqui. Ela não grava nada no navegador.
+
+No Palácio, a rota confere de novo (origem sem `medicao: true` é descartada, e o banco também a recusa) e grava em
+`newsletter_inscritos` `medicao_aceita` e `visita_fonte`, `_meio`, `_campanha`, `_conteudo` e `_anuncio`. Na aba
+"Inscritos", o quadro "De onde vieram" mostra, nos últimos 7 dias, o total, quem aceitou a medição e quem veio de
+anúncio do Google: **esta última coluna é a que se compara com a conversão "Cadastro no site"**. O que ainda separa os
+dois é de desenho: o Google Ads conta no dia do clique, no fuso de Noronha, horas depois, e conta também quem clicou
+num anúncio dias antes e voltou por outro caminho (o Palácio registra a visita do dia da inscrição).
+
+A política de privacidade, nas três línguas, mudou junto: a linha "Newsletter" (que ainda falava do link de
+confirmação de 72 horas, fora desde 19/11, e não citava o WhatsApp) e a linha "Origem da visita".
+
+Publicação, nesta ordem: a migração `20261130204000` e o PR da Redação; depois `scripts/publicacao-origem-da-visita.txt`
+(a política, a home e os 29 guias); por fim "Regerar as páginas das matérias" no Palácio. Conferência no navegador e
+validações: cabeçalho da lista.
+
 ## Um evento só para os pedidos de material: `material_pedido` (publicado em 21/11/2026)
 
 As 20 páginas que entregam um material depois do e-mail (a caixa `inst-material` de `scripts/gerar_institucional.py`:
