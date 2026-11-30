@@ -180,3 +180,48 @@ opções, envio interceptado com `parcelas: 12`, `cupom: PRO12` e total mostrado
 
 Continua sem teste: nenhuma cobrança parcelada real foi feita; a primeira venda parcelada precisa ser acompanhada (o
 servidor avisa a secretaria se o cartão cobrar mais que o total mostrado).
+
+## Parcelado recusado pela Unicopag, sem transação (30/11/2026)
+
+**ESTADO: NO GIT, NÃO PUBLICADO.** Lista: `scripts/publicacao-parcelado-recusa.txt`.
+
+Uma aluna reclamou que não conseguiu pagar no cartão. O que se viu, sem acesso ao banco do site:
+
+- **Nas duas contas da Unicopag** (lidas pelo Palácio, `escola_transacoes`, em 30/11 às 10h13): nenhuma transação no
+  cartão depois de 25/11 às 12h02 (a última, à vista, paga), em nenhuma das duas; nenhuma recusa depois de 17/11. O PIX
+  seguiu normal.
+- **No GA4** (`checkout_erro`, datas no fuso da propriedade): em 28/11, uma pessoa tentou 5 vezes Primeiros Socorros
+  Básico e, em 29/11, uma ou duas pessoas tentaram 5 vezes Lei Lucas, sempre no Crédito com "taxa + matrícula", todas com
+  422 sem `campo`. Em 26/11, uma tentativa sem resposta (`http` 0).
+- No código, 422 sem `campo` é a recusa da própria Unicopag ao `POST /payments` (`unicopag_recusou` em `mcp_eventos`):
+  nada é cobrado e nenhuma transação aparece no painel. A página começa sempre em 1x, então quem caiu ali escolheu
+  parcelar; e nenhuma cobrança parcelada passou até hoje nessa conta.
+- A simulação (`GET /installments`) devolve as 12 linhas com `min_allowed_amount` e `max_allowed_amount`, os limites da
+  conta para cada número de parcelas. O site ignorava esses dois campos e oferecia de 1x a 12x para qualquer valor.
+
+**O que mudou.**
+
+1. `lib/compra.php`: `mcp_parcelas_ler` guarda os limites (`min` e `max`) e `mcp_parcelas_filtrar` tira as parcelas em
+   que o valor fica fora deles (`mcp_parcela_permitida`; teto 0 conta como "não aceita", o lado seguro). Se nenhuma sobra,
+   o motivo é `limite` e o cartão fica só à vista. Cada corte fica em `mcp_eventos` (`parcelas_fora_do_limite`, no máximo
+   uma vez por hora, com os limites lidos).
+2. `pagamentos.php`: quando a Unicopag recusa uma cobrança **parcelada** (400 ou 422), a resposta passa a ser 422 com
+   `campo: parcelas`, só a opção 1x e a mensagem "O parcelamento não foi aceito para este cartão agora. Nada foi cobrado.
+   Você pode pagar à vista no cartão ou por PIX.". A página (sem mudança no `checkout.js`) esconde o seletor, mostra
+   "No momento, o cartão está só à vista." e o total à vista; o segundo toque em pagar cobra 1x. Não conta no freio de
+   recusas.
+3. Toda recusa da Unicopag leva `motivo: unicopag_<código>` à página, e daí ao `checkout_erro` do GA4; o
+   `unicopag_recusou` grava também o número de parcelas.
+
+**Conferido (30/11/2026, local, sem publicar).** `testar_pagar_tudo.php` 320 testes e `testar_checkout.php` 907, 0
+falhas (12 testes novos dos limites). Ponta a ponta com MariaDB local e uma Unicopag falsa: parcelado aceito (3x pago);
+parcelado recusado (422 `parcelas` com só o 1x, depois 1x pago); conta pedindo R$ 300 para parcelar um curso de
+R$ 249 (simulação só com o 1x, motivo `limite`, evento gravado). Num Chromium a 390 px, com o cupom da vitrine: 3x
+recusado, mensagem junto do botão, seletor escondido, total à vista, segundo envio indo para a tela Parabéns, sem erro de
+JavaScript. **Não testado:** a Unicopag de verdade (não se sabe ainda qual era a mensagem dela em 28 e 29/11) e um
+parcelado pago de verdade.
+
+**Para fechar o diagnóstico**, no phpMyAdmin (só leitura):
+`SELECT criado_em, tipo, detalhe FROM mcp_eventos WHERE criado_em >= '2026-11-25' AND tipo IN ('unicopag_recusou', 'cobranca_criada') ORDER BY id;`
+Se a mensagem da Unicopag não for de limite de valor ou de parcelamento (por exemplo, bandeira do cartão), o ajuste é
+na conta da Unicopag; a mudança 2 continua valendo como saída para a pessoa.

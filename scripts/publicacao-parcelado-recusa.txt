@@ -1,0 +1,10 @@
+# Parcelado recusado pela Unicopag (30/11/2026): limites da conta por número de parcelas e saída à vista quando a
+# Unicopag recusa o parcelado. Só servidor; a tela não muda. Registro: docs/checkout-reformulacao-2026-11-24.md, seção
+# "Parcelado recusado pela Unicopag, sem transação". ESTADO: NÃO PUBLICADO.
+# Antes: scripts/publicar_hostinger.sh --copiar-do-ar /tmp/no-ar $(grep -vE '^(#|$)' scripts/publicacao-parcelado-recusa.txt)
+# Publicar (o módulo antes do endpoint que o usa): scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-parcelado-recusa.txt)
+# Depois: limpar o cache, scripts/conferir_publicacao.sh scripts/publicacao-parcelado-recusa.txt e abrir
+# api/parcelas.php?curso=primeiros-socorros-basico (12 opções, ou só o 1x com motivo "limite").
+# Desfazer: scripts/desfazer_publicacao.sh <commit anterior> scripts/publicacao-parcelado-recusa.txt e limpar o cache.
+site/matricula-cursos-presenciais/api/lib/compra.php
+site/matricula-cursos-presenciais/api/pagamentos.php
