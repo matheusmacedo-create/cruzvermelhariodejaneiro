@@ -52,6 +52,11 @@ PASSOS_TAXA = ["Curso escolhido", "Taxa de inscrição", "Matrícula"]
 # troca pelo que o info.php devolve (o config do servidor pode mudar).
 RECEBEDOR_NOME = "O-CVB Filial Rio de Janeiro Ensino Ltda"
 RECEBEDOR_CNPJ = "67.733.551/0001-35"
+# Quem processa o pagamento (30/11/2026, pedido do Matheus): no app do banco, o PIX pode aparecer em nome da ÚnicoPag, e
+# não da Cruz Vermelha. A linha fica embaixo de "Venda e recebimento"; o painel do QR code (checkout.js e matricula.js) e o
+# e-mail do PIX (api/lib/email.php) dizem o mesmo, mais longo. A doação não usa: o PIX dela é da Donaty.
+PROCESSADOR = ("O pagamento (PIX ou cartão) é processado pela ÚnicoPag, a instituição de pagamento que intermedeia as "
+               "inscrições da escola e repassa o valor para a empresa acima. No app do banco, o PIX pode aparecer em nome da ÚnicoPag.")
 
 PAGINA = """<!DOCTYPE html>
 <html lang="pt-BR">
@@ -162,6 +167,7 @@ CSS_PAGAR_TUDO = """  <style>/* Pagar tudo (10/2026): planos, parcelas, oferta a
     .ck-pix-valor span { font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
     .ck-pix-valor strong { font-size: 1.6rem; font-weight: 800; letter-spacing: -.02em; color: var(--black); }
     .ck-prazo { margin: 10px auto 0; max-width: 46ch; font-weight: 700; color: var(--black); }
+    .ck-quem-recebe { text-align: left; margin: 18px auto 0; max-width: 440px; } /* "Quem recebe este PIX" (ÚnicoPag, 30/11/2026) */
     .ck-etapas { list-style: none; margin: 18px auto 0; padding: 0; max-width: 440px; display: grid; gap: 8px; text-align: left; }
     .ck-etapa { display: flex; align-items: center; gap: 12px; border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; background: #fff; }
     .ck-etapa-n { flex: none; width: 28px; height: 28px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: .8rem; font-weight: 800; background: var(--soft); border: 2px solid var(--line); color: var(--muted); }
@@ -319,6 +325,7 @@ CORPO_CHECKOUT = """        <div class="ck-grid">
                   <p class="ck-nota ck-legal" style="margin:14px 0 0">Ao pagar, você concorda com os <a href="/termos/">Termos de Uso</a> e com as regras de <a href="/reembolso/">cancelamento e reembolso</a>: dá para desistir em até 7 dias depois do pagamento e receber de volta tudo o que pagou, inclusive a matrícula e os juros do parcelamento (art. 49 do Código de Defesa do Consumidor). Seus dados são usados para a inscrição, o acesso à área do aluno, a cobrança e os avisos sobre as suas aulas, como explica a <a href="/privacidade/">Política de Privacidade</a>.</p>
                   <p class="ck-nota ck-legal" id="ck-fornecedor" style="margin:8px 0 0">Venda e recebimento: @@RECEBEDOR_NOME@@, CNPJ <span class="ck-nowrap">@@RECEBEDOR_CNPJ@@</span> · Praça da Cruz Vermelha, 10, Centro, Rio de Janeiro/RJ · contato@cruzvermelhariodejaneiro.org.</p>
                 </div>
+                <p class="ck-nota ck-legal" id="ck-processador" style="margin:8px 0 0">@@PROCESSADOR@@</p>
               </section>
             </form>
             <div id="ck-pix" hidden aria-live="polite"></div>
@@ -777,6 +784,7 @@ def main() -> int:
                       .replace("@@COBRE_LEGENDA@@", "Opcional. Para cobrir os custos do pagamento (PIX ou cartão).")
                       .replace("@@ACEITE_VERSAO@@", aceite_versao).replace("@@ACEITE@@", aceite)
                       .replace("@@RECEBEDOR_NOME@@", esc(RECEBEDOR_NOME)).replace("@@RECEBEDOR_CNPJ@@", RECEBEDOR_CNPJ)
+                      .replace("@@PROCESSADOR@@", esc(PROCESSADOR))
                       .replace("@@SUSTENTA_TITULO@@", esc(SUSTENTA_TITULO)).replace("@@SUSTENTA_CURTO@@", esc(SUSTENTA_CURTO))
                       .replace("@@SUSTENTA_URL@@", SUSTENTA_URL)
                       # Nota legal e fornecedor (reg. 7): com o plano completo desligado (passos 3 e 4, e a volta atrás),

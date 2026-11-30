@@ -1,0 +1,29 @@
+# Quem recebe o PIX da inscrição (30/11/2026, pedido do Matheus): explicar, no checkout, que o PIX é processado pela
+# ÚnicoPag, a instituição de pagamento que intermedeia as inscrições, e que por isso o app do banco pode mostrar a ÚnicoPag
+# como recebedora, e não a Cruz Vermelha. Registro: README, "Quem recebe o PIX: ÚnicoPag no checkout".
+# ESTADO: NÃO publicado. Em 30/11/2026 o ar estava igual ao Git (36baf65) em checkout.js, matricula.js e nas telas.
+# Onde aparece:
+#   - painel do QR code: checkout, tela "Processando…" (pendente) e "Pagar a matrícula" (caixa "Quem recebe este PIX");
+#   - rodapé do formulário do checkout e de "Pagar a matrícula" (uma linha);
+#   - e-mails com o código PIX: "Falta só o PIX" (email.php) e o lembrete do PIX (recuperacao.php).
+# Fora: a doação (/doe/). O PIX dela é da Donaty desde 21/10/2026; o cartão, da ÚnicoPag, já explicado no FAQ de /doe/.
+# Gerar antes: python3 scripts/gerar_checkout.py (só ele: o chat_widget.py mexe no chat por causa da data do CBFI).
+# ORDEM: email.php ANTES de recuperacao.php (a função nova mcp_email_b_quem_recebe_pix fica no email.php; o contrário
+#   derruba o lembrete do PIX até o email.php chegar). Os dois estáticos antes das sete telas.
+# Antes: scripts/publicar_hostinger.sh --copiar-do-ar /tmp/no-ar $(grep -vE '^(#|$)' scripts/publicacao-quem-recebe-pix.txt)
+#   e conferir que email.php e recuperacao.php do ar são iguais aos do commit 36baf65 (se não forem, parar e juntar).
+# Publicar: scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-quem-recebe-pix.txt)
+# Depois: limpar o cache, scripts/conferir_publicacao.sh scripts/publicacao-quem-recebe-pix.txt e abrir o checkout no
+#   celular (390 px): a linha embaixo de "Venda e recebimento" e, ao gerar um QR code, a caixa "Quem recebe este PIX".
+# Desfazer: scripts/desfazer_publicacao.sh 36baf65 scripts/publicacao-quem-recebe-pix.txt e limpar o cache.
+site/matricula-cursos-presenciais/api/lib/email.php
+site/matricula-cursos-presenciais/api/lib/recuperacao.php
+site/matricula-cursos-presenciais/static/checkout.js
+site/matricula-cursos-presenciais/static/matricula.js
+site/matricula-cursos-presenciais/checkout/index.html
+site/matricula-cursos-presenciais/pendente/index.html
+site/matricula-cursos-presenciais/pagar-matricula/index.html
+site/matricula-cursos-presenciais/parabens/index.html
+site/matricula-cursos-presenciais/horarios/index.html
+site/matricula-cursos-presenciais/comparecimento/index.html
+site/matricula-cursos-presenciais/conferir/index.html

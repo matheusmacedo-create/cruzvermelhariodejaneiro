@@ -883,6 +883,18 @@ function mcp_email_b_html(string $html, string $texto): array
     return [$html, $texto];
 }
 
+/**
+ * Quem recebe o PIX da inscrição (30/11/2026, pedido do Matheus): no app do banco, o recebedor pode aparecer como
+ * ÚnicoPag, e não com o nome da Cruz Vermelha. Mesmo texto do painel do QR code (static/checkout.js e matricula.js,
+ * avisoQuemRecebe). Só nos e-mails da inscrição: o PIX da doação é da Donaty. $total: o valor já formatado.
+ */
+function mcp_email_b_quem_recebe_pix(string $total): array
+{
+    $r = mcp_email_recebedor();
+    return mcp_email_b_p('<strong>Quem recebe este PIX.</strong> O pagamento é processado pela <strong>ÚnicoPag</strong>, a instituição de pagamento que intermedeia as inscrições da escola. Por isso, no app do banco, o nome de quem recebe pode aparecer como ÚnicoPag, e não com o nome da Cruz Vermelha. É assim mesmo: a ÚnicoPag repassa o valor para '
+        . mcp_escapar($r['nome']) . ', CNPJ ' . mcp_escapar($r['cnpj']) . ', a escola que vende o curso. Antes de confirmar, confira se o valor é <strong>' . mcp_escapar($total) . '</strong>.');
+}
+
 function mcp_email_juntar(array $blocos): array
 {
     $blocos = array_values(array_filter($blocos, static fn($b): bool => is_array($b) && isset($b[0], $b[1]) && ($b[0] !== '' || $b[1] !== '')));
@@ -1029,6 +1041,7 @@ function mcp_montar_email_pix_aberto(array $inscricao): array
         mcp_email_b_botao($link, 'Concluir pagamento'),
         mcp_email_b_nota('Pelo botão você vê o QR code e acompanha a confirmação em tempo real. Ou pague agora com o código:'),
         mcp_email_b_html(mcp_bloco_pix($codigo), "PIX copia e cola:\n$codigo"),
+        mcp_email_b_quem_recebe_pix($total),
         mcp_email_b_p('<strong>O código vale por 24 horas' . mcp_escapar($ateQuando) . '.</strong> Passou do prazo? Gere outro pelo mesmo botão, sem custo.'),
         $pagueAte !== '' ? mcp_email_b_p('<strong>' . mcp_escapar($pagueAte) . '</strong>') : [],
         mcp_email_b_subtitulo('O que acontece depois'),

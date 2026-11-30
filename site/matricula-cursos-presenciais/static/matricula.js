@@ -12,6 +12,12 @@
   var INTERVALO = 5000;
   var CONTATO = 'contato@cruzvermelhariodejaneiro.org';
   var ICONE_CHECK = '<svg class="ico ico-check" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>';
+  var ICONE_INFO = '<i class="fa-solid fa-circle-info" aria-hidden="true"><svg class="ico ico-circle-info" aria-hidden="true" focusable="false"><use href="#i-circle-info"/></svg></i>';
+  // Quem vende (decisão 6 do dono): o padrão de api/lib/config.php, o mesmo do checkout.js.
+  var RECEBEDOR_PADRAO = { nome: 'O-CVB Filial Rio de Janeiro Ensino Ltda', cnpj: '67.733.551/0001-35' };
+  // Quem processa (30/11/2026): o app do banco pode mostrar a ÚnicoPag como recebedora. Mesmo texto do checkout.js.
+  var PROCESSADOR = 'O pagamento (PIX ou cartão) é processado pela ÚnicoPag, a instituição de pagamento que intermedeia as '
+    + 'inscrições da escola e repassa o valor para ' + RECEBEDOR_PADRAO.nome + '. No app do banco, o PIX pode aparecer em nome da ÚnicoPag.';
 
   function q(s, r) { return (r || document).querySelector(s); }
   function brl(c) { return (c / 100).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' }); }
@@ -96,6 +102,16 @@
     if (b) b.addEventListener('click', carregar);
   }
 
+  /* Quem recebe o PIX: o mesmo texto do checkout.js (avisoQuemRecebe). */
+  function avisoQuemRecebe(valor, rec) {
+    rec = rec || RECEBEDOR_PADRAO;
+    return '<div class="ck-aviso ck-quem-recebe">' + ICONE_INFO + '<span><b>Quem recebe este PIX.</b> O pagamento é processado pela '
+      + '<b>ÚnicoPag</b>, a instituição de pagamento que intermedeia as inscrições da escola. Por isso, no app do banco, o nome '
+      + 'de quem recebe pode aparecer como ÚnicoPag, e não com o nome da Cruz Vermelha. É assim mesmo: a ÚnicoPag repassa o '
+      + 'valor para ' + esc(rec.nome) + ', CNPJ <span class="ck-nowrap">' + esc(rec.cnpj) + '</span>, a escola que vende o curso. '
+      + 'Antes de confirmar, confira se o valor é <b class="ck-nowrap">' + brl(valor) + '</b>.</span></div>';
+  }
+
   function painelPix(d) {
     var pix = d.pagamento.pix || {};
     var copia = pix.copia_cola || '';
@@ -107,6 +123,7 @@
       + '<label class="ck-campo"><span class="sr-only">Código PIX copia e cola</span><textarea class="ck-copia" id="mt-copia" readonly>' + esc(copia) + '</textarea></label>'
       + '<div class="cta-row" style="justify-content:center;margin-top:12px"><button class="btn btn-red" type="button" id="mt-copiar">Copiar código PIX</button>'
       + (link ? '<a class="btn btn-outline" href="' + esc(link) + '" target="_blank" rel="noopener">Abrir página do PIX</a>' : '') + '</div>'
+      + avisoQuemRecebe(d.valor_centavos, d.recebedor)
       + '<div class="ck-status" role="status"><span class="pulso" aria-hidden="true"></span> Verificando automaticamente…</div>'
       + '<ol class="ck-etapas" aria-label="Etapas do pagamento">'
       + '<li class="ck-etapa feito"><span class="ck-etapa-n">' + ICONE_CHECK + '</span><p><small>Passo 1</small>QR Code gerado</p><span class="ck-etapa-badge">Pronto</span></li>'
@@ -152,6 +169,7 @@
       + '<div class="ck-acao"><div class="ck-acao-valor"><em>Matrícula</em><strong>' + brl(d.valor_centavos) + '</strong></div>'
       + '<button class="btn btn-red ck-btn" type="submit" id="mt-pagar"><span id="mt-pagar-texto">Gerar QR Code</span></button></div>'
       + '<p class="ck-nota">Prefere pagar pessoalmente? A matrícula também pode ser paga na secretaria da Escola, antes da aula. Já pagou? Não pague de novo.</p>'
+      + '<p class="ck-nota">' + esc(PROCESSADOR) + '</p>'
       + '</form>';
     var form = q('#mt-form');
     [['#mt-numero', mascaras.numero], ['#mt-validade', mascaras.validade], ['#mt-cvv', mascaras.cvv]].forEach(function (c) {

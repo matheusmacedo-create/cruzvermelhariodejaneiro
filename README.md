@@ -117,6 +117,30 @@ as três telas do checkout (`noindex`) e a API; e `/verificar/`, escondida de pr
    o sitemap da escola.
 3. Publicar no Instagram/Facebook e na bio o atalho `cruzvermelhariodejaneiro.org/escola`.
 
+## Quem recebe o PIX: ÚnicoPag no checkout (30/11/2026, NÃO publicado)
+
+Pedido do Matheus: dizer em todos os checkouts que o PIX é processado pela ÚnicoPag, a intermediária do pagamento, para
+quem paga não estranhar o nome que aparece no app do banco.
+
+- **Painel do QR code** (checkout, "Processando…" e "Pagar a matrícula"): caixa "Quem recebe este PIX", logo abaixo do
+  botão de copiar. Diz que a ÚnicoPag é a instituição de pagamento que intermedeia as inscrições da escola, que o app do
+  banco **pode** mostrar a ÚnicoPag em vez da Cruz Vermelha, que ela repassa o valor ao recebedor (O-CVB Filial Rio de
+  Janeiro Ensino Ltda, CNPJ 67.733.551/0001-35, o mesmo de "Venda e recebimento") e pede para conferir o valor antes de
+  confirmar. `avisoQuemRecebe()` em `static/checkout.js` e `static/matricula.js` (o mesmo texto nos dois).
+- **Formulário**: uma linha embaixo de "Venda e recebimento" no checkout (`PROCESSADOR` em `scripts/gerar_checkout.py`) e
+  no fim do formulário de "Pagar a matrícula".
+- **E-mails com o código PIX**: o "Falta só o PIX" e o lembrete trazem o mesmo parágrafo depois do código
+  (`mcp_email_b_quem_recebe_pix()` em `api/lib/email.php`). O `mcp_bloco_pix()` não mudou, porque o e-mail da doação
+  também o usa.
+- **Fora, de propósito: a doação.** Em `/doe/`, o PIX é da Donaty desde 21/10/2026; só o cartão é da ÚnicoPag, e o FAQ
+  "A doação é segura? Quem processa o pagamento?" já explica isso. Dizer ÚnicoPag no PIX da doação seria falso.
+- **O que o texto não diz**: o nome exato que o banco mostra (varia e não foi conferido num PIX real), "autorizada pelo
+  Banco Central" e o CNPJ da ÚnicoPag, que não estão confirmados no repositório nem em fonte pública. Se a ÚnicoPag
+  confirmar esses dados, dá para acrescentar.
+- **Testes**: `testar_checkout.php` 895/0, `testar_doacao.php` 70/0; telas conferidas em 390 px com a API simulada
+  (sem rolagem lateral, sem erro de JavaScript). A versão do aceite muda sozinha (é o hash do `checkout.js`).
+- **Publicar**: `scripts/publicacao-quem-recebe-pix.txt` (`email.php` antes de `recuperacao.php`, estáticos antes das telas).
+
 ## Checkout reformulado para converter mais (publicado em 24/11/2026)
 
 De cerca de 290 pessoas que chegaram ao checkout em 27/10 a 24/11/2026, 50 começaram a preencher, 33 enviaram e 24
