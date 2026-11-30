@@ -54,6 +54,21 @@ aceito) e manual_baixar (toque no botão). Desde 20/11/2026, junto com o evento 
 pedido aceito manda também material_pedido (origem = pagina, tipo = o campo material): um nome só para todos os
 materiais, que é o que o Google Ads importa como conversão (docs/rastreamento.md).
 
+Lista do kit para a família (29/11/2026, só em /kit-de-emergencia/): logo abaixo do título, a pessoa diz quantas
+pessoas moram na casa e se há bebê, idoso ou animal, e a página monta a lista dela, com as quantidades, na tela
+(FAMILIA_HTML, FAMILIA_JS). Só depois aparece a caixa do e-mail, para guardar a lista: o pedido leva o campo `lista`
+("4-1-0-1") e a mensagem da Redação traz um link que reabre a página com a mesma lista (?lista=4-1-0-1). Nada das
+respostas é gravado. Os itens e as quantidades são os da tabela da seção lista-emergencia e os acréscimos são os da
+seção cada-casa: ITENS_DA_FAMILIA repete os nomes da tabela, e a geração para se a tabela mudar. Sem JavaScript, o
+questionário não aparece e a caixa do e-mail fica como nos outros guias. Medição: kit_lista_montada (origem = pagina,
+ou email quando a lista veio do link da mensagem).
+
+WhatsApp nas caixas de material (29/11/2026): toda caixa inst-material ganha, na geração (campo_whatsapp), um campo
+opcional "Seu WhatsApp, com DDD" e uma autorização própria, separada da do e-mail. O texto dela tem de ser, letra por
+letra, o TEXTO_DO_CONSENTIMENTO_WHATSAPP de lib/newsletter/inscricao.ts, na Redação. Não está no institucional.json: é
+igual em todas as caixas. Com JavaScript, a autorização só aparece quando a pessoa começa a digitar o número. Número
+deixado com o pedido aceito manda também o evento whatsapp_deixado (origem = pagina).
+
 Convite para apoiar (19/11/2026): nos guias de saúde e emergência (lista CONVITE_APOIO), uma linha discreta logo
 depois do índice ("Doe a partir de R$ 5") e um bloco curto depois da seção "baixar" (a do PDF), com "Doe agora" e
 "Seja voluntário no Rio". O bloco "Ajude a Cruz Vermelha" do fim continua igual. Os botões contam o clique pelo
@@ -259,9 +274,30 @@ def resposta_html(q: dict) -> str:
     return esc(q["resposta"])
 
 
+ACEITE_WHATSAPP = ("Autorizo a Cruz Vermelha Brasileira — Filial Rio de Janeiro a enviar mensagens para este número pelo WhatsApp, "
+                   "com avisos de cursos, campanhas e orientações. Sei que posso pedir para parar a qualquer momento, respondendo à mensagem.")
+CAMPO_WHATSAPP = ('<label class="inst-material-rotulo" for="inst-material-email-zap">Seu WhatsApp, com DDD <span class="inst-material-opcional">(opcional)</span></label>'
+                  '<input id="inst-material-email-zap" type="tel" name="whatsapp" autocomplete="tel-national" inputmode="tel" placeholder="(21) 99999-9999" maxlength="20">'
+                  '<label class="inst-material-aceite inst-material-aceite-zap"><input type="checkbox" name="consentimento_whatsapp" value="1">'
+                  f'<span>{ACEITE_WHATSAPP}</span></label>')
+BOTAO_DA_CAIXA = '<button type="submit" class="btn btn-red">'
+
+
+def campo_whatsapp(html: str) -> str:
+    """Põe o campo opcional de WhatsApp e a autorização dele em cada caixa de material, antes do botão (29/11/2026)."""
+    partes = html.split('<form class="inst-material-form"')
+    for i in range(1, len(partes)):
+        assert partes[i].count(BOTAO_DA_CAIXA) >= 1 and 'name="whatsapp"' not in partes[i], "a caixa do material mudou de formato"
+        partes[i] = partes[i].replace(BOTAO_DA_CAIXA, CAMPO_WHATSAPP + BOTAO_DA_CAIXA, 1)
+    return '<form class="inst-material-form"'.join(partes)
+
+
 def carregar() -> dict:
     dados = json.loads(CONTEUDO.read_text(encoding="utf-8"))
     paginas = {p["slug"]: p for p in dados["paginas"]}
+    for p in paginas.values():
+        for s in p.get("secoes", []):
+            s["html"] = campo_whatsapp(s["html"])
     faltam = [s for s in ORDEM if s not in paginas]
     if faltam:
         raise SystemExit(f"institucional.json sem as páginas: {', '.join(faltam)}")
@@ -339,9 +375,10 @@ MATERIAL_CSS = """  <style>
     .inst-secao .inst-material-ficha { margin: 0 0 14px; font-size: .9rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
     .inst-material-form { display: grid; gap: 12px; }
     .inst-material-rotulo { margin-bottom: -6px; font-size: 1rem; font-weight: 700; color: var(--black); }
-    .inst-material input[type=email] { width: 100%; min-height: 52px; padding: 12px 14px; border: 1.5px solid #6b7480; border-radius: 8px; background: #fff; color: var(--black); font: inherit; font-size: 17px; box-sizing: border-box; }
-    .inst-material input[type=email]:focus-visible { outline: 3px solid var(--red); outline-offset: 1px; }
+    .inst-material input[type=email], .inst-material input[type=tel] { width: 100%; min-height: 52px; padding: 12px 14px; border: 1.5px solid #6b7480; border-radius: 8px; background: #fff; color: var(--black); font: inherit; font-size: 17px; box-sizing: border-box; }
+    .inst-material input[type=email]:focus-visible, .inst-material input[type=tel]:focus-visible { outline: 3px solid var(--red); outline-offset: 1px; }
     .inst-material-aceite { display: flex; gap: 12px; align-items: flex-start; font-size: .95rem; line-height: 1.55; color: var(--text); cursor: pointer; }
+    .inst-material-opcional { font-weight: 400; color: var(--muted); }
     .inst-material-aceite input { flex: 0 0 auto; width: 24px; height: 24px; margin: 1px 0 0; accent-color: var(--red); }
     .inst-material button.btn, .inst-material-baixar .btn { min-height: 52px; width: 100%; justify-content: center; font-size: 1.05rem; border: 0; cursor: pointer; }
     .inst-material button[disabled] { opacity: .7; cursor: progress; }
@@ -367,6 +404,158 @@ MATERIAL_CSS = """  <style>
     }
   </style>"""
 
+# A lista do kit para a família. Cada item: o nome (igual ao da tabela de lista-emergencia) e a quantidade, em que
+# {p} é o número de pessoas, {pessoas} "1 pessoa"/"N pessoas", {agua} 6 litros por pessoa (2 por dia, 3 dias) e
+# {agua4} 12 por pessoa. "um|vários" escolhe o texto de uma pessoa ou de mais de uma.
+ITENS_DA_FAMILIA = [
+    ("Água potável", "{agua} litros para 3 dias (2 litros por pessoa, por dia). Se couber, {agua4} litros"),
+    ("Comida que não estraga", "para {pessoas}, por 3 dias, e um abridor de latas manual"),
+    ("Lanterna e pilhas extras", "1 lanterna|{p} lanternas (uma por pessoa, se possível)"),
+    ("Rádio a pilha ou a manivela", "1"),
+    ("Kit de primeiros socorros", "1"),
+    ("Remédios de uso contínuo", "para pelo menos 7 dias, com as receitas de quem usa"),
+    ("Cópias de documentos", "os seus, num saco plástico fechado|das {p} pessoas, num saco plástico fechado"),
+    ("Celular, carregador e bateria portátil", "carregados"),
+    ("Contatos anotados em papel", "1 folha"),
+    ("Dinheiro em espécie", "algum troco"),
+    ("Higiene", "para {pessoas}, por 3 dias"),
+    ("Roupa, calçado fechado e capa de chuva", "1 muda|{p} mudas (uma por pessoa)"),
+    ("Manta térmica ou cobertor", "1|{p} (um por pessoa)"),
+    ("Apito", "1"),
+    ("Ferramenta multiuso e fita adesiva", "1 de cada"),
+    ("Chaves reserva", "de casa e do carro"),
+]
+# Os acréscimos, com as palavras da seção cada-casa.
+EXTRAS_DA_FAMILIA = {
+    "bebe": ("Para o bebê ou a criança", "fraldas, mamadeiras, fórmula infantil e papinhas"),
+    "idoso": ("Para o idoso ou a pessoa com deficiência", "óculos de grau reserva, aparelho auditivo com pilhas extras e o andador, para quem usa. Combine antes quem ajuda quem a sair de casa"),
+    "animal": ("Para o animal de estimação", "ração, água, os remédios do animal, potes, guia e caixa de transporte. Deixe a identificação presa à coleira"),
+}
+PAGINA_DA_FAMILIA = "kit-de-emergencia"
+
+FAMILIA_CSS = """  <style>
+    /* A lista do kit para a família (gerar_institucional.py). */
+    .inst-material[hidden] { display: none !important; }
+    .kit-familia { max-width: 620px; margin: 22px 0 6px; padding: 20px; border: 1px solid var(--line); border-top: 4px solid var(--red); border-radius: 14px; background: #fff; box-shadow: 0 10px 28px rgba(0, 0, 0, .08); }
+    .kit-familia[hidden], .kit-familia [hidden] { display: none !important; }
+    .kit-familia-titulo { margin: 0 0 6px; font-size: 1.35rem; line-height: 1.25; font-weight: 800; color: var(--black); }
+    .kit-familia-sub { margin: 0 0 16px; font-size: 1.05rem; line-height: 1.5; color: var(--text); }
+    .kit-familia-rotulo { margin: 0 0 10px; font-size: 1.1rem; font-weight: 700; color: var(--black); }
+    .kit-familia-passo { margin: 0 0 18px; }
+    .kit-familia-contador { display: flex; align-items: center; gap: 14px; }
+    .kit-familia-contador button { width: 56px; height: 56px; border: 2px solid var(--black); border-radius: 12px; background: #fff; color: var(--black); font: inherit; font-size: 1.8rem; font-weight: 700; line-height: 1; cursor: pointer; }
+    .kit-familia-contador button[disabled] { opacity: .35; cursor: default; }
+    .kit-familia-contador output { min-width: 150px; text-align: center; font-size: 1.3rem; font-weight: 800; color: var(--black); }
+    .kit-familia-opcao { display: flex; align-items: center; gap: 14px; min-height: 56px; margin: 0 0 10px; padding: 10px 14px; border: 1.5px solid #6b7480; border-radius: 12px; font-size: 1.1rem; line-height: 1.35; color: var(--black); cursor: pointer; }
+    .kit-familia-opcao input { flex: 0 0 auto; width: 26px; height: 26px; margin: 0; accent-color: var(--red); }
+    .kit-familia-opcao:has(input:checked) { border-color: var(--red); background: var(--soft); }
+    .kit-familia-resultado p:has(> .btn) { margin: 0 0 14px; }
+    .kit-familia .btn { min-height: 54px; width: 100%; justify-content: center; font-size: 1.1rem; border: 0; cursor: pointer; }
+    .kit-familia button:focus-visible, .kit-familia-opcao:focus-within { outline: 3px solid var(--red); outline-offset: 2px; }
+    .kit-familia-resultado h3 { margin: 0 0 6px; font-size: 1.3rem; line-height: 1.25; font-weight: 800; color: var(--black); }
+    .kit-familia-nota { margin: 0 0 12px; font-size: 1rem; line-height: 1.5; color: var(--muted); }
+    .kit-familia-lista { list-style: none; margin: 0 0 14px; padding: 0; border-top: 1px solid var(--line); }
+    .kit-familia-lista li { margin: 0; border-bottom: 1px solid var(--line); }
+    .kit-familia-lista label { display: flex; align-items: flex-start; gap: 14px; min-height: 52px; padding: 12px 2px; font-size: 1.05rem; line-height: 1.45; color: var(--text); cursor: pointer; }
+    .kit-familia-lista input { flex: 0 0 auto; width: 26px; height: 26px; margin: 1px 0 0; accent-color: var(--red); }
+    .kit-familia-lista strong { color: var(--black); }
+    .kit-familia-lista input:checked + span { color: var(--muted); text-decoration: line-through; }
+    .kit-familia-lista .kit-familia-extra strong { color: var(--red); }
+    .kit-familia-refazer { min-height: 48px; padding: 8px 4px; border: 0; background: none; color: var(--red); font: inherit; font-size: 1.05rem; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+  </style>"""
+
+FAMILIA_HTML = """
+        <div class="kit-familia" id="minha-lista" hidden>
+          <div data-kf="perguntas">
+            <h2 class="kit-familia-titulo">Monte a lista do kit para a sua família</h2>
+            <p class="kit-familia-sub">Responda abaixo e a lista aparece aqui, com as quantidades certas para a sua casa.</p>
+            <div class="kit-familia-passo">
+              <p class="kit-familia-rotulo" id="kf-pessoas">Quantas pessoas moram na casa?</p>
+              <div class="kit-familia-contador" role="group" aria-labelledby="kf-pessoas"><button type="button" data-kf="menos" aria-label="Uma pessoa a menos">−</button><output data-kf="pessoas" aria-live="polite">2 pessoas</output><button type="button" data-kf="mais" aria-label="Uma pessoa a mais">+</button></div>
+            </div>
+            <div class="kit-familia-passo">
+              <p class="kit-familia-rotulo">Marque o que tem na sua casa:</p>
+              <label class="kit-familia-opcao"><input type="checkbox" data-kf="bebe"><span>Bebê ou criança pequena</span></label>
+              <label class="kit-familia-opcao"><input type="checkbox" data-kf="idoso"><span>Idoso ou pessoa com deficiência</span></label>
+              <label class="kit-familia-opcao"><input type="checkbox" data-kf="animal"><span>Animal de estimação</span></label>
+            </div>
+            <button type="button" class="btn btn-red" data-kf="ver">Ver a minha lista</button>
+          </div>
+          <div class="kit-familia-resultado" data-kf="resultado" tabindex="-1" hidden>
+            <h3 data-kf="titulo"></h3>
+            <p class="kit-familia-nota">Para os 3 primeiros dias (72 horas). Toque num item para marcar o que você já tem.</p>
+            <p><a class="btn btn-red" href="#receber">Guardar a lista no meu e-mail</a></p>
+            <ul class="kit-familia-lista" data-kf="lista"></ul>
+            <button type="button" class="kit-familia-refazer" data-kf="refazer">Mudar as respostas</button>
+          </div>
+        </div>"""
+
+FAMILIA_JS = """<script>
+  /* A lista do kit para a família: monta na tela e só então mostra a caixa do e-mail (gerar_institucional.py). */
+  (function () {
+    var raiz = document.getElementById('minha-lista'); if (!raiz) return;
+    var ITENS = __ITENS__, EXTRAS = __EXTRAS__, MAX = 12;
+    function q(n) { return raiz.querySelector('[data-kf=' + n + ']'); }
+    var topo = document.querySelector('.inst-material-topo'), p = 2;
+    var saida = q('pessoas'), menos = q('menos'), mais = q('mais'), perguntas = q('perguntas'), resultado = q('resultado');
+    function pessoas(n) { return n === 1 ? '1 pessoa' : n + ' pessoas'; }
+    function pintar() { saida.textContent = pessoas(p); menos.disabled = p <= 1; mais.disabled = p >= MAX; }
+    function quanto(modelo) {
+      var partes = modelo.split('|'), m = partes.length > 1 && p > 1 ? partes[1] : partes[0];
+      return m.replace('{pessoas}', pessoas(p)).replace('{agua4}', String(p * 12)).replace('{agua}', String(p * 6)).replace('{p}', String(p));
+    }
+    function linha(nome, texto, extra) {
+      var li = document.createElement('li'), l = document.createElement('label'), c = document.createElement('input'), s = document.createElement('span'), b = document.createElement('strong');
+      c.type = 'checkbox'; b.textContent = nome + ':'; s.appendChild(b); s.appendChild(document.createTextNode(' ' + texto + '.'));
+      if (extra) li.className = 'kit-familia-extra';
+      l.appendChild(c); l.appendChild(s); li.appendChild(l); return li;
+    }
+    function codigo() { return [p, q('bebe').checked ? 1 : 0, q('idoso').checked ? 1 : 0, q('animal').checked ? 1 : 0].join('-'); }
+    function mostrar(origem) {
+      var ul = q('lista'); ul.textContent = '';
+      ITENS.forEach(function (i) { ul.appendChild(linha(i[0], quanto(i[1]))); });
+      ['bebe', 'idoso', 'animal'].forEach(function (k) { if (q(k).checked) ul.appendChild(linha(EXTRAS[k][0], EXTRAS[k][1], true)); });
+      q('titulo').textContent = 'A lista da sua casa: ' + pessoas(p);
+      perguntas.hidden = true; resultado.hidden = false;
+      var c = codigo();
+      [].forEach.call(document.querySelectorAll('.inst-material form'), function (f) {
+        var i = f.querySelector('input[name=lista]');
+        if (!i) { i = document.createElement('input'); i.type = 'hidden'; i.name = 'lista'; f.appendChild(i); }
+        i.value = c;
+      });
+      if (topo) {
+        var t = topo.querySelector('.inst-material-titulo'), como = topo.querySelector('.inst-material-como');
+        if (t) t.textContent = 'Guarde esta lista no seu e-mail, grátis';
+        if (como) como.textContent = 'Enviamos o link da sua lista e a versão em PDF, para imprimir. O botão de baixar também aparece aqui na hora.';
+        topo.hidden = false;
+      }
+      try { var u = new URL(location.href); u.searchParams.set('lista', c); history.replaceState(null, '', u.pathname + u.search + '#minha-lista'); } catch (e) {}
+      try { if (typeof gtag === 'function') gtag('event', 'kit_lista_montada', { origem: origem }); } catch (e) {}
+    }
+    menos.addEventListener('click', function () { if (p > 1) { p--; pintar(); } });
+    mais.addEventListener('click', function () { if (p < MAX) { p++; pintar(); } });
+    q('ver').addEventListener('click', function () { mostrar('pagina'); resultado.focus(); resultado.scrollIntoView({ block: 'start' }); });
+    q('refazer').addEventListener('click', function () { resultado.hidden = true; perguntas.hidden = false; q('ver').focus(); });
+    raiz.hidden = false; if (topo) topo.hidden = true; pintar();
+    // A lista que veio no link da mensagem (?lista=4-1-0-1) abre já montada.
+    var m = /^([1-9]|1[0-2])-([01])-([01])-([01])$/.exec(new URLSearchParams(location.search).get('lista') || '');
+    if (m) { p = Number(m[1]); q('bebe').checked = m[2] === '1'; q('idoso').checked = m[3] === '1'; q('animal').checked = m[4] === '1'; pintar(); mostrar('email'); }
+  })();
+</script>"""
+
+
+def familia(p: dict) -> tuple[str, str, str]:
+    """O questionário, o estilo e o script da lista do kit para a família; vazio fora da página do kit."""
+    if p["slug"] != PAGINA_DA_FAMILIA:
+        return "", "", ""
+    tabela = next(s["html"] for s in p["secoes"] if s["id"] == "lista-emergencia")
+    nomes = [re.sub(r"<[^>]+>", "", n) for n in re.findall(r"<tr><td>(.*?)</td>", tabela, re.S)]
+    assert nomes == [n for n, _ in ITENS_DA_FAMILIA], f"a tabela do kit mudou: acerte ITENS_DA_FAMILIA ({nomes})"
+    js = (FAMILIA_JS.replace("__ITENS__", json.dumps([list(i) for i in ITENS_DA_FAMILIA], ensure_ascii=False))
+          .replace("__EXTRAS__", json.dumps({k: list(v) for k, v in EXTRAS_DA_FAMILIA.items()}, ensure_ascii=False)))
+    return FAMILIA_HTML, "\n" + FAMILIA_CSS, "\n" + js
+
+
 MATERIAL_JS = """<script>
   /* Material com e-mail: manda o pedido para a Redação e, aceito, mostra o botão de baixar (gerar_institucional.py). */
   (function () {
@@ -383,12 +572,20 @@ MATERIAL_JS = """<script>
     if (!window.fetch) return;
     caixas.forEach(function (caixa) {
     var f = caixa.querySelector('form'), r = caixa.querySelector('.inst-material-recado'), baixar = caixa.querySelector('.inst-material-baixar');
+    // WhatsApp (opcional): a autorização dele só aparece quando há número, e só então é obrigatória.
+    var zap = f.querySelector('input[name=whatsapp]'), zapAceite = f.querySelector('.inst-material-aceite-zap');
+    if (zap && zapAceite) {
+      var zapCaixa = zapAceite.querySelector('input');
+      var verZap = function () { var tem = zap.value.replace(/\\D/g, '').length > 0; zapAceite.hidden = !tem; zapCaixa.required = tem; if (!tem) zapCaixa.checked = false; };
+      zap.addEventListener('input', verZap); verZap();
+    }
     f.addEventListener('submit', function (ev) {
       ev.preventDefault();
       var b = f.querySelector('button[type=submit]'), rotulo = b.textContent, d = new FormData(f);
       b.disabled = true; b.textContent = 'Enviando…'; r.removeAttribute('data-erro'); r.textContent = '';
       fetch(f.action, { method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: d.get('email'), site: d.get('site'), consentimento: d.get('consentimento') === '1', material: d.get('material'), origem: 'materia' }) })
+        body: JSON.stringify({ email: d.get('email'), site: d.get('site'), consentimento: d.get('consentimento') === '1', material: d.get('material'), origem: 'materia',
+          whatsapp: String(d.get('whatsapp') || ''), consentimento_whatsapp: d.get('consentimento_whatsapp') === '1' }) })
         .then(function (x) { return x.json().catch(function () { return {}; }); })
         .then(function (resp) {
           if (resp && resp.ok) {
@@ -397,6 +594,7 @@ MATERIAL_JS = """<script>
             try { if (typeof gtag === 'function') gtag('event', caixa.getAttribute('data-evento'), { origem: 'pagina' }); } catch (e) {}
             // Um evento só para todos os materiais (20/11/2026): é o que o Google Ads importa, em vez de um por guia.
             try { if (typeof gtag === 'function') gtag('event', 'material_pedido', { origem: 'pagina', tipo: String(d.get('material') || '') }); } catch (e) {}
+            try { if (typeof gtag === 'function' && String(d.get('whatsapp') || '').replace(/\\D/g, '')) gtag('event', 'whatsapp_deixado', { origem: 'pagina' }); } catch (e) {}
             var a = baixar.querySelector('a'); if (a) a.focus();
           } else {
             r.setAttribute('data-erro', '1'); r.textContent = (resp && resp.erro) || 'Não foi possível concluir agora. Tente de novo.';
@@ -833,6 +1031,12 @@ def gerar(p: dict, paginas: dict, partes: dict) -> str:
     evento_js = "\n" + EVENTO_JS if convite or any("data-evento=" in s["html"] for s in p["secoes"]) else ""
     tem_material = any('class="inst-material"' in s["html"] for s in p["secoes"])
     material_css, material_js = ("\n" + MATERIAL_CSS, "\n" + MATERIAL_JS) if tem_material else ("", "")
+    familia_html, familia_css, familia_js = familia(p)
+    if familia_html:  # só a página do kit manda a lista montada junto com o pedido
+        com_lista = material_js.replace("origem: 'materia',", "origem: 'materia', lista: String(d.get('lista') || ''),", 1)
+        assert com_lista != material_js, "o script da caixa mudou: a lista da família não seria enviada"
+        material_js = com_lista
+    material_css, material_js = material_css + familia_css, material_js + familia_js
     if any('class="inst-bazar"' in s["html"] for s in p["secoes"]):
         material_css, material_js = material_css + "\n" + BAZAR_CSS, material_js + "\n" + BAZAR_JS
     perguntas = ""
@@ -897,7 +1101,7 @@ def gerar(p: dict, paginas: dict, partes: dict) -> str:
         <nav class="inst-trilha" aria-label="Você está em"><ol>{trilha_html}</ol></nav>
         <p class="eyebrow">{esc(p['eyebrow'])}</p>
         <h1 id="inst-titulo">{esc(p['h1'])}</h1>
-        <p class="lead">{esc(p['lead'])}</p>{material_do_alto(p)}
+        <p class="lead">{esc(p['lead'])}</p>{familia_html}{material_do_alto(p)}
         <ul class="inst-indice" aria-label="Nesta página">
           {indice}
         </ul>{linha_apoio}

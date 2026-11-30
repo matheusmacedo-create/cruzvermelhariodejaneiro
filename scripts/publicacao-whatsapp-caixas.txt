@@ -1,0 +1,49 @@
+# WhatsApp nas caixas de material (29/11/2026, pedido do responsável): campo opcional e autorização própria nas 29
+# páginas com a caixa de material. Motivo e medição: docs/rastreamento.md ("WhatsApp nas caixas de material").
+# ESTADO: PUBLICADO em 29/11/2026, por volta das 13h50 (horário de Brasília), com a autorização do responsável, depois da
+# migração cvrj_newsletter_whatsapp aplicada e do PR 420 da Redação mesclado. Cópia do ar tirada antes: as 29 páginas
+# eram iguais à main (ce26df2), byte a byte; a capa do kit era nova. Cache limpo pela API da hospedagem. Conferido no
+# ar: os 30 arquivos iguais ao repositório; em celular simulado de 390 px, com o pedido à Redação simulado, o campo, a
+# autorização e os eventos certos em /kit-de-emergencia/, /queimaduras/ e /manual-de-identidade/. NÃO conferido: um
+# pedido de verdade com número, e o deploy de produção da Redação (sem acesso à Vercel nesta sessão). Sitemaps não
+# foram regerados.
+# Inclui a página do kit de emergência com o e-mail antes do PDF (scripts/publicacao-kit-email.txt): a capa dela vai
+# primeiro.
+# ATENÇÃO: a home e algumas páginas no ar podem estar mais novas que a main (docs/rastreamento.md). Antes de publicar,
+# tirar a cópia do ar e conferir que cada página no ar é igual ao Git antes desta mudança.
+# Antes, a cópia do ar:
+#   scripts/publicar_hostinger.sh --copiar-do-ar /tmp/no-ar-whatsapp $(grep -vE '^(#|$)' scripts/publicacao-whatsapp-caixas.txt)
+# Publicar: scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-whatsapp-caixas.txt)
+# Depois: limpar o cache, conferir com scripts/conferir_publicacao.sh scripts/publicacao-whatsapp-caixas.txt e fazer um
+#   pedido de verdade com número, vendo a linha aparecer em Newsletter › Inscritos, no Palácio.
+# Desfazer: scripts/desfazer_publicacao.sh <commit anterior> scripts/publicacao-whatsapp-caixas.txt e limpar o cache.
+site/kit-de-emergencia/capa-kit-de-emergencia.webp
+site/acidentes-em-casa/index.html
+site/brigada-de-incendio/index.html
+site/cartaz-da-cruz-vermelha/index.html
+site/checklist-dengue/index.html
+site/como-ser-socorrista/index.html
+site/cuidador-de-idosos/index.html
+site/curso-de-baba/index.html
+site/curso-de-bombeiro-civil/index.html
+site/curso-de-cuidador-de-idosos/index.html
+site/curso-de-primeiros-socorros/index.html
+site/el-nino/index.html
+site/febre-em-crianca/index.html
+site/guia-do-bombeiro-civil/index.html
+site/guia-dos-cursos/index.html
+site/intoxicacao-alimentar/index.html
+site/kit-de-emergencia/index.html
+site/kit-de-primeiros-socorros/index.html
+site/lei-lucas-para-escolas/index.html
+site/manual-de-identidade/index.html
+site/mochila-de-emergencia/index.html
+site/onde-buscar-ajuda/index.html
+site/plano-de-contingencia/index.html
+site/plano-familiar-de-emergencia/index.html
+site/pressao-alta-e-pressao-baixa/index.html
+site/profissao-cuidador-de-idosos/index.html
+site/quando-ligar-192/index.html
+site/queimaduras/index.html
+site/rcp-e-manobra-de-heimlich/index.html
+site/verao-seguro/index.html

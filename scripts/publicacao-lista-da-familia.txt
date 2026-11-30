@@ -1,0 +1,16 @@
+# Lista do kit para a família e WhatsApp na home (29/11/2026, pedido do responsável). Motivo e medição:
+# docs/rastreamento.md ("Lista do kit para a família e WhatsApp na home").
+# ESTADO: PUBLICADO em 29/11/2026, por volta das 14h15 (horário de Brasília), com a autorização do responsável, depois
+# do PR 421 da Redação mesclado. Cópia do ar tirada antes: o kit era igual ao commit dc0cc4a e a home, igual à cópia
+# sobre a qual o trecho do WhatsApp foi aplicado. A home foi publicada a partir dessa cópia (a do ar estava mais nova
+# que a do repositório), e site/index.html passou a ser ela. Cache limpo. Conferido no ar: as duas páginas iguais ao
+# enviado, byte a byte; em celular simulado de 390 px, com o pedido à Redação simulado, a lista montada, o campo
+# `lista` no pedido, o link `?lista=` e o WhatsApp da home. NÃO conferido: o deploy de produção da Redação (sem acesso
+# à Vercel nesta sessão) e a mensagem de verdade com o link da lista.
+# Antes, a cópia do ar:
+#   scripts/publicar_hostinger.sh --copiar-do-ar /tmp/no-ar-familia site/kit-de-emergencia/index.html site/index.html
+# Publicar o kit: scripts/publicar_hostinger.sh site/kit-de-emergencia/index.html
+# Depois: limpar o cache e, no celular, montar uma lista, deixar um e-mail de verdade e abrir o link da mensagem.
+# Desfazer: publicar de novo as duas páginas da cópia do ar e limpar o cache.
+site/kit-de-emergencia/index.html
+site/index.html

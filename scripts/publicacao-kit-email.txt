@@ -1,0 +1,15 @@
+# Kit de emergência: o e-mail antes do PDF (29/11/2026, pedido do responsável). A seção #baixar e o alto da página
+# passam a pedir o e-mail (caixa inst-material, material kit-de-emergencia) antes de mostrar o botão do PDF, como nos
+# outros guias. Motivo e medição: docs/rastreamento.md ("Kit de emergência: o e-mail antes do PDF").
+# ESTADO: PUBLICADO em 29/11/2026, junto com scripts/publicacao-whatsapp-caixas.txt (o registro está lá).
+# O PDF não muda nem sai do lugar. Nada muda na Redação: o material kit-de-emergencia já existe lá.
+# Gerar antes (só confirma): python3 scripts/gerar_institucional.py kit-de-emergencia e git status limpo.
+# ORDEM: a capa primeiro (a página aponta para ela), depois a página.
+# Antes, a cópia do ar:
+#   scripts/publicar_hostinger.sh --copiar-do-ar /tmp/no-ar-kit-email site/kit-de-emergencia/index.html
+# Publicar: scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-kit-email.txt)
+# Depois: limpar o cache, conferir com scripts/conferir_publicacao.sh scripts/publicacao-kit-email.txt e, no celular,
+#   deixar um e-mail de verdade e ver a mensagem chegar. Sitemaps: python3 scripts/gerar_sitemaps.py (entra a capa).
+# Desfazer: publicar de novo a página da cópia do ar (a capa pode ficar: sem a página, nada aponta para ela).
+site/kit-de-emergencia/capa-kit-de-emergencia.webp
+site/kit-de-emergencia/index.html
