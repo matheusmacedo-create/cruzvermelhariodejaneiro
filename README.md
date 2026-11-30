@@ -3863,7 +3863,8 @@ CD/ANPD nº 2/2022, agente de pequeno porte).
   sinais da visita e dos eventos, que o Google usa para estimar os totais (GA4 e Google Ads). Quem já
   escolheu tem a escolha aplicada no próprio `<head>`, antes do `gtag('config')`, para o `page_view`
   já sair com ela; `url_passthrough` leva o `gclid` pelo endereço quando não há cookie de anúncio. O
-  bloco é o único que baixa o gtag.js (uma vez por página); o `consentimento.js` não baixa nada. O
+  bloco é o único que baixa o gtag.js (uma vez por página); o `consentimento.js` só baixa o
+  `/assets/medicao-eventos.js` (desde 02/11/2026; `docs/rastreamento.md`). O
   **fbevents.js continua só com permissão de marketing** (`window.cvrjMedicao.aplicar`, que também
   chama `fbq('consent', 'grant')`). Revogar manda o consentimento `denied` ao gtag (que volta a medir
   sem cookie), chama `fbq('consent', 'revoke')` e apaga `_ga*`, `_gid`, `_fbp` e `_fbc`. A chave

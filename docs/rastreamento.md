@@ -478,8 +478,10 @@ deixá-lo como ação **principal**, na meta "Enviar formulário de lead", conta
 `kit_baixar`, `whatsapp_deixado` nem `newsletter_inscrever`: contariam o mesmo cadastro de novo. O `newsletter_signup`
 (principal hoje; 7 no GA4 em 30 dias, todos na home) sai na mesma inscrição aceita da home e deve virar
 **secundária**. Ele vem de `/assets/medicao-eventos.js`, que o `consentimento.js` do ar carrega desde 02/11/2026 em
-todas as páginas (também mede `whatsapp_click`, `email_click`, `curso_interesse`, `guia_lido` etc.); **nenhum dos
-dois arquivos do ar está no Git**: quem publicar o `consentimento.js` do repositório desliga esses eventos. As 19 campanhas usam as metas da conta, então nenhuma precisa de ajuste próprio.
+todas as páginas (também mede `whatsapp_click`, `email_click`, `curso_interesse`, `guia_lido` etc.). Os dois
+arquivos entraram no Git em 30/11/2026, iguais aos do ar byte a byte (seção "Eventos de medição carregados pelo
+aviso de cookies", abaixo): publicar o `consentimento.js` do repositório já não desliga esses eventos. As 19
+campanhas usam as metas da conta, então nenhuma precisa de ajuste próprio.
 
 O que o Google Ads vai ver: um a um, só quem aceitou os cookies. Em 12 a 29/11 foram 4.132 cliques nos anúncios e 544
 visitas vindas deles no GA4 (13%). O resto chega como sinal sem cookie (consentimento avançado, seção abaixo), que o
@@ -553,7 +555,8 @@ para marketing.
 
 - A escolha já gravada entra no `<head>`, antes do `gtag('config')`; o `url_passthrough` leva o `gclid` pelo
   endereço quando não há cookie de anúncio. A chave `ga-disable-G-HDYZZ5JZHF` saiu (cortaria os sinais sem cookie).
-- O gtag.js é baixado só pelo bloco, uma vez por página; o `consentimento.js` não baixa nada.
+- O gtag.js é baixado só pelo bloco, uma vez por página. O `consentimento.js` não baixa o gtag.js; desde 02/11/2026
+  ele carrega o `/assets/medicao-eventos.js` onde há `window.gtag` (seção abaixo).
 - **Continua só com consentimento:** o `purchase` do curso (Parabéns) e o da doação (`/doe/obrigado/`), porque
   dependem da marca `mcp_purchase_…`/`doe_purchase_…` no `localStorage` (categoria "Estatística e marketing" na
   Política de Cookies); e a origem da visita (`utm_*`, `gclid`) gravada com a inscrição. Quem rejeitou entra no
@@ -562,6 +565,51 @@ para marketing.
 - Conferido no Chromium em 02/11/2026 (home e checkout, Google e Meta interceptados): sem escolha e com
   "Rejeitar", gtag.js uma vez, nenhum `_ga`, nenhum fbevents.js; com "Aceitar todos", gtag.js uma vez, `_ga`
   gravado e fbevents.js baixado.
+
+## Eventos de medição carregados pelo aviso de cookies: `medicao-eventos.js` (no ar desde 02/11/2026, no Git desde 30/11/2026)
+
+Em 02/11/2026, às 17h40 de Brasília, depois da publicação do consentimento avançado (seção acima), o
+`consentimento.js` do ar foi trocado por fora do repositório. Ganhou um trecho, no fim, que carrega
+`https://cruzvermelhariodejaneiro.org/assets/medicao-eventos.js?v=20261102a` em toda página com o bloco de medição
+(`window.gtag`), inclusive as da Redação, sem mexer nos geradores. Os dois arquivos ficaram só no servidor até
+30/11/2026, quando foram baixados do ar (HTTP, sem credencial) e entraram no Git iguais byte a byte (conferido com
+`cmp`):
+
+| Arquivo | Modificado no ar | Tamanho | sha256 (início) |
+| --- | --- | --- | --- |
+| `site/consentimento/consentimento.js` | 02/11/2026, 20:40:55 UTC | 23.095 bytes | `aa2c7b7e3e` |
+| `site/assets/medicao-eventos.js` | 02/11/2026, 20:40:35 UTC | 6.000 bytes | `45e025a78c` |
+
+O `medicao-eventos.js` manda ao GA4 só o nome do evento, a página e o texto e o destino do link clicado: nada que
+identifique a pessoa. Sem "sim" para estatística, vai sem cookie, como o resto. Vários desses eventos são principais
+no GA4 e conversões importadas no Google Ads (o `newsletter_signup`, por exemplo: seção de 30/11, acima), então mudar
+ou tirar um deles muda a contagem das campanhas. O cabeçalho do arquivo descreve cada um:
+
+| Evento | Quando sai |
+| --- | --- |
+| `newsletter_signup` | inscrição aceita no "Receba novidades" da home (observa `#newsletter-recado`: texto sem `data-erro`) |
+| `guia_lido` | 75% de uma matéria (`article.news-article`) rolada |
+| `cbfi_interesse` | clique em link para `/cbfi/` |
+| `curso_interesse` | clique em link para `/matricula-cursos-presenciais/` (o curso do link, se houver, vai em `curso`) |
+| `voluntariado_interesse` | clique em link para `/voluntariado/` ou para o cadastro de voluntário (`destino`) |
+| `email_click`, `phone_click` | clique em link `mailto:` ou `tel:` |
+| `maps_click` | clique em link do Google Maps |
+| `whatsapp_click` | clique em link `wa.me` ou `whatsapp.com` |
+
+Para mexer:
+
+- Os dois são feitos à mão. O `scripts/consentimento.py` não gera o `consentimento.js`: só carimba o hash dele na
+  tag da home e das páginas mantidas à mão. `site/assets/` continua fora do Git (fotos); o `.gitignore` abre exceção
+  só para o `medicao-eventos.js`.
+- Mudou o `medicao-eventos.js`: troque também o `?v=20261102a` no fim do `consentimento.js` (o `/assets/` fica 7
+  dias em cache) e publique os dois.
+- **A tag do aviso ficou com o hash antigo.** As páginas do ar (e as 118 do repositório) pedem
+  `consentimento.js?v=e48ee91603`, o hash da versão sem o trecho; o arquivo de hoje dá `aa2c7b7e3e`. Por isso o
+  `consentimento.py` não foi rodado em 30/11/2026: ele trocaria a tag na home, nas cinco páginas mantidas à mão e no
+  Impacto das Cores (e os geradores copiariam a troca), e o repositório deixaria de ser igual ao ar. Na próxima
+  mudança do aviso, rodar o `consentimento.py` e os geradores, como sempre, e publicar as páginas com a tag nova.
+  Até lá, quem baixou o aviso por essa tag antes da troca (02/11, entre a publicação do consentimento avançado e as
+  17h40) guarda no navegador a versão sem o trecho (cache de um ano, `immutable`) e não manda esses eventos.
 
 ## Carregamento adiado (19/09, à noite)
 
