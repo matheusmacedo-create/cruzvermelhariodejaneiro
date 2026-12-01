@@ -549,7 +549,7 @@ certa. O que separa os dois números é do desenho, e não vai sumir:
 O número comparável ao do Google Ads é "inscrições vindas de anúncio, de quem aceitou os cookies". O Palácio não grava
 a origem da visita na inscrição, então hoje esse número só sai cruzando com o GA4, como acima.
 
-## Origem da visita nas caixas de e-mail (preparado em 30/11/2026; ainda não publicado)
+## Origem da visita nas caixas de e-mail (publicado em 01/12/2026)
 
 Para o número comparável ao do Google Ads sair do próprio Palácio, sem cruzar com o GA4, toda caixa que grava um
 contato manda junto a origem da visita, com a mesma regra do chat e do cadastro de voluntário: **só com "sim" para
@@ -575,9 +575,10 @@ num anúncio dias antes e voltou por outro caminho (o Palácio registra a visita
 A política de privacidade, nas três línguas, mudou junto: a linha "Newsletter" (que ainda falava do link de
 confirmação de 72 horas, fora desde 19/11, e não citava o WhatsApp) e a linha "Origem da visita".
 
-Publicação, nesta ordem: a migração `20261130204000` e o PR da Redação; depois `scripts/publicacao-origem-da-visita.txt`
-(a política, a home e os 29 guias); por fim "Regerar as páginas das matérias" no Palácio. Conferência no navegador e
-validações: cabeçalho da lista.
+Publicação, nesta ordem: a migração `20261130204000` (aplicada em 30/11/2026) e o PR da Redação (no ar em 01/12/2026,
+10h47 UTC); depois `scripts/publicacao-origem-da-visita.txt` (a política, a home e os 29 guias, publicados em
+01/12/2026, 14h05 UTC); por fim "Regerar as páginas das matérias" no Palácio (ainda por fazer). Conferência no navegador
+e validações: cabeçalho da lista.
 
 ## Um evento só para os pedidos de material: `material_pedido` (publicado em 21/11/2026)
 
