@@ -117,7 +117,7 @@ as três telas do checkout (`noindex`) e a API; e `/verificar/`, escondida de pr
    o sitemap da escola.
 3. Publicar no Instagram/Facebook e na bio o atalho `cruzvermelhariodejaneiro.org/escola`.
 
-## CBFI sem data depois da turma de 28/11 (01/12/2026, NÃO publicado)
+## CBFI sem data depois da turma de 28/11 (publicado em 01/12/2026)
 
 A turma do CBFI de 28/11/2026 passou e `/cbfi/`, `/voluntariado/` e `/cursos-gratuitos/` ainda levavam, no HTML, o
 texto dela ("Próxima turma do CBFI, na sede. Ela está aberta a quem se cadastrar no voluntariado agora…"). Conferido no
@@ -136,8 +136,11 @@ ar em 01/12: com JavaScript, o visitante já via o texto de janeiro de 2027 (o s
   tirar a data de lá também, mudar esses textos e publicar a API e as páginas juntas.
 - **Quando houver data**: citá-la nos textos de depois da turma em `institucional.json` (e nos lugares acima) ou, para
   uma turma nova com a troca automática, seguir "Outra turma" em "CBFI de 28/11/2026".
-- Publicação: `scripts/publicacao-cbfi-sem-data.txt`. Vai junto o ícone do X no rodapé (f344a5e), que está na `main`
-  e não estava no ar, para o arquivo no ar ficar igual ao do Git (Matheus, 01/12/2026).
+- Publicação: `scripts/publicacao-cbfi-sem-data.txt`, **publicada em 01/12/2026, às 08h53**, com o OK do Matheus.
+  Foi junto o ícone do X no rodapé (f344a5e), que está na `main` e não estava no ar, para o arquivo no ar ficar igual
+  ao do Git: até o resto do site ser publicado, o X aparece no rodapé só dessas três páginas. Cache limpo,
+  `conferir_publicacao.sh` "Tudo certo." e os três sitemaps regerados e publicados (o estado e o que foi conferido
+  estão no cabeçalho da lista).
 
 ## Checkout reformulado para converter mais (publicado em 24/11/2026)
 
