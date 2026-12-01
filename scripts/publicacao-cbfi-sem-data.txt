@@ -1,0 +1,29 @@
+# CBFI sem data depois da turma de 28/11/2026 (01/12/2026, pedido do Matheus: "não coloque data ainda").
+# O que muda: a turma de 28/11 passou, e as três páginas no ar ainda levavam o texto dela ("Próxima turma do CBFI, na
+# sede. Ela está aberta a quem se cadastrar no voluntariado agora…"). Quem tem JavaScript já via o texto de janeiro de
+# 2027 desde 29/11 (o script de scripts/cbfi.py); o texto da turma continuava para quem não roda JavaScript e no JSON-LD
+# do FAQ de /cbfi/ e /voluntariado/. Regeradas por scripts/gerar_institucional.py, as páginas ficam só com o texto de
+# depois da turma, e esse texto (site/institucional.json) deixa de citar janeiro de 2027: a próxima turma e as novas
+# entradas "ainda não têm data", e a equipe chama os cadastrados pelo WhatsApp quando elas abrirem. Sai o script da troca
+# e, em /cursos-gratuitos/ e /voluntariado/, o link para /cbfi/ que só existia no texto da turma. /cbfi/ e /voluntariado/
+# passam a "Atualizado em 01/12/2026". As outras páginas de gerar_institucional.py saem iguais.
+# Junto, de propósito (Matheus, 01/12/2026): o ícone do X no rodapé (f344a5e), que está na main e ainda não foi
+# publicado no resto do site. Assim o arquivo no ar fica igual ao do Git.
+# Fica de fora, ainda com janeiro de 2027 no ar: a API (MCP_VOL_PROXIMAS_ENTRADAS: e-mails, tela de sucesso, ficha
+# repetida), /voluntariado/cadastro/, a home, a /bio/ e o chat (faq-home.json, chat.js), que saem de outros geradores.
+# ESTADO: NÃO publicado.
+# Conferido antes de publicar: o ar era igual ao Git em 9715dcb (antes do X) nas três páginas (por HTTP, byte a byte);
+#   validar_jsonld.py sem erro (127 arquivos); conferir_links.py --local com os mesmos 876 avisos de antes (arquivos
+#   fora do Git), menos o /cbfi/ citado por duas páginas a menos; num Chromium de 390 px, com e sem JavaScript, as três
+#   páginas sem a turma, sem janeiro de 2027, sem rolagem lateral e sem erro de JavaScript.
+# Antes, a cópia do ar:
+#   scripts/publicar_hostinger.sh --copiar-do-ar /tmp/no-ar-cbfi-sem-data $(grep -vE '^(#|$)' scripts/publicacao-cbfi-sem-data.txt)
+# Publicar: scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-cbfi-sem-data.txt)
+# Depois: limpar o cache, scripts/conferir_publicacao.sh scripts/publicacao-cbfi-sem-data.txt, abrir as três páginas
+#   num celular de 390 px, e python3 scripts/gerar_sitemaps.py (lê o Last-Modified do ar) e publicar os três sitemaps
+#   (site/sitemap-index.xml, site/sitemap-paginas.xml, site/sitemap-subdominios.xml).
+# Desfazer: scripts/desfazer_publicacao.sh 9715dcb scripts/publicacao-cbfi-sem-data.txt e limpar o cache (volta o
+#   texto da turma, com o script da troca, e o rodapé sem o X).
+site/cbfi/index.html
+site/voluntariado/index.html
+site/cursos-gratuitos/index.html
