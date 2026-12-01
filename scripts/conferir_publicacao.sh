@@ -45,7 +45,7 @@ api/conferir.php|422|
 api/escola-horarios.php|401|
 api/info.php|200|"ok":true
 api/status.php|404|
-api/horarios.php|404|
+api/horarios.php|410|
 api/contato.php|405|
 api/pagamentos.php|405|
 api/webhook.php|405|

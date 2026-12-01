@@ -197,6 +197,31 @@ for ($n = 1; $n <= 12; $n++) {
     $pequeno[] = ['n' => $n, 'total' => (int) round(2000 * (1 + 0.03 * ($n - 1)))];
 }
 v('filtro: parcela abaixo de R$ 5 sai (R$ 20: até 4x)', array_column(mcp_parcelas_filtrar(2000, $pequeno), 'n'), [1, 2, 3, 4]);
+// Limites da conta por número de parcelas (30/11/2026): a simulação traz as 12 linhas e o POST /payments recusa o que
+// estiver fora de min_allowed_amount..max_allowed_amount.
+v('ler: limites da conta vão junto', mcp_parcelas_ler(['data' => [
+    ['installments' => 1, 'installment_rate' => 0, 'min_allowed_amount' => 0, 'max_allowed_amount' => 25000000, 'installment_amount' => 14000, 'total_amount' => 14000],
+    ['installments' => 2, 'installment_rate' => 2.84, 'min_allowed_amount' => 20000, 'max_allowed_amount' => 25000000, 'installment_amount' => 7199, 'total_amount' => 14398]]]),
+    [['n' => 1, 'total' => 14000, 'min' => 0, 'max' => 25000000], ['n' => 2, 'total' => 14398, 'min' => 20000, 'max' => 25000000]]);
+v('ler: sem limites, como antes', mcp_parcelas_ler(['data' => [['installments' => 2, 'installment_amount' => 530, 'total_amount' => 1060]]]), [['n' => 2, 'total' => 1060]]);
+v('permitida: sem limites', mcp_parcela_permitida(14000, ['n' => 2, 'total' => 14398]), true);
+v('permitida: dentro', mcp_parcela_permitida(14000, ['n' => 2, 'total' => 14398, 'min' => 0, 'max' => 25000000]), true);
+v('permitida: no mínimo exato', mcp_parcela_permitida(14000, ['n' => 2, 'total' => 14398, 'min' => 14000, 'max' => 25000000]), true);
+v('permitida: abaixo do mínimo', mcp_parcela_permitida(14000, ['n' => 2, 'total' => 14398, 'min' => 14001]), false);
+v('permitida: acima do teto', mcp_parcela_permitida(14000, ['n' => 2, 'total' => 14398, 'max' => 13999]), false);
+v('permitida: teto 0 = não aceita (lado seguro)', mcp_parcela_permitida(14000, ['n' => 2, 'total' => 14398, 'min' => 0, 'max' => 0]), false);
+$limitada = $lista;
+foreach ($limitada as $i => $o) {
+    $limitada[$i] += ['min' => $o['n'] >= 7 ? 30000 : 0, 'max' => 25000000];
+}
+v('filtro: acima de 6x pede R$ 300, R$ 279 vai até 6x', array_column(mcp_parcelas_filtrar(27900, $limitada), 'n'), [1, 2, 3, 4, 5, 6]);
+v('filtro: com opções dentro do limite, sem motivo', mcp_parcelas_motivo(), null);
+$nenhuma = $lista;
+foreach ($nenhuma as $i => $o) {
+    $nenhuma[$i] += $o['n'] >= 2 ? ['min' => 0, 'max' => 0] : [];
+}
+v('filtro: nenhum parcelado aceito = só o 1x, motivo limite', [array_column(mcp_parcelas_filtrar(27900, $nenhuma), 'n'), mcp_parcelas_motivo()], [[1], 'limite']);
+v('filtro: limite do 1x não tira o 1x', array_column(mcp_parcelas_filtrar(27900, [['n' => 1, 'total' => 27900, 'min' => 50000], ['n' => 2, 'total' => 28737]]), 'n'), [1, 2]);
 v('validade 48 h', mcp_parcela_opcao(1000, 1, 1000, 1_000_000)['valido_ate'], gmdate('Y-m-d\TH:i:s\Z', 1_000_000 + 48 * 3600));
 
 // --- cobrança (3.2)

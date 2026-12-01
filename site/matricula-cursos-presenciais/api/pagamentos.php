@@ -415,8 +415,17 @@ if ($cartao) {
 try {
     $cobranca = mcp_unicopag('POST', '/public/v1/payments', $payload);
 } catch (McpUnicopagErro $e) {
-    mcp_registrar(null, 'unicopag_recusou', $e->status . ' ' . $e->getMessage());
-    mcp_falhar(in_array($e->status, [400, 402, 422], true) ? 422 : 502, $e->paraOAluno());
+    $nParcelas = $aluno['metodo'] === 'cartao' ? max(1, (int) $compra['parcelas']) : 1;
+    mcp_registrar(null, 'unicopag_recusou', $e->status . ' ' . $e->getMessage() . ($aluno['metodo'] === 'cartao' ? " · cartão {$nParcelas}x" : ' · pix'));
+    // O motivo vai à página (e ao checkout_erro do GA4): sem ele, a recusa da Unicopag e a do site ficavam iguais.
+    $motivo = 'unicopag_' . $e->status;
+    if ($parcelado && in_array($e->status, [400, 422], true)) {
+        // A Unicopag não aceitou o parcelado (30/11/2026: recusas sem transação em 28 e 29/11). Nada foi cobrado: a página
+        // fica só com o 1× e a pessoa paga à vista com o mesmo cartão, sem recomeçar. Não conta no freio de recusas.
+        mcp_falhar(422, 'O parcelamento não foi aceito para este cartão agora. Nada foi cobrado. Você pode pagar à vista no cartão ou por PIX.',
+            ['campo' => 'parcelas', 'motivo' => $motivo, 'opcoes' => [mcp_parcela_opcao($cobrar, 1, $cobrar)]]);
+    }
+    mcp_falhar(in_array($e->status, [400, 402, 422], true) ? 422 : 502, $e->paraOAluno(), ['motivo' => $motivo]);
 } finally {
     unset($payload, $cartao['card']);
 }

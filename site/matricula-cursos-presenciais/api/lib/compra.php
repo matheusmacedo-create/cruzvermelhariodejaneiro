@@ -498,6 +498,9 @@ function mcp_aceite_texto(array $curso, string $plano, bool $semTurma): string
  * Lê a simulação da Unicopag nos dois formatos: o real (data[]: installments, installment_amount, total_amount) e o da
  * doc (installments[]: installment, amount, total). Devolve [['n' => int, 'total' => centavos], ...] em ordem, ou null
  * (formato desconhecido). A parcela pode vir com fração; o total é arredondado ao centavo.
+ * Os limites da conta para cada número de parcelas (min_allowed_amount e max_allowed_amount, em centavos, no formato
+ * real) vão junto como 'min' e 'max' quando vêm: a simulação devolve as 12 linhas mesmo quando a conta não aceita
+ * cobrar o valor naquele parcelamento, e o POST /payments recusa sem criar a transação (30/11/2026).
  */
 function mcp_parcelas_ler(array $resposta): ?array
 {
@@ -526,6 +529,11 @@ function mcp_parcelas_ler(array $resposta): ?array
         }
         if ($total > 0) {
             $saida[$n] = ['n' => $n, 'total' => $total];
+            foreach (['min' => 'min_allowed_amount', 'max' => 'max_allowed_amount'] as $chave => $campo) {
+                if (is_numeric($item[$campo] ?? null)) {
+                    $saida[$n][$chave] = (int) round((float) $item[$campo]);
+                }
+            }
         }
     }
     if (!$saida) {
@@ -677,7 +685,8 @@ function mcp_parcelas_opcoes(int $amount, bool $semCache = false, ?int $agora = 
 
 /**
  * Os filtros da 2.4 sobre a lista crua (pura, sem banco nem rede). $lista null = só o 1×, com o $motivoSemLista.
- * O motivo de só haver o 1× fica em mcp_parcelas_motivo(): desligado, falha, sem_juros ou minimo.
+ * O motivo de só haver o 1× fica em mcp_parcelas_motivo(): desligado, falha, sem_juros, minimo ou limite (a conta não
+ * aceita este valor em nenhum parcelamento: mcp_parcela_permitida).
  */
 function mcp_parcelas_filtrar(int $amount, ?array $lista, ?int $agora = null, string $motivoSemLista = 'falha'): array
 {
@@ -701,14 +710,36 @@ function mcp_parcelas_filtrar(int $amount, ?array $lista, ?int $agora = null, st
     }
     $saida = [$um];
     $minimo = mcp_parcela_minima_centavos();
+    $foraDoLimite = [];
     usort($candidatas, static fn(array $a, array $b): int => (int) $a['n'] <=> (int) $b['n']);
     foreach ($candidatas as $o) {
+        if (!mcp_parcela_permitida($amount, $o)) {
+            $foraDoLimite[] = $o['n'] . 'x (' . ($o['min'] ?? '-') . '..' . ($o['max'] ?? '-') . ')';
+            continue;
+        }
         if (intdiv((int) $o['total'], (int) $o['n']) >= $minimo) {
             $saida[] = mcp_parcela_opcao($amount, (int) $o['n'], (int) $o['total'], $agora);
         }
     }
-    mcp_parcelas_motivo(count($saida) > 1 ? null : 'minimo');
+    if ($foraDoLimite && mcp_contar_eventos_do_tipo_seguro('parcelas_fora_do_limite', 3600) === 0) {
+        // Registra no máximo uma vez por hora: é a conta da Unicopag que decide os limites, não o site.
+        mcp_registrar(null, 'parcelas_fora_do_limite', mb_substr("amount $amount · " . implode(', ', $foraDoLimite), 0, 400));
+    }
+    mcp_parcelas_motivo(count($saida) > 1 ? null : ($foraDoLimite ? 'limite' : 'minimo'));
     return $saida;
+}
+
+/**
+ * A conta aceita cobrar $amount neste número de parcelas? Os limites são os da simulação (min_allowed_amount e
+ * max_allowed_amount, mcp_parcelas_ler); sem eles (cache antigo, formato da doc), vale. Teto 0 ou negativo conta como
+ * "não aceita": na dúvida, o parcelado some e o cartão à vista continua, que é o lado seguro.
+ */
+function mcp_parcela_permitida(int $amount, array $opcao): bool
+{
+    if (isset($opcao['min']) && $amount < (int) $opcao['min']) {
+        return false;
+    }
+    return !isset($opcao['max']) || $amount <= (int) $opcao['max'];
 }
 
 function mcp_parcelas_motivo(?string $novo = null): ?string
