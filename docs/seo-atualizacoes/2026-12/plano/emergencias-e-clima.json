@@ -1,0 +1,1224 @@
+{
+ "plano": {
+  "resumo": "Nos 28 dias (31/10 a 27/11/2026), as 10 páginas do assunto que têm dados somam 7.262 aparições e 106 cliques (1,5%). O kit de emergência traz 75 desses cliques (1.901 aparições, posição 6,4); as outras 9 páginas ficam com 31 cliques em 5.361 aparições (0,6%). Três matérias aparecem muito e quase ninguém clica: falta de luz (1.026 aparições, 0 cliques, posição 7,7), SMS 40199 (825, 2, 7,7) e a diferença entre enchente, inundação e alagamento (493, 0, 7,7, com 40 jeitos de fazer a mesma pergunta). Há páginas disputando a mesma busca: a mochila leva 'kit 72 horas' (64 aparições, posição 9,6, 0 cliques) porque o título dela diz 'kit 72h'; a matéria do alerta no celular leva '40199 defesa civil' (70 aparições contra 3 da matéria do SMS); e o plano familiar existe como guia e como matéria, com os links do texto de 9 matérias e de 2 guias indo para a matéria. A página do MDR, lida em 30/11, confirma três pontos que a matéria do SMS deixa em dúvida: o 40199 é totalmente gratuito, aceita quantos CEPs a pessoa quiser e tem o comando AJUDA. Há links quebrados (o SAMU antigo em 3 matérias do assunto e o 'Saiba como agir' do MDR em outras 3, com o plano familiar nas duas listas), 40 dos 41 títulos de site/institucional.json terminam em 'Cruz Vermelha RJ', e a matéria do alerta tem o endereço (slug) vazio no banco: trocar o título dela antes de gravar o endereço muda a URL.",
+  "alvos": [
+   {
+    "busca": "kit de emergência 72 horas",
+    "buscas_irmas": [
+     "kit 72 horas",
+     "lista do kit de emergência",
+     "lista kit emergencia 72 horas",
+     "kit 72 horas defesa civil",
+     "defesa civil kit de emergência 72 horas",
+     "kit emergencia 72 horas",
+     "o que ter no kit 72 horas",
+     "kit de emergencia cruz vermelha",
+     "o que vem no kit de emergência",
+     "kit de emergencia para imprimir",
+     "defesa civil rio de janeiro kit de emergência"
+    ],
+    "alvo": "/kit-de-emergencia/",
+    "motivo": "É a página do assunto com mais aparições e com quase todos os cliques: 1.901 aparições, 75 cliques (3,9%), posição 6,4. O Google já a mostra primeiro para 'lista kit emergencia 72 horas' (posição 3,7) e para as buscas com 'defesa civil' e 'cruz vermelha' (20 das 99 buscas da amostra têm 'defesa civil'). Mas 'kit 72 horas' (64 aparições, posição 9,6), 'kit 72 horas defesa civil' (8 contra 3), 'kit emergencia 72 horas' (6 contra 1) e 'o que ter no kit 72 horas' (5 contra 1) caem na mochila, porque o título dela diz 'kit 72h'. As duas páginas dizem que o kit para 72 horas da Defesa Civil Nacional é o de casa, por isso a principal é esta. Nas 6 matérias que têm a caixa do kit, o convite do fim não aparece (conviteDaMateria em lib/site/convites-da-materia.ts) e o link da caixa para o guia fica escondido (hidden) até o pedido. Sobra o link no texto. Das frases abaixo, só 'kit com água potável' aparece hoje numa matéria (o alagamento). 'kit de emergência' e 'kit 72 horas' aparecem só em páginas do site e valem para as próximas matérias.",
+    "termos_para_link": [
+     "kit de emergência",
+     "kit 72 horas",
+     "kit com água potável"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/mochila-de-emergencia/",
+      "acao": "Tirar 'kit 72h' do título e 'kit 72 horas' da descrição, do lead e da pergunta frequente 'O que é a mochila de emergência?'. No trecho 'Mochila ou kit de casa?', fazer de 'kit para 72 horas da Defesa Civil Nacional' o link para /kit-de-emergencia/. Na campanha do Ad Grants, levar os termos 'kit 72 horas' para /kit-de-emergencia/: as notas_internas da mochila dizem que hoje vão para ela. A decisão é do responsável."
+     },
+     {
+      "pagina": "/kit-de-primeiros-socorros/",
+      "acao": "Recebe na página do kit 73 aparições de 'lista kit primeiros socorros completo pdf' (posição 7,8). É a principal dessa busca, que é de outro assunto. O kit de emergência já liga para ela no texto: manter."
+     }
+    ]
+   },
+   {
+    "busca": "acabou a luz o que fazer",
+    "buscas_irmas": [
+     "o que fazer quando acaba a luz de noite",
+     "como fazer a energia voltar",
+     "faltar luz",
+     "quando a luz acaba",
+     "como fazer a luz voltar",
+     "quando falta luz o que fazer",
+     "24 horas sem energia o que fazer",
+     "energia acabou o que fazer",
+     "pra quem ligar quando acaba a luz",
+     "como informar falta de luz na rua",
+     "o que fazer quando falta luz"
+    ],
+    "alvo": "/noticias/falta-de-luz-o-que-fazer/",
+    "motivo": "São 1.026 aparições, 0 cliques e posição 7,7: é a página do assunto com mais aparições e nenhum clique. Nas 49 buscas da amostra, 36 aparições dizem 'acabou/acaba a luz' e 30 dizem 'falta/faltou'; por isso a busca principal aqui é a do título ('Acabou a luz?'). 13 aparições querem saber como fazer a luz voltar e 8, para quem ligar ou como avisar. Só 4 páginas ligam para ela: o kit, a mochila, o índice e o vazamento de gás. 'falta de luz' e 'queda de energia' aparecem em 1 matéria (vazamento de gás), que já liga para ela. 'queda de luz' aparece no guia do plano familiar, sem link (ver links).",
+    "termos_para_link": [
+     "falta de luz",
+     "queda de energia",
+     "queda de luz"
+    ],
+    "concorrentes": []
+   },
+   {
+    "busca": "sms 40199",
+    "buscas_irmas": [
+     "ai40199",
+     "40199",
+     "40199 cep",
+     "cep 40199",
+     "40199 como cadastrar",
+     "40199 sms",
+     "como enviar sms para 40199",
+     "sms 40199 defesa civil",
+     "40199 defesa civil",
+     "como cadastrar no 40199",
+     "como cadastrar o cep no 40199"
+    ],
+    "alvo": "/noticias/sms-40199-como-receber-alertas-da-defesa-civil-no-rio/",
+    "motivo": "825 aparições, 2 cliques, posição 7,7. As buscas: 'ai40199' 263, '40199' 51, '40199 cep' 33, 'sms 40199' 25 (o único clique), 'cep 40199' 20, '40199 como cadastrar' 11. Há disputa: '40199 defesa civil' dá 70 aparições à matéria do alerta no celular (posição 8,1) e só 3 a esta; 'sms 40199 defesa civil' fica 6 a 5. 'sms 40199' aparece em 6 outras matérias (no vendaval, só nas fontes) e 'sms (40199)' em 4. Viram link só no alagamento e no vendaval, as únicas que ainda não ligam para ela. /el-nino/ e /plano-de-contingencia/ citam o 40199 sem link (ver links).",
+    "termos_para_link": [
+     "sms 40199",
+     "sms (40199)"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/alerta-da-defesa-civil-no-celular-como-funciona-no-rio/",
+      "acao": "Tirar 'onde fica o SMS 40199' da linha fina. Manter a seção 'E o SMS 40199?' curta, com o link que já existe, e deixar o 40199 para a matéria do SMS."
+     }
+    ]
+   },
+   {
+    "busca": "alerta da defesa civil no celular",
+    "buscas_irmas": [
+     "alerta defesa civil rj hoje celular",
+     "alerta da defesa civil pelo celular",
+     "como ver os alertas da defesa civil no celular",
+     "defesa civil aviso no celular",
+     "recebi um alerta da defesa civil no celular",
+     "é verdade o alerta da defesa civil",
+     "como ligar o alerta da defesa civil no celular"
+    ],
+    "alvo": "/noticias/alerta-da-defesa-civil-no-celular-como-funciona-no-rio/",
+    "motivo": "699 aparições, 4 cliques, posição 8,3. 'alerta defesa civil rj hoje celular' teve 128 aparições (posição 9,5), e 'alerta da defesa civil pelo celular', 18. Há também 'recebi um alerta…', 'é verdade o alerta…' e 'eu não recebi'. Quem busca acabou de receber o alerta, ou não recebeu. 'alerta da defesa civil no celular' aparece em 6 outras matérias, todas já com link. 'cell broadcast' vira link no deslizamento. 'defesa civil alerta' é o nome oficial do serviço e aparece no /el-nino/ e no guia do plano familiar (que já liga para ela). O link do alagamento ('aviso por celular') é feito à mão: a frase é genérica demais para a regra automática.",
+    "termos_para_link": [
+     "alerta da defesa civil no celular",
+     "cell broadcast",
+     "defesa civil alerta"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/sms-40199-como-receber-alertas-da-defesa-civil-no-rio/",
+      "acao": "Já liga para o alerta com 'alerta da Defesa Civil no celular' e explica que são canais diferentes: manter."
+     }
+    ]
+   },
+   {
+    "busca": "mochila de emergência",
+    "buscas_irmas": [
+     "itens para mochila de emergência",
+     "lista mochila de emergência",
+     "o que ter na mochila de emergência",
+     "lista de itens para mochila de emergência",
+     "o que vai na mochila de emergência",
+     "o que ter em uma mochila de emergência",
+     "quais são os itens da mochila de emergência",
+     "kit sobrevivencia rio de janeiro"
+    ],
+    "alvo": "/mochila-de-emergencia/",
+    "motivo": "600 aparições, 14 cliques (2,3%), posição 8,1. As buscas próprias dela: 'itens para mochila de emergência' 20 aparições, 'lista mochila de emergência' 6, 'o que ter na mochila de emergência' 5, 'lista de itens para mochila de emergência' 5. A mochila fica com 'mochila' e 'kit de sobrevivência' no sentido de sair de casa às pressas ('kit sobrevivencia rio de janeiro', 2 aparições, 1 clique, posição 4) e deixa 'kit 72 horas' para o kit. 'mochila de emergência' não aparece em nenhuma matéria hoje (a sirene e o deslizamento têm a caixa da mochila, não a palavra no texto); aparece nas páginas do site e vale para as próximas matérias.",
+    "termos_para_link": [
+     "mochila de emergência"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/kit-de-emergencia/",
+      "acao": "No trecho 'Kit de casa ou mochila de emergência?' e na pergunta frequente, deixar de dizer que a mochila é o 'kit 72 horas'. Manter os links 'mochila de emergência' que já existem."
+     }
+    ]
+   },
+   {
+    "busca": "como se proteger de raios",
+    "buscas_irmas": [
+     "como se proteger de raios em casa",
+     "como se proteger de raios dentro de casa",
+     "como evitar raios em casa"
+    ],
+    "alvo": "/noticias/como-se-proteger-de-raios-em-casa-e-na-rua/",
+    "motivo": "664 aparições, 7 cliques (1,1%), posição 6,1. A amostra é pequena: 'como se proteger de raios em casa' 10 (posição 9,4) e 'como se proteger de raios dentro de casa' 4 (posição 5,8). Só 3 páginas ligam para ela. 'se proteger de raios' (vendaval) já é link. 'ventos fortes ou raios' aparece no alerta no celular e na sirene, sem link, e vira link nas duas. 'raios' sozinho fica de fora: o guia do verão fala de raios de sol.",
+    "termos_para_link": [
+     "se proteger de raios",
+     "ventos fortes ou raios"
+    ],
+    "concorrentes": []
+   },
+   {
+    "busca": "diferença entre enchente, inundação e alagamento",
+    "buscas_irmas": [
+     "diferença de enchente alagamento e inundação",
+     "diferença entre inundação alagamento e enchente",
+     "diferença entre cheias e inundações",
+     "diferença entre cheia e inundação",
+     "qual a diferença de enchente e alagamento",
+     "diferença entre enchente e inundação",
+     "enchentes e alagamentos são a mesma coisa",
+     "alagamento e inundação é a mesma coisa"
+    ],
+    "alvo": "/noticias/diferenca-entre-enchente-inundacao-e-alagamento/",
+    "motivo": "493 aparições, 0 cliques, posição 7,7. A amostra tem 40 jeitos de fazer a mesma pergunta, com 148 aparições e nenhum clique: 'diferença de enchente alagamento e inundação' 23, 'diferença entre inundação alagamento e enchente' 16, 'diferença entre cheias e inundações' 14, 'diferença entre cheia e inundação' 9. Nenhuma outra página disputa a busca: o alagamento fica com 'o que fazer'. A frase abaixo não aparece em outras matérias; o kit e a mochila já ligam para esta matéria com 'diferença entre enchente, inundação e alagamento'.",
+    "termos_para_link": [
+     "enchente, inundação e alagamento"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/o-que-fazer-em-alagamento/",
+      "acao": "Fica com 'o que fazer em alagamento' e não repete a diferença. A matéria da diferença já liga para ela: manter."
+     }
+    ]
+   },
+   {
+    "busca": "cheiro de gás o que fazer",
+    "buscas_irmas": [
+     "sentir cheiro de gas do nada",
+     "sentir cheiro de gás do nada",
+     "sentir cheiro de gas de cozinha do nada",
+     "vazamento de gás o que fazer",
+     "o que fazer em caso de vazamento de gás",
+     "gas vazou dentro de casa o que fazer",
+     "vazou gas em casa o que fazer",
+     "o que fazer quando inalar gas de cozinha"
+    ],
+    "alvo": "/noticias/vazamento-de-gas-o-que-fazer/",
+    "motivo": "411 aparições, 0 cliques, posição 7,1. Das 37 aparições da amostra, 22 falam em sentir cheiro de gás ('sentir cheiro de gas do nada' 19, posição 10,4); as buscas com 'vazamento de gás' sozinho ficam nas posições 46 a 63. Por isso a busca principal é a do cheiro, que vai para o começo do título. Quem respirou o gás ('o que fazer quando inalar gas de cozinha', posição 25,3) não tem resposta clara. Só o índice /noticias/ liga para ela: é a página do assunto com menos links. Nenhuma frase serve à regra automática hoje: 'vazamento de gás' e 'cheiro de gás' só aparecem na própria matéria. O link novo vem de /queimaduras/, à mão (ver links). A editoria sai 'Rio de Janeiro', porque o padrão de Emergências e clima não reconhece 'vazamento de gás'.",
+    "termos_para_link": [],
+    "concorrentes": []
+   },
+   {
+    "busca": "o que fazer em alagamento",
+    "buscas_irmas": [
+     "o que fazer em caso de alagamento"
+    ],
+    "alvo": "/noticias/o-que-fazer-em-alagamento/",
+    "motivo": "331 aparições, 2 cliques, posição 6,4. 'o que fazer em caso de alagamento' teve 8 aparições na posição 4,6. 'o que fazer em alagamento' aparece em 1 matéria (a diferença), que já liga. 'áreas alagadas' aparece em 3 matérias sem link (estágios, leptospirose e sirene) e vira link nas três. 'rua alagada' e 'ruas alagadas' aparecem na diferença, que já liga, e no /el-nino/.",
+    "termos_para_link": [
+     "o que fazer em alagamento",
+     "áreas alagadas",
+     "ruas alagadas",
+     "rua alagada"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/diferenca-entre-enchente-inundacao-e-alagamento/",
+      "acao": "Fica com a definição e já liga para esta: manter."
+     }
+    ]
+   },
+   {
+    "busca": "estágio de alerta rj",
+    "buscas_irmas": [
+     "estagio de alerta rio de janeiro",
+     "estagio 4 rio de janeiro",
+     "estagio 5 rio de janeiro",
+     "rio estagio 4"
+    ],
+    "alvo": "/noticias/estagios-operacionais-do-rio-o-que-significa-cada-nivel/",
+    "motivo": "312 aparições, 2 cliques, posição 5,2. As buscas: 'estágio de alerta rj' 14 (posição 4,5), 'estagio de alerta rio de janeiro' 12 (posição 4,2), 'estagio 4 rio de janeiro' 6 (posição 5,3), 'estagio 5 rio de janeiro' 2. Quem busca quer saber o que quer dizer o estágio de agora, pelo número. A matéria só liga número e nome no caso do estágio 2 (Mobilização). 'estágios operacionais' (2 matérias) e 'estágio operacional' (1) já ligam para ela.",
+    "termos_para_link": [
+     "estágios operacionais",
+     "estágio operacional"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/probabilidade-de-escorregamento-como-ler/",
+      "acao": "É outra escala (4 níveis de chance de deslizamento) e já liga para os estágios: manter."
+     },
+     {
+      "pagina": "/verao-seguro/",
+      "acao": "Explica que nível de calor não é estágio operacional e já liga para esta matéria: manter."
+     }
+    ]
+   },
+   {
+    "busca": "plano familiar de emergência",
+    "buscas_irmas": [],
+    "alvo": "/plano-familiar-de-emergencia/",
+    "motivo": "Não houve aparições nos 28 dias (o guia está no ar desde 11/11). A matéria /noticias/plano-familiar-de-emergencia-no-rio/ teve 2, de buscas sem relação com o tema. O guia foi feito para esta busca: 3.366 palavras, ficha em PDF e pedido de e-mail, e 32 páginas ligam para ele pelo bloco dos guias; as notas do próprio guia já pedem um link da matéria para ele. Mas todo link no texto vai para a matéria. 'plano familiar de emergência' aparece em 10 matérias; em 9 delas já é link para a matéria (alagamento, deslizamento, vendaval, sirene, SMS 40199, estágios, falta de luz, vazamento de gás e enchente). O kit e a mochila também apontam para a matéria. A regra automática não mexe em texto que já é link, então esses 9 links e os 3 dos guias precisam ter o destino trocado à mão; a troca não aumenta o número de links de nenhuma página. O próprio guia liga para a matéria com a âncora 'plano familiar de emergência no Rio'; com o título novo da matéria, a âncora passa a ser 'o que combinar com a família no Rio antes da chuva forte'. Título do guia sem 'Cruz Vermelha RJ': 'Plano familiar de emergência: como fazer e ficha em PDF' (55).",
+    "termos_para_link": [
+     "plano familiar de emergência"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/plano-familiar-de-emergencia-no-rio/",
+      "acao": "Diferenciar o foco: título 'Chuva forte no Rio: o que combinar com a família', com o recorte da cidade (alertas, sirenes, pontos de apoio e telefones). A primeira frase passa a ligar para o guia."
+     },
+     {
+      "pagina": "/kit-de-emergencia/",
+      "acao": "Trocar o destino do link 'plano familiar de emergência' da matéria para /plano-familiar-de-emergencia/."
+     },
+     {
+      "pagina": "/mochila-de-emergencia/",
+      "acao": "Trocar o destino dos links 'plano familiar de emergência' e 'plano familiar' da matéria para /plano-familiar-de-emergencia/."
+     }
+    ]
+   },
+   {
+    "busca": "sirene da defesa civil",
+    "buscas_irmas": [
+     "sirene de alerta defesa civil",
+     "sirene defesa civil"
+    ],
+    "alvo": "/noticias/sirene-da-defesa-civil-o-que-fazer-quando-toca/",
+    "motivo": "A amostra tem 10 aparições, nas posições 7 a 9 ('sirene de alerta defesa civil' 4, 'sirene defesa civil' 4). A página não entra na lista dos totais de 28 dias. 7 páginas ligam para ela. 'sirene da defesa civil' aparece em 2 matérias, as duas já com link. 'sirene de desocupação' aparece no plano familiar no Rio sem link, mas essa matéria já liga para a sirene. 'sirenes em comunidades' (SMS 40199) e 'sirenes ligadas a pluviômetros' (deslizamento) viram link.",
+    "termos_para_link": [
+     "sirene da defesa civil",
+     "sirenes em comunidades",
+     "sirenes ligadas a pluviômetros",
+     "sirene de desocupação"
+    ],
+    "concorrentes": []
+   },
+   {
+    "busca": "sinais de deslizamento de terra",
+    "buscas_irmas": [],
+    "alvo": "/noticias/sinais-de-deslizamento-de-terra/",
+    "motivo": "Não há aparições na amostra e a página não entra nos totais. Mesmo assim, é a página do tema, e as orientações do Alerta Rio copiadas na sirene e no alerta no celular mandam 'ficar atento a sinais de deslizamento' sem link. 6 páginas ligam para ela. 'sinais de deslizamento' aparece em 3 matérias e vira link em 2 (alerta no celular e sirene); a terceira (probabilidade de escorregamento) já liga.",
+    "termos_para_link": [
+     "sinais de deslizamento",
+     "deslizamento de terra",
+     "deslizamentos de terra"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/probabilidade-de-escorregamento-como-ler/",
+      "acao": "Explica o aviso de chance de deslizamento do Alerta Rio e complementa esta matéria. Ganha link de volta do deslizamento (ver links)."
+     }
+    ]
+   },
+   {
+    "busca": "probabilidade de escorregamento",
+    "buscas_irmas": [
+     "escorregamento"
+    ],
+    "alvo": "/noticias/probabilidade-de-escorregamento-como-ler/",
+    "motivo": "2 aparições ('escorregamento', posição 9,5). Só o índice liga para ela. A editoria sai 'Rio de Janeiro' porque o padrão de Emergências e clima em lib/site/editorias.ts não reconhece 'escorregamento'. Por isso o fim da matéria convida ao voluntariado e não ao kit. Acrescentar 'escorregament' ao padrão resolve (só esta matéria tem a palavra no título ou no endereço). 'probabilidades de ocorrência de escorregamentos' (deslizamento) vira link. 'probabilidade de escorregamento' só aparece na própria matéria e num texto de link de fonte.",
+    "termos_para_link": [
+     "probabilidades de ocorrência de escorregamentos"
+    ],
+    "concorrentes": []
+   },
+   {
+    "busca": "vendaval o que fazer",
+    "buscas_irmas": [
+     "vendaval",
+     "o que vendaval"
+    ],
+    "alvo": "/noticias/vendaval-o-que-fazer/",
+    "motivo": "4 aparições ('vendaval', 3, na posição 15,7). 3 páginas ligam para ela. 'vendaval' aparece em 1 outra matéria (falta de luz), que já liga. 'ventania' fica de fora: na matéria do afogamento a palavra fala do mar.",
+    "termos_para_link": [
+     "vendaval"
+    ],
+    "concorrentes": []
+   },
+   {
+    "busca": "el niño como se preparar",
+    "buscas_irmas": [
+     "el nino 2026 como se preparar",
+     "como se preparar para o el nino",
+     "el niño 2026 como se preparar",
+     "como se preparar pro el nino"
+    ],
+    "alvo": "/el-nino/",
+    "motivo": "11 aparições na amostra, 0 cliques: 'el nino 2026 como se preparar' 4 (posição 11,2) e 'como se preparar para o el nino' 3 (posição 7,3). O guia é de 24/11/2026, e 28 páginas ligam para ele pelo bloco dos guias. 'el niño' não aparece em nenhuma matéria hoje e não entra na regra automática: nas páginas, 'Força-Tarefa Humanitária – Ações El Niño' é o nome da ação da filial (/quem-somos/, /cursos-gratuitos/, /voluntariado/) e não deve virar link para o guia, e a regra não distingue um caso do outro.",
+    "termos_para_link": [],
+    "concorrentes": [
+     {
+      "pagina": "/verao-seguro/",
+      "acao": "Fica com calor e praia no verão. Os dois já ligam um para o outro: manter."
+     }
+    ]
+   },
+   {
+    "busca": "checklist dengue",
+    "buscas_irmas": [
+     "checklist prevenção dengue"
+    ],
+    "alvo": "/checklist-dengue/",
+    "motivo": "13 aparições na amostra: 'checklist prevenção dengue' 7 (posição 10,9) e 'checklist dengue' 6 (posição 10,5). A matéria da prevenção da dengue tem 3 aparições, nas posições 21 a 100, e fica com as buscas dela ('como eliminar focos de dengue'). 'prevenção da dengue' aparece em 2 matérias: na da dengue vira link para o guia; na da leptospirose já é link para a matéria, e o destino deve ser trocado à mão. 'checklist contra a dengue' aparece nas páginas do site (bloco dos guias).",
+    "termos_para_link": [
+     "prevenção da dengue",
+     "checklist contra a dengue"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/prevencao-da-dengue-no-verao-como-eliminar-focos-em-casa/",
+      "acao": "Fica como matéria de apoio (verão e focos em casa). A primeira menção de 'prevenção da dengue' liga para o guia. Não mudar o título agora: são só 3 aparições."
+     }
+    ]
+   },
+   {
+    "busca": "verão seguro no rio",
+    "buscas_irmas": [],
+    "alvo": "/verao-seguro/",
+    "motivo": "Não houve aparições nos 28 dias (o guia está no ar desde 11/11). Foi feito para calor e praia no verão do Rio. 32 páginas ligam para ele, quase todas pelo bloco dos guias. 'verão seguro' não aparece em matérias hoje, só nas páginas do site. Título sem 'Cruz Vermelha RJ': 'Verão seguro no Rio: calor, praia e sol' (39).",
+    "termos_para_link": [
+     "verão seguro"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/onda-de-calor-o-que-fazer-para-se-proteger/",
+      "acao": "Fica com 'onda de calor: o que fazer' e não tem link para o guia. Acrescentar uma frase sobre os níveis de calor da Prefeitura (Calor 1 a 5), com fonte em https://cor.rio/niveis-de-calor/ (responde e traz os 5 níveis), e link para /verao-seguro/#niveis-de-calor (a seção existe)."
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "origem": "/noticias/o-que-fazer-em-alagamento/",
+    "alvo": "/noticias/sms-40199-como-receber-alertas-da-defesa-civil-no-rio/",
+    "ancora": "SMS (40199)",
+    "frase": "No Rio, a [Prefeitura explica como funcionam as mensagens de alerta da Defesa Civil](https://carioca.rio/servicos/informacoes-sobre-as-mensagens-de-alerta-da-defesa-civil/): o cadastro gratuito por SMS (40199) e WhatsApp, e o aviso por celular que chega sem cadastro.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/o-que-fazer-em-alagamento/",
+    "alvo": "/noticias/alerta-da-defesa-civil-no-celular-como-funciona-no-rio/",
+    "ancora": "aviso por celular",
+    "frase": "No Rio, a [Prefeitura explica como funcionam as mensagens de alerta da Defesa Civil](https://carioca.rio/servicos/informacoes-sobre-as-mensagens-de-alerta-da-defesa-civil/): o cadastro gratuito por SMS (40199) e WhatsApp, e o aviso por celular que chega sem cadastro.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/o-que-fazer-em-alagamento/",
+    "alvo": "/kit-de-emergencia/",
+    "ancora": "kit com água potável",
+    "frase": "Monte também um kit com água potável, roupas e remédios, e combine com a família um lugar seguro, como a casa de parentes ou um abrigo indicado pela Prefeitura.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/o-que-fazer-em-alagamento/",
+    "alvo": "/plano-familiar-de-emergencia/",
+    "ancora": "plano familiar de emergência",
+    "frase": "O [plano familiar de emergência](/noticias/plano-familiar-de-emergencia-no-rio/) ajuda a organizar essa conversa antes de precisar dela.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/vendaval-o-que-fazer/",
+    "alvo": "/noticias/sms-40199-como-receber-alertas-da-defesa-civil-no-rio/",
+    "ancora": "SMS (40199)",
+    "frase": "No município do Rio, o [Alerta Rio explica como receber os alertas](https://alertario.rio.rj.gov.br/alertas/o-que-sao/), com cadastro por SMS (40199) e por WhatsApp.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/vendaval-o-que-fazer/",
+    "alvo": "/plano-familiar-de-emergencia/",
+    "ancora": "plano familiar de emergência",
+    "frase": "Para organizar o restante da família, veja o [plano familiar de emergência](/noticias/plano-familiar-de-emergencia-no-rio/).",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/sinais-de-deslizamento-de-terra/",
+    "alvo": "/noticias/alerta-da-defesa-civil-no-celular-como-funciona-no-rio/",
+    "ancora": "cell broadcast",
+    "frase": "A Prefeitura também oferece [mensagens de alerta da Defesa Civil](https://carioca.rio/servicos/informacoes-sobre-as-mensagens-de-alerta-da-defesa-civil/): cadastro gratuito por [SMS 40199](/noticias/sms-40199-como-receber-alertas-da-defesa-civil-no-rio/) e WhatsApp, além do aviso por cell broadcast, que chega ao celular sem cadastro.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/sinais-de-deslizamento-de-terra/",
+    "alvo": "/noticias/sirene-da-defesa-civil-o-que-fazer-quando-toca/",
+    "ancora": "sirenes ligadas a pluviômetros",
+    "frase": "Em comunidades de áreas de risco, há sirenes ligadas a pluviômetros.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/sinais-de-deslizamento-de-terra/",
+    "alvo": "/noticias/probabilidade-de-escorregamento-como-ler/",
+    "ancora": "probabilidades de ocorrência de escorregamentos",
+    "frase": "Na cidade do Rio de Janeiro, o [Alerta Rio](https://alertario.rio.rj.gov.br/alertas/o-que-sao/) informa 4 probabilidades de ocorrência de escorregamentos (deslizamentos).",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/sinais-de-deslizamento-de-terra/",
+    "alvo": "/plano-familiar-de-emergencia/",
+    "ancora": "plano familiar de emergência no Rio",
+    "frase": "O artigo sobre o [plano familiar de emergência no Rio](/noticias/plano-familiar-de-emergencia-no-rio/) traz um roteiro para isso.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/alerta-da-defesa-civil-no-celular-como-funciona-no-rio/",
+    "alvo": "/noticias/sinais-de-deslizamento-de-terra/",
+    "ancora": "sinais de deslizamento",
+    "frase": "- moradores de encostas devem ficar atentos a sinais de deslizamento;",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/alerta-da-defesa-civil-no-celular-como-funciona-no-rio/",
+    "alvo": "/noticias/como-se-proteger-de-raios-em-casa-e-na-rua/",
+    "ancora": "ventos fortes ou raios",
+    "frase": "- com ventos fortes ou raios, afastar-se de árvores, redes de energia elétrica e áreas descampadas.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/sirene-da-defesa-civil-o-que-fazer-quando-toca/",
+    "alvo": "/noticias/sinais-de-deslizamento-de-terra/",
+    "ancora": "sinais de deslizamento",
+    "frase": "- moradores de encostas devem ficar atentos a sinais de deslizamento;",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/sirene-da-defesa-civil-o-que-fazer-quando-toca/",
+    "alvo": "/noticias/o-que-fazer-em-alagamento/",
+    "ancora": "áreas alagadas",
+    "frase": "- evite áreas alagadas e a proximidade de córregos, canais e rios;",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/sirene-da-defesa-civil-o-que-fazer-quando-toca/",
+    "alvo": "/noticias/como-se-proteger-de-raios-em-casa-e-na-rua/",
+    "ancora": "ventos fortes ou raios",
+    "frase": "- com ventos fortes ou raios, afaste-se de árvores, redes de energia elétrica e áreas descampadas.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/sirene-da-defesa-civil-o-que-fazer-quando-toca/",
+    "alvo": "/plano-familiar-de-emergencia/",
+    "ancora": "plano familiar de emergência",
+    "frase": "O que cada pessoa da casa faz ao ouvir a sirene também pode ser combinado antes, num [plano familiar de emergência](/noticias/plano-familiar-de-emergencia-no-rio/).",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/sms-40199-como-receber-alertas-da-defesa-civil-no-rio/",
+    "alvo": "/noticias/sirene-da-defesa-civil-o-que-fazer-quando-toca/",
+    "ancora": "sirenes em comunidades",
+    "frase": "- informações do Sistema de Alerta e Alarme Comunitário, que usa pluviômetros para acionar sirenes em comunidades.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/sms-40199-como-receber-alertas-da-defesa-civil-no-rio/",
+    "alvo": "/plano-familiar-de-emergencia/",
+    "ancora": "plano familiar de emergência",
+    "frase": "Esse combinado pode fazer parte de um [plano familiar de emergência](/noticias/plano-familiar-de-emergencia-no-rio/).",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/estagios-operacionais-do-rio-o-que-significa-cada-nivel/",
+    "alvo": "/noticias/o-que-fazer-em-alagamento/",
+    "ancora": "áreas alagadas",
+    "frase": "Em caso de chuva forte, o Alerta Rio [recomenda](https://alertario.rio.rj.gov.br/alertas/estagio-operacional/recomendacoes/) que moradores de áreas de risco se desloquem para locais seguros, evitem vias que cruzam maciços e áreas inundáveis, não transitem em áreas alagadas ou perto de córregos e rios, e evitem ficar perto de árvores e redes elétricas durante ventos fortes.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/estagios-operacionais-do-rio-o-que-significa-cada-nivel/",
+    "alvo": "/plano-familiar-de-emergencia/",
+    "ancora": "plano familiar de emergência no Rio",
+    "frase": "Para se preparar antes, veja como montar um [plano familiar de emergência no Rio](/noticias/plano-familiar-de-emergencia-no-rio/) e o que fazer quando a [sirene da Defesa Civil](/noticias/sirene-da-defesa-civil-o-que-fazer-quando-toca/) toca.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/plano-familiar-de-emergencia-no-rio/",
+    "alvo": "/plano-familiar-de-emergencia/",
+    "ancora": "plano familiar de emergência",
+    "frase": "Um plano familiar de emergência é um combinado simples, feito antes da chuva forte, sobre como a família vai receber o aviso, o que levar e para onde ir.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/leptospirose-depois-da-enchente-como-se-proteger/",
+    "alvo": "/noticias/o-que-fazer-em-alagamento/",
+    "ancora": "áreas alagadas",
+    "frase": "O [Alerta Rio, da Prefeitura do Rio de Janeiro](https://alertario.rio.rj.gov.br/alertas/estagio-operacional/recomendacoes/), também recomenda evitar transitar em áreas alagadas e próximas a córregos, canais e rios sujeitos a transbordamentos.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/leptospirose-depois-da-enchente-como-se-proteger/",
+    "alvo": "/checklist-dengue/",
+    "ancora": "prevenção da dengue",
+    "frase": "Esses sintomas podem se parecer com os de outras doenças, como a dengue (veja a [prevenção da dengue](/noticias/prevencao-da-dengue-no-verao-como-eliminar-focos-em-casa/)), e só um profissional de saúde pode avaliar o que está acontecendo.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/prevencao-da-dengue-no-verao-como-eliminar-focos-em-casa/",
+    "alvo": "/checklist-dengue/",
+    "ancora": "prevenção da dengue",
+    "frase": "A prevenção da dengue começa em casa: o [Ministério da Saúde](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/dengue) afirma que o controle do mosquito *Aedes aegypti* é o principal método de prevenção e controle da doença.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/falta-de-luz-o-que-fazer/",
+    "alvo": "/plano-familiar-de-emergencia/",
+    "ancora": "plano familiar de emergência",
+    "frase": "Ter uma lanterna com pilhas e um rádio portátil à mão faz parte do [plano familiar de emergência](/noticias/plano-familiar-de-emergencia-no-rio/).",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/vazamento-de-gas-o-que-fazer/",
+    "alvo": "/plano-familiar-de-emergencia/",
+    "ancora": "plano familiar de emergência no Rio",
+    "frase": "Esse tipo de preparo está no nosso guia sobre o [plano familiar de emergência no Rio](/noticias/plano-familiar-de-emergencia-no-rio/).",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/diferenca-entre-enchente-inundacao-e-alagamento/",
+    "alvo": "/plano-familiar-de-emergencia/",
+    "ancora": "plano familiar de emergência",
+    "frase": "Para se preparar antes, monte o seu [plano familiar de emergência](/noticias/plano-familiar-de-emergencia-no-rio/).",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/el-nino/",
+    "alvo": "/noticias/sms-40199-como-receber-alertas-da-defesa-civil-no-rio/",
+    "ancora": "Cadastre o seu CEP no 40199",
+    "frase": "Cadastre o seu CEP no 40199",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/el-nino/",
+    "alvo": "/noticias/alerta-da-defesa-civil-no-celular-como-funciona-no-rio/",
+    "ancora": "Saiba como chega o alerta no celular",
+    "frase": "Saiba como chega o alerta no celular",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/plano-de-contingencia/",
+    "alvo": "/noticias/sms-40199-como-receber-alertas-da-defesa-civil-no-rio/",
+    "ancora": "mandar o CEP por SMS para o número 40199",
+    "frase": "Moradores podem receber os alertas da Defesa Civil no celular: basta mandar o CEP por SMS para o número 40199.",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/plano-de-contingencia/",
+    "alvo": "/noticias/alerta-da-defesa-civil-no-celular-como-funciona-no-rio/",
+    "ancora": "alerta no celular",
+    "frase": "Comunicação com a população: sirene, SMS e alerta no celular, carro de som, rádio, redes sociais e líderes comunitários, com a mensagem já escrita.",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/plano-familiar-de-emergencia/",
+    "alvo": "/noticias/falta-de-luz-o-que-fazer/",
+    "ancora": "queda de luz",
+    "frase": "Se alguém da casa usa aparelho que depende de energia, pergunte ao médico o que fazer numa queda de luz (Defesa Civil de São Paulo).",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/verao-seguro/",
+    "alvo": "/noticias/o-que-fazer-em-alagamento/",
+    "ancora": "alagamento",
+    "frase": "199, Defesa Civil: risco de alagamento ou deslizamento nas chuvas de verão (Defesa Civil Nacional).",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/queimaduras/",
+    "alvo": "/noticias/vazamento-de-gas-o-que-fazer/",
+    "ancora": "mangueira do gás dentro da validade",
+    "frase": "mangueira do gás dentro da validade.",
+    "onde": "pagina-deste-site"
+   }
+  ],
+  "atualizar": [
+   {
+    "pagina": "/noticias/falta-de-luz-o-que-fazer/",
+    "onde": "materia-palacio",
+    "prioridade": 1,
+    "dados": "1.026 aparições, 0 cliques, posição 7,7 (31/10 a 27/11/2026)",
+    "buscas": [
+     "o que fazer quando acaba a luz de noite",
+     "como fazer a energia voltar",
+     "faltar luz",
+     "quando a luz acaba",
+     "como fazer a luz voltar",
+     "quando falta luz o que fazer",
+     "24 horas sem energia o que fazer",
+     "energia acabou o que fazer",
+     "pra quem ligar quando acaba a luz",
+     "como informar falta de luz na rua"
+    ],
+    "diagnostico": "É a página do assunto com mais aparições e nenhum clique. Quem busca está no escuro agora e quer duas coisas: fazer a luz voltar (o disjuntor) e saber para quem ligar. O título promete 'o que fazer', mas não 'para quem ligar'. A distribuidora, com o canal da conta de luz e o protocolo, só aparece no fim, e o cuidado à noite fica no meio do texto. Só 4 páginas ligam para ela. O link do SAMU (gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/samu-192) dá 404. O título novo não muda a editoria, porque o endereço tem 'falta de luz'.",
+    "titulo_atual": "Acabou a luz? O que fazer até a energia voltar",
+    "titulo_novo": "Acabou a luz? O que fazer e para quem ligar até ela voltar",
+    "resumo_novo": "Só na sua casa? Veja o disjuntor. No bairro todo? Ligue para a distribuidora pelo número da conta de luz e anote o protocolo. À noite, use lanterna.",
+    "abertura_nova": "Acabou a luz? Primeiro, veja se a falta é só na sua casa: olhe os vizinhos e o quadro de disjuntores. Se for no bairro, ligue para a distribuidora pelo número que vem na conta de luz e anote o protocolo. À noite, use lanterna ou a luz do celular, não vela, pelo risco de incêndio. Tire da tomada a TV e o computador e deixe a geladeira fechada. Fio caído ou fogo: ligue 193. Se alguém passar mal ou depender de aparelho ligado na tomada, ligue 192 (SAMU).",
+    "acrescentar": [
+     "Trocar o link do SAMU, que dá 404, por https://www.gov.br/saude/pt-br/composicao/saes/samu-192, no texto e nas fontes.",
+     "Pergunta frequente 'Para quem ligar quando acaba a luz?': a distribuidora, pelo canal que vem na conta de luz (peça o protocolo); fio caído ou fogo, 193; alguém passando mal, 192; temporal com risco, 199. Tudo isso já está no texto, só que espalhado.",
+     "Pergunta frequente 'Acabou a luz de noite: o que fazer?': lanterna, não vela (o MDR desaconselha velas e lamparinas pelo risco de incêndio), aparelhos fora da tomada e geladeira fechada. Pôr o PDF do MDR nas fontes.",
+     "Não citar nome nem telefone de distribuidora sem fonte. Se quiser citar, conferir na Aneel qual empresa atende cada município.",
+     "Trocar o destino do link 'plano familiar de emergência' da matéria para o guia /plano-familiar-de-emergencia/ (ver links)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "O SAMU 192 é gratuito e funciona 24 horas, 7 dias por semana (endereço atual; o antigo dá 404)",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192"
+     },
+     {
+      "afirmacao": "A reclamação contra a distribuidora vai para o Consumidor.gov.br e para o aplicativo da Aneel",
+      "url": "https://www.gov.br/aneel/pt-br/canais_atendimento/reclame-da-distribuidora"
+     },
+     {
+      "afirmacao": "Ter lanternas e pilhas em condições de uso e não usar velas nem lamparinas, pelo risco de incêndio",
+      "url": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/copy2_of_ComoagirAlagamentosMDR.pdf"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/sms-40199-como-receber-alertas-da-defesa-civil-no-rio/",
+    "onde": "materia-palacio",
+    "prioridade": 1,
+    "dados": "825 aparições, 2 cliques, posição 7,7",
+    "buscas": [
+     "ai40199",
+     "40199",
+     "40199 cep",
+     "sms 40199",
+     "cep 40199",
+     "40199 como cadastrar",
+     "40199 sms",
+     "como enviar sms para 40199",
+     "sms 40199 defesa civil",
+     "40199 defesa civil"
+    ],
+    "diagnostico": "O Google mostra a matéria para buscas sem cidade ('40199', '40199 cep', 'como cadastrar'). Mas o texto se apresenta como serviço só do Rio: diz que as informações 'valem para o município' e manda quem é de outro município procurar a Defesa Civil local. Também põe em dúvida a gratuidade ('As fontes consultadas não informam o valor de eventual cobrança da operadora') e diz que 'a página não detalha outros comandos'. A página do MDR (lida em 30/11/2026) responde as três coisas: o serviço é totalmente gratuito e brasileiros e estrangeiros em visita ao país podem usar; dá para cadastrar quantos CEPs quiser; SAIR e o CEP cancela; AJUDA lista os comandos; o WhatsApp é o 61 2034-4611; no Telegram, o contato é 'Defesa Civil Alertas'. A matéria do alerta no celular leva '40199 defesa civil' (70 aparições contra 3). A maior busca, 'ai40199' (263 aparições, posição 6,7), não aparece no texto. O título novo mantém 'Defesa Civil', e a editoria continua Emergências e clima.",
+    "titulo_atual": "SMS 40199: como receber alertas da Defesa Civil no Rio",
+    "titulo_novo": "SMS 40199 da Defesa Civil: como cadastrar o seu CEP",
+    "resumo_novo": "Envie o seu CEP por SMS para 40199 e receba grátis os alertas da Defesa Civil. Veja como consultar, cancelar, cadastrar mais de um CEP e usar o WhatsApp.",
+    "abertura_nova": "Para receber os alertas da Defesa Civil por mensagem, envie só os números do seu CEP, por SMS, para 40199. Em seguida chega a resposta “Cadastro realizado com sucesso”. O serviço é federal e totalmente gratuito, e qualquer pessoa no país pode se cadastrar, segundo o Ministério da Integração e do Desenvolvimento Regional (MDR); no Rio, a Prefeitura indica o mesmo número. Dá para cadastrar quantos CEPs quiser, um de cada vez. Para cancelar, envie SAIR e o CEP. Para ver os comandos, envie AJUDA.",
+    "acrescentar": [
+     "Trocar 'As fontes consultadas não informam o valor de eventual cobrança da operadora por SMS' por: o serviço é totalmente gratuito, segundo o MDR.",
+     "Trocar 'A página não detalha outros comandos' por: envie AJUDA para o 40199 e receba a lista de comandos (MDR).",
+     "Na seção 'De qual órgão é cada canal': o 40199 é do sistema federal de alertas; por ele, estados, o Distrito Federal e municípios mandam os avisos, e qualquer pessoa no país pode se cadastrar (MDR). Tirar a frase que manda quem é de outro município procurar a Defesa Civil local para se cadastrar.",
+     "Pedir o CEP só com números. A Defesa Civil do Estado pede o CEP sem espaços e sem símbolos, um de cada vez. O Carioca Digital aceita com hífen, mas só números funciona nos dois.",
+     "Telegram: procurar o contato 'Defesa Civil Alertas', segundo o MDR. Hoje o texto diz que não há instruções.",
+     "Pergunta frequente 'O 40199 é confiável?': é o número divulgado pelo MDR e pela Prefeitura do Rio, e o serviço não cobra nada. Responde 'sms 40199 é confiável', busca que hoje cai na matéria do alerta.",
+     "Antes de escrever a grafia 'ai40199' no texto, alguém da equipe confere num celular cadastrado como o remetente aparece na tela. Não citar sem conferir.",
+     "Trocar o destino do link 'plano familiar de emergência' para o guia e ligar 'sirenes em comunidades' à matéria da sirene (ver links). Não trocar essa frase pelo número de sirenes: a âncora sumiria."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "SMS 40199 totalmente gratuito, para brasileiros e estrangeiros em visita ao país; quantos CEPs quiser; SAIR e o CEP para cancelar; AJUDA para os comandos; WhatsApp 61 2034-4611; Telegram 'Defesa Civil Alertas'; resposta 'Cadastro realizado com sucesso' (página lida em 30/11/2026)",
+      "url": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/alertas-de-desastres-1"
+     },
+     {
+      "afirmacao": "CEP só com números, sem espaços e sem símbolos, um de cada vez, quantos quiser (página lida em 30/11/2026)",
+      "url": "https://www.defesacivil.rj.gov.br/index.php/para-o-cidadao/receba-alertas-sms"
+     }
+    ]
+   },
+   {
+    "pagina": "/kit-de-emergencia/",
+    "onde": "pagina-deste-site",
+    "prioridade": 1,
+    "dados": "1.901 aparições, 75 cliques (3,9%), posição 6,4",
+    "buscas": [
+     "lista do kit de emergência",
+     "cruz vermelha kit emergencia",
+     "lista kit emergencia 72 horas",
+     "defesa civil kit de emergência 72 horas",
+     "kit emergência 72 horas brasil",
+     "defesa civil rio de janeiro kit de emergência",
+     "o que vem no kit de emergência",
+     "kit 72 horas",
+     "kit 72 horas defesa civil"
+    ],
+    "diagnostico": "O CTR de 3,9% na posição 6,4 é razoável, e a página traz 75 dos 106 cliques do assunto. Há quatro problemas. (1) 'kit 72 horas' cai na mochila (64 aparições na posição 9,6, sem clique), porque o título dela diz 'kit 72h' e as duas páginas dizem que 'muita gente chama de kit 72 horas' a mochila. A revisão editorial de 10/11 já sugeria tirar 'kit 72 horas' do título da mochila (notas_internas do kit). (2) O título termina em 'Cruz Vermelha RJ', forma que a convenção de nome (README, 19/09/2026) não aceita em texto visível, e o título aparece no Google. (3) 'Defesa Civil' está em 20 das 99 buscas da amostra (14 das 40 mais vistas) e não está no título nem na descrição. (4) 73 aparições de 'lista kit primeiros socorros completo pdf' (posição 7,8, 3 cliques) caem aqui, mas essa busca é do /kit-de-primeiros-socorros/, que já recebe link no texto. Para mudar, editar titulo_seo, descricao_seo e lead em site/institucional.json e gerar de novo com gerar_institucional.py (o lead também é o texto do cartão desta página no 'Veja também' das páginas irmãs).",
+    "titulo_atual": "Kit de emergência 72 horas: lista em PDF – Cruz Vermelha RJ",
+    "titulo_novo": "Kit de emergência 72 horas: lista em PDF para imprimir",
+    "resumo_novo": "Kit de emergência para 72 horas, como pede a Defesa Civil: a lista em PDF, 2 litros de água por pessoa por dia, primeiros socorros e quando usar a mochila.",
+    "abertura_nova": "Quando a Defesa Civil manda um alerta de chuva forte, não dá tempo de sair comprando. O kit de emergência, o kit 72 horas que a Defesa Civil Nacional recomenda, é o que a família deixa pronto em casa para as primeiras 72 horas sem luz, sem água na torneira ou sem poder sair: água (2 litros por pessoa, por dia), comida que não estraga, lanterna, rádio, primeiros socorros, remédios de uso contínuo e documentos.",
+    "acrescentar": [
+     "No trecho 'Kit de casa ou mochila de emergência?' e na pergunta frequente, trocar 'muita gente chama de kit 72 horas ou kit de sobrevivência a mochila pronta para sair de casa' por 'muita gente chama de kit de sobrevivência a mochila pronta para sair de casa; o kit 72 horas da Defesa Civil Nacional é o de casa, desta página'.",
+     "Trocar o destino do link 'plano familiar de emergência' da matéria /noticias/plano-familiar-de-emergencia-no-rio/ para o guia /plano-familiar-de-emergencia/.",
+     "Decisão à parte, para o site/institucional.json inteiro de uma vez: 40 dos 41 titulo_seo terminam em '– Cruz Vermelha RJ', inclusive os 7 guias de curso de 27/11 que recebem anúncios. Os títulos novos deste plano já vêm sem o sufixo; se a decisão for manter, eles precisam ser revistos juntos.",
+     "Na campanha do Ad Grants, levar os termos 'kit 72 horas' para esta página, para casar com a busca orgânica. A decisão é do responsável. Publicar junto com a mudança da mochila."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Preparo para as primeiras 72 horas e 2 litros de água por pessoa, por dia (cartões da Defesa Civil Nacional, 06/11/2026; o texto vem nas imagens, já lidas pela casa em 10/11)",
+      "url": "https://x.com/defesacivilbr/status/2118761311018291534"
+     },
+     {
+      "afirmacao": "A recomendação do kit é preventiva e não tem relação com alerta nacional",
+      "url": "https://www.gov.br/mdr/pt-br/noticias/midr-esclarece-que-kit-de-emergencia-e-medida-preventiva-e-nao-tem-relacao-com-alerta-nacional"
+     },
+     {
+      "afirmacao": "Lista do kit de emergência pessoal com 'Água – 2 litros por pessoa, por dia'",
+      "url": "https://www.defesacivil.pr.gov.br/Pagina/Kit-de-Emergencia-pessoal"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/alerta-da-defesa-civil-no-celular-como-funciona-no-rio/",
+    "onde": "materia-palacio",
+    "prioridade": 1,
+    "dados": "699 aparições, 4 cliques, posição 8,3",
+    "buscas": [
+     "alerta defesa civil rj hoje celular",
+     "alerta da defesa civil pelo celular",
+     "recebi um alerta da defesa civil no celular",
+     "é verdade o alerta da defesa civil",
+     "como ver os alertas da defesa civil no celular",
+     "eu não recebi"
+    ],
+    "diagnostico": "Quem busca acabou de receber o alerta ('hoje', 'recebi', 'é verdade') ou não recebeu. A matéria explica como a tecnologia funciona, mas não começa pelo que fazer agora, nem diz onde ver se há alerta valendo. A linha fina cita o 40199, e por isso a matéria disputa '40199 defesa civil' (70 aparições) com a matéria do SMS. 'Durante a implantação' é vago: o MDR dá a data e o número de municípios do começo. ATENÇÃO: no banco do Palácio, o slug desta matéria está vazio (materias.json). Em lib/site/publicar-materia.ts, sem slug, a republicação gera o endereço a partir do título: com o título novo, a matéria iria para /noticias/alerta-da-defesa-civil-no-celular-o-que-fazer-ao-receber/, a página antiga ficaria no ar sem atualização, e a caixa do plano familiar (que procura o slug antigo em lib/site/caixa-de-material.ts) sumiria. O título novo mantém 'Defesa Civil', e a editoria continua Emergências e clima.",
+    "titulo_atual": "Alerta da Defesa Civil no celular: como funciona no Rio",
+    "titulo_novo": "Alerta da Defesa Civil no celular: o que fazer ao receber",
+    "resumo_novo": "Tocou alerta da Defesa Civil no celular? Leia até o fim e siga a orientação. Veja como funciona, por que o seu pode não tocar e como evitar golpe.",
+    "abertura_nova": "Se o alerta da Defesa Civil tocou no seu celular, leia a mensagem até o fim e siga a orientação: ela diz qual é o risco e o que fazer. Em chuva forte, quem mora em área de risco deve ir para um local seguro. O alerta chega sem cadastro e não é cobrado: vai para celulares compatíveis, em geral lançados a partir de 2020, ligados à rede 4G ou 5G. Mensagem que pede pagamento para receber alertas pode ser golpe. Para acompanhar os avisos da cidade, veja também o Alerta Rio.",
+    "acrescentar": [
+     "ANTES de trocar o título: gravar no banco o slug 'alerta-da-defesa-civil-no-celular-como-funciona-no-rio' (escrita no banco pede autorização do responsável) ou republicar informando esse endereço. Sem isso, não mexer no título.",
+     "Pergunta frequente 'Onde vejo se há alerta valendo hoje?': nos avisos do Alerta Rio e, segundo o MDR, na própria pesquisa do Google: quando há alerta vigente da Defesa Civil para a região, ele aparece na busca pelo evento e pela cidade (Alertas Públicos do Google).",
+     "Pergunta frequente 'Recebi um alerta. É verdade?': o alerta oficial aparece em destaque na tela, com toque de sirene e vibração (MDR), e não cobra nada. Na dúvida, conferir nos canais oficiais.",
+     "Trocar 'Durante a implantação, também podem ser enviados alertas de demonstração' pela frase com data e número de municípios (ver numeros).",
+     "Tirar o SMS 40199 da linha fina. A seção 'E o SMS 40199?' fica como está, com o link.",
+     "Ligar 'sinais de deslizamento' e 'ventos fortes ou raios' às matérias desses temas (ver links)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Chega sem cadastro, não é cobrado, aparelhos lançados a partir de 2020 com 4G ou 5G; contato pedindo pagamento pode ser golpe",
+      "url": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/defesa-civil-alerta"
+     },
+     {
+      "afirmacao": "Começo em 10/08/2024 em 11 municípios-piloto, toque de sirene e vibração, alerta vigente nas pesquisas do Google (página lida em 30/11/2026)",
+      "url": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/alertas-de-desastres-1"
+     }
+    ]
+   },
+   {
+    "pagina": "/mochila-de-emergencia/",
+    "onde": "pagina-deste-site",
+    "prioridade": 1,
+    "dados": "600 aparições, 14 cliques (2,3%), posição 8,1",
+    "buscas": [
+     "itens para mochila de emergência",
+     "lista mochila de emergência",
+     "o que ter na mochila de emergência",
+     "lista de itens para mochila de emergência",
+     "o que ter em uma mochila de emergência",
+     "o que vai na mochila de emergência"
+    ],
+    "diagnostico": "A mochila disputa 'kit 72 horas' com o kit de emergência e perde o clique: são 64 aparições na posição 9,6, sem nenhum clique, mais 'kit 72 horas defesa civil' (8) e 'kit emergencia 72 horas' (6). O motivo são o título ('lista do kit 72h'), a descrição e o lead, que chamam a mochila de 'kit 72 horas'. As buscas próprias da mochila pedem 'lista de itens'. O título termina em 'Cruz Vermelha RJ'. Esta mudança abre mão das buscas de 'kit 72 horas' a favor do kit, anda junto com a do kit e deve ser publicada na mesma vez.",
+    "titulo_atual": "Mochila de emergência: lista do kit 72h – Cruz Vermelha RJ",
+    "titulo_novo": "Mochila de emergência: lista de itens para sair de casa",
+    "resumo_novo": "Mochila de emergência (ou kit de sobrevivência): a lista de itens para sair de casa às pressas, quanta água levar, documentos e quando sair. PDF grátis.",
+    "abertura_nova": "A mochila de emergência, que muita gente chama de kit de sobrevivência ou mochila de sobrevivência, é o que você pega para sair de casa às pressas numa enchente ou num deslizamento: água, comida, remédios de uso contínuo, documentos, lanterna, rádio e celular carregado. Veja a lista completa, onde deixar a mochila e quando sair. O estoque de quem fica em casa, o kit 72 horas da Defesa Civil Nacional, está no guia do kit de emergência.",
+    "acrescentar": [
+     "No lead, fazer de 'kit 72 horas da Defesa Civil Nacional' o link para /kit-de-emergencia/.",
+     "No trecho 'Mochila ou kit de casa?', o link para o kit passa para a frase 'o kit para 72 horas da Defesa Civil Nacional é o de casa'. Hoje o link fica em 'guia do kit de emergência', na frase seguinte.",
+     "Na pergunta frequente 'O que é a mochila de emergência?', tirar 'ou kit 72 horas'.",
+     "Trocar o destino dos links 'plano familiar de emergência' e 'plano familiar' para o guia /plano-familiar-de-emergencia/.",
+     "Atualizar a nota interna que faz da mochila o destino dos anúncios de 'kit 72 horas'."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "O kit para 72 horas da Defesa Civil Nacional é o de casa (cartões de 06/11/2026)",
+      "url": "https://x.com/defesacivilbr/status/2118761311018291534"
+     },
+     {
+      "afirmacao": "Kit de emergência pessoal, feito para saídas emergenciais",
+      "url": "https://www.defesacivil.pr.gov.br/Pagina/Kit-de-Emergencia-pessoal"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/diferenca-entre-enchente-inundacao-e-alagamento/",
+    "onde": "materia-palacio",
+    "prioridade": 2,
+    "dados": "493 aparições, 0 cliques, posição 7,7",
+    "buscas": [
+     "diferença de enchente alagamento e inundação",
+     "diferença entre inundação alagamento e enchente",
+     "diferença entre cheias e inundações",
+     "diferença entre cheia e inundação",
+     "diferença enchente inundação e alagamento",
+     "qual a diferença de enchente e alagamento",
+     "diferença entre enchente e inundação",
+     "enchentes e alagamentos são a mesma coisa"
+    ],
+    "diagnostico": "A abertura já responde nas primeiras 100 palavras. O problema é outro: a linha fina também dá a resposta inteira, e quem lê o resultado no Google não precisa clicar (40 variantes, 148 aparições na amostra, nenhum clique). As buscas começam por 'diferença entre', e 23 aparições usam 'cheia' ou 'cheias', palavra que o título não tem. O título novo mantém 'enchente', então a editoria continua Emergências e clima. A linha fina nova promete um quadro: só publicar junto com ele.",
+    "titulo_atual": "Enchente, inundação e alagamento: qual a diferença",
+    "titulo_novo": "Diferença entre enchente, cheia, inundação e alagamento",
+    "resumo_novo": "Enchente (ou cheia), inundação e alagamento não são a mesma coisa. Veja a diferença num quadro, o que é enxurrada e o que fazer em cada caso no Rio.",
+    "abertura_nova": "",
+    "acrescentar": [
+     "Um quadro de 4 linhas (enchente ou cheia, inundação, alagamento, enxurrada) com três colunas: o que é, onde está a água e o que fazer. Fontes: Serviço Geológico do Brasil e MDR, as mesmas que a matéria já usa.",
+     "Pergunta frequente 'Cheia e inundação são a mesma coisa?': não. A enchente, também chamada de cheia, é o rio no nível máximo do canal, sem transbordar; a inundação é a água que sai do canal (SGB).",
+     "Trocar o destino do link 'plano familiar de emergência' para o guia (ver links)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "'As enchentes (ou cheias)' acontecem quando o rio atinge a altura máxima do canal sem transbordar; a inundação, quando a água sai do canal; enxurrada e alagamento",
+      "url": "https://sgbeduca.sgb.gov.br/media/criancas/enchentes_inundacoes.pdf"
+     },
+     {
+      "afirmacao": "Como agir em inundações",
+      "url": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/ComoagirInundaesMDR.pdf"
+     },
+     {
+      "afirmacao": "Como agir em alagamentos",
+      "url": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/copy2_of_ComoagirAlagamentosMDR.pdf"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/vazamento-de-gas-o-que-fazer/",
+    "onde": "materia-palacio",
+    "prioridade": 2,
+    "dados": "411 aparições, 0 cliques, posição 7,1",
+    "buscas": [
+     "sentir cheiro de gas do nada",
+     "sentir cheiro de gás do nada",
+     "o que fazer quando inalar gas de cozinha",
+     "gas vazou dentro de casa o que fazer",
+     "o que fazer em caso de vazamento de gás",
+     "cheiro de gás o que fazer",
+     "vazou gas em casa o que fazer"
+    ],
+    "diagnostico": "A busca mais vista é 'sentir cheiro de gás do nada' (19 aparições, posição 10,4); as buscas com 'vazamento de gás' sozinho ficam nas posições 46 a 63. O título começa por 'vazamento', e a dúvida de quem sente o cheiro sem saber de onde vem só é respondida no segundo parágrafo ('mesmo que pareça fraco ou passageiro'). Quem respirou o gás ('inalei gás de cozinha', posições 25 a 55) não tem resposta clara. Só o índice /noticias/ liga para esta matéria. A editoria sai 'Rio de Janeiro' com o título atual e com o novo, então o fim da matéria convida ao voluntariado, não ao kit. O link do SAMU dá 404. A fonte do Corpo de Bombeiros do Ceará redireciona (301) para www.ce.gov.br/bombeiros/…, e daqui a conexão falhou na verificação do certificado.",
+    "titulo_atual": "Vazamento de gás: o que fazer ao sentir cheiro de gás",
+    "titulo_novo": "Cheiro de gás em casa? O que fazer em caso de vazamento",
+    "resumo_novo": "Sentiu cheiro de gás, mesmo fraco ou do nada? Não acenda nada, não mexa em interruptor, feche o registro, abra as janelas, saia e ligue 193 lá de fora.",
+    "abertura_nova": "Sentiu cheiro de gás em casa, mesmo fraco ou sem saber de onde vem? Trate como vazamento. Não acenda chamas e não ligue nem desligue nada elétrico. Se for seguro, feche o registro, abra portas e janelas e saia com todas as pessoas e animais. Já fora de casa, ligue para os Bombeiros, no 193, de graça e 24 horas. Se alguém passar mal depois de respirar o gás, ligue para o SAMU, no 192.",
+    "acrescentar": [
+     "Trocar o link do SAMU, que dá 404, por https://www.gov.br/saude/pt-br/composicao/saes/samu-192.",
+     "Pergunta frequente 'Respirei gás de cozinha. O que faço?': sair para o ar livre e, se passar mal, ligar 192 (SAMU). Não listar sintomas sem fonte oficial.",
+     "Conferir no navegador a fonte do Corpo de Bombeiros do Ceará (redireciona para www.ce.gov.br/bombeiros/…) e, se o conteúdo estiver lá, atualizar o link. Sem essa conferência, não acrescentar nada que dependa dela.",
+     "No Palácio, acrescentar 'vazamento de gas' ao padrão da editoria Emergências e clima (lib/site/editorias.ts) e rodar npx tsx scripts/conferir-indice-noticias.ts, para a matéria ir para o caderno certo e ganhar o convite do kit. Só esta matéria tem a frase no título ou no endereço.",
+     "Link novo vindo de /queimaduras/ ('mangueira do gás dentro da validade'): a matéria fala da troca de registro e mangueira depois de cinco anos (ver links)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "SAMU 192 para quem passa mal depois de respirar o gás",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192"
+     },
+     {
+      "afirmacao": "Dicas da ANP sobre compra, transporte e instalação do botijão",
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/consumidor/dicas-para-o-consumidor-2013-glp-gas-de-cozinha"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/como-se-proteger-de-raios-em-casa-e-na-rua/",
+    "onde": "materia-palacio",
+    "prioridade": 2,
+    "dados": "664 aparições, 7 cliques (1,1%), posição 6,1",
+    "buscas": [
+     "como se proteger de raios em casa",
+     "como se proteger de raios dentro de casa",
+     "como evitar raios em casa"
+    ],
+    "diagnostico": "O título e a abertura respondem à busca. O CTR baixo na posição 6 vem da linha fina, que descreve a matéria em vez de dar a resposta, e da falta de links: só 3 páginas ligam para ela. O número de mortes por raio (cerca de 100 por ano no Brasil, de 20% a 30% das vítimas) foi conferido na página da Defesa Civil do Estado.",
+    "titulo_atual": "Como se proteger de raios em casa e na rua",
+    "titulo_novo": "",
+    "resumo_novo": "Tempestade com raios: dentro de casa, fique longe de tomadas, canos e janelas; na rua, evite árvores isoladas e áreas abertas. Orientações da Defesa Civil.",
+    "abertura_nova": "",
+    "acrescentar": [
+     "Links novos vindos da matéria do alerta no celular e da matéria da sirene ('ventos fortes ou raios').",
+     "O link do curso no fim usa o endereço antigo da escola com código (/cursos/05f2c1fa-…), que redireciona com 301. Trocar pelo endereço com nome, como já apontava a revisão de 16/11, ou, pela regra C7 do Ad Grants (matéria de emergência não é vitrine de curso), apontar para o guia gratuito /curso-de-primeiros-socorros/. Decisão do responsável."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Orientações em casa e na rua; cerca de 100 mortes por ano no Brasil; de 20% a 30% das vítimas morrem",
+      "url": "https://defesacivil.rj.gov.br/index.php/para-o-cidadao/como-agir-em-desastres/raios-e-tempestades"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/estagios-operacionais-do-rio-o-que-significa-cada-nivel/",
+    "onde": "materia-palacio",
+    "prioridade": 2,
+    "dados": "312 aparições, 2 cliques, posição 5,2",
+    "buscas": [
+     "estágio de alerta rj",
+     "estagio de alerta rio de janeiro",
+     "estagio 4 rio de janeiro",
+     "estagio 5 rio de janeiro",
+     "rio estagio 4"
+    ],
+    "diagnostico": "As buscas usam o número ('estágio 4') e o nome 'alerta', mas a matéria só liga número e nome no estágio 2 (Mobilização); os outros quatro aparecem sem número. As definições seguem o decreto de 2019. A página atual do COR (cor.rio/estagios-operacionais-da-cidade/, selos de 2025, lida em 30/11) descreve os 5 estágios com outro texto: no 4, 'impactos na rotina de grande parte da cidade, que exigem ações de resposta complexas e coordenadas'; no 5, impactos 'que superam a capacidade de resposta e exigem recursos extraordinários'. Ela não fala em 12 horas. O COR hoje se chama Centro de Operações e Resiliência; a matéria diz 'Centro de Operações Rio'. O título novo mantém 'operacionais' (o termo oficial e o das âncoras) e acrescenta os números; a editoria não muda.",
+    "titulo_atual": "Estágios operacionais do Rio: o que significa cada nível",
+    "titulo_novo": "Estágios operacionais do Rio, de 1 a 5: o que é cada nível",
+    "resumo_novo": "Normalidade (1), Mobilização (2), Atenção (3), Alerta (4) e Crise (5): o que cada estágio da cidade do Rio indica e onde ver o estágio em vigor.",
+    "abertura_nova": "Os estágios operacionais são a escala de 5 níveis que a Prefeitura do Rio usa para dizer em que situação a cidade está: 1, Normalidade; 2, Mobilização; 3, Atenção; 4, Alerta; e 5, Crise. Quanto mais alto o número, maior o impacto na rotina. No estágio 4, há impactos na rotina de grande parte da cidade; no 5, os impactos superam a capacidade de resposta e exigem recursos extraordinários, segundo o Centro de Operações e Resiliência (COR). Para saber o estágio de agora, acompanhe o Alerta Rio e o COR.",
+    "acrescentar": [
+     "Um quadro com número, nome, cor e o que cada estágio indica: nomes e cores do letreiro do COR (Normalidade verde, Mobilização cinza, Atenção amarelo, Alerta vermelho, Crise roxo), na ordem dos selos 01 a 05 da página atual do COR.",
+     "Se o critério de 12 horas do decreto não valer mais (a página atual do COR não fala nele), tirar do texto. Conferir no navegador a página do decreto, que bloqueia leitura automática.",
+     "Perguntas frequentes 'O que é o estágio 4 no Rio?' e 'E o estágio 5?', com as frases da página atual do COR.",
+     "Em 'Como acompanhar', acrescentar um link para a matéria do SMS 40199. Hoje o texto liga direto para o Carioca Digital.",
+     "Trocar 'Centro de Operações Rio' por 'Centro de Operações e Resiliência', como os guias já fazem.",
+     "Ligar 'áreas alagadas' à matéria do alagamento e trocar o destino do link do plano familiar para o guia (ver links)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Descrição atual dos 5 estágios, com selos 01 a 05 de 2025 (página lida em 30/11/2026)",
+      "url": "https://cor.rio/estagios-operacionais-da-cidade/"
+     },
+     {
+      "afirmacao": "Os cinco estágios e as cores: Normalidade (verde), Mobilização (cinza), Atenção (amarelo), Alerta (vermelho) e Crise (roxo)",
+      "url": "https://cor.rio/cor-ganha-letreiro-em-led-na-sala-de-situacao-com-as-cores-dos-estagios-operacionais/"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/o-que-fazer-em-alagamento/",
+    "onde": "materia-palacio",
+    "prioridade": 3,
+    "dados": "331 aparições, 2 cliques, posição 6,4",
+    "buscas": [
+     "o que fazer em caso de alagamento"
+    ],
+    "diagnostico": "A abertura responde à busca, e 'o que fazer em caso de alagamento' está na posição 4,6. A linha fina descreve a matéria em vez de dar a resposta. A matéria cita o SMS 40199, o aviso por celular e o kit sem ligar para as páginas desses temas. Ela tem a caixa do kit, que esconde o convite para o guia. O link 'Saiba como agir' do MDR, nas fontes, dá 404.",
+    "titulo_atual": "O que fazer em alagamento: antes, durante e depois",
+    "titulo_novo": "",
+    "resumo_novo": "Em alagamento, não atravesse a água nem de carro e evite contato com ela. Veja o que fazer antes, durante e depois da chuva forte, segundo a Defesa Civil.",
+    "abertura_nova": "",
+    "acrescentar": [
+     "Três links novos: SMS 40199, alerta no celular e kit de emergência, e a troca do destino do link 'plano familiar de emergência' para o guia, que não aumenta o número de links (ver links).",
+     "Trocar o link 'Saiba como agir' (404) por https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Orientações antes, durante e depois do alagamento",
+      "url": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/copy2_of_ComoagirAlagamentosMDR.pdf"
+     },
+     {
+      "afirmacao": "Novo endereço da página 'Saiba como agir' do MDR (o antigo dá 404)",
+      "url": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/plano-familiar-de-emergencia-no-rio/",
+    "onde": "materia-palacio",
+    "prioridade": 3,
+    "dados": "2 aparições ('e rio de janeiro?', 'serve para o brasil'), 0 cliques",
+    "buscas": [
+     "plano familiar de emergência"
+    ],
+    "diagnostico": "A matéria disputa 'plano familiar de emergência' com o guia /plano-familiar-de-emergencia/, que é mais completo, tem a ficha em PDF e foi feito para essa busca (as notas do guia já pedem o link da matéria para ele). Proposta: a matéria fica com o recorte do Rio (alertas, sirenes, pontos de apoio e telefones da cidade) e manda para o guia quem quer montar o plano. O endereço continua com 'plano-familiar' e o título novo tem 'chuva', então a editoria segue Emergências e clima. Tem dois links quebrados: 'Saiba como agir' do MDR (404) e o SAMU antigo (404).",
+    "titulo_atual": "Plano familiar de emergência no Rio: como montar",
+    "titulo_novo": "Chuva forte no Rio: o que combinar com a família",
+    "resumo_novo": "Alerta no celular, SMS 40199, sirene e ponto de apoio: o que a família do Rio combina antes da chuva forte. A ficha para preencher está no guia gratuito.",
+    "abertura_nova": "Um plano familiar de emergência é um combinado simples, feito antes da chuva forte, sobre como a família vai receber o aviso, o que levar e para onde ir. No Rio, esse combinado pode usar os alertas, as sirenes e os pontos de apoio que a Defesa Civil já mantém. A ficha para preencher em família está no guia do plano familiar de emergência; aqui ficam os canais e os telefones da cidade.",
+    "acrescentar": [
+     "A primeira menção de 'plano familiar de emergência' passa a ser link para /plano-familiar-de-emergencia/.",
+     "Trocar o link 'Saiba como agir' (404) por https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir, no texto e nas fontes. A página nova continua com 13 guias (conferido em 30/11).",
+     "Trocar o link antigo do SAMU (404) por https://www.gov.br/saude/pt-br/composicao/saes/samu-192."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Página 'Saiba como agir' do MDR, endereço atual, com 13 guias (Alagamentos a Vendavais)",
+      "url": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir"
+     },
+     {
+      "afirmacao": "SAMU 192, endereço atual",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/vendaval-o-que-fazer/",
+    "onde": "materia-palacio",
+    "prioridade": 3,
+    "dados": "4 aparições na amostra ('vendaval', 3, posição 15,7), 0 cliques; fora da lista dos totais",
+    "buscas": [
+     "vendaval",
+     "o que vendaval"
+    ],
+    "diagnostico": "A matéria tem o link 'Saiba como agir' do MDR no endereço antigo, que dá 404. Ganha o link do SMS (40199) e a troca do destino do plano familiar para o guia (ver links). Título e linha fina ficam.",
+    "titulo_atual": "Vendaval: o que fazer antes, durante e depois",
+    "titulo_novo": "",
+    "resumo_novo": "",
+    "abertura_nova": "",
+    "acrescentar": [
+     "Trocar o link 'Saiba como agir' (404) por https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Novo endereço da página 'Saiba como agir' do MDR (o antigo dá 404)",
+      "url": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir"
+     }
+    ]
+   },
+   {
+    "pagina": "/el-nino/",
+    "onde": "pagina-deste-site",
+    "prioridade": 3,
+    "dados": "11 aparições na amostra, 0 cliques, posição 6 a 11 (fora da lista dos totais)",
+    "buscas": [
+     "el nino 2026 como se preparar",
+     "como se preparar para o el nino",
+     "el nino como se preparar",
+     "el niño como se preparar"
+    ],
+    "diagnostico": "As buscas são 'como se preparar', e o título já diz isso; nenhuma busca da amostra fala em Rio. O que sobra é 'Cruz Vermelha RJ', que a convenção de nome não aceita. O título novo usa o espaço para dizer para o quê se preparar, como a descrição já diz. A página cita o 40199 e o alerta no celular sem ligar para as matérias desses temas.",
+    "titulo_atual": "El Niño 2026: como se preparar – Cruz Vermelha RJ",
+    "titulo_novo": "El Niño 2026: como se preparar para o calor e a chuva",
+    "resumo_novo": "",
+    "abertura_nova": "",
+    "acrescentar": [
+     "Links da tabela do checklist: 'Cadastre o seu CEP no 40199' para a matéria do SMS 40199 e 'Saiba como chega o alerta no celular' para a do alerta no celular (ver links)."
+    ],
+    "fontes": []
+   },
+   {
+    "pagina": "/checklist-dengue/",
+    "onde": "pagina-deste-site",
+    "prioridade": 3,
+    "dados": "13 aparições na amostra, 0 cliques, posição 10,5 a 10,9 (fora da lista dos totais)",
+    "buscas": [
+     "checklist prevenção dengue",
+     "checklist dengue"
+    ],
+    "diagnostico": "As duas buscas dizem 'checklist' e uma diz 'prevenção'. O título diz 'checklist contra a dengue' e termina em 'Cruz Vermelha RJ'. O guia está no fim da primeira página do Google. Ganha força com o link da matéria da dengue e com a troca de destino na matéria da leptospirose. '10 minutos por semana' já é o H1 da página.",
+    "titulo_atual": "Checklist contra a dengue em casa – Cruz Vermelha RJ",
+    "titulo_novo": "Checklist de prevenção da dengue: 10 minutos por semana",
+    "resumo_novo": "",
+    "abertura_nova": "",
+    "acrescentar": [
+     "Link da matéria 'Prevenção da dengue no verão' na primeira menção de 'prevenção da dengue', e troca de destino do mesmo link na matéria da leptospirose (ver links)."
+    ],
+    "fontes": []
+   }
+  ],
+  "numeros": [
+   {
+    "pagina": "/kit-de-emergencia/",
+    "frase_vaga": "O kit de emergência é o que a família deixa pronto em casa para as primeiras 72 horas sem luz, sem água na torneira ou sem poder sair: água, comida que não estraga, lanterna, rádio, primeiros socorros, remédios de uso contínuo e documentos.",
+    "troca": "O kit de emergência é o que a família deixa pronto em casa para as primeiras 72 horas sem luz, sem água na torneira ou sem poder sair: água (2 litros por pessoa, por dia), comida que não estraga, lanterna, rádio, primeiros socorros, remédios de uso contínuo e documentos.",
+    "fonte_do_numero": "site/institucional.json, página kit-de-emergencia, seções 'lista-emergencia' e 'agua' (cartões da Defesa Civil Nacional de 06/11/2026, https://x.com/defesacivilbr/status/2118761311018291534, e Defesa Civil do Paraná, https://www.defesacivil.pr.gov.br/Pagina/Kit-de-Emergencia-pessoal, lida em 30/11: 'Água – 2 litros por pessoa, por dia')"
+   },
+   {
+    "pagina": "/noticias/sinais-de-deslizamento-de-terra/",
+    "frase_vaga": "Em comunidades de áreas de risco, há sirenes ligadas a pluviômetros.",
+    "troca": "Em comunidades de áreas de risco, há sirenes ligadas a pluviômetros: em maio de 2025, eram 164, em 103 comunidades, segundo o Centro de Operações e Resiliência (COR).",
+    "fonte_do_numero": "materias.json, matéria 'Sirene da Defesa Civil: o que fazer quando toca', corpo e fontes; página do COR de 29/05/2025, lida em 30/11/2026 ('a cidade do Rio conta com 164 sirenes instaladas em 103 comunidades'): https://cor.rio/defesa-civil-do-rio-realiza-primeiro-exercicio-simulado-de-2025-nesta-sexta-feira-30-05/ (pôr nas fontes da matéria)"
+   },
+   {
+    "pagina": "/noticias/estagios-operacionais-do-rio-o-que-significa-cada-nivel/",
+    "frase_vaga": "O decreto numera os níveis de 1 a 5, e por isso os comunicados às vezes trazem só o número, como \"Estágio 2\" para Mobilização.",
+    "troca": "O decreto numera os níveis de 1 a 5: Normalidade é o estágio 1; Mobilização, o 2; Atenção, o 3; Alerta, o 4; e Crise, o 5. Por isso os comunicados às vezes trazem só o número.",
+    "fonte_do_numero": "materias.json, a própria matéria (ordem dos nomes e 'Mobilização é o estágio 2', pelo decreto de 2019 já citado); confirmado em 30/11/2026 no letreiro do COR, que lista os cinco na mesma ordem (https://cor.rio/cor-ganha-letreiro-em-led-na-sala-de-situacao-com-as-cores-dos-estagios-operacionais/), e nos selos 01 a 05 de https://cor.rio/estagios-operacionais-da-cidade/"
+   },
+   {
+    "pagina": "/noticias/alerta-da-defesa-civil-no-celular-como-funciona-no-rio/",
+    "frase_vaga": "Durante a implantação, também podem ser enviados alertas de demonstração.",
+    "troca": "O serviço começou em 10 de agosto de 2024, em 11 municípios-piloto, e vem sendo ampliado para outros municípios e estados, segundo o MDR. Nessa fase, também podem ser enviados alertas de demonstração.",
+    "fonte_do_numero": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/alertas-de-desastres-1 (lida em 30/11/2026: 'Este serviço teve seu início em 10/08/2024, em 11 municípios-pilotos'), já citada nas fontes de /el-nino/ em site/institucional.json"
+   },
+   {
+    "pagina": "/noticias/leptospirose-depois-da-enchente-como-se-proteger/",
+    "frase_vaga": "Quem tiver sintomas depois de uma exposição deve procurar um serviço de saúde.",
+    "troca": "Quem tiver sintomas até 30 dias depois do contato com água ou lama de enchente (em geral, entre 7 e 14 dias) deve procurar um serviço de saúde.",
+    "fonte_do_numero": "materias.json, a própria matéria, seção sobre incubação; Ministério da Saúde, lido em 30/11/2026 ('pode variar de 1 a 30 dias e normalmente ocorre entre 7 a 14 dias'): https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/l/leptospirose"
+   }
+  ]
+ },
+ "cortes": [
+  {
+   "item": "termos_para_link 'kit de 72 horas' (kit)",
+   "motivo": "Não aparece em nenhuma matéria nem em nenhuma página do site."
+  },
+  {
+   "item": "termos_para_link 'falta de energia' (falta de luz)",
+   "motivo": "Só aparece na própria matéria da falta de luz: não gera link nenhum."
+  },
+  {
+   "item": "termos_para_link 'aviso por celular' (alerta)",
+   "motivo": "Genérico demais para a regra automática: numa matéria sobre escola, vacinação ou banco, 'aviso por celular' ligaria para o alerta da Defesa Civil. O link do alagamento continua, feito à mão."
+  },
+  {
+   "item": "termos_para_link 'mochila de sobrevivência'",
+   "motivo": "Só aparece na própria página da mochila."
+  },
+  {
+   "item": "termos_para_link 'tempestade com raios'",
+   "motivo": "Só aparece na própria matéria dos raios."
+  },
+  {
+   "item": "termos_para_link 'diferença entre enchente'",
+   "motivo": "Só aparece no kit e na mochila, que já ligam para a matéria, e é pedaço de frase: em 'diferença entre enchente e alagamento' o link pararia no meio."
+  },
+  {
+   "item": "termos_para_link 'vazamento de gás' e 'cheiro de gás'",
+   "motivo": "Só aparecem na própria matéria (uma vez como texto de link de fonte). Voltam quando outra matéria usar a frase."
+  },
+  {
+   "item": "termos_para_link 'probabilidade de escorregamento'",
+   "motivo": "Fora da própria matéria, só aparece como texto de link de fonte no deslizamento."
+  },
+  {
+   "item": "termos_para_link 'vendavais' e link do plano familiar no Rio para o vendaval",
+   "motivo": "A única ocorrência está na frase que descreve os 13 guias do MDR ('…enxurradas e vendavais'): o link para a nossa matéria ali parece link para o guia do MDR."
+  },
+  {
+   "item": "termos_para_link 'el niño'",
+   "motivo": "Nenhuma matéria usa a frase. Nas páginas, 'Ações El Niño' é o nome da ação da filial, que o próprio plano diz que não deve virar link, e a regra automática não distingue os dois casos."
+  },
+  {
+   "item": "termos_para_link 'níveis de calor'",
+   "motivo": "Fora do próprio guia do verão, só aparece no rótulo de uma fonte do /el-nino/ (link para o COR)."
+  },
+  {
+   "item": "link /plano-de-contingencia/ → sirene ('sirene')",
+   "motivo": "Âncora de uma palavra, colada ao link do alerta no mesmo item da lista, numa página feita para empresas e órgãos públicos. Fica o link do alerta no celular."
+  },
+  {
+   "item": "numeros: '2 litros por pessoa, por dia' no alagamento",
+   "motivo": "A frase vira o link para o kit, que já dá a quantidade com fonte. O parêntese alongaria uma frase longa para o leitor de 50+ e pediria uma fonte nova na matéria (um post no X)."
+  },
+  {
+   "item": "numeros: 164 sirenes em 103 comunidades no SMS 40199",
+   "motivo": "A troca apagaria a âncora 'sirenes em comunidades', que é o link para a matéria da sirene, e o número é de outro assunto."
+  },
+  {
+   "item": "numeros: linha fina da sirene com 164 sirenes",
+   "motivo": "Dado de maio de 2025 no resultado do Google, com 'eram', soa velho. O número já está no corpo da matéria, com a data."
+  },
+  {
+   "item": "fontes novas do Alerta Rio (recomendações, saiba mais), carioca.rio e prefeitura.rio (decreto dos estágios e simulação de desocupação)",
+   "motivo": "Respondem com página de bloqueio ('Request Rejected', 'Requisição Negada'): não deu para conferir o que dizem. Já estão citadas nas matérias; não entram como fonte nova sem alguém abrir no navegador."
+  },
+  {
+   "item": "fonte do Corpo de Bombeiros do Ceará na lista de fontes do vazamento",
+   "motivo": "Redireciona (301) para www.ce.gov.br e a conexão falha no certificado. Fica só o item de conferir no navegador."
+  },
+  {
+   "item": "fonte '164 sirenes em 103 comunidades' na atualização do SMS 40199",
+   "motivo": "Era a fonte do número cortado."
+  },
+  {
+   "item": "buscas_irmas sem dados no Search Console",
+   "motivo": "'cell broadcast', 'rua alagada', 'áreas alagadas', 'kit de sobrevivência', 'mochila de sobrevivência', 'tempestade com raios', 'plano familiar de emergência no rio', 'plano de emergência da família', 'sirene de desocupação', 'estágios operacionais do rio', 'níveis de calor' e 'prevenção da dengue' não aparecem nos dados. 'como eliminar focos de dengue' e 'focos de dengue' são da matéria da dengue, que fica com elas."
+  },
+  {
+   "item": "'Rio de Janeiro' no título novo do /el-nino/",
+   "motivo": "Nenhuma das 11 buscas da amostra fala em Rio; o diagnóstico 'falta o Rio' não vinha dos dados."
+  },
+  {
+   "item": "Título 'Estágios do Rio, de 1 a 5…'",
+   "motivo": "Tirava 'operacionais', o termo oficial e o das âncoras das outras matérias. Ficou 'Estágios operacionais do Rio, de 1 a 5: o que é cada nível' (58)."
+  },
+  {
+   "item": "'Conferir no navegador se a página Saiba como agir ainda reúne 13 guias'",
+   "motivo": "Conferido em 30/11: a página nova lista 13 (Alagamentos a Vendavais)."
+  },
+  {
+   "item": "Buscas que a mudança abandona, nas listas 'buscas' do alerta ('40199 defesa civil', 'sms 40199 é confiável') e da mochila ('kit 72 horas', 'kit 72 horas defesa civil', 'kit emergencia 72 horas')",
+   "motivo": "O campo é das buscas que a mudança mira; essas a mudança entrega a outra página."
+  }
+ ],
+ "correcoes": [
+  "Matéria do alerta no celular: o slug está vazio no export do banco, e lib/site/publicar-materia.ts gera o endereço a partir do título quando não há slug. Com o título novo, a matéria mudaria de URL, a página antiga ficaria no ar parada e a caixa do plano familiar sumiria. Entrou como condição: gravar o slug atual (com autorização do responsável) antes de trocar o título.",
+  "Link novo da sirene para os raios ('ventos fortes ou raios'): a regra automática criaria esse link de qualquer jeito, e o plano dizia no motivo que ele 'vira link', mas não o listava. A sirene fica com 3 links novos.",
+  "As trocas de destino do plano familiar no alagamento e no deslizamento entraram na lista de links: trocar o destino não aumenta o número de links, então o limite de 3 não as barrava. No deslizamento, 'O artigo sobre o plano familiar…' passa a 'O guia do plano familiar…', porque o destino agora é um guia.",
+  "/el-nino/: os dois links passaram para a primeira coluna da tabela do checklist ('Cadastre o seu CEP no 40199' e 'Saiba como chega o alerta no celular'). É a primeira ocorrência na página, e as âncoras têm as palavras da busca. A frase que o plano dava para o alerta existe na tabela, mas não aparece no texto extraído em paginas.json; o curl na página no ar confirmou.",
+  "Estágios: o diagnóstico dizia que a matéria dá o número de cada nível. Ela só liga número e nome no estágio 2. A abertura passou a usar as frases da página atual do COR para os estágios 4 e 5, e as fontes ficaram só com as duas páginas do COR conferidas.",
+  "Sirene: 'sirene de desocupação' não é link no plano familiar no Rio (essa matéria já liga para a sirene por outra frase). As posições da amostra vão de 7 a 9, não de 7 a 8.",
+  "SMS 40199: 'sms 40199' aparece em 6 outras matérias, não em 5 (no vendaval, só nas fontes). Na abertura e na seção 'De qual órgão', 'vale em todo o Brasil' e 'funciona em qualquer cidade' viraram o que o MDR diz de fato: serviço federal, gratuito, aberto a qualquer pessoa no país, por onde estados, DF e municípios mandam os avisos.",
+  "Vazamento de gás: a busca principal passou a 'cheiro de gás o que fazer', para combinar com o título novo e com os dados (22 das 37 aparições falam do cheiro; 'vazamento de gás' sozinho fica nas posições 46 a 63).",
+  "Falta de luz: a busca principal passou a 'acabou a luz o que fazer', que é o começo do título e a forma mais vista (36 aparições contra 30 de 'falta/faltou').",
+  "Links quebrados: o plano familiar no Rio tem os dois (SAMU e 'Saiba como agir'), então são 3 matérias para cada link e não 'outras 3'. O vendaval tinha o 404 do 'Saiba como agir' e não estava em 'atualizar': entrou com prioridade 3.",
+  "'Todos os guias têm Cruz Vermelha RJ': são 40 dos 41 títulos de site/institucional.json (o manual de identidade não tem), inclusive os 7 guias de curso de 27/11. A remoção virou decisão única para o arquivo inteiro.",
+  "Regra automática do Palácio: tem de pular a seção '## Fontes e referências'. 'SMS 40199', 'áreas alagadas', 'Defesa Civil Alerta' e outros termos do mapa aparecem lá, e em algumas matérias (vendaval) a única ocorrência fora do corpo é na lista de fontes.",
+  "Raios: além de trocar o endereço antigo da escola, ficou a opção de apontar para o guia gratuito /curso-de-primeiros-socorros/, pela regra C7 do Ad Grants (matéria de emergência não é vitrine de curso). A decisão é do responsável.",
+  "Número novo no alerta no celular: 'Durante a implantação' vira a data (10/08/2024) e os 11 municípios-piloto, da página do MDR que /el-nino/ já cita.",
+  "Deslizamento: o número das sirenes ganhou a data (maio de 2025) e o tempo verbal certo ('eram'), e a frase manteve a âncora 'sirenes ligadas a pluviômetros'. A página do COR entra nas fontes da matéria.",
+  "Alerta no celular: a última frase da abertura e a pergunta frequente deixaram de afirmar que o Alerta Rio mostra 'se há alerta valendo' (a página bloqueia leitura e não deu para conferir). O texto agora diz para acompanhar os avisos da cidade no Alerta Rio, como as matérias já dizem.",
+  "Fontes conferidas por curl em 30/11/2026, todas com o que a frase afirma: SAMU novo (gratuito, 24 h), Aneel, PDFs do MDR (alagamentos: lanternas, sem velas; inundações), MDR alertas de desastres (gratuito, quantos CEPs, SAIR, AJUDA, WhatsApp, Telegram, 10/08/2024, Google), MDR Defesa Civil Alerta (2020, 4G/5G, golpe), Defesa Civil RJ (CEP só com números), COR (164 sirenes; estágios; letreiro; 5 níveis de calor), nota do MIDR, Defesa Civil do PR (2 litros), SGB (enchente ou cheia), Defesa Civil RJ raios (100 mortes, 20% a 30%), MS leptospirose (1 a 30 dias, 7 a 14), ANP e o 'Saiba como agir' novo (13 guias). Os endereços antigos do SAMU e do 'Saiba como agir' dão 404.",
+  "Títulos, linhas finas e editorias: todos os títulos novos ficam entre 39 e 58 caracteres, todas as linhas finas entre 146 e 155, e todas as aberturas com menos de 100 palavras (73 a 92). Aplicadas as regras de lib/site/editorias.ts a cada título novo com o endereço: nenhuma editoria muda. Vazamento de gás e probabilidade de escorregamento continuam em 'Rio de Janeiro' até alguém mudar o padrão."
+ ]
+}

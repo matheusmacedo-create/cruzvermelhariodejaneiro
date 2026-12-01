@@ -1,0 +1,1843 @@
+{
+ "plano": {
+  "resumo": "As 25 páginas do assunto que estão na lista do Search Console somam 29.539 aparições e 188 cliques em 28 dias (0,6%). Quase metade das aparições está em duas páginas em inglês: /en/news/basic-first-aid-course-… (6.281 aparições, 0 clique). Dessas aparições, 5.634 vêm de \"first aid classes near me\", gente procurando aula perto de casa, que a página não atende. A outra é /en/news/henry-dunant-… (7.755 aparições, 17 cliques), que disputa \"founder of red cross\" (593 aparições, posição 9) com o guia /en/who-founded-the-red-cross/, que fica entre as posições 20 e 35. Em português, o maior retorno está em páginas entre as posições 6 e 11 cujo título não usa a palavra buscada: /emblema/ (1.824 aparições; \"símbolo\" entre 9 e 10), a lei do voluntariado (1.210; \"lei do voluntariado\" na 10), as Convenções de Genebra (\"convenção de genebra\", no singular, na 13,6) e o DIH (281 aparições, 0 clique, posição 11,1; \"o que é dih\" entre 6 e 10). Nenhuma página institucional do assunto liga para uma matéria, e /cbfi/ e a matéria do salário não recebem link de matéria nenhuma. Na regra automática do Palácio, ficam de fora as frases que ligariam no lugar errado: \"crescente vermelho\" (está no nome do Movimento em 48 matérias), \"fundador da cruz vermelha\" (matéria de Oswaldo Cruz), \"idade mínima\" (11 matérias de curso e profissão) e, sozinhas, \"termo de adesão\", \"convenção de genebra\" no singular, \"federação internacional\", \"escola de enfermagem\" e \"protocolos adicionais\". A regra precisa pular o texto que já é link, os intertítulos, as perguntas em negrito e a seção \"Fontes e referências\". Também precisa reconhecer a própria matéria quando o banco guarda o slug vazio, como acontece com a do CICV. Dos 40 títulos de site/institucional.json, 39 terminam em \"– Cruz Vermelha RJ\", forma que a convenção de nome não aceita; este plano tira a forma curta só dos títulos do assunto que já vão mudar.",
+  "alvos": [
+   {
+    "busca": "lei do voluntariado",
+    "buscas_irmas": [
+     "lei nº 9.608/1998",
+     "lei 9.608/1998",
+     "lei 9608",
+     "lei de voluntariado",
+     "lei voluntariado",
+     "lei do voluntariado atualizada",
+     "lei do trabalho voluntário",
+     "lei nº 9.608, de 18 de fevereiro de 1998"
+    ],
+    "alvo": "/noticias/lei-do-voluntariado-o-que-diz-a-lei-9608/",
+    "motivo": "É a página que o Google já mostra: 1.210 aparições, 9 cliques, posição 6,4. \"Lei do voluntariado\" tem 96 aparições na posição 10,0, \"lei nº 9.608/1998\" tem 47 na 9,9 e \"lei 9.608/1998\", 22 na 9,7. A matéria do salário também aparece para \"lei do voluntariado\" (posição 29) e para \"lei do trabalho voluntário\" (23,5). /voluntariado/ tem uma seção sobre a lei e não liga para a matéria. Cinco matérias de voluntariado já ligam para ela. Sem link, sobra a de \"depois dos 60\", e na de benefícios a lei só aparece como link para o Planalto.",
+    "termos_para_link": [
+     "lei do voluntariado",
+     "lei nº 9.608/1998",
+     "lei 9.608/1998"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/voluntario-recebe-salario-o-que-diz-a-lei/",
+      "acao": "Manter o foco em salário e ressarcimento. Ela já liga para a principal com \"lei do voluntariado\"."
+     },
+     {
+      "pagina": "/voluntariado/",
+      "acao": "Ligar \"Lei nº 9.608, de 18 de fevereiro de 1998\" para a principal e manter o foco em como ser voluntário. Tirar \"o que diz a Lei 9.608/1998\" da descrição (ver atualizar)."
+     }
+    ]
+   },
+   {
+    "busca": "voluntário recebe salário",
+    "buscas_irmas": [
+     "quanto ganha um voluntário da cruz vermelha",
+     "voluntário ganha dinheiro",
+     "vimos que o trabalho voluntário não é remunerado o que significa isso"
+    ],
+    "alvo": "/noticias/voluntario-recebe-salario-o-que-diz-a-lei/",
+    "motivo": "1.176 aparições, 10 cliques, posição 4,1. \"Quanto ganha um voluntário da cruz vermelha\" tem 11 aparições aqui, na posição 2,2, e 9 na matéria de benefícios, na 6,4: são duas páginas na mesma busca, e esta é a que o Google mostra primeiro. Nenhuma matéria liga para ela hoje. \"Atividade não remunerada\" aparece, sem link, em seis matérias de voluntariado, sempre na definição da lei.",
+    "termos_para_link": [
+     "voluntário recebe salário",
+     "voluntário não recebe salário",
+     "atividade não remunerada"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/beneficios-do-voluntariado/",
+      "acao": "Ligar \"atividade não remunerada\" para a principal e não pôr \"quanto ganha\" nem \"salário\" no título nem na linha fina dela."
+     }
+    ]
+   },
+   {
+    "busca": "termo de adesão voluntário",
+    "buscas_irmas": [
+     "termo de adesão ao serviço voluntário",
+     "adesão voluntária",
+     "termo de voluntariado",
+     "termo de adesão ao trabalho voluntário",
+     "contrato de trabalho voluntário"
+    ],
+    "alvo": "/noticias/termo-de-adesao-de-voluntario-o-que-e-e-o-que-deve-ter/",
+    "motivo": "444 aparições, 10 cliques, posição 5,0. \"Adesão voluntária\" tem 12 aparições na posição 4,4 e \"termo de voluntariado\", 7 na 24,9. Só a matéria do salário liga para ela. Quatro matérias citam o termo de adesão sem link (lei, idade mínima, horas complementares e depois dos 60), e a matéria da lei ainda diz que o assunto \"terá um artigo próprio\". \"Termo de adesão\" sozinho fica fora do link automático, porque também nomeia adesões de municípios ou de entidades a programas públicos. Os quatro links de hoje são manuais (ver links).",
+    "termos_para_link": [
+     "termo de adesão ao serviço voluntário"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/lei-do-voluntariado-o-que-diz-a-lei-9608/",
+      "acao": "Trocar a frase \"terão um artigo próprio neste site\" por um link para a principal. É o único link da lei para o termo (ver atualizar)."
+     },
+     {
+      "pagina": "/voluntariado/",
+      "acao": "Ligar \"termo de adesão ao serviço voluntário\" para a principal."
+     }
+    ]
+   },
+   {
+    "busca": "idade mínima para ser voluntário",
+    "buscas_irmas": [
+     "tem idade mínima?",
+     "tem idade específica?"
+    ],
+    "alvo": "/noticias/idade-minima-para-ser-voluntario/",
+    "motivo": "319 aparições, 9 cliques, posição 3,5: a página já vai bem. Nenhuma outra matéria fala de idade mínima para ser voluntário. \"Idade mínima\" sozinha não serve para link automático, porque aparece em outras 11 matérias de curso e de profissão (\"idade mínima de 18 anos\" do bombeiro civil, do brigadista e do cuidador). Os links para esta página ficam manuais.",
+    "termos_para_link": [],
+    "concorrentes": []
+   },
+   {
+    "busca": "voluntariado conta como horas complementares",
+    "buscas_irmas": [
+     "trabalho voluntário com certificado de horas",
+     "doar sangue conta como horas complementares na faculdade"
+    ],
+    "alvo": "/noticias/voluntariado-conta-como-horas-complementares/",
+    "motivo": "Página feita para a busca. Na amostra do Search Console são 10 aparições, das quais 4 de \"trabalho voluntário com certificado de horas\", na posição 5,5. Nenhuma outra matéria usa \"horas complementares\", \"atividades complementares\" ou \"certificado de horas\", então não há frase para o link automático.",
+    "termos_para_link": [],
+    "concorrentes": []
+   },
+   {
+    "busca": "voluntariado para idosos depois dos 60",
+    "buscas_irmas": [
+     "voluntariado idosos"
+    ],
+    "alvo": "/noticias/voluntariado-depois-dos-60/",
+    "motivo": "Página feita para a busca. Só 2 aparições na amostra (\"voluntariado idosos\", posição 11). Nenhuma outra matéria usa \"depois dos 60\" ou \"voluntariado para idosos\".",
+    "termos_para_link": [],
+    "concorrentes": []
+   },
+   {
+    "busca": "como ser voluntário da cruz vermelha",
+    "buscas_irmas": [
+     "voluntário cruz vermelha",
+     "voluntariado cruz vermelha",
+     "red cross volunteer",
+     "como trabalhar na cruz vermelha",
+     "socorrista voluntário",
+     "voluntariado rj",
+     "trabalho voluntário rj",
+     "como se voluntariar"
+    ],
+    "alvo": "/voluntariado/",
+    "motivo": "603 aparições, 40 cliques, posição 8,9: é a página de melhor CTR do assunto (6,6%). Para \"red cross volunteer\", /voluntariado/cadastro/ (337 aparições, 19 cliques, posição 6,0) aparece na 1,9 e esta na 2,1. Para \"voluntário cruz vermelha\", /cursos-gratuitos/ aparece na 3,0. As matérias e o convite do fim da matéria já ligam para cá. As frases abaixo aparecem em 28 matérias, todas já com link, e servem para as próximas.",
+    "termos_para_link": [
+     "voluntariado da cruz vermelha brasileira rio de janeiro",
+     "voluntariado na cruz vermelha brasileira rio de janeiro"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/voluntariado/cadastro/",
+      "acao": "Fica como a página do formulário, sem repetir o texto explicativo da principal. Já liga para cá (\"Conheça o programa de voluntariado\"). O título ainda usa \"Cruz Vermelha RJ\": trocar por \"Cadastro de voluntário da Cruz Vermelha no Rio\" na constante TITULO de scripts/gerar_voluntariado_cadastro.py e gerar de novo."
+     },
+     {
+      "pagina": "/cursos-gratuitos/",
+      "acao": "Fica com \"cursos gratuitos\" e \"formação de voluntários\"; já liga para cá."
+     }
+    ]
+   },
+   {
+    "busca": "cbfi cruz vermelha",
+    "buscas_irmas": [
+     "cbfi"
+    ],
+    "alvo": "/cbfi/",
+    "motivo": "Página feita para a busca (atualizada em 09/11/2026), mas sem nenhuma aparição no período. Hoje o Google mostra /cursos-gratuitos/ (\"cbfi cruz vermelha\": 13 aparições, 2 cliques, posição 3,8; \"cbfi\": 4 aparições na 5,0) e /voluntariado/ (10 aparições na 10,2). Nenhuma matéria liga para /cbfi/, e três delas citam o CBFI sem link (lei, termo de adesão e trabalho voluntário no Brasil).",
+    "termos_para_link": [
+     "cbfi"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/cursos-gratuitos/",
+      "acao": "Manter o link para /cbfi/ com \"CBFI\" no texto da âncora."
+     },
+     {
+      "pagina": "/voluntariado/",
+      "acao": "Trocar a âncora \"veja como participar\" por \"veja como participar do CBFI\"."
+     }
+    ]
+   },
+   {
+    "busca": "henry dunant",
+    "buscas_irmas": [
+     "henri dunant",
+     "dunant",
+     "jean henri dunant",
+     "fundador da cruz vermelha",
+     "quem fundou a cruz vermelha",
+     "quem criou a cruz vermelha",
+     "quem foi o fundador da cruz vermelha"
+    ],
+    "alvo": "/noticias/henry-dunant-quem-foi-o-fundador-da-cruz-vermelha/",
+    "motivo": "1.587 aparições, 8 cliques, posição 4,0. \"Henry dunant\" tem 426 aparições na posição 1,6, \"henri dunant\" tem 321 na 3,2, \"fundador da cruz vermelha\" tem 38 na 6,4 e \"quem fundou a cruz vermelha\", 25 na 5,8. Só a matéria de Solferino liga para ela. /emblema/, /historia/, /movimento-internacional/ e a matéria do CICV citam Dunant sem link. \"Fundador da cruz vermelha\" fica fora do link automático porque pegaria \"fundador da Cruz Vermelha Brasileira\" na matéria de Oswaldo Cruz.",
+    "termos_para_link": [
+     "henry dunant"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/historia/",
+      "acao": "Ligar \"Henri Dunant\" para a principal."
+     },
+     {
+      "pagina": "/emblema/",
+      "acao": "Ligar \"Henry Dunant\" para a principal."
+     }
+    ]
+   },
+   {
+    "busca": "henry dunant (inglês)",
+    "buscas_irmas": [
+     "henri dunant",
+     "jean henry dunant",
+     "henry dunant red cross",
+     "red cross henry dunant",
+     "dunant",
+     "henry dunant died"
+    ],
+    "alvo": "/en/news/henry-dunant-who-was-the-founder-of-the-red-cross/",
+    "motivo": "7.755 aparições, 17 cliques, posição 5,1. \"Henry dunant\" tem 3.064 aparições na posição 2,3 (9 cliques), \"henri dunant\" tem 297 na 1,3, \"jean henry dunant\" tem 294 na 1,8 e \"henry dunant red cross\", 171 na 4,4. Os cliques da amostra vêm todos de buscas pelo nome: é a página da pessoa. As páginas em inglês não passam pela regra do Palácio, então os links são manuais, em traducoes/en.",
+    "termos_para_link": [],
+    "concorrentes": [
+     {
+      "pagina": "/en/who-founded-the-red-cross/",
+      "acao": "Fica como principal de \"who founded the red cross\" e liga para cá com \"Henry Dunant\"."
+     }
+    ]
+   },
+   {
+    "busca": "who founded the red cross",
+    "buscas_irmas": [
+     "founder of red cross",
+     "red cross founder",
+     "father of red cross",
+     "founder of the red cross",
+     "who is the founder of red cross",
+     "red cross was founded by",
+     "who founded red cross",
+     "when was red cross established",
+     "red cross origin"
+    ],
+    "alvo": "/en/who-founded-the-red-cross/",
+    "motivo": "É o guia feito para a busca, publicado em 06/11/2026: 732 aparições, 3 cliques, posição 11,6. Hoje o Google mostra a notícia do Dunant para essas buscas, nas posições 8,8 a 10,5, todas com 0 clique: \"founder of red cross\" 593, \"red cross founder\" 366, \"father of red cross\" 146, \"founder of the red cross\" 99, \"who is the founder of red cross\" 71, \"who founded red cross\" 66. O guia fica entre 20 e 35. São duas páginas na mesma busca, e nenhuma ganha clique. Como a notícia não perde nada com isso (0 clique), o plano concentra a busca no guia, que responde melhor: os cinco fundadores, as datas e a cronologia. Só 4 páginas ligam para o guia, contra 14 páginas em inglês (13 notícias e o índice) que ligam para a notícia.",
+    "termos_para_link": [],
+    "concorrentes": [
+     {
+      "pagina": "/en/news/henry-dunant-who-was-the-founder-of-the-red-cross/",
+      "acao": "Tirar \"who founded the Red Cross\" do titulo_seo, que vira biografia (\"Henry Dunant (1828–1910): Life, Solferino and the Red Cross\"), e ligar para o guia com \"founder, or father, of the Red Cross\"."
+     }
+    ]
+   },
+   {
+    "busca": "batalha de solferino",
+    "buscas_irmas": [
+     "solferino",
+     "batalha de solferino 1859",
+     "batalha solferino",
+     "guerra de solferino",
+     "solferino 1859",
+     "guerra de solferino 1859"
+    ],
+    "alvo": "/noticias/batalha-de-solferino-a-origem-da-cruz-vermelha/",
+    "motivo": "688 aparições, 12 cliques, posição 8,2. \"Batalha de solferino\" tem 159 aparições na posição 8,8, \"solferino\" tem 60 na 12,2 e \"batalha de solferino 1859\", 30 na 8,9. A matéria do Dunant aparece para \"batalha de solferino\" e não liga para esta; a do CICV também não. Só a matéria das Convenções liga para ela.",
+    "termos_para_link": [
+     "batalha de solferino"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/henry-dunant-quem-foi-o-fundador-da-cruz-vermelha/",
+      "acao": "Ligar \"Batalha de Solferino\" para a principal."
+     }
+    ]
+   },
+   {
+    "busca": "símbolo da cruz vermelha",
+    "buscas_irmas": [
+     "cruz vermelha símbolo",
+     "simbolo cruz vermelha",
+     "logo da cruz vermelha",
+     "logo cruz vermelha",
+     "placa cruz vermelha significado",
+     "simbolo hospital",
+     "bandeira da cruz vermelha"
+    ],
+    "alvo": "/emblema/",
+    "motivo": "1.824 aparições, 7 cliques, posição 6,8. As buscas são por \"símbolo\": \"cruz vermelha simbolo\" tem 29 aparições na posição 9,4, \"simbolo cruz vermelha\" tem 28 na 9,2 e \"simbolo da cruz vermelha\", 20 na 9,8. Também aparecem \"logo cruz vermelha\" (8 na 7,9) e \"placa cruz vermelha significado\" (5 na 7,8, mais 2 de \"placa com cruz vermelha significado\" na 8,0). O título diz \"Emblemas… símbolos e uso\". As três matérias que trazem \"emblema da cruz vermelha\" (farmácia, crescente e cristal) já ligam para cá.",
+    "termos_para_link": [
+     "emblema da cruz vermelha"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/manual-de-identidade/",
+      "acao": "Fica com \"manual de identidade\" e o PDF; não disputar \"logo\"."
+     },
+     {
+      "pagina": "/noticias/farmacia-pode-usar-a-cruz-vermelha/",
+      "acao": "Fica com o uso por farmácias e comércio; já liga para a principal."
+     }
+    ]
+   },
+   {
+    "busca": "crescente vermelho",
+    "buscas_irmas": [
+     "o que é o crescente vermelho",
+     "crescente vermelha",
+     "crescente vermelho o que significa"
+    ],
+    "alvo": "/noticias/crescente-vermelho-o-que-e-e-por-que-existe/",
+    "motivo": "595 aparições, 6 cliques, posição 6,1. \"Crescente vermelho\" tem 247 aparições na posição 6,7. /movimento-internacional/ também aparece para \"crescente vermelho\" (7 aparições na 35,7) e não liga para a matéria. Não há frase para o link automático: as 48 matérias que trazem \"crescente vermelho\" o trazem dentro do nome \"Movimento Internacional da Cruz Vermelha e do Crescente Vermelho\", e o link cairia no lugar errado. Os links ficam manuais (/movimento-internacional/, /emblema/ e a matéria dos protocolos adicionais).",
+    "termos_para_link": [],
+    "concorrentes": [
+     {
+      "pagina": "/movimento-internacional/",
+      "acao": "Ligar \"crescente vermelho\" (na frase dos três emblemas) para a principal."
+     }
+    ]
+   },
+   {
+    "busca": "cristal vermelho",
+    "buscas_irmas": [
+     "cristal vermelho cruz vermelha"
+    ],
+    "alvo": "/noticias/cristal-vermelho-o-terceiro-emblema-do-movimento/",
+    "motivo": "Página feita para a busca. \"Cristal vermelho cruz vermelha\" tem 7 aparições na matéria do crescente (posição 3,6) e 3 nesta (posição 3,3): a matéria do crescente fala do cristal e não liga para cá. A dos protocolos adicionais também usa \"cristal vermelho\" sem link.",
+    "termos_para_link": [
+     "cristal vermelho"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/crescente-vermelho-o-que-e-e-por-que-existe/",
+      "acao": "Ligar \"cristal vermelho\" para a principal."
+     }
+    ]
+   },
+   {
+    "busca": "hospital da cruz vermelha rj",
+    "buscas_irmas": [
+     "hospital cruz vermelha rj",
+     "hospital da cruz vermelha",
+     "cruz vermelha hospital",
+     "hospital da cruz vermelha rio de janeiro",
+     "onde fica o hospital cruz vermelha"
+    ],
+    "alvo": "/noticias/hospital-da-cruz-vermelha-no-rio-de-janeiro-a-historia/",
+    "motivo": "464 aparições, 11 cliques, posição 5,4. É a primeira para todas essas buscas (posições 2,8 a 4,4). /historia/ aparece entre 11,5 e 12,2 e /quem-somos/ entre 36 e 38. /historia/ já liga para ela, e as outras duas matérias que dizem \"hospital da Cruz Vermelha\" (escola de enfermagem e gripe espanhola) também. A frase fica fora do link automático porque pode nomear hospitais da Cruz Vermelha de outras cidades.",
+    "termos_para_link": [],
+    "concorrentes": [
+     {
+      "pagina": "/historia/",
+      "acao": "Já liga para a principal; nada a fazer."
+     }
+    ]
+   },
+   {
+    "busca": "escola de enfermagem da cruz vermelha",
+    "buscas_irmas": [
+     "cruz vermelha enfermagem",
+     "curso de enfermagem cruz vermelha",
+     "enfermagem cruz vermelha"
+    ],
+    "alvo": "/noticias/escola-de-enfermagem-da-cruz-vermelha-no-rio-a-historia/",
+    "motivo": "É a página que conta a história da escola: 22 aparições na amostra, das quais 5 de \"cruz vermelha enfermagem\", na posição 14,4, com 1 clique. A filial não oferece curso de enfermagem, e a matéria conta a história. A do hospital e a da Primeira Guerra citam a escola sem link, e /historia/ também. \"Escola de enfermagem\" sozinha fica fora da regra, porque casaria com qualquer escola de enfermagem, como a Anna Nery, da UFRJ, ou uma escola citada numa matéria de profissão. A frase longa aparece em três matérias, todas já com link.",
+    "termos_para_link": [
+     "escola de enfermagem da cruz vermelha"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/historia/",
+      "acao": "Ligar \"Escola de Enfermagem\" para a principal."
+     }
+    ]
+   },
+   {
+    "busca": "ana nery",
+    "buscas_irmas": [
+     "a primeira enfermeira do brasil",
+     "quem foi ana nery",
+     "enfermeira ana nery",
+     "anna nery",
+     "quem foi ana nery na enfermagem"
+    ],
+    "alvo": "/noticias/ana-nery-quem-foi/",
+    "motivo": "152 aparições na amostra: \"ana nery\" tem 84 na posição 9,0 e \"a primeira enfermeira do brasil\", 28 na 9,0. Nenhuma outra matéria cita Ana Nery. /historia/ cita sete vezes \"Ana Nery\" e duas \"Anna Nery\", sem link.",
+    "termos_para_link": [],
+    "concorrentes": [
+     {
+      "pagina": "/historia/",
+      "acao": "Ligar \"Ana Nery\" para a principal."
+     }
+    ]
+   },
+   {
+    "busca": "princípios fundamentais da cruz vermelha",
+    "buscas_irmas": [
+     "princípios da cruz vermelha",
+     "princípios humanitários"
+    ],
+    "alvo": "/principios-fundamentais/",
+    "motivo": "566 aparições, 6 cliques, posição 6,2. Quase todas as buscas são raras e não aparecem na amostra. Dez matérias já ligam para cá, e outras 14 usam \"Princípios Fundamentais\" sem link (duas delas com status parcial).",
+    "termos_para_link": [
+     "princípios fundamentais"
+    ],
+    "concorrentes": []
+   },
+   {
+    "busca": "cicv",
+    "buscas_irmas": [
+     "comitê internacional da cruz vermelha",
+     "cicv brasil",
+     "comite internacional cruz vermelha"
+    ],
+    "alvo": "/noticias/cicv-o-que-e-o-comite-internacional-da-cruz-vermelha/",
+    "motivo": "295 aparições, 1 clique, posição 9,1. \"Cicv\" tem 29 aparições na posição 9,2, \"cicv brasil\" tem 5 na 9,2 e \"comitê internacional da cruz vermelha\", 5 na 10,8. /movimento-internacional/ explica o CICV e não liga para a matéria. Três matérias usam o nome por extenso sem link (Primeira Guerra, lei do voluntariado e Oswaldo Cruz). Atenção: no banco, esta matéria está com slug vazio; a regra automática precisa reconhecê-la pela URL publicada, senão liga a matéria a ela mesma.",
+    "termos_para_link": [
+     "comitê internacional da cruz vermelha"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/movimento-internacional/",
+      "acao": "Ligar \"Comitê Internacional da Cruz Vermelha (CICV)\" para a principal."
+     }
+    ]
+   },
+   {
+    "busca": "federação internacional da cruz vermelha",
+    "buscas_irmas": [],
+    "alvo": "/noticias/federacao-internacional-da-cruz-vermelha-o-que-e/",
+    "motivo": "Página feita para a busca, sem aparições. Seis matérias citam a Federação sem link: Chocó, CICV, neutralidade e três de primeiros socorros que citam a diretriz da IFRC. A forma curta \"Federação Internacional\" fica fora da regra automática porque também nomeia outras federações (de diabetes, de futebol). Entra só o nome completo, que aparece em cinco dessas matérias. A neutralidade usa a forma curta: link manual.",
+    "termos_para_link": [
+     "federação internacional das sociedades da cruz vermelha"
+    ],
+    "concorrentes": []
+   },
+   {
+    "busca": "convenção de genebra",
+    "buscas_irmas": [
+     "convenções de genebra",
+     "acordo de genebra",
+     "convencao de genebra",
+     "o que é a convenção de genebra",
+     "convenções de genebra de 1949",
+     "pacto de genebra",
+     "tratado de genebra"
+    ],
+    "alvo": "/noticias/convencoes-de-genebra-o-que-sao-e-o-que-protegem/",
+    "motivo": "333 aparições, 1 clique, posição 10,4. \"Convenção de genebra\" (no singular) tem 30 aparições na posição 13,6, \"acordo de genebra\" tem 18 na 9,9 e \"convenções de genebra\", 15 na 14,8. A matéria dos protocolos adicionais aparece para \"convenção de genebra\" (10 aparições na 11,0). O H1 de /direito-internacional-humanitario/ também usa \"Convenções de Genebra\", e o título da matéria dos prisioneiros começa por \"Convenção de Genebra\". O singular fica fora do link automático porque também nomeia outros tratados, como a convenção de 1951 sobre refugiados. Entra só o plural, que aparece sem link no CICV, em \"Cruz Vermelha é ONG?\" e na farmácia.",
+    "termos_para_link": [
+     "convenções de genebra"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/protocolos-adicionais-as-convencoes-de-genebra/",
+      "acao": "Fica com \"protocolos adicionais\"; já liga para a principal."
+     },
+     {
+      "pagina": "/noticias/prisioneiros-de-guerra-o-que-garante-a-convencao-de-genebra/",
+      "acao": "Inverter o título para começar por \"Prisioneiros de guerra\", porque o título novo da principal também vai começar por \"Convenção de Genebra\" (ver atualizar)."
+     },
+     {
+      "pagina": "/direito-internacional-humanitario/",
+      "acao": "Trocar o H1 por \"Direito Internacional Humanitário (DIH): o que é\" e ligar \"quatro Convenções de Genebra\" para a principal."
+     }
+    ]
+   },
+   {
+    "busca": "o que é dih",
+    "buscas_irmas": [
+     "dih",
+     "significado de dih",
+     "oque significa dih",
+     "o que e dih",
+     "direito internacional humanitário",
+     "direito humanitário"
+    ],
+    "alvo": "/direito-internacional-humanitario/",
+    "motivo": "281 aparições, 0 clique, posição 11,1. A família \"o que é / significado de dih\" soma cerca de 28 aparições, nas posições 6 a 10. \"Dih\" tem 13 na 7,4 e \"direito internacional humanitário\", 15 na 23,8. Nove matérias já ligam para cá; duas (cristal e Henry Dunant) usam o nome sem link.",
+    "termos_para_link": [
+     "direito internacional humanitário"
+    ],
+    "concorrentes": []
+   },
+   {
+    "busca": "international humanitarian law",
+    "buscas_irmas": [
+     "ihl",
+     "what is international humanitarian law",
+     "ihl principles",
+     "customary international humanitarian law",
+     "customary ihl rules",
+     "international humanitarian law principles",
+     "ihl rules of war"
+    ],
+    "alvo": "/en/international-humanitarian-law/",
+    "motivo": "526 aparições, 0 clique, posição 40,0. Entre as posições 6 e 15 só aparecem \"customary international humanitarian law\" (12 na 7,6), \"ihl principles\" (5 na 6,6), \"customary ihl rules\" (11 na 12,2) e \"international humanitarian law principles\" (10 na 15,0). Em site/en, só o guia em espanhol liga para cá com <a>; nenhuma notícia em inglês liga. As páginas em inglês ficam fora da regra do Palácio.",
+    "termos_para_link": [],
+    "concorrentes": []
+   },
+   {
+    "busca": "dih significado (espanhol)",
+    "buscas_irmas": [
+     "que significa dih",
+     "derecho internacional humanitario",
+     "que es el dih",
+     "principios del dih",
+     "dih traduccion",
+     "derecho humanitario"
+    ],
+    "alvo": "/es/derecho-internacional-humanitario/",
+    "motivo": "463 aparições, 0 clique, posição 22,5. Entre as posições 9 e 15 estão \"dih significado\" (23 na 9,3), \"dih traduccion\" (5 na 9,4) e \"que significa dih\" (15 na 14,9). \"Principios del dih\" tem 25 aparições, mas na posição 54,6. Só a versão em inglês liga para cá com <a>; a portuguesa só declara o hreflang.",
+    "termos_para_link": [],
+    "concorrentes": []
+   },
+   {
+    "busca": "geneva conventions",
+    "buscas_irmas": [
+     "geneva convention",
+     "how many geneva conventions are there",
+     "what are the 4 geneva conventions",
+     "what is the geneva convention in simple terms",
+     "geneva conventions summary",
+     "why was the geneva convention created",
+     "geneva convention laws"
+    ],
+    "alvo": "/en/news/geneva-conventions-what-they-are-and-what-they-protect/",
+    "motivo": "1.173 aparições, 0 clique, posição 30,1. As buscas mais perto da primeira página: \"why was the geneva convention created\" (13 na 11,5), \"how many geneva conventions are there\" (28 na 16,4), \"what are the 4 geneva conventions\" (18 na 17,2) e \"geneva convention laws\" (50 na 19,6).",
+    "termos_para_link": [],
+    "concorrentes": []
+   },
+   {
+    "busca": "what is the icrc",
+    "buscas_irmas": [
+     "icrc",
+     "what is icrc",
+     "icrc in full",
+     "icrc meaning",
+     "icrc full form",
+     "icrc and ifrc difference",
+     "icrc vs red cross",
+     "international committee of the red cross"
+    ],
+    "alvo": "/en/news/icrc-what-is-the-international-committee-of-the-red-cross/",
+    "motivo": "717 aparições, 2 cliques, posição 14,9. \"What is the icrc\" tem 67 aparições na posição 9,4, \"what is icrc\" tem 19 na 8,9 e \"icrc in full\", 18 na 9,7. As três formas de \"icrc e ifrc: diferença\" somam 12, entre 9,5 e 11.",
+    "termos_para_link": [],
+    "concorrentes": []
+   },
+   {
+    "busca": "o que é crime de guerra",
+    "buscas_irmas": [
+     "crime de guerra o que é",
+     "crime de guerra",
+     "o que é um crime de guerra",
+     "o que são crimes de guerra",
+     "o que é considerado crime de guerra"
+    ],
+    "alvo": "/noticias/o-que-e-crime-de-guerra/",
+    "motivo": "188 aparições, 0 clique, posição 7,2. \"Crime de guerra o que é\" tem 24 aparições na posição 6,5, \"o que é crime de guerra\" tem 18 na 8,6 e \"crime de guerra\", 10 na 12,3. Só \"Quem fiscaliza\" liga para ela. A matéria do crescente fala em crime de guerra e não liga para cá.",
+    "termos_para_link": [
+     "crime de guerra",
+     "crimes de guerra"
+    ],
+    "concorrentes": []
+   },
+   {
+    "busca": "armas proibidas em guerra",
+    "buscas_irmas": [
+     "armas proibidas na guerra",
+     "armas de guerra proibidas",
+     "armas proibidas",
+     "arma proibida na guerra"
+    ],
+    "alvo": "/noticias/armas-proibidas-em-guerra-o-que-diz-o-dih/",
+    "motivo": "383 aparições, 2 cliques, posição 5,9. \"Armas proibidas em guerra\" tem 72 aparições na posição 5,1, \"armas proibidas na guerra\" tem 31 na 4,9 e \"armas de guerra proibidas\", 19 na 7,8. Só a matéria do crime de guerra liga para ela, e nenhuma outra cita \"armas proibidas\". O guia de DIH diz \"armas e táticas proibidas\" sem link: esse link vai à mão.",
+    "termos_para_link": [],
+    "concorrentes": []
+   },
+   {
+    "busca": "protocolos adicionais às convenções de genebra",
+    "buscas_irmas": [
+     "protocolo adicional i às convenções de genebra",
+     "protocolo ii de ginebra"
+    ],
+    "alvo": "/noticias/protocolos-adicionais-as-convencoes-de-genebra/",
+    "motivo": "28 aparições na amostra; \"protocolo adicional i às convenções de genebra\" tem 3, na posição 8,7, com 1 clique. A matéria do crescente cita os Protocolos Adicionais sem link, e a do cristal cita o Protocolo Adicional III cinco vezes sem link. \"Protocolos adicionais\" sozinho fica fora da regra, porque também aparece em texto de saúde ou de Defesa Civil (\"protocolos adicionais de segurança\"). Entram três formas que só servem ao tratado. Nunca usar \"protocolo de Genebra\": é o de 1925, sobre gases, que a matéria de armas cita.",
+    "termos_para_link": [
+     "protocolos adicionais às convenções de genebra",
+     "seus protocolos adicionais",
+     "protocolo adicional iii"
+    ],
+    "concorrentes": []
+   },
+   {
+    "busca": "how to start first aid (inglês)",
+    "buscas_irmas": [
+     "how to learn first aid"
+    ],
+    "alvo": "/en/news/basic-first-aid-course-what-to-do-in-the-first-minutes/",
+    "motivo": "6.281 aparições, 0 clique, posição 8,4. Dessas, 5.634 vêm de \"first aid classes near me\" (posição 8,1): gente de fora do Rio procurando aula perto de casa, que esta página não atende e que não é alvo. A busca que ela pode atender é a informativa: \"how to start first aid\" (281 aparições na 10,3). Há outras três notícias em inglês sobre cursos de primeiros socorros (first-aid-course-learn-the-essentials-in-a-few-lessons, BLS e Lei Lucas), mas só esta aparece com volume. As outras ficam com o foco em curso.",
+    "termos_para_link": [],
+    "concorrentes": []
+   }
+  ],
+  "links": [
+   {
+    "origem": "/voluntariado/",
+    "alvo": "/noticias/lei-do-voluntariado-o-que-diz-a-lei-9608/",
+    "ancora": "Lei nº 9.608, de 18 de fevereiro de 1998",
+    "frase": "No Brasil, o serviço voluntário é regulado pela Lei nº 9.608, de 18 de fevereiro de 1998.",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/voluntariado/",
+    "alvo": "/noticias/termo-de-adesao-de-voluntario-o-que-e-e-o-que-deve-ter/",
+    "ancora": "termo de adesão ao serviço voluntário",
+    "frase": "Quem entra como voluntário assina um termo de adesão ao serviço voluntário, como manda a Lei nº 9.608/1998.",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/direito-internacional-humanitario/",
+    "alvo": "/noticias/convencoes-de-genebra-o-que-sao-e-o-que-protegem/",
+    "ancora": "quatro Convenções de Genebra",
+    "frase": "O núcleo do DIH são as quatro Convenções de Genebra, assinadas em 12 de agosto de 1949.",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/direito-internacional-humanitario/",
+    "alvo": "/noticias/armas-proibidas-em-guerra-o-que-diz-o-dih/",
+    "ancora": "armas e táticas proibidas",
+    "frase": "Há armas e táticas proibidas, e os ataques não podem ser dirigidos contra civis.",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/movimento-internacional/",
+    "alvo": "/noticias/cicv-o-que-e-o-comite-internacional-da-cruz-vermelha/",
+    "ancora": "Comitê Internacional da Cruz Vermelha (CICV)",
+    "frase": "Tudo começou com o Comitê Internacional da Cruz Vermelha (CICV), criado em 1863 pelo suíço Henri Dunant.",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/movimento-internacional/",
+    "alvo": "/noticias/batalha-de-solferino-a-origem-da-cruz-vermelha/",
+    "ancora": "Batalha de Solferino",
+    "frase": "Depois de ver os horrores da Batalha de Solferino, ele quis criar comitês que treinassem voluntários, em tempos de paz, para socorrer feridos na guerra.",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/movimento-internacional/",
+    "alvo": "/noticias/crescente-vermelho-o-que-e-e-por-que-existe/",
+    "ancora": "crescente vermelho",
+    "frase": "O Movimento usa três emblemas: a cruz vermelha, o crescente vermelho e o cristal vermelho.",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/emblema/",
+    "alvo": "/noticias/henry-dunant-quem-foi-o-fundador-da-cruz-vermelha/",
+    "ancora": "Henry Dunant",
+    "frase": "Em 24 de junho de 1859, o suíço Henry Dunant viu em Solferino, na Itália, dezenas de milhares de soldados feridos ou mortos abandonados no campo, e em 1862 publicou Lembrança de Solferino.",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/emblema/",
+    "alvo": "/noticias/crescente-vermelho-o-que-e-e-por-que-existe/",
+    "ancora": "crescente vermelho",
+    "frase": "As Convenções de Genebra reconhecem hoje três emblemas, com o mesmo valor: a cruz vermelha (1864), o crescente vermelho (1929) e o cristal vermelho (2005).",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/emblema/",
+    "alvo": "/noticias/cristal-vermelho-o-terceiro-emblema-do-movimento/",
+    "ancora": "cristal vermelho",
+    "frase": "As Convenções de Genebra reconhecem hoje três emblemas, com o mesmo valor: a cruz vermelha (1864), o crescente vermelho (1929) e o cristal vermelho (2005).",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/historia/",
+    "alvo": "/noticias/henry-dunant-quem-foi-o-fundador-da-cruz-vermelha/",
+    "ancora": "Henri Dunant",
+    "frase": "Suas cores invertem as do pavilhão suíço, em homenagem à Suíça, país de Henri Dunant, idealizador do Movimento",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/historia/",
+    "alvo": "/noticias/ana-nery-quem-foi/",
+    "ancora": "Ana Nery",
+    "frase": "A festa de entrega de diplomas e braçais era realizada todo ano em maio, em homenagem a Florence Nightingale e a Ana Nery (12 e 20 de maio)",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/historia/",
+    "alvo": "/noticias/escola-de-enfermagem-da-cruz-vermelha-no-rio-a-historia/",
+    "ancora": "Escola de Enfermagem",
+    "frase": "Cirurgião ortopedista, foi professor da Escola de Enfermagem e diretor do Hospital da CVB, e senador pelo Amazonas.",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/en/news/henry-dunant-who-was-the-founder-of-the-red-cross/",
+    "alvo": "/en/who-founded-the-red-cross/",
+    "ancora": "founder, or father, of the Red Cross",
+    "frase": "This is why Dunant is called the founder, or father, of the Red Cross: the idea that brought people together was his, the book that spread it was his, and so was the initial impetus for the Committee.",
+    "onde": "traducao"
+   },
+   {
+    "origem": "/en/news/henry-dunant-who-was-the-founder-of-the-red-cross/",
+    "alvo": "/en/international-humanitarian-law/",
+    "ancora": "International Humanitarian Law",
+    "frase": "In 1864, the first Geneva Convention turned the ideas in the book into a treaty and became the foundation of modern International Humanitarian Law.",
+    "onde": "traducao"
+   },
+   {
+    "origem": "/en/news/icrc-what-is-the-international-committee-of-the-red-cross/",
+    "alvo": "/en/international-humanitarian-law/",
+    "ancora": "international humanitarian law",
+    "frase": "In 1864, the first Geneva Convention turned those ideas into a treaty and became the basis of modern international humanitarian law.",
+    "onde": "traducao"
+   },
+   {
+    "origem": "/en/news/geneva-conventions-what-they-are-and-what-they-protect/",
+    "alvo": "/en/international-humanitarian-law/",
+    "ancora": "international humanitarian law (IHL)",
+    "frase": "According to the International Committee of the Red Cross (ICRC), the Geneva Conventions and their Additional Protocols are the core of international humanitarian law (IHL), the branch of international law that regulates the conduct of armed conflict and seeks to limit its effects.",
+    "onde": "traducao"
+   },
+   {
+    "origem": "/en/who-founded-the-red-cross/",
+    "alvo": "/en/news/henry-dunant-who-was-the-founder-of-the-red-cross/",
+    "ancora": "Henry Dunant",
+    "frase": "The Red Cross was founded by Henry Dunant (1828–1910), a Swiss businessman from Geneva, together with four other citizens of the city.",
+    "onde": "traducao"
+   },
+   {
+    "origem": "/noticias/henry-dunant-quem-foi-o-fundador-da-cruz-vermelha/",
+    "alvo": "/noticias/batalha-de-solferino-a-origem-da-cruz-vermelha/",
+    "ancora": "Batalha de Solferino",
+    "frase": "Em 24 de junho de 1859, Dunant chegou ao norte da Itália no mesmo dia da Batalha de Solferino.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/henry-dunant-quem-foi-o-fundador-da-cruz-vermelha/",
+    "alvo": "/noticias/convencoes-de-genebra-o-que-sao-e-o-que-protegem/",
+    "ancora": "primeira Convenção de Genebra",
+    "frase": "Em 1864, a primeira Convenção de Genebra transformou as ideias do livro em tratado e se tornou a base do Direito Internacional Humanitário moderno.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/henry-dunant-quem-foi-o-fundador-da-cruz-vermelha/",
+    "alvo": "/direito-internacional-humanitario/",
+    "ancora": "Direito Internacional Humanitário",
+    "frase": "Em 1864, a primeira Convenção de Genebra transformou as ideias do livro em tratado e se tornou a base do Direito Internacional Humanitário moderno.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/cicv-o-que-e-o-comite-internacional-da-cruz-vermelha/",
+    "alvo": "/noticias/henry-dunant-quem-foi-o-fundador-da-cruz-vermelha/",
+    "ancora": "Henry Dunant",
+    "frase": "Em 24 de junho de 1859, o empresário suíço Henry Dunant presenciou as consequências da batalha de Solferino, no norte da Itália, e ajudou a organizar o socorro às pessoas feridas, com apoio da população local.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/cicv-o-que-e-o-comite-internacional-da-cruz-vermelha/",
+    "alvo": "/noticias/batalha-de-solferino-a-origem-da-cruz-vermelha/",
+    "ancora": "batalha de Solferino",
+    "frase": "Em 24 de junho de 1859, o empresário suíço Henry Dunant presenciou as consequências da batalha de Solferino, no norte da Itália, e ajudou a organizar o socorro às pessoas feridas, com apoio da população local.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/cicv-o-que-e-o-comite-internacional-da-cruz-vermelha/",
+    "alvo": "/noticias/convencoes-de-genebra-o-que-sao-e-o-que-protegem/",
+    "ancora": "Convenções de Genebra",
+    "frase": "O CICV atua no plano internacional, com base nas Convenções de Genebra.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/batalha-de-solferino-a-origem-da-cruz-vermelha/",
+    "alvo": "/noticias/convencoes-de-genebra-o-que-sao-e-o-que-protegem/",
+    "ancora": "primeira Convenção de Genebra",
+    "frase": "Três anos depois, ele publicou o livro *Lembrança de Solferino*, cujas ideias levaram à criação da Cruz Vermelha e da primeira Convenção de Genebra.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/crescente-vermelho-o-que-e-e-por-que-existe/",
+    "alvo": "/noticias/o-que-e-crime-de-guerra/",
+    "ancora": "crime de guerra",
+    "frase": "Um ataque deliberado a pessoa, edifício ou equipamento que exiba o emblema protetor é crime de guerra segundo o Direito Internacional.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/crescente-vermelho-o-que-e-e-por-que-existe/",
+    "alvo": "/noticias/cristal-vermelho-o-terceiro-emblema-do-movimento/",
+    "ancora": "cristal vermelho",
+    "frase": "Existe ainda um terceiro emblema, criado em 2005: o cristal vermelho.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/cristal-vermelho-o-terceiro-emblema-do-movimento/",
+    "alvo": "/direito-internacional-humanitario/",
+    "ancora": "direito internacional humanitário",
+    "frase": "Ele é o sinal visível da proteção dada pelo direito internacional humanitário, em especial pelas Convenções de Genebra e seus Protocolos Adicionais.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/cristal-vermelho-o-terceiro-emblema-do-movimento/",
+    "alvo": "/noticias/protocolos-adicionais-as-convencoes-de-genebra/",
+    "ancora": "Protocolo Adicional III",
+    "frase": "Foi criado em dezembro de 2005, quando os governos adotaram o Protocolo Adicional III às Convenções de Genebra.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/protocolos-adicionais-as-convencoes-de-genebra/",
+    "alvo": "/noticias/cristal-vermelho-o-terceiro-emblema-do-movimento/",
+    "ancora": "cristal vermelho",
+    "frase": "O terceiro Protocolo, de 2005, cria o cristal vermelho.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/protocolos-adicionais-as-convencoes-de-genebra/",
+    "alvo": "/noticias/crescente-vermelho-o-que-e-e-por-que-existe/",
+    "ancora": "crescente vermelho",
+    "frase": "O que o Protocolo III acrescenta? Ele cria o cristal vermelho, que tem o mesmo estatuto da cruz vermelha e do crescente vermelho.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/protocolos-adicionais-as-convencoes-de-genebra/",
+    "alvo": "/principios-fundamentais/",
+    "ancora": "Princípios Fundamentais",
+    "frase": "Conhecer essas regras ajuda a entender por que o emblema e os Princípios Fundamentais importam.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/lei-do-voluntariado-o-que-diz-a-lei-9608/",
+    "alvo": "/noticias/voluntario-recebe-salario-o-que-diz-a-lei/",
+    "ancora": "não recebe salário",
+    "frase": "Por isso, o voluntário não recebe salário, e a entidade não assume com ele as obrigações de uma relação de emprego.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/lei-do-voluntariado-o-que-diz-a-lei-9608/",
+    "alvo": "/cbfi/",
+    "ancora": "CBFI",
+    "frase": "Quem é aceito faz o CBFI, o curso de formação inicial dos voluntários, que não tem custo.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/idade-minima-para-ser-voluntario/",
+    "alvo": "/noticias/termo-de-adesao-de-voluntario-o-que-e-e-o-que-deve-ter/",
+    "ancora": "termo de adesão",
+    "frase": "O texto não menciona idade, e o artigo 2º trata apenas do termo de adesão, que deve trazer o objeto e as condições do serviço.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/idade-minima-para-ser-voluntario/",
+    "alvo": "/noticias/voluntario-recebe-salario-o-que-diz-a-lei/",
+    "ancora": "atividade não remunerada",
+    "frase": "A Lei nº 9.608/1998 define serviço voluntário como a atividade não remunerada, prestada por pessoa física a entidade pública de qualquer natureza ou a instituição privada de fins não lucrativos.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/voluntariado-depois-dos-60/",
+    "alvo": "/noticias/termo-de-adesao-de-voluntario-o-que-e-e-o-que-deve-ter/",
+    "ancora": "termo de adesão",
+    "frase": "A Lei do Voluntariado prevê o termo de adesão, com o objeto e as condições do serviço.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/voluntariado-depois-dos-60/",
+    "alvo": "/noticias/lei-do-voluntariado-o-que-diz-a-lei-9608/",
+    "ancora": "Lei do Voluntariado",
+    "frase": "Existe idade máxima para ser voluntário? A Lei do Voluntariado não fixa idade máxima.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/voluntariado-depois-dos-60/",
+    "alvo": "/noticias/voluntario-recebe-salario-o-que-diz-a-lei/",
+    "ancora": "atividade não remunerada",
+    "frase": "A Lei nº 9.608/1998 define o serviço voluntário como a atividade não remunerada prestada a entidade pública ou a instituição privada sem fins lucrativos.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/voluntariado-conta-como-horas-complementares/",
+    "alvo": "/noticias/termo-de-adesao-de-voluntario-o-que-e-e-o-que-deve-ter/",
+    "ancora": "termo de adesão",
+    "frase": "O artigo 2º prevê o termo de adesão, que deve trazer o objeto e as condições do serviço.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/beneficios-do-voluntariado/",
+    "alvo": "/noticias/voluntario-recebe-salario-o-que-diz-a-lei/",
+    "ancora": "atividade não remunerada",
+    "frase": "O serviço voluntário é, pela Lei nº 9.608/1998, uma atividade não remunerada, prestada a entidade pública ou a instituição privada sem fins lucrativos, e não cria vínculo empregatício nem obrigação trabalhista ou previdenciária.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/beneficios-do-voluntariado/",
+    "alvo": "/noticias/lei-do-voluntariado-o-que-diz-a-lei-9608/",
+    "ancora": "Lei nº 9.608/1998",
+    "frase": "Voluntariado conta como emprego ou experiência profissional? Não gera vínculo de emprego, conforme a Lei nº 9.608/1998.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/termo-de-adesao-de-voluntario-o-que-e-e-o-que-deve-ter/",
+    "alvo": "/noticias/voluntario-recebe-salario-o-que-diz-a-lei/",
+    "ancora": "atividade não remunerada",
+    "frase": "O serviço voluntário é atividade não remunerada e, segundo a lei, não gera vínculo de emprego nem obrigação trabalhista ou previdenciária.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/termo-de-adesao-de-voluntario-o-que-e-e-o-que-deve-ter/",
+    "alvo": "/cbfi/",
+    "ancora": "CBFI",
+    "frase": "Pela página da Filial, o termo vem depois do cadastro, da ficha de entrevista e do CBFI, o curso de formação inicial, que não tem custo.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/trabalho-voluntario-no-brasil-o-que-dizem-os-numeros/",
+    "alvo": "/cbfi/",
+    "ancora": "CBFI",
+    "frase": "Na Cruz Vermelha Brasileira Rio de Janeiro, quem quer atuar começa pelo cadastro e passa pela formação inicial dos voluntários, o CBFI, que não tem custo.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/hospital-da-cruz-vermelha-no-rio-de-janeiro-a-historia/",
+    "alvo": "/noticias/escola-de-enfermagem-da-cruz-vermelha-no-rio-a-historia/",
+    "ancora": "primeira escola de enfermagem da instituição",
+    "frase": "A página de história da Filial informa que o Hospital da CVB recebeu o nome de Getúlio dos Santos, em referência ao capitão-médico que dirigiu a primeira escola de enfermagem da instituição.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/cruz-vermelha-brasileira-na-primeira-guerra/",
+    "alvo": "/noticias/escola-de-enfermagem-da-cruz-vermelha-no-rio-a-historia/",
+    "ancora": "Escola de Enfermagem",
+    "frase": "Em 1918, a Escola de Enfermagem foi transformada em local de isolamento durante a gripe espanhola.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/cruz-vermelha-brasileira-na-primeira-guerra/",
+    "alvo": "/noticias/cicv-o-que-e-o-comite-internacional-da-cruz-vermelha/",
+    "ancora": "Comitê Internacional da Cruz Vermelha",
+    "frase": "Segundo o Centro de Memória da Cruz Vermelha Brasileira, a instituição arrecadou recursos e os enviou ao Comitê Internacional da Cruz Vermelha, em Genebra, para o atendimento a feridos dos países envolvidos.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/neutralidade-da-cruz-vermelha-na-pratica/",
+    "alvo": "/noticias/federacao-internacional-da-cruz-vermelha-o-que-e/",
+    "ancora": "Federação Internacional",
+    "frase": "Para entender como o CICV, a Federação Internacional e as Sociedades Nacionais se organizam, veja o que é o Movimento Internacional da Cruz Vermelha e do Crescente Vermelho e o artigo sobre o CICV, o Comitê Internacional da Cruz Vermelha.",
+    "onde": "materia-palacio"
+   }
+  ],
+  "atualizar": [
+   {
+    "pagina": "/en/news/henry-dunant-who-was-the-founder-of-the-red-cross/",
+    "onde": "traducao",
+    "prioridade": 1,
+    "dados": "7.755 aparições, 17 cliques, posição 5,1 (CTR 0,2%)",
+    "buscas": [
+     "henry dunant (3.064 aparições, posição 2,3, 9 cliques)",
+     "founder of red cross (593, 9,0)",
+     "red cross founder (366, 8,9)",
+     "henri dunant (297, 1,3)",
+     "jean henry dunant (294, 1,8)",
+     "henry dunant red cross (171, 4,4)",
+     "father of red cross (146, 8,8)"
+    ],
+    "diagnostico": "A busca pelo nome é respondida no próprio Google (painel lateral), e por isso a posição 2 quase não dá clique. As buscas por \"founder\" ficam na posição 9, sem clique, e disputam com o guia /en/who-founded-the-red-cross/, que foi feito para elas. O titulo_seo \"Henry Dunant: who founded the Red Cross\" puxa justamente essas buscas. A página não tem no alto um resumo com as datas. Ela liga para o CICV em português (/noticias/cicv-…) quando existe a versão em inglês, e não liga nem para o guia do fundador nem para o guia de DIH em inglês. O H1 e o slug continuam com \"founder\"; muda só o titulo_seo.",
+    "titulo_atual": "Henry Dunant: who founded the Red Cross",
+    "titulo_novo": "Henry Dunant (1828–1910): Life, Solferino and the Red Cross",
+    "resumo_novo": "Henry Dunant (1828–1910), the Swiss businessman who saw Solferino, co-founded the ICRC in Geneva in 1863 and won the first Nobel Peace Prize, in 1901.",
+    "abertura_nova": "Henry Dunant (1828–1910) was a Swiss businessman from Geneva, known as the father of the Red Cross. On 24 June 1859, after the Battle of Solferino, in northern Italy, he saw some 40,000 soldiers lying dead or wounded and organised local people to care for them. His book A Memory of Solferino (1862) led to the International Committee of the Red Cross, founded in Geneva on 17 February 1863 by Dunant and four other citizens, and to the first Geneva Convention, in 1864. In 1901 he received the first Nobel Peace Prize.",
+    "acrescentar": [
+     "Link para o guia /en/who-founded-the-red-cross/ em \"founder, or father, of the Red Cross\" (ver links).",
+     "Trocar o link de \"International Committee of the Red Cross (ICRC)\", que hoje vai para /noticias/cicv-o-que-e-o-comite-internacional-da-cruz-vermelha/ (em português), por /en/news/icrc-what-is-the-international-committee-of-the-red-cross/.",
+     "Link para /en/international-humanitarian-law/ em \"International Humanitarian Law\" (ver links).",
+     "Trocar \"thousands of people were wounded\" pelo número do CICV (ver numeros)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Born in Geneva on 8 May 1828; known as the father of the Red Cross; businessman",
+      "url": "https://www.icrc.org/pt/document/henry-dunant-biografia"
+     },
+     {
+      "afirmacao": "Some 40,000 soldiers dead or wounded at Solferino on 24 June 1859; Dunant organised relief with the local population; A Memory of Solferino published in 1862; ICRC founded on 17 February 1863 by Dunant and four other citizens of Geneva; first Geneva Convention in 1864",
+      "url": "https://www.icrc.org/pt/quem-somos/historia/160-anos-humanidade"
+     },
+     {
+      "afirmacao": "First Nobel Peace Prize in 1901, shared with Frédéric Passy; died on 30 October 1910 in Heiden",
+      "url": "https://www.nobelprize.org/prizes/peace/1901/dunant/facts/"
+     }
+    ]
+   },
+   {
+    "pagina": "/en/news/basic-first-aid-course-what-to-do-in-the-first-minutes/",
+    "onde": "traducao",
+    "prioridade": 1,
+    "dados": "6.281 aparições, 0 clique, posição 8,4",
+    "buscas": [
+     "first aid classes near me (5.634 aparições, posição 8,1; não é alvo)",
+     "how to start first aid (281, 10,3)",
+     "how to learn first aid (9, 6,8)"
+    ],
+    "diagnostico": "O título promete um curso (\"First Aid Course at the Red Cross in Rio\"), e o Google mostra a página a quem procura aula perto de casa, fora do Brasil. Essa pessoa nunca vai clicar num curso presencial no Centro do Rio. A busca que a página pode atender é a informativa (\"how to start first aid\"), mas o primeiro parágrafo não diz o que fazer: só diz que um curso ensina. A revisão de 16/11 já recomendava um título de guia, e ele não foi trocado. O texto já diz, mais abaixo, para conferir a segurança da cena e chamar ajuda, mas sem fonte.",
+    "titulo_atual": "First Aid Course at the Red Cross in Rio: the basics",
+    "titulo_novo": "First Aid Basics: What to Do in the First Minutes",
+    "resumo_novo": "What to do in the first minutes of an emergency: check that the scene is safe, call for help (192 or 193 in Brazil) and give only the care you know.",
+    "abertura_nova": "In the first minutes of an emergency, do three things. First, make sure the scene is safe for you: traffic, fire, electrical wires. Second, call for help as soon as you think it is needed. In Brazil, call 192 for the SAMU ambulance service, free and 24 hours a day, or 193 for the fire brigade. If you call from a mobile, put it on speaker and keep helping while you talk. Third, give only the care you know until help arrives. A basic first aid course teaches these steps with hands-on practice.",
+    "acrescentar": [
+     "A seção sobre o curso fica mais abaixo, como está hoje, dizendo às claras que o curso é da Escola de Educação e Saúde e é presencial.",
+     "Acrescentar a diretriz da IFRC às \"Sources and references\": hoje a página não cita fonte para conferir a segurança da cena nem para ligar no viva-voz."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "First aid providers must assess their own safety first; they should access emergency medical services as soon as they think help is needed and, on a phone, keep giving care using the speaker",
+      "url": "https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf"
+     },
+     {
+      "afirmacao": "SAMU 192 is free, reached on 192, and works 24 hours a day, 7 days a week",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192"
+     },
+     {
+      "afirmacao": "In an emergency in Rio de Janeiro, the fire brigade (CBMERJ) is called on 193",
+      "url": "https://www.cbmerj.rj.gov.br/"
+     }
+    ]
+   },
+   {
+    "pagina": "/emblema/",
+    "onde": "pagina-deste-site",
+    "prioridade": 1,
+    "dados": "1.824 aparições, 7 cliques, posição 6,8",
+    "buscas": [
+     "cruz vermelha simbolo (29, posição 9,4)",
+     "simbolo cruz vermelha (28, 9,2)",
+     "simbolo da cruz vermelha (20, 9,8)",
+     "simbolo hospital (10, 4,0)",
+     "logo cruz vermelha (8, 7,9)",
+     "placa cruz vermelha significado (5, 7,8) e placa com cruz vermelha significado (2, 8,0)",
+     "logo da cruz vermelha (5, 7,8)"
+    ],
+    "diagnostico": "As pessoas procuram \"símbolo\", \"logo\" e o significado da \"placa\" com cruz vermelha. O título e o H1 falam de \"emblemas\", no plural, e do \"mundo\", e o título usa \"Cruz Vermelha RJ\". O lead diz que a cruz \"não é marca nem enfeite\", mas não diz em palavras simples o que ela significa, quem pode usar e que hospital e farmácia usam outro sinal. Tudo isso já está na página, com fonte, só que mais abaixo (seções \"quem-pode\" e \"nao-confunda\"). A página também cita Dunant, o crescente e o cristal sem ligar para as matérias. A revisão de 16/11 já pedia um título mais direto. Mudar em site/institucional.json (titulo_seo, descricao_seo, h1, lead) e gerar de novo.",
+    "titulo_atual": "Emblemas da Cruz Vermelha: símbolos e uso – Cruz Vermelha RJ",
+    "titulo_novo": "Símbolo da Cruz Vermelha: o que significa e quem pode usar",
+    "resumo_novo": "A cruz vermelha sobre fundo branco é um sinal de proteção, não logotipo nem sinal de hospital. O que significa, os 3 emblemas e quem pode usar no Brasil.",
+    "abertura_nova": "O símbolo da Cruz Vermelha é uma cruz vermelha sobre fundo branco. Não é logotipo nem sinal de hospital ou farmácia: é um emblema de proteção, previsto nas Convenções de Genebra, que numa guerra identifica quem socorre e quem é socorrido. Existem três emblemas com o mesmo valor: a cruz, o crescente e o cristal vermelhos. No Brasil, podem usar a cruz os serviços de saúde das Forças Armadas, a Cruz Vermelha Brasileira e suas filiais e organismos internacionais como o CICV. O uso por particulares e empresas é proibido.",
+    "acrescentar": [
+     "H1: \"O símbolo da Cruz Vermelha: significado, emblemas e uso\".",
+     "Logo depois do lead, uma linha para \"placa com cruz vermelha\" e \"símbolo de hospital\", com link âncora para a seção \"Não confunda\": hospital usa o bastão serpentário vermelho (Lei 3.960/1961), e caixa ou posto de primeiros socorros usa o sinal ISO 7010 E003. As duas informações já estão na página, com fonte.",
+     "Links para as matérias de Henry Dunant, do crescente e do cristal vermelho (ver links).",
+     "Trocar \"dezenas de milhares de soldados\" pelo número do CICV (ver numeros)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "O emblema é um sinal de proteção (uso protetor e uso indicativo)",
+      "url": "https://www.icrc.org/pt/nossos-emblemas"
+     },
+     {
+      "afirmacao": "Os emblemas significam, numa palavra, proteção, e não têm significado religioso",
+      "url": "https://www.icrc.org/en/document/red-cross-red-crescent-and-red-crystal-what-do-they-mean-one-word-protection"
+     },
+     {
+      "afirmacao": "Quem pode usar o emblema (Primeira Convenção, arts. 38, 39 e 44) e proibição do uso por particulares e casas comerciais (art. 53)",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/d42121.htm"
+     },
+     {
+      "afirmacao": "Em tempo de paz, só as sociedades da Cruz Vermelha regularmente fundadas podem usar o nome e o sinal (art. 2º)",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto/historicos/dpl/dpl2380-1910.htm"
+     },
+     {
+      "afirmacao": "Entidades de saúde usam o bastão serpentário vermelho sobre fundo branco",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/1950-1969/l3960.htm"
+     },
+     {
+      "afirmacao": "Cristal vermelho em vigor no Brasil (Protocolo III)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/decreto/d7196.htm"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/lei-do-voluntariado-o-que-diz-a-lei-9608/",
+    "onde": "materia-palacio",
+    "prioridade": 1,
+    "dados": "1.210 aparições, 9 cliques, posição 6,4",
+    "buscas": [
+     "lei do voluntariado (96, posição 10,0)",
+     "lei nº 9.608/1998 (47, 9,9)",
+     "lei 9.608/1998 (22, 9,7)",
+     "lei de voluntariado (12, 9,4)",
+     "lei voluntariado (11, 10,4)",
+     "lei 9608 (10, 10,7)",
+     "lei do voluntariado atualizada (5, 7,2)",
+     "tem alguma ajuda de custo? (1, 9,0)"
+    ],
+    "diagnostico": "A abertura já responde em menos de 100 palavras, e o título já começa pela busca e traz o número da lei; por isso fica. A busca principal está no pé da primeira página (posição 10), e o que mais falta são links: nenhuma página institucional liga para cá, e a matéria \"depois dos 60\" também não. A mudança de 2016 aparece numa frase só (\"A redação atual vem da Lei nº 13.297, de 2016\"), e quem busca \"atualizada\" ou \"ajuda de custo\" não acha a resposta. A matéria ainda diz que o termo de adesão \"terá um artigo próprio neste site\", e esse artigo já existe. Ela também não liga para a matéria do salário nem para a página do CBFI.",
+    "titulo_atual": "Lei do voluntariado: o que diz a Lei 9.608/1998",
+    "titulo_novo": "",
+    "resumo_novo": "A Lei 9.608/1998, com a redação de 2016, em linguagem simples: o que é serviço voluntário, por que não há salário, o termo de adesão e o ressarcimento.",
+    "abertura_nova": "",
+    "acrescentar": [
+     "Transformar a frase sobre a Lei 13.297/2016 numa seção curta, \"A lei mudou?\": o art. 1º tem a redação dada pela Lei nº 13.297/2016, que trocou \"assistência social, inclusive mutualidade\" por \"assistência à pessoa\". O art. 3º-A, incluído pela Lei nº 10.748/2003, autorizava a União a pagar, por até seis meses, um auxílio de até R$ 150 a voluntários de 16 a 24 anos de famílias com renda per capita de até meio salário mínimo. Esse artigo foi revogado pela Lei nº 11.692/2008. Hoje a lei não prevê auxílio, só o ressarcimento de despesas do art. 3º.",
+     "Na seção \"O termo de adesão\", trocar \"O conteúdo do termo e o que costuma constar nele terão um artigo próprio neste site\" por uma frase com link para /noticias/termo-de-adesao-de-voluntario-o-que-e-e-o-que-deve-ter/. É o único link desta matéria para o termo.",
+     "Pergunta frequente: \"A lei do voluntariado foi atualizada?\", com a resposta acima.",
+     "Links para o salário e para o CBFI (ver links). O título não muda, então a editoria (Voluntariado) e o convite do fim também não."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Texto compilado da Lei 9.608/1998: art. 1º com redação da Lei 13.297/2016 (antes, \"assistência social, inclusive mutualidade\"); art. 3º-A incluído pela Lei 10.748/2003 (auxílio de até R$ 150, de 16 a 24 anos, renda per capita de até meio salário mínimo, até seis meses) e revogado pela MP 411/2007 e pela Lei 11.692/2008; ressarcimento no art. 3º",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9608.htm"
+     }
+    ]
+   },
+   {
+    "pagina": "/voluntariado/",
+    "onde": "pagina-deste-site",
+    "prioridade": 1,
+    "dados": "603 aparições, 40 cliques, posição 8,9 (CTR 6,6%)",
+    "buscas": [
+     "red cross volunteer (17, posição 2,1)",
+     "cbfi cruz vermelha (10, 10,2)",
+     "socorrista voluntário (4, 2,5, 1 clique)",
+     "como trabalhar na cruz vermelha (4, 3,5)",
+     "voluntariado cruz vermelha (3, 3,0, 2 cliques)",
+     "voluntario cruz vermelha (3, 7,0, 2 cliques)",
+     "voluntariado rj (7, 74,7)",
+     "trabalho voluntario rj (10, 81,0)"
+    ],
+    "diagnostico": "É a página que mais converte no assunto: quem a vê clica. O título usa \"Cruz Vermelha RJ\", que a convenção de nome não aceita, e não começa pela busca (\"como ser voluntário\"). O lead não diz os passos nem a regra que mais filtra (só para quem mora na cidade do Rio, com 24 idas à sede em 6 meses); isso só aparece depois do sumário. A página explica a lei e o termo de adesão sem ligar para as matérias que são as principais dessas buscas. O ressarcimento de despesas fica de fora de propósito, conforme a nota interna de 11/10/2026, para não criar expectativa de ajuda de custo; por isso não há link para a matéria do salário. Mudar em site/institucional.json e gerar de novo.",
+    "titulo_atual": "Seja voluntário no Rio de Janeiro – Cruz Vermelha RJ",
+    "titulo_novo": "Como ser voluntário da Cruz Vermelha no Rio de Janeiro",
+    "resumo_novo": "Voluntário da Cruz Vermelha no Rio: não precisa ser da saúde. Cadastro, entrevista, CBFI gratuito (4 turmas por ano) e termo de adesão. Só para a capital.",
+    "abertura_nova": "Para ser voluntário da Cruz Vermelha Brasileira Rio de Janeiro, faça o cadastro no formulário oficial. A equipe do voluntariado entra em contato pelo WhatsApp para a ficha de entrevista, e quem é aceito faz o CBFI, a formação inicial gratuita, que abre quatro vezes por ano. Não é preciso ser da área da saúde: a filial forma os próprios voluntários. O voluntariado é presencial e só para quem mora na cidade do Rio: são 24 idas à sede, no Centro, em 6 meses.",
+    "acrescentar": [
+     "Links para a lei do voluntariado e para o termo de adesão (ver links).",
+     "Trocar a âncora \"veja como participar\" (link para /cbfi/) por \"veja como participar do CBFI\".",
+     "A abertura não traz data de entrada (janeiro de 2027 ou próxima turma), para não envelhecer; as datas continuam nos blocos data-cbfi.",
+     "Todos os dados da abertura já estão na página e na nota interna de 09/11/2026 (cadastro, contato pelo WhatsApp, ficha de entrevista, CBFI quatro vezes por ano, só a capital, 24 idas em 6 meses)."
+    ],
+    "fontes": []
+   },
+   {
+    "pagina": "/direito-internacional-humanitario/",
+    "onde": "pagina-deste-site",
+    "prioridade": 1,
+    "dados": "281 aparições, 0 clique, posição 11,1",
+    "buscas": [
+     "direito humanitário (25, posição 30,8)",
+     "direito internacional humanitário (15, 23,8)",
+     "dih (13, 7,4)",
+     "significado de dih (5, 8,8)",
+     "oq e dih / oque e dih / oque significa dih / o que e dih / o que é dih (18, posições 6,2 a 10,3)"
+    ],
+    "diagnostico": "As buscas que chegam perto da primeira página são pela sigla: \"o que é dih\", \"significado de dih\". O título começa pelo nome por extenso e termina em \"Cruz Vermelha RJ\". O lead não diz que DIH é a sigla. O H1 (\"Direito Internacional Humanitário e Convenções de Genebra\") disputa \"convenção de genebra\" com a matéria principal dessa busca. A página não liga para nenhuma matéria de DIH (Convenções, Protocolos, armas, crime de guerra). Mudar em site/institucional.json e gerar de novo.",
+    "titulo_atual": "Direito Internacional Humanitário (DIH) – Cruz Vermelha RJ",
+    "titulo_novo": "DIH: o que é o Direito Internacional Humanitário",
+    "resumo_novo": "DIH é a sigla de Direito Internacional Humanitário: as regras que limitam os efeitos da guerra. O que protege, as Convenções de Genebra e os tratados no Brasil.",
+    "abertura_nova": "DIH é a sigla de Direito Internacional Humanitário: o conjunto de regras que, por razões humanitárias, limita os efeitos dos conflitos armados. Ele protege quem não participa dos combates, como civis e profissionais de saúde, e quem deixou de participar, como feridos e prisioneiros. Também restringe as armas e os métodos de guerra. Seu núcleo são as quatro Convenções de Genebra de 1949, que o Brasil promulgou em 1957. Aqui a filial explica, em linguagem simples, quais tratados o Brasil adotou e por que a Cruz Vermelha ajuda a divulgá-lo.",
+    "acrescentar": [
+     "H1: \"Direito Internacional Humanitário (DIH): o que é\".",
+     "Parágrafo curto \"E quando as regras são violadas?\": as violações graves do DIH são crimes de guerra, e os responsáveis devem ser julgados. Link para /noticias/o-que-e-crime-de-guerra/ em \"crimes de guerra\". Com esse, a página fica com três links novos (Convenções, armas e crime de guerra).",
+     "Links para Convenções de Genebra e armas proibidas (ver links)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Definição do DIH: conjunto de normas que, por motivos humanitários, busca limitar os efeitos dos conflitos armados e protege quem não participa ou já não participa das hostilidades",
+      "url": "https://www.icrc.org/pt/document/o-que-e-o-direito-internacional-humanitario"
+     },
+     {
+      "afirmacao": "Promulgação das quatro Convenções de Genebra de 12 de agosto de 1949 no Brasil, pelo Decreto nº 42.121, de 1957",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/d42121.htm"
+     },
+     {
+      "afirmacao": "Violar proibições do DIH pode constituir crime de guerra",
+      "url": "https://www.icrc.org/pt/document/perguntas-frequentes-sobre-normas-guerra"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/armas-proibidas-em-guerra-o-que-diz-o-dih/",
+    "onde": "materia-palacio",
+    "prioridade": 1,
+    "dados": "383 aparições, 2 cliques, posição 5,9",
+    "buscas": [
+     "armas proibidas em guerra (72, posição 5,1)",
+     "armas proibidas na guerra (31, 4,9)",
+     "armas de guerra proibidas (19, 7,8)",
+     "armas proibidas (7, 7,6)"
+    ],
+    "diagnostico": "A busca pede uma lista (\"quais armas?\"). As primeiras 100 palavras falam do princípio, e as armas só aparecem nomeadas na terceira seção. Quem lê o resultado não vê a resposta e não clica (CTR de 0,5% na posição 5).",
+    "titulo_atual": "Armas proibidas em guerra: o que diz o DIH",
+    "titulo_novo": "Armas proibidas em guerra: quais são, segundo o DIH",
+    "resumo_novo": "Armas químicas e biológicas, minas antipessoal e balas que se expandem estão proibidas em guerra. Veja os tratados de cada proibição e o que diz o CICV.",
+    "abertura_nova": "São proibidas em guerra, por tratados internacionais, as armas químicas e biológicas, as minas antipessoal e os projéteis explosivos e as balas que se expandem. Outras armas, como diversos tipos de munição convencional, têm o uso restringido. A regra de fundo é do Direito Internacional Humanitário (DIH): quem participa de um conflito não tem direito ilimitado de escolher armas e métodos. Segundo o Comitê Internacional da Cruz Vermelha (CICV), essas normas existem para reduzir o sofrimento de quem é atingido pela guerra.",
+    "acrescentar": [
+     "Pergunta frequente \"Quais armas são proibidas em guerra?\", com a lista e o tratado de cada uma: 1868 e 1899 (projéteis explosivos e balas que se expandem), Protocolo de Genebra de 1925 e as Convenções de Armas Biológicas e Químicas, Convenção de Minas Antipessoal de 1997 e Convenção sobre Certas Armas Convencionais de 1980 (restrição).",
+     "Não afirmar nada sobre munições cluster além do que o CICV diz: a convenção de 2008 vincula só os Estados que a ratificaram.",
+     "O título novo continua com \"guerra\": a editoria (História e Movimento) não muda."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Projéteis explosivos e balas que se expandem (1868 e 1899); gases venenosos e guerra biológica banidos em 1925 e proibição ampliada pelas Convenções de Armas Biológicas e Químicas; a Convenção sobre Certas Armas Convencionais (1980) restringe munições; minas antipessoal proibidas pela Convenção de 1997; munições cluster (2008) vinculam os Estados que a ratificaram; o DIH busca aliviar o sofrimento regulando o armamento",
+      "url": "https://www.icrc.org/pt/direito-e-politicas/armas-e-desarmamento"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/convencoes-de-genebra-o-que-sao-e-o-que-protegem/",
+    "onde": "materia-palacio",
+    "prioridade": 1,
+    "dados": "333 aparições, 1 clique, posição 10,4",
+    "buscas": [
+     "convenção de genebra (30, posição 13,6)",
+     "acordo de genebra (18, 9,9)",
+     "convenções de genebra (15, 14,8)",
+     "convencao de genebra (5, 8,8)",
+     "o que é a convenção de genebra (4, 6,0)",
+     "convenções de genebra de 1949 (3, 11,0)"
+    ],
+    "diagnostico": "As pessoas digitam no singular (\"convenção de genebra\"), e o título está no plural. Três páginas pegam pedaços da mesma busca: os Protocolos Adicionais (\"convenção de genebra\", 10 aparições na 11,0), o guia de DIH (H1 com \"Convenções de Genebra\") e a matéria dos prisioneiros (título que começa por \"Convenção de Genebra\"). Seis matérias já ligam para cá; o que falta é o título casar com a busca.",
+    "titulo_atual": "Convenções de Genebra: o que são e o que protegem",
+    "titulo_novo": "Convenção de Genebra: o que é e o que protege",
+    "resumo_novo": "São quatro Convenções de Genebra, de 12 de agosto de 1949: protegem feridos, náufragos, prisioneiros de guerra e civis. O Brasil as adotou em 1957.",
+    "abertura_nova": "A expressão \"Convenção de Genebra\" costuma se referir às quatro Convenções de Genebra, assinadas em 12 de agosto de 1949. Elas são os tratados mais importantes para limitar os efeitos da guerra. Protegem quem não luta, como civis, profissionais de saúde e trabalhadores humanitários, e quem deixou de lutar: feridos, doentes, náufragos e prisioneiros de guerra. Segundo o CICV, foram ratificadas pelos 196 Estados do planeta. O Brasil as incorporou em 1957, pelo Decreto nº 42.121.",
+    "acrescentar": [
+     "Pergunta frequente \"Quantas Convenções de Genebra existem?\": quatro, de 1949, completadas por três Protocolos Adicionais (dois de 1977 e um de 2005), com link para a matéria dos Protocolos.",
+     "O título novo continua com \"convenção de genebra\", então a editoria (História e Movimento) e o convite não mudam. Inverter no mesmo dia o título da matéria dos prisioneiros (ver abaixo), para os dois não começarem igual."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "As Convenções de Genebra e seus Protocolos são o núcleo do DIH; protegem quem não participa (civis, profissionais de saúde e humanitários) e quem deixou de participar (feridos, doentes, náufragos e prisioneiros de guerra)",
+      "url": "https://www.icrc.org/pt/convencoes-de-genebra-e-o-direito"
+     },
+     {
+      "afirmacao": "As Convenções de Genebra foram ratificadas pelos 196 Estados do planeta",
+      "url": "https://www.icrc.org/pt/document/perguntas-frequentes-sobre-normas-guerra"
+     },
+     {
+      "afirmacao": "Convenções firmadas em Genebra a 12 de agosto de 1949 e promulgadas no Brasil pelo Decreto nº 42.121/1957",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/d42121.htm"
+     },
+     {
+      "afirmacao": "Dois Protocolos Adicionais de 1977 e um terceiro de 2005",
+      "url": "https://www.icrc.org/en/document/additional-protocols-geneva-conventions-1949-factsheet"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/batalha-de-solferino-a-origem-da-cruz-vermelha/",
+    "onde": "materia-palacio",
+    "prioridade": 2,
+    "dados": "688 aparições, 12 cliques, posição 8,2",
+    "buscas": [
+     "batalha de solferino (159, posição 8,8, 2 cliques)",
+     "solferino (60, 12,2)",
+     "batalha de solferino 1859 (30, 8,9)",
+     "batalha solferino (10, 8,7)",
+     "guerra de solferino (8, 10,1)"
+    ],
+    "diagnostico": "A abertura fala em \"milhares de pessoas feridas\", e o número do CICV (cerca de 40 mil, entre mortos e feridos) só aparece na segunda seção. As buscas com \"1859\" somam 36 aparições, e o ano não está no título. Nem a matéria do Dunant nem a do CICV ligam para cá.",
+    "titulo_atual": "Batalha de Solferino: a origem da Cruz Vermelha",
+    "titulo_novo": "Batalha de Solferino (1859): a origem da Cruz Vermelha",
+    "resumo_novo": "Em 24 de junho de 1859, na Itália, cerca de 40 mil soldados mortos ou feridos ficaram sem socorro. O que Henry Dunant viu ali deu origem à Cruz Vermelha.",
+    "abertura_nova": "A Batalha de Solferino foi travada em 24 de junho de 1859, no norte da Itália, entre os exércitos francês e austríaco. Segundo o CICV, cerca de 40 mil soldados mortos ou feridos ficaram abandonados no campo. O empresário suíço Henry Dunant passou por lá e ajudou a organizar o socorro com a população local. Três anos depois, ele publicou o livro *Lembrança de Solferino*, cujas ideias levaram à criação da Cruz Vermelha e da primeira Convenção de Genebra.",
+    "acrescentar": [
+     "Link para a matéria das Convenções de Genebra em \"primeira Convenção de Genebra\" (ver links). A última frase da abertura nova é igual à de hoje, para o link continuar valendo.",
+     "A abertura nova já troca \"milhares de pessoas feridas\" pelo número do CICV; não há outra troca a fazer."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Batalha em 24 de junho de 1859, entre os exércitos francês e austríaco; cerca de 40 mil soldados mortos ou feridos abandonados; socorro organizado com a população civil; livro publicado em 1862",
+      "url": "https://www.icrc.org/pt/quem-somos/historia/160-anos-humanidade"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/crescente-vermelho-o-que-e-e-por-que-existe/",
+    "onde": "materia-palacio",
+    "prioridade": 2,
+    "dados": "595 aparições, 6 cliques, posição 6,1",
+    "buscas": [
+     "crescente vermelho (247, posição 6,7, 1 clique)",
+     "o que é o crescente vermelho (14, 5,6)",
+     "crescente vermelha (13, 6,5)",
+     "cristal vermelho cruz vermelha (7, 3,6)",
+     "crescente vermelho o que significa (1, 5,0)"
+    ],
+    "diagnostico": "A abertura responde bem, e o título já começa pela busca; por isso fica, já que \"o que significa\" só tem 1 aparição. A linha fina pode dar a resposta (emblema de proteção, mesmo valor, 1929). A matéria recebe a busca do cristal vermelho e não liga para a matéria dele. Também fala em crime de guerra sem ligar para a matéria. /movimento-internacional/ e /emblema/ citam o crescente sem link para cá.",
+    "titulo_atual": "Crescente vermelho: o que é e por que existe",
+    "titulo_novo": "",
+    "resumo_novo": "O crescente vermelho é um emblema de proteção, com o mesmo valor da cruz vermelha. O que significa, por que existe e quando foi reconhecido, em 1929.",
+    "abertura_nova": "",
+    "acrescentar": [
+     "Links para cristal vermelho e crime de guerra (ver links). \"Seus Protocolos Adicionais\" também vira link para os Protocolos pela regra automática."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Os emblemas significam proteção e não são símbolos religiosos",
+      "url": "https://www.icrc.org/en/document/red-cross-red-crescent-and-red-crystal-what-do-they-mean-one-word-protection"
+     },
+     {
+      "afirmacao": "Crescente reconhecido na Conferência Diplomática de 1929",
+      "url": "https://www.icrc.org/en/article/history-emblems"
+     }
+    ]
+   },
+   {
+    "pagina": "/en/who-founded-the-red-cross/",
+    "onde": "traducao",
+    "prioridade": 2,
+    "dados": "732 aparições, 3 cliques, posição 11,6",
+    "buscas": [
+     "founder of red cross (18, posição 20,4)",
+     "red cross founder (14, 24,0)",
+     "founder of the red cross (11, 11,5)",
+     "who owns red cross (8, 6,9)",
+     "when was red cross established (7, 43,0)",
+     "red cross foundation date (5, 9,0)",
+     "red cross origin (5, 9,8)"
+    ],
+    "diagnostico": "É a principal de \"who founded the red cross\", mas tem três semanas e só 4 páginas ligam para ela. A notícia do Dunant, ligada por 14 páginas em inglês, fica com essas buscas na posição 9. O título e a abertura já respondem. A única busca perto da primeira página que o guia não responde é \"who owns red cross\" (posição 6,9).",
+    "titulo_atual": "Who Founded the Red Cross? Henry Dunant and the 1863 Origins",
+    "titulo_novo": "",
+    "resumo_novo": "",
+    "abertura_nova": "",
+    "acrescentar": [
+     "Pergunta frequente \"Who owns the Red Cross?\": \"It is not a single organisation with an owner. The International Red Cross and Red Crescent Movement is made up of the ICRC, the IFRC and 191 National Societies, and under the Fundamental Principle of independence each one keeps its autonomy.\" O número 191 é o mesmo que o guia já usa.",
+     "Link de \"Henry Dunant\" para a notícia em inglês, e a notícia ligando para cá (ver links e a atualização da notícia).",
+     "Trocar \"tens of thousands of soldiers\" pelo número do CICV (ver numeros) e acrescentar às \"Sources\" a página do CICV que traz o número e a página sobre o Movimento, que hoje não estão lá."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "The Movement is made up of the ICRC, 191 National Societies and the IFRC",
+      "url": "https://www.icrc.org/pt/sobre-o-movimento-internacional-da-cruz-vermelha-e-do-crescente-vermelho"
+     },
+     {
+      "afirmacao": "Independence is one of the seven Fundamental Principles",
+      "url": "https://www.icrc.org/pt/nossos-principios-fundamentais"
+     },
+     {
+      "afirmacao": "About 40,000 soldiers dead or wounded at Solferino",
+      "url": "https://www.icrc.org/pt/quem-somos/historia/160-anos-humanidade"
+     }
+    ]
+   },
+   {
+    "pagina": "/en/news/icrc-what-is-the-international-committee-of-the-red-cross/",
+    "onde": "traducao",
+    "prioridade": 2,
+    "dados": "717 aparições, 2 cliques, posição 14,9",
+    "buscas": [
+     "icrc (77, posição 27,6)",
+     "what is the icrc (67, 9,4)",
+     "international committee of the red cross (38, 22,8)",
+     "what is icrc (19, 8,9)",
+     "icrc in full (18, 9,7)",
+     "icrc meaning (8, 11,8)",
+     "icrc and ifrc difference e variações (12, 9,5 a 11,0)",
+     "icrc vs red cross (5, 8,4)"
+    ],
+    "diagnostico": "As buscas perto da primeira página pedem o significado da sigla e a diferença para a IFRC. A página responde as duas coisas (na primeira frase e numa seção própria). O título atual já começa por \"What is the ICRC?\" e traz o nome por extenso, que é a resposta de \"icrc in full\" e de \"icrc meaning\"; por isso fica. A descrição não anuncia nem o significado nem a diferença para a IFRC.",
+    "titulo_atual": "What is the ICRC? International Committee of the Red Cross",
+    "titulo_novo": "",
+    "resumo_novo": "ICRC stands for International Committee of the Red Cross, founded in Geneva in 1863. What it does and how it differs from the IFRC and National Societies.",
+    "abertura_nova": "",
+    "acrescentar": [
+     "Link para /en/international-humanitarian-law/ (ver links)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "ICRC founded in Geneva on 17 February 1863",
+      "url": "https://www.icrc.org/pt/quem-somos/historia/160-anos-humanidade"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/henry-dunant-quem-foi-o-fundador-da-cruz-vermelha/",
+    "onde": "materia-palacio",
+    "prioridade": 2,
+    "dados": "1.587 aparições, 8 cliques, posição 4,0",
+    "buscas": [
+     "henry dunant (426, posição 1,6, 2 cliques)",
+     "henri dunant (321, 3,2)",
+     "dunant (80, 4,5)",
+     "fundador da cruz vermelha (38, 6,4)",
+     "quem fundou a cruz vermelha (25, 5,8)",
+     "quem criou a cruz vermelha (16, 5,4)"
+    ],
+    "diagnostico": "A posição já é boa; o CTR é baixo porque o Google responde o nome no próprio resultado. A grafia \"Henri\" tem 321 aparições e não está no texto, que usa \"Henry\" e \"Jean Henry\". A matéria cita Solferino, a primeira Convenção e o DIH sem ligar para as páginas principais deles.",
+    "titulo_atual": "Henry Dunant: quem foi o fundador da Cruz Vermelha",
+    "titulo_novo": "",
+    "resumo_novo": "Henry (ou Henri) Dunant, empresário suíço, fundou a Cruz Vermelha em 1863 com outros quatro cidadãos de Genebra. Recebeu o primeiro Nobel da Paz, em 1901.",
+    "abertura_nova": "Henry Dunant (também grafado Henri Dunant) foi um empresário suíço, nascido em Genebra em 1828, conhecido como o pai da Cruz Vermelha. Em 24 de junho de 1859, depois da Batalha de Solferino, no norte da Itália, viu cerca de 40 mil soldados mortos ou feridos abandonados e ajudou a socorrê-los. Suas ideias levaram à criação do Comitê Internacional da Cruz Vermelha, em 1863, com outros quatro cidadãos de Genebra, e à primeira Convenção de Genebra, em 1864. Em 1901, recebeu o primeiro Nobel da Paz.",
+    "acrescentar": [
+     "Links para Solferino, Convenções de Genebra e DIH (ver links). Os links da Convenção e do DIH ficam na frase de 1864, que a abertura nova não muda.",
+     "Trocar \"havia milhares de pessoas feridas\" pelo número do CICV (ver numeros)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Nascimento em 8 de maio de 1828, em Genebra; conhecido como o pai da Cruz Vermelha",
+      "url": "https://www.icrc.org/pt/document/henry-dunant-biografia"
+     },
+     {
+      "afirmacao": "Cerca de 40 mil soldados mortos ou feridos em Solferino; CICV criado em 17 de fevereiro de 1863 por Dunant e outros quatro cidadãos de Genebra; primeira Convenção em 1864",
+      "url": "https://www.icrc.org/pt/quem-somos/historia/160-anos-humanidade"
+     },
+     {
+      "afirmacao": "Primeiro Nobel da Paz, em 1901",
+      "url": "https://www.nobelprize.org/prizes/peace/1901/dunant/facts/"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/cicv-o-que-e-o-comite-internacional-da-cruz-vermelha/",
+    "onde": "materia-palacio",
+    "prioridade": 2,
+    "dados": "295 aparições, 1 clique, posição 9,1",
+    "buscas": [
+     "cicv (29, posição 9,2)",
+     "cicv brasil (5, 9,2)",
+     "comitê internacional da cruz vermelha (5, 10,8)",
+     "comite internacional cruz vermelha (2, 11,0, 1 clique)"
+    ],
+    "diagnostico": "A abertura responde. A busca \"cicv brasil\" não encontra no texto uma seção com essas palavras: a parte sobre o Brasil se chama \"Onde a Cruz Vermelha Brasileira se encaixa\" e não diz quando o CICV reconheceu a CVB. A matéria não liga para Dunant, Solferino e Convenções de Genebra. No banco, ela está com slug vazio: conferir que a regra automática a reconhece pela URL publicada.",
+    "titulo_atual": "CICV: o que é o Comitê Internacional da Cruz Vermelha",
+    "titulo_novo": "",
+    "resumo_novo": "CICV é a sigla de Comitê Internacional da Cruz Vermelha, fundado em Genebra em 1863. O que faz, a diferença para a Federação e como se liga ao Brasil.",
+    "abertura_nova": "",
+    "acrescentar": [
+     "Renomear a seção para \"O CICV e o Brasil: onde a Cruz Vermelha Brasileira se encaixa\". Dizer que o CICV reconheceu a Cruz Vermelha Brasileira em 16 de março de 1912 (Estatuto da CVB, art. 7º) e que o Brasil promulgou as Convenções de Genebra em 1957.",
+     "Links para Henry Dunant, Solferino e Convenções de Genebra (ver links)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "A CVB foi reconhecida pelo CICV em 16 de março de 1912 (art. 7º do Estatuto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8885.htm"
+     },
+     {
+      "afirmacao": "Promulgação das Convenções de Genebra no Brasil, em 1957",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/d42121.htm"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/o-que-e-crime-de-guerra/",
+    "onde": "materia-palacio",
+    "prioridade": 2,
+    "dados": "188 aparições, 0 clique, posição 7,2",
+    "buscas": [
+     "crime de guerra o que é (24, posição 6,5)",
+     "o que é crime de guerra (18, 8,6)",
+     "crime de guerra (10, 12,3)",
+     "o que é um crime de guerra (8, 6,5)"
+    ],
+    "diagnostico": "A definição está na primeira frase, mas os exemplos só vêm na terceira seção. Quem busca quer saber o que conta como crime de guerra. Com 0 clique, não há o que perder testando um título que prometa exemplos. Só \"Quem fiscaliza\" liga para cá.",
+    "titulo_atual": "O que é crime de guerra: definição pelo DIH",
+    "titulo_novo": "O que é crime de guerra: definição e exemplos",
+    "resumo_novo": "Crime de guerra é uma violação grave do DIH, como matar ou torturar civis e prisioneiros ou tomar reféns. A definição do Estatuto de Roma e quem responde.",
+    "abertura_nova": "Crime de guerra é uma violação grave das regras do Direito Internacional Humanitário (DIH), cometida em um conflito armado, pela qual a pessoa responde individualmente. Exemplos do Estatuto de Roma: matar intencionalmente ou torturar civis, feridos ou prisioneiros, tomar reféns e dirigir ataques de propósito contra a população civil. As regras protegem quem não participa das hostilidades. Quando alguém as descumpre de forma grave, deixa de ser apenas uma falta e passa a ser um crime.",
+    "acrescentar": [
+     "Recebe links da matéria do crescente e do guia de DIH (ver links e o item do DIH).",
+     "O título novo continua com \"guerra\": a editoria não muda."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Artigo 8 do Estatuto de Roma: homicídio intencional, tortura, tomada de reféns e ataques intencionais contra a população civil",
+      "url": "https://www.icrc.org/en/document/article-8-statute-international-criminal-court"
+     }
+    ]
+   },
+   {
+    "pagina": "/es/derecho-internacional-humanitario/",
+    "onde": "traducao",
+    "prioridade": 2,
+    "dados": "463 aparições, 0 clique, posição 22,5",
+    "buscas": [
+     "derecho internacional humanitario (47, posição 37,3)",
+     "el derecho internacional humanitario (27, 36,4)",
+     "derecho humanitario (26, 23,2)",
+     "principios del dih (25, 54,6)",
+     "dih significado (23, 9,3)",
+     "dih (20, 29,2)",
+     "que significa dih (15, 14,9)",
+     "dih traduccion (5, 9,4)"
+    ],
+    "diagnostico": "Só as buscas pela sigla chegam perto da primeira página. O título começa pelo nome por extenso, e a primeira frase não diz que DIH é a sigla. A seção de princípios se chama \"Distinción, proporcionalidad y precaución\" e não usa a palavra que as pessoas buscam (\"principios del dih\"). Nenhuma página em espanhol liga para ela; só a versão em inglês liga. A fonte está em traducoes/es/dih.md, já no repositório, e a página sai de scripts/gerar_ingles.py.",
+    "titulo_atual": "Derecho internacional humanitario (DIH): qué es, qué protege",
+    "titulo_novo": "DIH: qué es el derecho internacional humanitario",
+    "resumo_novo": "DIH significa derecho internacional humanitario: las normas que limitan los efectos de la guerra. Qué protege, sus principios y los Convenios de Ginebra.",
+    "abertura_nova": "DIH es la sigla de derecho internacional humanitario: el conjunto de normas que se aplica durante los conflictos armados y que, por razones humanitarias, trata de limitar sus efectos. Protege a quienes no combaten, como la población civil y el personal sanitario, y a quienes ya no combaten, como los heridos y los prisioneros. También limita las armas y los métodos de guerra. Su núcleo son los cuatro Convenios de Ginebra del 12 de agosto de 1949.",
+    "acrescentar": [
+     "Mudar o título da seção para \"Los principios del DIH: distinción, proporcionalidad y precaución\".",
+     "Mudar em traducoes/es/dih.md (titulo_seo, descricao_seo e a seção \"La respuesta corta\") e gerar de novo."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Definição do DIH pelo CICR: conjunto de normas que, por razões humanitárias, trata de limitar os efeitos dos conflitos armados",
+      "url": "https://www.icrc.org/es/doc/assets/files/other/dih.es.pdf"
+     },
+     {
+      "afirmacao": "Os quatro Convênios de 1949 e os Protocolos",
+      "url": "https://www.icrc.org/pt/convencoes-de-genebra-e-o-direito"
+     }
+    ]
+   },
+   {
+    "pagina": "/en/international-humanitarian-law/",
+    "onde": "traducao",
+    "prioridade": 2,
+    "dados": "526 aparições, 0 clique, posição 40,0",
+    "buscas": [
+     "international humanitarian law (66, posição 57,5)",
+     "humanitarian law (43, 60,0)",
+     "what is international humanitarian law (37, 46,9)",
+     "ihl (30, 34,0)",
+     "international humanitarian law rules of war (21, 23,6)",
+     "customary international humanitarian law (12, 7,6)",
+     "customary ihl rules (11, 12,2)",
+     "international humanitarian law principles (10, 15,0)",
+     "ihl principles (5, 6,6)"
+    ],
+    "diagnostico": "O problema principal são os links: em inglês, só o guia em espanhol liga para cá, e nenhuma das três notícias em inglês sobre o tema (Dunant, CICV, Genebra) liga. As únicas buscas perto do topo são sobre princípios e direito costumeiro, e há buscas por \"rules of war\" na posição 24. O título não usa nem \"principles\" nem \"rules\", e a página não tem seção sobre direito costumeiro.",
+    "titulo_atual": "What Is International Humanitarian Law (IHL)? Plain Guide",
+    "titulo_novo": "International Humanitarian Law (IHL): Rules and Principles",
+    "resumo_novo": "International humanitarian law (IHL) is the set of rules that limits the effects of war: who it protects, its core principles and the Geneva Conventions.",
+    "abertura_nova": "",
+    "acrescentar": [
+     "Mudar o título da seção para \"The core principles of IHL: distinction, proportionality and precaution\".",
+     "Parágrafo \"Customary IHL\": IHL is made up of treaties, customary international law and general principles of law, and the ICRC keeps a database of customary IHL rules.",
+     "Links das notícias em inglês (ver links)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "IHL is part of public international law, made up primarily of treaties, customary international law and general principles of law",
+      "url": "https://www.icrc.org/en/document/what-international-humanitarian-law"
+     },
+     {
+      "afirmacao": "Customary IHL consists of rules that come from \"a general practice accepted as law\"; the ICRC keeps a customary IHL database",
+      "url": "https://www.icrc.org/en/law-and-policy/customary-ihl"
+     }
+    ]
+   },
+   {
+    "pagina": "/en/news/geneva-conventions-what-they-are-and-what-they-protect/",
+    "onde": "traducao",
+    "prioridade": 3,
+    "dados": "1.173 aparições, 0 clique, posição 30,1",
+    "buscas": [
+     "geneva conventions (100, posição 42,3)",
+     "geneva convention (87, 41,1)",
+     "geneva convention laws (50, 19,6)",
+     "how many geneva conventions are there (28, 16,4)",
+     "what is the geneva convention in simple terms (25, 22,0)",
+     "what are the 4 geneva conventions (18, 17,2)",
+     "why was the geneva convention created (13, 11,5)"
+    ],
+    "diagnostico": "A página está longe do topo, e as buscas mais próximas pedem explicação simples (\"in simple terms\", \"4 conventions\", \"why was it created\"). O texto responde quantas são, mas não por que foram criadas, e não liga para o guia de IHL em inglês. Para o guia do fundador, já liga.",
+    "titulo_atual": "Geneva Conventions: what they are and who they protect",
+    "titulo_novo": "Geneva Conventions in Simple Terms: the 4 Treaties Explained",
+    "resumo_novo": "There are four Geneva Conventions, signed on 12 August 1949, plus three Additional Protocols. Who each one protects and what common Article 3 says.",
+    "abertura_nova": "",
+    "acrescentar": [
+     "Pergunta frequente \"Why was the Geneva Convention created?\": the first one, in 1864, put into a treaty the ideas Dunant proposed after Solferino. A página já liga para /en/who-founded-the-red-cross/; não precisa de outro link.",
+     "Link para /en/international-humanitarian-law/ (ver links)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "The first Geneva Convention, signed in 1864, put Dunant's ideas into a treaty and became the basis of modern IHL",
+      "url": "https://www.icrc.org/pt/quem-somos/historia/160-anos-humanidade"
+     },
+     {
+      "afirmacao": "Additional Protocols of 1977 and 2005",
+      "url": "https://www.icrc.org/en/document/additional-protocols-geneva-conventions-1949-factsheet"
+     }
+    ]
+   },
+   {
+    "pagina": "/principios-fundamentais/",
+    "onde": "pagina-deste-site",
+    "prioridade": 3,
+    "dados": "566 aparições, 6 cliques, posição 6,2",
+    "buscas": [
+     "princípios da cruz vermelha (1, posição 11,0)",
+     "princípios humanitários (1, 23,0)",
+     "quase todas as buscas são raras e ficam fora da amostra"
+    ],
+    "diagnostico": "O título usa \"Cruz Vermelha RJ\". O lead não nomeia os sete princípios, que só aparecem mais abaixo. Catorze matérias citam os Princípios Fundamentais sem link. Mudar em site/institucional.json e gerar de novo.",
+    "titulo_atual": "Os 7 Princípios Fundamentais – Cruz Vermelha RJ",
+    "titulo_novo": "Os 7 Princípios Fundamentais da Cruz Vermelha",
+    "resumo_novo": "",
+    "abertura_nova": "Os 7 Princípios Fundamentais da Cruz Vermelha são humanidade, imparcialidade, neutralidade, independência, voluntariado, unidade e universalidade. Foram aprovados em 1965, na Conferência Internacional de Viena, e guiam a Cruz Vermelha no mundo inteiro, inclusive no Rio de Janeiro. Aqui está o texto oficial de cada um e o que ele quer dizer no trabalho da filial.",
+    "acrescentar": [
+     "Os links vêm das matérias, pela regra automática (\"princípios fundamentais\"), e da matéria dos protocolos adicionais (ver links)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Princípios Fundamentais aprovados em 1965, na 20ª Conferência Internacional de Viena (Estatuto da CVB, art. 8º)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8885.htm"
+     },
+     {
+      "afirmacao": "Os sete princípios: humanidade, imparcialidade, neutralidade, independência, voluntariado, unidade e universalidade",
+      "url": "https://www.icrc.org/pt/nossos-principios-fundamentais"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/voluntario-recebe-salario-o-que-diz-a-lei/",
+    "onde": "materia-palacio",
+    "prioridade": 3,
+    "dados": "1.176 aparições, 10 cliques, posição 4,1",
+    "buscas": [
+     "quanto ganha um voluntário da cruz vermelha (11, posição 2,2)",
+     "vimos que o trabalho voluntário não é remunerado o que significa isso (9, 9,8)",
+     "trabalho voluntário no brasil (2, 4,5)",
+     "a maior parte das aparições vem de buscas raras, fora da amostra"
+    ],
+    "diagnostico": "A posição é boa e a resposta (\"Não\") cabe no próprio resultado do Google, por isso pouca gente clica. Nenhuma matéria liga para ela. A linha fina pode explicar a diferença entre salário e ressarcimento, que é o que leva ao clique.",
+    "titulo_atual": "Voluntário recebe salário? O que diz a lei",
+    "titulo_novo": "",
+    "resumo_novo": "Não: pela Lei 9.608/1998, o voluntário não recebe salário. Só pode ser ressarcido por despesas comprovadas e autorizadas pela entidade. Entenda a diferença.",
+    "abertura_nova": "",
+    "acrescentar": [
+     "Recebe links de cinco matérias (ver links)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Serviço não remunerado (art. 1º) e ressarcimento de despesas comprovadas e expressamente autorizadas (art. 3º)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9608.htm"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/ana-nery-quem-foi/",
+    "onde": "materia-palacio",
+    "prioridade": 3,
+    "dados": "cerca de 152 aparições na amostra (fora da lista de páginas com mais aparições), 1 clique",
+    "buscas": [
+     "ana nery (84, posição 9,0)",
+     "a primeira enfermeira do brasil (28, 9,0)",
+     "enfermeira ana nery (9, 1,0)",
+     "quem foi ana nery (4, 14,2)"
+    ],
+    "diagnostico": "A busca \"a primeira enfermeira do brasil\" está na posição 9, e o título não diz \"primeira\", embora o texto e as fontes do Cofen digam. /historia/ cita Ana Nery nove vezes sem link.",
+    "titulo_atual": "Ana Nery: quem foi a enfermeira voluntária do Brasil",
+    "titulo_novo": "Ana Nery, a primeira enfermeira voluntária do Brasil",
+    "resumo_novo": "Ana Nery nasceu na Bahia em 1814 e foi a primeira enfermeira voluntária do Brasil, na Guerra do Paraguai, de 1865 a 1870. Veja sua história e seu legado.",
+    "abertura_nova": "",
+    "acrescentar": [
+     "O título novo mantém \"voluntária\", então a editoria (Voluntariado) e o convite não mudam."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Primeira enfermeira voluntária brasileira; serviu cinco anos e voltou em 1870",
+      "url": "https://munean.cofen.gov.br/sobre/anna-nery/"
+     },
+     {
+      "afirmacao": "Nascimento em 13 de dezembro de 1814, em Cachoeira (BA); partida em 1865",
+      "url": "https://www.cofen.gov.br/imortal-hoje-anna-nery-completa-210-anos/"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/prisioneiros-de-guerra-o-que-garante-a-convencao-de-genebra/",
+    "onde": "materia-palacio",
+    "prioridade": 3,
+    "dados": "1 aparição na amostra",
+    "buscas": [
+     "prisioneiros de guerra (sem dados)"
+    ],
+    "diagnostico": "O título começa por \"Convenção de Genebra\", a busca da matéria das Convenções, cujo título novo também vai começar assim. Com o título invertido, a matéria fica com o assunto dela e deixa de disputar a outra busca. Fazer junto com a troca do título das Convenções.",
+    "titulo_atual": "Convenção de Genebra e prisioneiros de guerra: o que garante",
+    "titulo_novo": "Prisioneiros de guerra: o que garante a Convenção de Genebra",
+    "resumo_novo": "",
+    "abertura_nova": "",
+    "acrescentar": [
+     "A editoria não muda: \"guerra\" e \"convenção de genebra\" continuam no título."
+    ],
+    "fontes": []
+   },
+   {
+    "pagina": "/noticias/termo-de-adesao-de-voluntario-o-que-e-e-o-que-deve-ter/",
+    "onde": "materia-palacio",
+    "prioridade": 3,
+    "dados": "444 aparições, 10 cliques, posição 5,0",
+    "buscas": [
+     "adesão voluntária (12, posição 4,4)",
+     "termo de voluntariado (7, 24,9)",
+     "termo de adesão ao serviço voluntário (3, 5,7)"
+    ],
+    "diagnostico": "A página vai bem, e o título fica. A linha fina pode trazer a expressão da lei (\"termo de adesão ao serviço voluntário\"), que também é busca. A matéria recebe links de quatro matérias e de /voluntariado/ (ver links).",
+    "titulo_atual": "Termo de adesão voluntário: o que é e o que deve ter",
+    "titulo_novo": "",
+    "resumo_novo": "O termo de adesão ao serviço voluntário é exigido pela Lei 9.608/1998: o que é, o que deve ter (objeto e condições) e quando é assinado.",
+    "abertura_nova": "",
+    "acrescentar": [],
+    "fontes": [
+     {
+      "afirmacao": "Termo de adesão com o objeto e as condições do serviço (art. 2º)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9608.htm"
+     }
+    ]
+   }
+  ],
+  "numeros": [
+   {
+    "pagina": "/noticias/henry-dunant-quem-foi-o-fundador-da-cruz-vermelha/",
+    "frase_vaga": "Segundo o CICV, havia milhares de pessoas feridas, e os serviços médicos disponíveis eram insuficientes.",
+    "troca": "Segundo o CICV, cerca de 40 mil soldados mortos ou feridos ficaram abandonados no campo, e os serviços médicos disponíveis eram insuficientes.",
+    "fonte_do_numero": "https://www.icrc.org/pt/quem-somos/historia/160-anos-humanidade (\"cerca de 40 mil soldados mortos ou feridos jaziam abandonados\"), a mesma página que a frase já cita; o número também está na matéria de Solferino (materias.json)"
+   },
+   {
+    "pagina": "/emblema/",
+    "frase_vaga": "Em 24 de junho de 1859, o suíço Henry Dunant viu em Solferino, na Itália, dezenas de milhares de soldados feridos ou mortos abandonados no campo",
+    "troca": "Em 24 de junho de 1859, o suíço Henry Dunant viu em Solferino, na Itália, cerca de 40 mil soldados mortos ou feridos abandonados no campo",
+    "fonte_do_numero": "https://www.icrc.org/pt/quem-somos/historia/160-anos-humanidade; o mesmo número está na matéria de Solferino (materias.json). Acrescentar a página às fontes de /emblema/ em site/institucional.json, se ainda não estiver."
+   },
+   {
+    "pagina": "/en/news/henry-dunant-who-was-the-founder-of-the-red-cross/",
+    "frase_vaga": "According to the ICRC, thousands of people were wounded and the available medical services were not enough.",
+    "troca": "According to the ICRC, some 40,000 soldiers lay dead or wounded, and the available medical services were not enough.",
+    "fonte_do_numero": "https://www.icrc.org/pt/quem-somos/historia/160-anos-humanidade (\"cerca de 40 mil soldados mortos ou feridos\"), já citada nas Sources da página (traducoes/en/noticias/henry-dunant-who-was-the-founder-of-the-red-cross.md)"
+   },
+   {
+    "pagina": "/en/who-founded-the-red-cross/",
+    "frase_vaga": "In a single day, tens of thousands of soldiers were killed or wounded, far more than the army medical services could treat.",
+    "troca": "In a single day, about 40,000 soldiers were killed or wounded, far more than the army medical services could treat.",
+    "fonte_do_numero": "https://www.icrc.org/pt/quem-somos/historia/160-anos-humanidade (\"cerca de 40 mil soldados mortos ou feridos\"); não está nas Sources de traducoes/en/fundador.md: acrescentar junto com a troca"
+   },
+   {
+    "pagina": "/cursos-gratuitos/",
+    "frase_vaga": "Por isso tem seleção e turmas poucas por ano.",
+    "troca": "Por isso tem seleção e só quatro turmas por ano.",
+    "fonte_do_numero": "site/institucional.json, página cursos-gratuitos (lead: \"o CBFI, que abre quatro vezes por ano\") e página voluntariado, seção como-entrar (\"Ele abre quatro vezes por ano\")"
+   },
+   {
+    "pagina": "/noticias/voluntariado-depois-dos-60/",
+    "frase_vaga": "Muita gente prefere experimentar uma atividade pontual, com poucas horas, antes de assumir uma rotina fixa.",
+    "troca": "Em 2022, quem fez trabalho voluntário no Brasil dedicou em média 6,6 horas por semana, segundo o IBGE. Dá para começar por uma atividade pontual antes de assumir uma rotina fixa.",
+    "fonte_do_numero": "https://biblioteca.ibge.gov.br/visualizacao/livros/liv102020_informativo.pdf (\"ficou estável em 6,6 horas semanais, em média\"), PDF que já está nas Fontes desta matéria"
+   },
+   {
+    "pagina": "/noticias/voluntariado-depois-dos-60/",
+    "frase_vaga": "O dado mostra que o voluntariado já faz parte da vida de muita gente na segunda metade da vida adulta, sem separar quem tem mais de 60.",
+    "troca": "Ou seja: em 2022, quase 5 em cada 100 pessoas de 50 anos ou mais fizeram trabalho voluntário, mas o dado não separa quem tem mais de 60.",
+    "fonte_do_numero": "materias.json, a mesma matéria (frase anterior: 4,8% entre as pessoas de 50 anos ou mais), que cita https://biblioteca.ibge.gov.br/visualizacao/livros/liv102020_informativo.pdf (\"as pessoas de 50 anos ou mais de idade registraram a maior taxa (4,8%)\")"
+   }
+  ]
+ },
+ "cortes": [
+  {
+   "item": "Link /direito-internacional-humanitario/ → /noticias/protocolos-adicionais-as-convencoes-de-genebra/ (\"três Protocolos Adicionais\")",
+   "motivo": "Com o parágrafo novo sobre crime de guerra, a página passaria de 3 links novos. Os Protocolos têm 28 aparições e já recebem link do cristal (manual) e do crescente (regra automática); o crime de guerra tem 188 aparições, 0 clique e só um link de entrada."
+  },
+  {
+   "item": "Link para /noticias/quem-fiscaliza-as-convencoes-de-genebra/ no parágrafo novo do guia de DIH",
+   "motivo": "Também passaria do limite de 3 links por origem, e a matéria não tem dado no Search Console."
+  },
+  {
+   "item": "Link da lei do voluntariado para o termo de adesão na abertura (\"termo de adesão\", primeiro parágrafo)",
+   "motivo": "Duplicava o link que o próprio plano pede no lugar da frase \"terão um artigo próprio neste site\". Fica só esse, que está no contexto certo e conserta uma promessa vencida."
+  },
+  {
+   "item": "\"termo de adesão\" em termos_para_link",
+   "motivo": "Genérico: também nomeia adesões de municípios ou de entidades a programas públicos, assunto possível em matérias de Defesa Civil e saúde. As quatro matérias que hoje precisam do link ganham link manual."
+  },
+  {
+   "item": "\"convenção de genebra\" (singular) em termos_para_link",
+   "motivo": "O singular também nomeia outros tratados, como a Convenção de Genebra de 1951 sobre refugiados e a de 1949 sobre trânsito. Fica só o plural, que é inequívoco."
+  },
+  {
+   "item": "\"federação internacional\" em termos_para_link",
+   "motivo": "Pegaria outras federações (de diabetes, de futebol) em matéria de saúde ou de esporte. Foi trocada pelo nome completo, \"federação internacional das sociedades da cruz vermelha\"."
+  },
+  {
+   "item": "\"escola de enfermagem\" em termos_para_link",
+   "motivo": "Casaria com qualquer escola de enfermagem (Anna Nery, da UFRJ; escolas citadas em matérias de profissão). Foi trocada por \"escola de enfermagem da cruz vermelha\"."
+  },
+  {
+   "item": "\"protocolos adicionais\" em termos_para_link",
+   "motivo": "Também aparece fora do DIH (\"protocolos adicionais de segurança\"). Foi trocada por \"protocolos adicionais às convenções de genebra\", \"seus protocolos adicionais\" e \"protocolo adicional iii\"."
+  },
+  {
+   "item": "Título novo da lei do voluntariado (\"…resumo da Lei 9.608/1998 atualizada\")",
+   "motivo": "O ganho seria de 5 aparições (\"atualizada\") e 1 (\"resuma a lei\"). O título atual já começa pela busca e traz o número da lei, e a página tem 9 cliques. O que falta são links e a seção sobre a mudança."
+  },
+  {
+   "item": "Título novo do crescente vermelho (\"…o que significa o emblema\")",
+   "motivo": "\"Crescente vermelho o que significa\" tem 1 aparição; o título atual já começa pela busca e a página tem 6 cliques. A linha fina nova já traz a resposta."
+  },
+  {
+   "item": "Título novo do termo de adesão (\"de voluntário\")",
+   "motivo": "Página na posição 5, com 10 cliques; a troca é só de redação, sem dado de busca que a peça."
+  },
+  {
+   "item": "Título novo de /en/news/icrc-… (\"What Is the ICRC? Meaning, Mission and ICRC vs IFRC\")",
+   "motivo": "Tirava do título o nome por extenso, que é a resposta de \"icrc in full\", \"icrc meaning\" e \"icrc full form\" (30 aparições perto da posição 10). A descrição nova anuncia o significado e a diferença para a IFRC."
+  },
+  {
+   "item": "Número de Solferino (\"milhares de pessoas feridas\" → \"cerca de 40 mil\")",
+   "motivo": "Redundante: a frase está no primeiro parágrafo, que a abertura nova já reescreve com o número."
+  },
+  {
+   "item": "Números do Dunant em português (\"em muitos países\" → \"191 Sociedades Nacionais\") e em inglês (\"in many countries\" → \"191 National Societies\")",
+   "motivo": "As páginas do CICV divergem (191 na página sobre o Movimento, 192 na página dos 160 anos), e a fonte que a própria matéria cita diz 192. O número entraria em conflito com a fonte da matéria."
+  },
+  {
+   "item": "Número do CICV (\"192 países; esse número varia\" → \"191 Sociedades Nacionais\")",
+   "motivo": "A frase não é vaga: já dá um número com fonte e avisa que ele varia, o que é verdade (191 numa página do CICV, 192 em outra). Trocar só mudaria a fonte. Saiu também a fonte \"191 Sociedades Nacionais\" do item do CICV."
+  },
+  {
+   "item": "Número de benefícios do voluntariado (\"poucas horas por semana, em geral dentro de uma organização\")",
+   "motivo": "Os dois números (6,6 horas e 86,4%) estão na frase imediatamente anterior; repeti-los deixaria o texto redundante."
+  },
+  {
+   "item": "Mudar a caixa \"Receba o cartaz\" para depois do primeiro parágrafo (Solferino e crescente)",
+   "motivo": "Em lib/site/artigo-html.ts, antes do corpo só vai uma linha de atalho (htmlDoAtalhoDoMaterial), não a caixa. Mudar isso é alteração de código do Palácio em todas as matérias do caderno, fora deste plano de conteúdo, e não tira a resposta das primeiras 100 palavras do texto."
+  },
+  {
+   "item": "Fonte https://ihl-databases.icrc.org/en/customary-ihl",
+   "motivo": "Responde 200, mas é um aplicativo em JavaScript, sem texto que dê para conferir. Foi trocada por https://www.icrc.org/en/law-and-policy/customary-ihl, que diz o que a frase afirma."
+  },
+  {
+   "item": "buscas_irmas sem dado no Search Console",
+   "motivo": "Saíram \"trabalho voluntário é remunerado\", \"qual o salário\", \"menor de 18 anos pode ser voluntário\", \"voluntário depois dos 60\", \"curso básico de formação institucional\", \"emblema da cruz vermelha\", \"terceiro emblema\", \"7 princípios da cruz vermelha\", \"o que é o cicv\", \"ifrc\", \"federação internacional das sociedades da cruz vermelha\", \"protocolos adicionais\" e \"how to first aid for women\". Saiu também \"first aid classes near me\", que o próprio plano diz que a página não atende."
+  },
+  {
+   "item": "\"Antes de publicar, confirmar que traducoes/es/dih.md já está na main\" (DIH em espanhol)",
+   "motivo": "O arquivo já está no repositório, e scripts/gerar_ingles.py já o usa."
+  },
+  {
+   "item": "\"e em português\" na seção do curso (primeiros socorros em inglês)",
+   "motivo": "Afirmação sem fonte no material."
+  },
+  {
+   "item": "\"in this order\" na abertura de primeiros socorros em inglês",
+   "motivo": "Contradizia a própria abertura e a fonte: a IFRC diz que ligar e socorrer podem ser feitos ao mesmo tempo, no viva-voz."
+  },
+  {
+   "item": "\"no corpo\" na abertura das armas proibidas",
+   "motivo": "A fonte do CICV diz só \"balas que se expandem\"."
+  }
+ ],
+ "correcoes": [
+  "Resumo: as páginas do assunto que estão na lista do Search Console são 25, não 30. Os totais conferem: 29.539 aparições e 188 cliques.",
+  "Guia de DIH (/direito-internacional-humanitario/): a posição em gsc_paginas_28d.tsv é 11,1, não 10,2 (corrigido no alvo e no atualizar).",
+  "Hospital: o plano dizia que nenhuma outra matéria diz \"hospital da Cruz Vermelha\". Duas dizem (escola de enfermagem e gripe espanhola), e as duas já ligam para a matéria do hospital. A frase continua fora da regra, agora com o motivo certo.",
+  "Crescente vermelho: são 48 matérias com a expressão, todas dentro do nome do Movimento, não 34.",
+  "Idade mínima: a expressão aparece em outras 11 matérias, não em 10.",
+  "Princípios Fundamentais: são 14 matérias sem link (duas com status parcial), não 12.",
+  "Federação: são 6 matérias sem link (Chocó entra), e a frase da regra passou a ser o nome completo.",
+  "Primeiros socorros em inglês: não é a única página do tema em inglês. Há first-aid-course-learn-the-essentials-in-a-few-lessons, BLS e Lei Lucas. A busca do alvo passou a ser \"how to start first aid\".",
+  "DIH em espanhol: a fonte já está em traducoes/es/dih.md (não só no PR #174). Só a versão em inglês liga para ela com <a>; a portuguesa só declara o hreflang.",
+  "Lei do voluntariado: a matéria já cita a Lei 13.297/2016 numa frase. A seção \"A lei mudou?\" completa essa frase e diz que o auxílio do art. 3º-A foi revogado (MP 411/2007 e Lei 11.692/2008), com os requisitos exatos do Planalto.",
+  "Links com âncora numa pergunta em negrito trocados: idade mínima → salário e depois dos 60 → salário passaram a usar \"atividade não remunerada\", na frase da definição da lei.",
+  "Dunant (pt) → Convenções: o link foi para a frase de 1864, porque a abertura nova reescreve a frase do primeiro parágrafo onde ele estava. Ficam dois links na mesma frase (Convenção e DIH).",
+  "Cristal → Protocolos: âncora \"Protocolo Adicional III\", no primeiro parágrafo. A frase original já tinha o link das Convenções e ficaria com três links, junto com o do DIH.",
+  "Hospital → Escola de Enfermagem: âncora \"primeira escola de enfermagem da instituição\", na pergunta frequente. A frase original manda o leitor para /historia/.",
+  "Solferino: a abertura nova mantém \"Três anos depois, ele publicou o livro *Lembrança de Solferino*…\" igual à de hoje, para o link da primeira Convenção continuar valendo.",
+  "/voluntariado/: a abertura usa \"Cruz Vermelha Brasileira Rio de Janeiro\" e \"entra em contato pelo WhatsApp\", como a página e a nota interna dizem.",
+  "Dunant (pt): a linha fina foi reescrita (a anterior dizia \"com outros quatro\" sem substantivo) e cabe em 154 caracteres.",
+  "Guia em inglês do fundador: a pergunta \"Who owns the Red Cross?\" não afirma mais \"ninguém é dono\". Agora se apoia no princípio de independência, com fonte, e manda acrescentar as fontes às Sources, que hoje não têm a página dos 40 mil.",
+  "Depois dos 60: o tempo verbal foi corrigido para \"fizeram… em 2022\", como na pesquisa do IBGE.",
+  "Convenções de Genebra em inglês: a página já liga para /en/who-founded-the-red-cross/; a pergunta nova não pede outro link.",
+  "Matéria do CICV: no banco ela está com slug vazio, como outras 15. Isso foi registrado no resumo e no alvo, porque a regra automática pode ligar a matéria a ela mesma se não usar a URL publicada.",
+  "Cadastro de voluntário: o título está na constante TITULO de scripts/gerar_voluntariado_cadastro.py, não em institucional.json. /historia/ é HTML feito à mão (site/historia/index.html); /emblema/, /voluntariado/, o guia de DIH, /movimento-internacional/ e /principios-fundamentais/ mudam em site/institucional.json e são gerados de novo.",
+  "Convenção de nome: 39 dos 40 titulo_seo de site/institucional.json terminam em \"– Cruz Vermelha RJ\", e o título da matéria do hospital (\"Hospital da Cruz Vermelha RJ: …\") também usa a forma curta. O plano corrige só os títulos do assunto que já mudam. Os demais pedem uma decisão do responsável, porque a do hospital casa com a busca \"hospital da cruz vermelha rj\" (posição 4,3, com cliques).",
+  "Ficam como no plano recebido, depois de conferidos: todos os números do Search Console citados, as frases de origem dos links (em /historia/, conferidas no HTML do repositório, porque paginas.json tem essa página quase vazia) e as fontes (todas respondem 200 e dizem o que a frase afirma, exceto a base de DIH costumeiro, trocada). A editoria não muda em nenhum título novo de matéria: \"guerra\", \"convenção de genebra\", \"solferino\" e \"voluntári\" continuam no título ou no slug."
+ ]
+}

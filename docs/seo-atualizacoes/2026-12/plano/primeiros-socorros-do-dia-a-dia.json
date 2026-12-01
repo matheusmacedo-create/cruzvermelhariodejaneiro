@@ -1,0 +1,1352 @@
+{
+ "plano": {
+  "resumo": "Neste assunto o Google mostra as matérias do Palácio, não os guias: desmaio (2.820 aparições, 9 cliques, posição 8,2), fratura (1.376; 4; 5,2), omissão de socorro (853; 6; 5,9), picada de cobra (781; 1; 7,7), choque elétrico (729; 0; 7,8), picada de escorpião (641; 3; 11,5) e o guia da pressão (573; 0; 7,3) somam 7.773 aparições e só 23 cliques (0,3%) em 28 dias. Cada matéria fica como página principal da sua busca. Os guias de 11 e 12/11 (Quando ligar 192, RCP, Queimaduras, Intoxicação alimentar, Febre, Pressão) ficam com as buscas amplas, e nenhum dos 7 guias novos de curso é página principal neste assunto. O ganho mais rápido está em títulos e aberturas que respondem à pergunta exata (o braço na fratura, o choque leve, a mínima alta, lavar com água e sabão no escorpião) e em 37 links de texto para páginas que quase não recebem link (omissão de socorro e água-viva têm 1 link de entrada; fratura e picada de cobra, 2). Há uma disputa a desfazer (o título do guia /acidentes-em-casa/ é 'Picada de cobra ou escorpião: o que fazer'), uma contradição de saúde a corrigir (na água-viva a matéria segue só a IFRC e o guia /queimaduras/ segue o Ministério da Saúde) e 19 matérias com o link velho do SAMU (…/saude-de-a-a-z/s/samu-192), que dá 404. Para o link automático: palavras soltas ficam de fora ('desmaio', 'cobra', 'choque', 'febre', 'hemorragia', 'caravela'), a frase mais longa vence (em 'queimadura de água-viva' o link vai para a matéria da água-viva), e a regra pula intertítulos, perguntas em negrito, texto que já é link e a seção 'Fontes e referências'; sem isso, 'quando ligar para o 192' viraria link em 4 listas de fontes.",
+  "alvos": [
+   {
+    "busca": "o que fazer quando alguém desmaia",
+    "buscas_irmas": [
+     "o que fazer quando uma pessoa desmaia",
+     "o que fazer quando alguém desmaia primeiros socorros",
+     "desmaio primeiros socorros",
+     "primeiros socorros desmaio",
+     "em caso de desmaio qual a primeira medida a ser tomada pelo socorrista",
+     "o que fazer em caso de desmaio",
+     "desmaio o que fazer",
+     "como reanimar uma pessoa desmaiada"
+    ],
+    "alvo": "/noticias/o-que-fazer-quando-alguem-desmaia/",
+    "motivo": "É a única página que o Google mostra para essas buscas: 2.820 aparições, 9 cliques, posição 8,2. Na amostra: 'o que fazer quando alguém desmaia' 26 aparições (posição 9,7), 'o que fazer quando uma pessoa desmaia' 21 (9,5), 'o que fazer quando alguém desmaia primeiros socorros' 19 (7,7), 'desmaio primeiros socorros' 14 (11,2), 'o que fazer em caso de desmaio' 9 (28,1), 'desmaio o que fazer' 8 (40,1). Recebe 11 links, 6 deles de matérias. 'desmaios' aparece sem link em 4 matérias (curso básico, curso de socorrista, SBV, desidratação) e 'desmaio inesperado' em 1 (curso básico). 'desmaio' sozinho fica de fora: aparece como 'sensação de desmaio', sinal de infarto e de dengue, e na reação alérgica grave.",
+    "termos_para_link": [
+     "o que fazer quando alguém desmaia",
+     "desmaios",
+     "desmaio inesperado"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/pressao-alta-e-pressao-baixa/",
+      "acao": "Não disputa: fica com a pressão baixa (tontura) e mantém o link que já tem para a matéria."
+     },
+     {
+      "pagina": "/quando-ligar-192/",
+      "acao": "Não disputa: passa a ligar para a matéria em 'desmaios' (ver links)."
+     }
+    ]
+   },
+   {
+    "busca": "suspeita de fratura",
+    "buscas_irmas": [
+     "o que fazer quando suspeitar de uma fratura",
+     "qual é a posição correta para colocar uma vítima com suspeita de fratura em um membro superior",
+     "o que fazer em caso de fratura",
+     "primeiros socorros para fraturas",
+     "imobilização de fratura exposta"
+    ],
+    "alvo": "/noticias/suspeita-de-fratura-o-que-fazer/",
+    "motivo": "1.376 aparições, 4 cliques, posição 5,2. Na amostra: 'qual é a posição correta para colocar uma vítima com suspeita de fratura em um membro superior' 27 aparições (posição ~6), 'o que fazer quando suspeitar de uma fratura' 23 (~5), 'suspeita de fratura' 9 (7,9). Só 2 páginas ligam para ela (o kit de primeiros socorros e a lista de notícias). Nenhuma outra matéria usa a palavra fratura hoje: o termo serve para as próximas, e o link imediato vem do guia do cuidador de idosos.",
+    "termos_para_link": [
+     "suspeita de fratura",
+     "fratura"
+    ],
+    "concorrentes": []
+   },
+   {
+    "busca": "choque elétrico o que fazer",
+    "buscas_irmas": [
+     "o que fazer depois de tomar um choque leve",
+     "levei um choque elétrico o que fazer",
+     "o que fazer em caso de choque elétrico",
+     "choque elétrico primeiros socorros",
+     "eletrocutado"
+    ],
+    "alvo": "/noticias/choque-eletrico-o-que-fazer/",
+    "motivo": "729 aparições, nenhum clique, posição 7,8. A busca mais vista é 'o que fazer depois de tomar um choque leve' (38 aparições, posição 9,2). 'eletrocutado' aparece na posição 1 (27 aparições) sem clique. Recebe 4 links. 'choque elétrico' aparece em 2 matérias que não ligam para ela (curso básico e 'o que fazer ao presenciar um acidente'). 'choque' sozinho fica de fora: aparece como 'sinais de choque' na reação alérgica grave e na hemorragia, e como o choque do DEA.",
+    "termos_para_link": [
+     "choque elétrico",
+     "choques elétricos"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/acidentes-em-casa/",
+      "acao": "A seção 'Choque elétrico' fica como resumo e já liga para a matéria. Com o título novo (ver atualizar), o guia deixa de mirar a mesma busca."
+     },
+     {
+      "pagina": "/queimaduras/",
+      "acao": "A seção 'Queimadura por eletricidade' fica e mantém o link que já tem para a matéria."
+     }
+    ]
+   },
+   {
+    "busca": "picada de cobra o que fazer",
+    "buscas_irmas": [
+     "pode fazer torniquete em picada de cobra",
+     "picada de jararaca",
+     "torniquete picada de cobra",
+     "o que fazer em caso de picada de cobra",
+     "o que fazer se for picado por uma cobra"
+    ],
+    "alvo": "/noticias/picada-de-cobra-o-que-fazer/",
+    "motivo": "781 aparições, 1 clique, posição 7,7. Na amostra: 'pode fazer torniquete em picada de cobra' 16 (8,3); 'picada de jararaca' 15, 'picada de cobra jararaca' 6 e 'picada jararaca' 4, todas na posição 1 e sem clique; 'picada de cobra o que fazer' 12 (10,1). O guia /acidentes-em-casa/ não aparece no Search Console no período. Só 2 páginas ligam para a matéria. Nenhuma outra matéria fala de cobra hoje; 'picadas de cobra' e 'jararaca' aparecem no guia /acidentes-em-casa/, que já liga para ela. 'cobra' sozinha fica de fora porque aparece como verbo ('a lei cobra', 'não cobra nada').",
+    "termos_para_link": [
+     "picada de cobra",
+     "picadas de cobra",
+     "jararaca"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/acidentes-em-casa/",
+      "acao": "Disputa a busca com o título 'Picada de cobra ou escorpião: o que fazer'. Trocar o título pelo tema do H1 (acidentes em casa) e pelo que só ele tem (hospitais com soro no Rio), e manter os links que já tem para as duas matérias."
+     }
+    ]
+   },
+   {
+    "busca": "picada de escorpião",
+    "buscas_irmas": [
+     "picada de escorpião o que fazer",
+     "mordida de escorpião o que fazer",
+     "mordida de escorpiao oque tomar no sus",
+     "como tratar picada de escorpião",
+     "o que fazer quando é picado por escorpião"
+    ],
+    "alvo": "/noticias/picada-de-escorpiao-o-que-fazer/",
+    "motivo": "641 aparições, 3 cliques, posição 11,5 (segunda página). 'picada de escorpião' tem 39 aparições na posição 13,9, e 'picada de escorpião o que fazer' 25 na 10,3. 'mordida de escorpião o que fazer' tem 15 na 14,7, e 'mordida de escorpiao oque tomar no sus' 10 na 9,4. Já é a mais ligada do grupo: 7 links, 4 de matérias (curso básico, abelha, cobra e pilar de primeiros socorros). O que falta é uma abertura que responda (ver atualizar) e tirar a disputa com o guia /acidentes-em-casa/. O termo já aparece só em matérias que ligam para ela.",
+    "termos_para_link": [
+     "picada de escorpião"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/acidentes-em-casa/",
+      "acao": "Mesmo caso da cobra: trocar o título do guia e manter o link para a matéria."
+     }
+    ]
+   },
+   {
+    "busca": "picada de abelha o que fazer",
+    "buscas_irmas": [
+     "o que passar em picada de abelha",
+     "o que fazer depois de uma picada de abelha",
+     "ferroada de abelha",
+     "ferrão de abelha"
+    ],
+    "alvo": "/noticias/picada-de-abelha-o-que-fazer/",
+    "motivo": "Fora da lista de totais (abaixo de 188 aparições). A amostra tem 25 aparições, quase todas abaixo da posição 10 ('picada de abelha' na 15,0). É a única página do site sobre o tema. A matéria da reação alérgica grave já cita 'picada de abelha' com link; o termo fica no mapa para as próximas.",
+    "termos_para_link": [
+     "picada de abelha"
+    ],
+    "concorrentes": []
+   },
+   {
+    "busca": "queimadura o que fazer",
+    "buscas_irmas": [
+     "queimadura de primeiro e de segundo grau o que fazer",
+     "queimadura de sol o que fazer"
+    ],
+    "alvo": "/queimaduras/",
+    "motivo": "Guia de 12/11, ainda sem dado no Search Console. É a página principal para queimadura em geral; as matérias da água-viva e do choque ficam com os casos específicos. 'queimaduras' aparece em 8 matérias e 'queimadura' em 4 que não ligam para o guia (cursos, choque elétrico, pilar de primeiros socorros). A regra deve preferir a frase mais longa: em 'queimadura de água-viva', o link é para a matéria da água-viva.",
+    "termos_para_link": [
+     "queimaduras",
+     "queimadura"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/primeiros-socorros-o-que-fazer-nas-emergencias-mais-comuns/",
+      "acao": "A seção 'Queimadura' fica como resumo e passa a ligar para o guia em 'queimadura por calor' (ver links)."
+     }
+    ]
+   },
+   {
+    "busca": "queimadura de água-viva",
+    "buscas_irmas": [
+     "o que passar em queimadura de agua viva",
+     "agua viva o que fazer quando queima",
+     "o que fazer quando for queimado por agua viva",
+     "caravela portuguesa"
+    ],
+    "alvo": "/noticias/queimadura-de-agua-viva-o-que-fazer/",
+    "motivo": "264 aparições, 1 clique, posição 7,7, e o verão está chegando. 'queimadura de agua viva' tem 9 aparições na posição 10,0. Só a lista de notícias liga para a matéria. O guia /queimaduras/ tem uma seção sobre o mesmo assunto, mas não aparece no Search Console, então a matéria fica como principal. Nenhuma outra matéria cita água-viva hoje. 'caravela' sozinha fica de fora: também é o barco.",
+    "termos_para_link": [
+     "queimadura de água-viva",
+     "água-viva"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/queimaduras/",
+      "acao": "A seção 'Queimadura de água-viva e de caravela' fica como resumo e liga para a matéria. Antes, alinhar a matéria ao Ministério da Saúde (ver atualizar): hoje as duas páginas dão orientações diferentes para a mesma queimadura."
+     }
+    ]
+   },
+   {
+    "busca": "bebê engasgado",
+    "buscas_irmas": [
+     "sinais de engasgo em bebê",
+     "como saber se o bebê está engasgado",
+     "se o bebê engasgar o que fazer"
+    ],
+    "alvo": "/noticias/o-que-fazer-quando-o-bebe-engasga/",
+    "motivo": "Fora da lista de totais. A amostra tem 28 aparições: 'sinais de engasgo em bebe' 7 (12,1), 'como saber se o bebe ta engasgado' 5 (9,0), 'bebe engasgado' 4 (13,5). É a matéria que o Google mostra. 'bebê engasga' aparece em 5 matérias, todas já com link para ela; 'engasgo em bebê' aparece nos guias /curso-de-baba/ e /kit-de-emergencia/. O link novo vem do /curso-de-baba/. O guia de RCP fica com o passo a passo da manobra e já liga para ela.",
+    "termos_para_link": [
+     "engasgo em bebê",
+     "bebê engasga"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/rcp-e-manobra-de-heimlich/",
+      "acao": "Fica com 'manobra de Heimlich' e o passo a passo; mantém o link para a matéria."
+     },
+     {
+      "pagina": "/quando-ligar-192/",
+      "acao": "Fica com 'quando ligar 192'; mantém o link para a matéria."
+     }
+    ]
+   },
+   {
+    "busca": "engasgo adulto",
+    "buscas_irmas": [
+     "engasgamento adulto",
+     "desengasgo adulto",
+     "engasgo frequente em adulto"
+    ],
+    "alvo": "/noticias/engasgo-em-adulto-o-que-fazer/",
+    "motivo": "Amostra pequena: 5 aparições, nas posições 5 a 52. É a única matéria sobre engasgo em adulto; o guia de RCP fica com a manobra. 'engasgo em adulto' aparece na matéria do bebê (já com link) e em 5 guias. 'engasgo' sozinho fica de fora porque não diz se é adulto ou bebê.",
+    "termos_para_link": [
+     "engasgo em adulto"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/rcp-e-manobra-de-heimlich/",
+      "acao": "Fica com a manobra; já liga para a matéria."
+     }
+    ]
+   },
+   {
+    "busca": "manobra de heimlich",
+    "buscas_irmas": [
+     "rcp passo a passo",
+     "massagem cardíaca",
+     "desengasgo de bebê"
+    ],
+    "alvo": "/rcp-e-manobra-de-heimlich/",
+    "motivo": "Guia de 12/11, ainda sem dado no Search Console. É a única página com o passo a passo; as matérias explicam o que é (DEA, cadeia de sobrevivência) e mandam para cá. Nenhuma matéria liga para ele hoje. 'reanimação cardiopulmonar' aparece em 9 matérias (quase todas de curso), 'compressões no peito' em 2 (cadeia de sobrevivência e pilar) e 'manobras de desobstrução' em 1 (engasgo em adulto). 'manobra de heimlich' e 'massagem cardíaca' aparecem só em guias.",
+    "termos_para_link": [
+     "reanimação cardiopulmonar",
+     "compressões no peito",
+     "manobras de desobstrução",
+     "manobra de heimlich",
+     "massagem cardíaca"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/o-que-e-dea-desfibrilador/",
+      "acao": "Não disputa: fica com 'o que é o DEA', e o guia passa a ligar para ela na seção do DEA (ver links)."
+     }
+    ]
+   },
+   {
+    "busca": "sinais de avc",
+    "buscas_irmas": [
+     "avc"
+    ],
+    "alvo": "/noticias/sinais-de-avc-como-reconhecer-e-quando-ligar-192/",
+    "motivo": "299 aparições, 1 clique, posição 5,8; a amostra mostra só 7 buscas de 1 aparição cada. 'suspeita de AVC' aparece em 4 matérias que não ligam para ela (cadeia de sobrevivência, caderneta da pessoa idosa, Alzheimer, omissão de socorro). 'AVC' sozinho fica de fora porque aparece como 'sequelas de AVC' (engasgo em adulto).",
+    "termos_para_link": [
+     "suspeita de avc",
+     "sinais de avc",
+     "acidente vascular cerebral"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/quando-ligar-192/",
+      "acao": "Fica com 'quando ligar 192' e o teste SAMU; já liga para a matéria."
+     }
+    ]
+   },
+   {
+    "busca": "sinais de infarto",
+    "buscas_irmas": [
+     "dor no peito",
+     "como saber se estou tendo um infarto",
+     "dor que irradia para o braço"
+    ],
+    "alvo": "/noticias/sinais-de-infarto-o-que-nao-ignorar/",
+    "motivo": "304 aparições, nenhum clique, posição 5,6; a amostra tem 13 buscas de 1 a 2 aparições, várias já na posição 1 ou 2. 5 matérias já ligam para ela; não há termo novo no texto de outras matérias.",
+    "termos_para_link": [
+     "sinais de infarto",
+     "suspeita de infarto"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/quando-ligar-192/",
+      "acao": "Fica com 'quando ligar 192'; já liga para a matéria."
+     }
+    ]
+   },
+   {
+    "busca": "quando ligar 192",
+    "buscas_irmas": [
+     "quando chamar o samu",
+     "192 ou 193",
+     "o que dizer ao atendente do samu"
+    ],
+    "alvo": "/quando-ligar-192/",
+    "motivo": "Guia de 11/11, ainda sem dado no Search Console; já recebe 33 links (blocos dos guias e 5 matérias). 'quando ligar para o 192' aparece em 11 matérias que não ligam para ele, mas só 1 ocorrência serve (checklist da Lei Lucas): em 4 é a descrição da fonte do Ministério da Saúde na lista 'Fontes e referências' (raios, leptospirose, onda de calor, dengue), em 5 é intertítulo ou pergunta em negrito e em 1 já está dentro de um link (pilar). A regra tem de pular esses casos. 'quando chamar o samu' só aparece como pergunta em negrito (Alzheimer).",
+    "termos_para_link": [
+     "quando ligar para o 192",
+     "quando ligar 192",
+     "quando chamar o samu"
+    ],
+    "concorrentes": []
+   },
+   {
+    "busca": "o que fazer quando a pressão baixa está alta",
+    "buscas_irmas": [
+     "pressão alta e baixa",
+     "tensão baixa alta o que fazer",
+     "o que fazer quando a pressão mínima está alta",
+     "pressão alta: quando é o caso de emergência e onde ir no rj?",
+     "primeiros socorros para pressão baixa"
+    ],
+    "alvo": "/pressao-alta-e-pressao-baixa/",
+    "motivo": "573 aparições, nenhum clique, posição 7,3. Na amostra: 'o que fazer quando a pressão baixa está alta' 14 (8,3), 'pressão alta: quando é o caso de emergência e onde ir no rj?' 11 (3,1), 'tensão baixa alta o que fazer' 3 (6,3). Nenhuma matéria fala de pressão alta ou baixa hoje; só aparece 'queda da pressão arterial', na matéria do desmaio. 'pressão alta' e 'pressão baixa' aparecem em guias (dengue, cuidador de idosos). 'queda de pressão' fica de fora porque aparece na reação alérgica grave (picada de abelha), que é outro socorro.",
+    "termos_para_link": [
+     "pressão alta",
+     "pressão baixa",
+     "queda da pressão arterial"
+    ],
+    "concorrentes": []
+   },
+   {
+    "busca": "febre em criança",
+    "buscas_irmas": [
+     "febre 38 graus criança precisa dar remédio",
+     "37.1 é febre em criança de 2 anos",
+     "bebê com febre o que fazer",
+     "como baixar a febre de uma criança",
+     "estado febril criança"
+    ],
+    "alvo": "/febre-em-crianca/",
+    "motivo": "289 aparições, nenhum clique, posição 10,2. Na amostra: 'febre 38 graus criança precisa dar remédio' 4 (8,2), 'febre em crianca' 4 (20,8), 'febre em criança' 3 (24,3). Nenhuma matéria liga para o guia no texto. 'febre' sozinha fica de fora porque aparece na dengue e na leptospirose. As frases da convulsão febril aparecem no pilar de primeiros socorros e no checklist da Lei Lucas.",
+    "termos_para_link": [
+     "febre em criança",
+     "convulsão febril",
+     "a febre pode causar convulsão",
+     "a febre pode provocar crises"
+    ],
+    "concorrentes": []
+   },
+   {
+    "busca": "intoxicação alimentar o que fazer",
+    "buscas_irmas": [
+     "sintomas de intoxicação alimentar",
+     "intoxicação alimentar quando procurar atendimento"
+    ],
+    "alvo": "/intoxicacao-alimentar/",
+    "motivo": "Guia de 12/11, ainda sem dado no Search Console. É a única página do site sobre o tema; o termo não aparece em nenhuma matéria hoje, só nos blocos dos guias. 'intoxicação' sozinha fica de fora porque também é intoxicação por remédio ou por veneno (centro toxicológico).",
+    "termos_para_link": [
+     "intoxicação alimentar"
+    ],
+    "concorrentes": []
+   },
+   {
+    "busca": "omissão de socorro",
+    "buscas_irmas": [
+     "lei de omissão de socorro",
+     "o que diz o artigo 135 do código penal brasileiro",
+     "o que é omissão de socorro",
+     "art 135 cp"
+    ],
+    "alvo": "/noticias/omissao-de-socorro-o-que-diz-a-lei/",
+    "motivo": "853 aparições, 6 cliques, posição 5,9. Na amostra: 'lei de omissão de socorro' 9 (9,4), 'o que diz o artigo 135 do código penal brasileiro' 7 (9,9), 'omissao de socorro' 7 (17,1). Só a lista de notícias liga para ela. 'omissão de socorro' aparece em 3 matérias que citam o art. 135 sem ligar para ela (pilar de primeiros socorros, curso básico, curso de socorrista).",
+    "termos_para_link": [
+     "omissão de socorro"
+    ],
+    "concorrentes": []
+   },
+   {
+    "busca": "se você presenciar um acidente qual atitude correta",
+    "buscas_irmas": [
+     "se você presenciar um acidente qual a atitude correta",
+     "ao presenciar um sinistro",
+     "o que fazer em caso de acidente"
+    ],
+    "alvo": "/noticias/o-que-fazer-ao-presenciar-um-acidente/",
+    "motivo": "232 aparições, 1 clique, posição 5,1. Na amostra, 30 aparições são a pergunta de prova 'se você presenciar um acidente qual (a) atitude correta', na posição 2,4. Já recebe links de 3 matérias. Termo novo: 'acidentes com vítimas' (curso básico).",
+    "termos_para_link": [
+     "presenciar um acidente",
+     "acidentes com vítimas"
+    ],
+    "concorrentes": []
+   },
+   {
+    "busca": "cadeia de sobrevivência",
+    "buscas_irmas": [
+     "elos da cadeia de sobrevivência",
+     "cadeia de sobrevivência aha",
+     "qual o último elo da cadeia de sobrevivência"
+    ],
+    "alvo": "/noticias/cadeia-de-sobrevivencia-o-que-e/",
+    "motivo": "Fora da lista de totais; amostra de 17 aparições: 'cadeia de sobrevivência' 5 (10,4), 'elos da cadeia de sobrevivência' 3 (6,7). A matéria do curso de SBV explica a cadeia numa seção própria e não liga para a matéria.",
+    "termos_para_link": [
+     "cadeia de sobrevivência"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/curso-de-suporte-basico-de-vida-o-que-e-e-quem-deveria-fazer/",
+      "acao": "Mantém a seção 'A cadeia de sobrevivência' curta e liga para a matéria em 'cadeia de sobrevivência' (ver links)."
+     }
+    ]
+   },
+   {
+    "busca": "desidratação o que fazer",
+    "buscas_irmas": [
+     "desidratação sintomas",
+     "sinais de desidratação",
+     "mal estar no calor"
+    ],
+    "alvo": "/noticias/desidratacao-sintomas-e-o-que-fazer/",
+    "motivo": "Amostra de 11 aparições, nas posições 8 a 18. 'desidratação' aparece em 2 matérias sem link (onda de calor e curso de cuidador) e em 4 guias (Verão seguro, Intoxicação alimentar, Pressão, Febre).",
+    "termos_para_link": [
+     "desidratação"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/verao-seguro/",
+      "acao": "A seção 'Desidratação, exaustão pelo calor e insolação' fica como resumo do verão e passa a ligar para a matéria (ver links)."
+     }
+    ]
+   },
+   {
+    "busca": "insolação sintomas",
+    "buscas_irmas": [
+     "insolação",
+     "sintomas insolação"
+    ],
+    "alvo": "/noticias/insolacao-sintomas-e-o-que-fazer/",
+    "motivo": "Amostra de 4 aparições, nas posições 9 a 61: ainda fora da primeira página. A matéria da onda de calor promete 'um texto próprio' sobre insolação e golpe de calor e não liga para ele.",
+    "termos_para_link": [
+     "insolação",
+     "golpe de calor"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/verao-seguro/",
+      "acao": "Fica com o verão em geral; já liga para a matéria."
+     }
+    ]
+   },
+   {
+    "busca": "afogamento o que fazer",
+    "buscas_irmas": [
+     "como prevenir afogamento"
+    ],
+    "alvo": "/noticias/afogamento-prevencao-e-o-que-fazer/",
+    "motivo": "Sem dado no período. Entra no mapa por causa do verão. 'afogamento' aparece em 2 matérias sem link (omissão de socorro e pilar) e 'afogamentos' em 1 (curso básico). Também aparece em 4 guias que não ligam para ela (Quando ligar 192, RCP, kit, curso de babá).",
+    "termos_para_link": [
+     "afogamento",
+     "afogamentos"
+    ],
+    "concorrentes": []
+   },
+   {
+    "busca": "dea o que é",
+    "buscas_irmas": [
+     "dea",
+     "dea o que significa",
+     "dea sigla",
+     "significado dea",
+     "o que é dea em primeiros socorros"
+    ],
+    "alvo": "/noticias/o-que-e-dea-desfibrilador/",
+    "motivo": "222 aparições, nenhum clique, posição 7,5. A amostra tem 44 buscas (97 aparições), quase todas perguntando o que é ou o que significa a sigla, com mediana na posição 9 ('dea' sozinho: 13 aparições, posição 11,5). 'desfibrilador externo automático' aparece sem link em 5 matérias (cursos e sinais de infarto) e 'desfibrilador automático' no pilar.",
+    "termos_para_link": [
+     "desfibrilador externo automático",
+     "desfibrilador automático"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/rcp-e-manobra-de-heimlich/",
+      "acao": "Fica com 'como usar o DEA' dentro do passo a passo da RCP e liga para a matéria em 'desfibrilador externo automático'."
+     },
+     {
+      "pagina": "/noticias/desfibrilador-obrigatorio-no-rj-o-que-diz-a-lei/",
+      "acao": "Fica com 'desfibrilador obrigatório no RJ'; não disputa e já liga para a matéria."
+     }
+    ]
+   },
+   {
+    "busca": "hemorragia o que fazer",
+    "buscas_irmas": [
+     "sangramento forte o que fazer"
+    ],
+    "alvo": "/noticias/hemorragia-o-que-fazer/",
+    "motivo": "Matéria nova (30/11), ainda sem dado; hoje só a lista de notícias liga para ela. É a página principal para sangramento grave e passa a receber links da fratura e do kit (ver links). 'controle de hemorragias' aparece em 6 matérias (listas de conteúdo dos cursos, raios, sangramento nasal) e 'sangramento grave' no pilar. 'hemorragia' sozinha fica de fora: pode ser hemorragia nasal (que tem matéria própria) ou cerebral (AVC).",
+    "termos_para_link": [
+     "controle de hemorragias",
+     "sangramento grave",
+     "sangramento forte"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/primeiros-socorros-o-que-fazer-nas-emergencias-mais-comuns/",
+      "acao": "A seção 'Sangramento forte' fica como resumo; o mapa automático liga em 'sangramento grave'."
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "origem": "/noticias/primeiros-socorros-o-que-fazer-nas-emergencias-mais-comuns/",
+    "alvo": "/noticias/omissao-de-socorro-o-que-diz-a-lei/",
+    "ancora": "omissão de socorro",
+    "frase": "Ligar para o socorro já é ajudar. O [Código Penal (art. 135)](https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm) trata como omissão de socorro deixar de prestar assistência, quando é possível fazê-lo sem risco pessoal, ou deixar de pedir o socorro da autoridade pública.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/primeiros-socorros-o-que-fazer-nas-emergencias-mais-comuns/",
+    "alvo": "/febre-em-crianca/",
+    "ancora": "a febre pode causar convulsão",
+    "frase": "Em bebês e crianças, a febre pode causar convulsão.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/primeiros-socorros-o-que-fazer-nas-emergencias-mais-comuns/",
+    "alvo": "/queimaduras/",
+    "ancora": "queimadura por calor",
+    "frase": "Na queimadura por calor, a orientação da [IFRC](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) é resfriar a área com água corrente, por vários minutos, e não só por um instante.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/curso-de-primeiros-socorros-basico-para-o-dia-a-dia-em-casa/",
+    "alvo": "/noticias/omissao-de-socorro-o-que-diz-a-lei/",
+    "ancora": "omissão de socorro",
+    "frase": "O Código Penal (art. 135) trata como omissão de socorro deixar de prestar assistência quando é possível fazê-lo sem risco pessoal, **ou não pedir, nesses casos, o socorro da autoridade pública**.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/curso-de-primeiros-socorros-basico-para-o-dia-a-dia-em-casa/",
+    "alvo": "/noticias/choque-eletrico-o-que-fazer/",
+    "ancora": "choque elétrico",
+    "frase": "Em afogamentos e acidentes com choque elétrico, os dois números atendem.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/curso-de-primeiros-socorros-basico-para-o-dia-a-dia-em-casa/",
+    "alvo": "/noticias/o-que-fazer-quando-alguem-desmaia/",
+    "ancora": "desmaio inesperado",
+    "frase": "Um engasgo durante o almoço, uma queda que gera um corte profundo, um desmaio inesperado: são situações comuns do cotidiano em que os minutos antes da chegada do socorro especializado fazem toda a diferença.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/curso-de-socorrista-o-que-e-e-o-que-um-curso-livre-ensina/",
+    "alvo": "/noticias/omissao-de-socorro-o-que-diz-a-lei/",
+    "ancora": "omissão de socorro",
+    "frase": "O [Código Penal](https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm), no art. 135, trata como omissão de socorro deixar de prestar assistência quando isso é possível sem risco pessoal, ou não pedir, nesses casos, o socorro da autoridade pública.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/desidratacao-sintomas-e-o-que-fazer/",
+    "alvo": "/noticias/o-que-fazer-quando-alguem-desmaia/",
+    "ancora": "desmaio",
+    "frase": "Quando os sinais se agravam, com confusão, desmaio ou muita sonolência, é hora de ligar para o 192 (SAMU).",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/onda-de-calor-o-que-fazer-para-se-proteger/",
+    "alvo": "/noticias/insolacao-sintomas-e-o-que-fazer/",
+    "ancora": "insolação",
+    "frase": "Os detalhes de insolação e golpe de calor ficam para um texto próprio.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/onda-de-calor-o-que-fazer-para-se-proteger/",
+    "alvo": "/noticias/desidratacao-sintomas-e-o-que-fazer/",
+    "ancora": "desidratação",
+    "frase": "- beber água regularmente, mesmo sem sentir sede, e evitar bebidas alcoólicas ou com cafeína, que podem aumentar a desidratação;",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/o-que-fazer-ao-presenciar-um-acidente/",
+    "alvo": "/noticias/choque-eletrico-o-que-fazer/",
+    "ancora": "choque elétrico",
+    "frase": "Isso vale para qualquer cena: trânsito, queda, choque elétrico, incêndio ou desabamento.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/omissao-de-socorro-o-que-diz-a-lei/",
+    "alvo": "/noticias/sinais-de-avc-como-reconhecer-e-quando-ligar-192/",
+    "ancora": "suspeita de AVC",
+    "frase": "O Ministério da Saúde descreve o [SAMU 192](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/samu-192) como serviço gratuito, que funciona 24 horas, indicado em situações de risco à vida, como dor no peito, falta de ar, suspeita de AVC e acidentes.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/omissao-de-socorro-o-que-diz-a-lei/",
+    "alvo": "/noticias/afogamento-prevencao-e-o-que-fazer/",
+    "ancora": "afogamento",
+    "frase": "Para incêndio, resgate e afogamento, o telefone é o 193.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/cadeia-de-sobrevivencia-o-que-e/",
+    "alvo": "/rcp-e-manobra-de-heimlich/",
+    "ancora": "compressões no peito",
+    "frase": "**2. Reanimação de qualidade.** São as compressões no peito, feitas por quem estiver ao lado até a equipe chegar.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/cadeia-de-sobrevivencia-o-que-e/",
+    "alvo": "/noticias/sinais-de-avc-como-reconhecer-e-quando-ligar-192/",
+    "ancora": "suspeita de AVC",
+    "frase": "No Brasil, o 192 (SAMU) atende, [segundo o Ministério da Saúde](https://www.gov.br/saude/pt-br/composicao/saes/samu-192), em casos de risco à vida, como dor no peito, falta de ar e suspeita de AVC.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/caderneta-da-pessoa-idosa-para-que-serve/",
+    "alvo": "/noticias/sinais-de-avc-como-reconhecer-e-quando-ligar-192/",
+    "ancora": "suspeita de AVC",
+    "frase": "Em situação de urgência, como falta de ar, dor no peito ou suspeita de AVC, ligue para o [SAMU 192](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/samu-192) ou para o Corpo de Bombeiros (193).",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/como-cuidar-de-idoso-com-alzheimer-no-dia-a-dia/",
+    "alvo": "/noticias/sinais-de-avc-como-reconhecer-e-quando-ligar-192/",
+    "ancora": "suspeita de AVC",
+    "frase": "Em emergência, como queda com ferimento, falta de ar ou suspeita de AVC, ligue para o [SAMU, pelo 192](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/samu-192), serviço gratuito e 24 horas.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/lei-lucas-na-pratica-checklist-para-escolas-e-creches/",
+    "alvo": "/febre-em-crianca/",
+    "ancora": "a febre pode provocar crises",
+    "frase": "O engasgo continua sendo uma das emergências mais temidas em ambientes com crianças, ao lado de desmaios, convulsões (em crianças pequenas, a febre pode provocar crises, segundo a [IFRC](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)), quedas e pequenos ferimentos.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/engasgo-em-adulto-o-que-fazer/",
+    "alvo": "/rcp-e-manobra-de-heimlich/",
+    "ancora": "manobras de desobstrução",
+    "frase": "Se a pessoa não consegue tossir, falar nem respirar, peça ajuda de imediato: ligue 192 (SAMU) ou 193 (Bombeiros) e, se souber, faça as manobras de desobstrução.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/o-que-fazer-quando-alguem-desmaia/",
+    "alvo": "/pressao-alta-e-pressao-baixa/",
+    "ancora": "queda da pressão arterial",
+    "frase": "De acordo com a [Biblioteca Virtual em Saúde do Ministério da Saúde](https://bvsms.saude.gov.br/sindrome-vasovagal/), ele pode ser provocado por uma queda da pressão arterial e dos batimentos do coração, com demora na chegada de sangue ao cérebro.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/suspeita-de-fratura-o-que-fazer/",
+    "alvo": "/noticias/hemorragia-o-que-fazer/",
+    "ancora": "sangramento",
+    "frase": "Uma fratura pode vir acompanhada de sangramento, por fora ou por dentro, e a diretriz da IFRC pede atenção a isso, sobretudo em ossos longos, como o da coxa.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/curso-de-suporte-basico-de-vida-o-que-e-e-quem-deveria-fazer/",
+    "alvo": "/noticias/cadeia-de-sobrevivencia-o-que-e/",
+    "ancora": "cadeia de sobrevivência",
+    "frase": "A American Heart Association, uma das principais referências internacionais em reanimação, descreve o atendimento à parada cardiorrespiratória como uma **cadeia de sobrevivência**, uma sequência de elos que dependem uns dos outros.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/sinais-de-infarto-o-que-nao-ignorar/",
+    "alvo": "/noticias/o-que-e-dea-desfibrilador/",
+    "ancora": "desfibrilador externo automático",
+    "frase": "A Escola de Educação e Saúde CVB-RJ oferece o curso de Suporte Básico de Vida, presencial, no Centro do Rio de Janeiro, com 4 horas, que combina teoria e prática e aborda avaliação da pessoa, reanimação cardiopulmonar, uso do desfibrilador externo automático e outras urgências.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/queimaduras/",
+    "alvo": "/noticias/queimadura-de-agua-viva-o-que-fazer/",
+    "ancora": "queimadura de água-viva",
+    "frase": "Elas dizem que o calor pode aliviar a dor da queimadura de água-viva, que a compressa fria é aceitável quando não há como aquecer, e que a água do mar e o vinagre aliviam a dor de algumas espécies, não de todas.",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/quando-ligar-192/",
+    "alvo": "/noticias/choque-eletrico-o-que-fazer/",
+    "ancora": "choque elétrico",
+    "frase": "afogamento e choque elétrico;",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/quando-ligar-192/",
+    "alvo": "/noticias/afogamento-prevencao-e-o-que-fazer/",
+    "ancora": "Afogamento",
+    "frase": "193, Bombeiros: incêndio, salvamento e socorro. Afogamento, acidente de trânsito, queda ou acidente que ameace a vida, desabamento e outras situações em que a vida esteja em risco (Carta de Serviços do Corpo de Bombeiros do Estado do Rio de Janeiro).",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/quando-ligar-192/",
+    "alvo": "/noticias/o-que-fazer-quando-alguem-desmaia/",
+    "ancora": "desmaios",
+    "frase": "Ensina reanimação cardiopulmonar (RCP), uso do desfibrilador (DEA), controle de hemorragias e o que fazer em engasgos e desmaios.",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/rcp-e-manobra-de-heimlich/",
+    "alvo": "/noticias/o-que-e-dea-desfibrilador/",
+    "ancora": "desfibrilador externo automático",
+    "frase": "DEA é o desfibrilador externo automático.",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/rcp-e-manobra-de-heimlich/",
+    "alvo": "/noticias/afogamento-prevencao-e-o-que-fazer/",
+    "ancora": "afogamento",
+    "frase": "As ventilações ajudam mais quando a parada veio de falta de ar, como no afogamento e no engasgo, e em crianças e bebês (Federação Internacional).",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/cuidador-de-idosos/",
+    "alvo": "/noticias/suspeita-de-fratura-o-que-fazer/",
+    "ancora": "fratura",
+    "frase": "Uma queda pode causar fratura e tirar a independência da pessoa (Ministério da Saúde).",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/kit-de-primeiros-socorros/",
+    "alvo": "/noticias/hemorragia-o-que-fazer/",
+    "ancora": "Sangramento forte",
+    "frase": "Sangramento forte: faça pressão firme com gaze, atadura ou um pano limpo dobrado e ligue 192 na hora, ou peça para alguém ligar enquanto você aperta, como explica o guia de primeiros socorros nas emergências mais comuns.",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/kit-de-primeiros-socorros/",
+    "alvo": "/noticias/afogamento-prevencao-e-o-que-fazer/",
+    "ancora": "afogamento",
+    "frase": "Queimadura grave, afogamento, choque elétrico e acidente com vítima são casos de chamar.",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/intoxicacao-alimentar/",
+    "alvo": "/noticias/desidratacao-sintomas-e-o-que-fazer/",
+    "ancora": "desidratação",
+    "frase": "O maior perigo é a desidratação, que é a perda de água do corpo (Ministério da Saúde).",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/pressao-alta-e-pressao-baixa/",
+    "alvo": "/noticias/desidratacao-sintomas-e-o-que-fazer/",
+    "ancora": "Desidratação",
+    "frase": "Desidratação e sangramento estão entre as causas (Conselho Regional de Enfermagem de Mato Grosso).",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/verao-seguro/",
+    "alvo": "/noticias/desidratacao-sintomas-e-o-que-fazer/",
+    "ancora": "desidratação",
+    "frase": "O Ministério da Saúde explica que ele pode causar desidratação, piorar doenças do coração e do pulmão e chegar à insolação, que é uma emergência.",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/curso-de-baba/",
+    "alvo": "/noticias/o-que-fazer-quando-o-bebe-engasga/",
+    "ancora": "Engasgo em bebê",
+    "frase": "Engasgo em bebê e em criança.",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/curso-de-baba/",
+    "alvo": "/noticias/afogamento-prevencao-e-o-que-fazer/",
+    "ancora": "afogamento",
+    "frase": "Pouca água já basta para um afogamento.",
+    "onde": "pagina-deste-site"
+   }
+  ],
+  "atualizar": [
+   {
+    "pagina": "/noticias/o-que-fazer-quando-alguem-desmaia/",
+    "onde": "materia-palacio",
+    "prioridade": 1,
+    "dados": "2.820 aparições, 9 cliques (0,3%), posição 8,2 (31/10 a 27/11/2026)",
+    "buscas": [
+     "o que fazer quando alguém desmaia",
+     "o que fazer quando uma pessoa desmaia",
+     "o que fazer quando alguém desmaia primeiros socorros",
+     "desmaio primeiros socorros",
+     "primeiros socorros desmaio",
+     "em caso de desmaio qual a primeira medida a ser tomada pelo socorrista",
+     "o que fazer em caso de desmaio",
+     "desmaio o que fazer",
+     "como reanimar uma pessoa desmaiada"
+    ],
+    "diagnostico": "É a página com mais aparições do assunto, e quase ninguém clica. As buscas são perguntas diretas: 'o que fazer quando alguém desmaia' (26 aparições, posição 9,7), 'o que fazer quando uma pessoa desmaia' (21; 9,5) e 'o que fazer quando alguém desmaia primeiros socorros' (19; 7,7). O título atual já começa pela busca principal; o que falta nele é 'primeiros socorros', que soma 55 aparições na amostra (a busca de 19, 'desmaio primeiros socorros' 14, 'primeiros socorros desmaio' 12, 'primeiros socorros para desmaio' 6, 'primeiros socorros em caso de desmaio' 4). A abertura já responde, mas não diz o que fazer se a pessoa não acorda, que é o que 'como reanimar uma pessoa desmaiada' pede. A diretriz da IFRC citada no texto traz isso: olhar a respiração por até 10 segundos, deixar de lado quem respira, ligar 192 e começar as compressões no peito se não respira normalmente. Também traz as manobras de contrapressão e as pernas a 30–60 graus, que o texto não usa. 4 matérias falam de desmaios sem ligar para ela. Com o título novo a editoria continua 'Primeiros socorros'.",
+    "titulo_atual": "O que fazer quando alguém desmaia: a primeira medida",
+    "titulo_novo": "O que fazer quando alguém desmaia: primeiros socorros",
+    "resumo_novo": "Quando alguém desmaia, deite ou sente a pessoa onde ela não possa cair e levante as pernas dela. Se ela não voltar a responder logo, ligue 192.",
+    "abertura_nova": "Quando alguém desmaia, a primeira medida é evitar que a pessoa se machuque: ajude-a a ficar deitada ou sentada no chão, num lugar seguro. Se ela está deitada e não se machucou na queda, levante as pernas dela. O desmaio comum passa quase na hora. Se a pessoa não voltar a responder logo, ligue para o SAMU 192 e olhe, por até 10 segundos, se ela respira normalmente. Se não respirar normalmente, comece as compressões no peito, com a orientação de quem atende o 192.",
+    "acrescentar": [
+     "Em 'Antes do desmaio', as manobras de contrapressão da IFRC: já sentada ou deitada, a pessoa cruza as pernas e as contrai, ou se agacha. Se ela não conseguir, deite-a e levante as pernas, a cerca de 30 a 60 graus.",
+     "Seção 'E se a pessoa não acordar?': ligar 192 e olhar por até 10 segundos se ela respira normalmente. Se respira e não há suspeita de lesão na coluna, deixá-la de lado. Se não respira normalmente, começar as compressões no peito, com link para /rcp-e-manobra-de-heimlich/ (âncora 'compressões no peito').",
+     "Pergunta frequente 'Como ajudar uma pessoa desmaiada a acordar?': quem só desmaiou volta a responder sozinho quase na hora, deitado e com as pernas para cima. Se não voltar, é emergência: ligar 192 e ver a respiração.",
+     "O link da Biblioteca Virtual em Saúde (bvsms.saude.gov.br/sindrome-vasovagal/) respondeu 403 daqui. Conferir no navegador antes de publicar."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Quem sente que vai desmaiar senta ou deita no chão, onde não possa cair; manobras de contrapressão das pernas (cruzar e contrair, agachar); se não for possível, deitar e levantar as pernas a 30–60 graus; o desmaio comum é breve, com recuperação quase imediata (tópico Feeling faint, p. 299)",
+      "url": "https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf"
+     },
+     {
+      "afirmacao": "Pessoa que não responde: olhar por até dez segundos se respira normalmente; se respira e não há risco de lesão na coluna, posição lateral; acionar o serviço de emergência; se a respiração para ou fica ruidosa, tratar como parada cardíaca (tópico Unresponsiveness)",
+      "url": "https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf"
+     },
+     {
+      "afirmacao": "SAMU 192: ligação gratuita, 24 horas, com orientação por telefone do médico regulador",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/suspeita-de-fratura-o-que-fazer/",
+    "onde": "materia-palacio",
+    "prioridade": 1,
+    "dados": "1.376 aparições, 4 cliques (0,3%), posição 5,2",
+    "buscas": [
+     "qual é a posição correta para colocar uma vítima com suspeita de fratura em um membro superior",
+     "o que fazer quando suspeitar de uma fratura",
+     "suspeita de fratura",
+     "o que fazer em caso de fratura",
+     "primeiros socorros para fraturas",
+     "imobilização de fratura exposta"
+    ],
+    "diagnostico": "Aparece no alto da primeira página, e quase ninguém clica. As buscas são perguntas de prova e de quem está com alguém machucado: 'qual é a posição correta para colocar uma vítima com suspeita de fratura em um membro superior' tem 27 aparições (posição ~6) e 'o que fazer quando suspeitar de uma fratura' tem 23 (~5). O título começa por 'Fratura' e não por 'suspeita de fratura'. O texto não fala do braço (membro superior) nem do gelo por até 20 minutos, que a própria diretriz da IFRC citada recomenda. Na fratura exposta, falta dizer que conter o sangramento vem primeiro. Só 2 páginas ligam para ela. Com o título novo a editoria continua 'Primeiros socorros'.",
+    "titulo_atual": "Fratura: o que fazer na suspeita até o socorro chegar",
+    "titulo_novo": "Suspeita de fratura: o que fazer até o socorro chegar",
+    "resumo_novo": "Suspeita de fratura: deixe o braço ou a perna parados, apoiados na posição em que estão, e ponha gelo envolto em pano. Veja quando ligar 192 ou 193.",
+    "abertura_nova": "Diante de uma suspeita de fratura, deixe a parte machucada parada, na posição em que foi encontrada. Apoie-a com almofadas ou roupas dobradas, na posição em que dói menos. Se for o braço, a própria pessoa pode segurá-lo. Gelo envolto em pano, por até 20 minutos, ajuda na dor. Não tente pôr o osso no lugar nem testar se a pessoa consegue andar. Com dor forte, deformidade, osso à mostra ou sangramento, ligue 192 (SAMU) ou 193 (Bombeiros).",
+    "acrescentar": [
+     "Seção curta 'Braço ou perna: em que posição deixar', que responde à busca do membro superior: apoiar o membro na posição em que foi encontrado ou na que dói menos, sem forçar. Manter o membro elevado pode ajudar a diminuir o inchaço (IFRC).",
+     "Gelo ou algo frio, sempre envolto em pano, por até 20 minutos; parar se doer mais (IFRC).",
+     "Fratura exposta: a prioridade é conter o sangramento e manter o membro parado. Link para /noticias/hemorragia-o-que-fazer/ (ver links).",
+     "Pergunta frequente 'Qual a posição correta para quem tem suspeita de fratura no braço?'."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Estabilizar a lesão na posição encontrada e apoiá-la numa posição confortável; manter o membro elevado pode prevenir o inchaço; gelo ou algo frio por até 20 minutos, sempre envolto em pano, e parar se doer demais; chamar o socorro com muita dor, inchaço ou membro em posição anormal; na fratura exposta, a prioridade é parar o sangramento (tópico Fractures, sprains and strains, p. 223–224)",
+      "url": "https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf"
+     },
+     {
+      "afirmacao": "SAMU 192 em acidentes e traumas com vítimas",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/omissao-de-socorro-o-que-diz-a-lei/",
+    "onde": "materia-palacio",
+    "prioridade": 1,
+    "dados": "853 aparições, 6 cliques (0,7%), posição 5,9",
+    "buscas": [
+     "lei de omissão de socorro",
+     "o que diz o artigo 135 do código penal brasileiro",
+     "omissão de socorro",
+     "lei omissão de socorro",
+     "o que é omissão de socorro",
+     "art 135 cp"
+    ],
+    "diagnostico": "Quem busca quer o texto da lei: 'lei de omissão de socorro' (9 aparições, posição 9,4) e 'o que diz o artigo 135 do código penal brasileiro' (7, posição 9,9). O título não cita o artigo 135. A pena está no texto, mas só na segunda seção. A segunda frase da abertura fala do curso pago da escola, com link: é o que a auditoria do Ad Grants (achado C7) pede para não fazer no noticiário. As 40 aparições de 'em quais situações é permitido chamar o suporte durante uma ação' são outra pergunta, fora do tema. Só a lista de notícias liga para a matéria. O link do SAMU no texto é o endereço velho, que dá 404. Com o título novo a editoria não muda (continua 'Rio de Janeiro').",
+    "titulo_atual": "Omissão de socorro: o que diz a lei a quem presencia",
+    "titulo_novo": "Omissão de socorro: o que diz o art. 135 do Código Penal",
+    "resumo_novo": "Omissão de socorro é crime (art. 135 do Código Penal): o que a lei pede a quem presencia uma emergência, a pena e por que ligar 192 ou 193 já é ajudar.",
+    "abertura_nova": "Omissão de socorro é crime previsto no art. 135 do Código Penal. Comete quem deixa de ajudar uma criança abandonada, uma pessoa ferida ou em grave perigo, quando dá para fazer isso sem se arriscar. Também comete quem, nesses casos, não pede socorro às autoridades. A pena é de detenção de 1 a 6 meses, ou multa. Ela aumenta de metade se a omissão causar lesão grave e é triplicada se causar morte. Pedir socorro pelo 192 (SAMU) ou pelo 193 (Bombeiros) é uma das condutas que o artigo menciona.",
+    "acrescentar": [
+     "Tirar da abertura a menção e o link ao curso Primeiros Socorros Básico; a seção 'Onde aprender na prática' já trata disso.",
+     "Trocar as 2 ocorrências do link velho do SAMU (gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/samu-192, 404) pelo atual (gov.br/saude/pt-br/composicao/saes/samu-192).",
+     "Links do texto para AVC e afogamento (ver links)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Art. 135: deixar de prestar assistência, quando possível sem risco pessoal, à criança abandonada ou extraviada, à pessoa inválida ou ferida, ao desamparo ou em grave e iminente perigo, ou não pedir o socorro da autoridade pública; pena de detenção de 1 a 6 meses, ou multa; aumentada de metade com lesão grave e triplicada com morte (o mesmo texto já está na matéria; o Planalto não respondeu daqui, conferir no navegador)",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+     },
+     {
+      "afirmacao": "Endereço atual da página do SAMU 192 do Ministério da Saúde",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/choque-eletrico-o-que-fazer/",
+    "onde": "materia-palacio",
+    "prioridade": 1,
+    "dados": "729 aparições, 0 cliques, posição 7,8",
+    "buscas": [
+     "o que fazer depois de tomar um choque leve",
+     "o que fazer depois de levar um choque leve",
+     "levei um choque elétrico o que fazer",
+     "choque eletrico o que fazer",
+     "choque elétrico",
+     "eletrocutado"
+    ],
+    "diagnostico": "A busca mais vista é de quem levou o choque: 'o que fazer depois de tomar um choque leve' (38 aparições, posição 9,2), mais 'levei um choque elétrico o que fazer' e variações. O texto fala com quem socorre outra pessoa; quem levou um choque leve não se reconhece nas primeiras linhas. A página aparece na posição 1 para 'eletrocutado' (27 aparições) e não recebe clique. O link do SAMU em 'Como cortar a energia' é o endereço velho (404). A afirmação de desligar o disjuntor ou a chave geral não tem fonte no texto; os Bombeiros de MS e de MT dizem isso, e os de MT também dizem o que faz quem levou o choque. Com o título novo a editoria continua 'Primeiros socorros'.",
+    "titulo_atual": "Choque elétrico: o que fazer, mesmo quando parece leve",
+    "titulo_novo": "Choque elétrico: o que fazer depois, mesmo quando é leve",
+    "resumo_novo": "Levou ou viu alguém levar um choque, mesmo leve? Desligue a energia antes de tocar na pessoa e ligue 192: o SAMU atende choque elétrico. Veja o que fazer.",
+    "abertura_nova": "Diante de um choque elétrico, não toque na pessoa antes de desligar a energia no disjuntor ou na chave geral: quem encosta pode levar o choque também. Com a energia desligada, ligue para o SAMU 192, mesmo que o choque pareça leve e a pessoa diga que está bem: o Ministério da Saúde põe o choque elétrico entre os casos de chamar o SAMU. Se foi você quem levou o choque, deite-se ou fique numa posição confortável e ligue para contar o que aconteceu. Queimadura causada por eletricidade sempre precisa de atendimento de emergência, orienta a IFRC.",
+    "acrescentar": [
+     "Bloco 'Levei um choque leve: e agora?' logo depois da abertura: deitar-se ou ficar numa posição confortável, observar o que sente e procurar atendimento na hora se aparecer sinal grave (Corpo de Bombeiros de MT); ligar para o 192 e contar o que aconteceu (Ministério da Saúde); queimadura por eletricidade vai sempre para o serviço de emergência, mesmo pequena (IFRC).",
+     "Fonte para 'desligue o disjuntor ou a chave geral': Corpo de Bombeiros de MS e de MT.",
+     "Trocar as 2 ocorrências do link velho do SAMU (404) pelo endereço atual."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "O SAMU 192 lista 'choque elétrico' entre as situações em que se deve chamar",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192"
+     },
+     {
+      "afirmacao": "Queimadura por eletricidade: acionar o serviço de emergência (tópico Burns)",
+      "url": "https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf"
+     },
+     {
+      "afirmacao": "Desligar o disjuntor do relógio medidor ou todos os disjuntores do quadro geral antes de socorrer; não tocar diretamente na pessoa",
+      "url": "https://www.bombeiros.ms.gov.br/cbmms-orienta-acoes-cruciais-em-caso-de-choque-eletrico/"
+     },
+     {
+      "afirmacao": "Primeira atitude: interromper a energia, desligando a chave geral ou o disjuntor; quem levou o choque deve deitar-se de costas ou em posição confortável, observar os sintomas e procurar atendimento médico imediatamente diante de sinais graves",
+      "url": "https://www.sesp.mt.gov.br/en/w/corpo-de-bombeiros-alerta-para-preven%C3%A7%C3%A3o-de-choques-el%C3%A9tricos"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/picada-de-escorpiao-o-que-fazer/",
+    "onde": "materia-palacio",
+    "prioridade": 1,
+    "dados": "641 aparições, 3 cliques, posição 11,5",
+    "buscas": [
+     "picada de escorpião",
+     "picada de escorpião o que fazer",
+     "mordida de escorpião o que fazer",
+     "mordida de escorpiao oque tomar no sus",
+     "como tratar picada de escorpião"
+    ],
+    "diagnostico": "Está na segunda página: 'picada de escorpião' tem 39 aparições na posição 13,9 e 'picada de escorpião o que fazer' tem 25 na 10,3. A abertura diz 'procurar atendimento', mas não dá o primeiro gesto. O texto ainda afirma que 'não indica nada para fazer no local da picada', enquanto a FAQ do Ministério da Saúde manda acalmar a pessoa, afastá-la do escorpião e lavar o local com água e sabão (o guia /acidentes-em-casa/ já diz isso). Quem pergunta 'mordida de escorpião, o que tomar no SUS' (10 aparições, posição 9,4) não acha a resposta no alto da página. O guia /acidentes-em-casa/ disputa a busca com o título 'Picada de cobra ou escorpião: o que fazer'.",
+    "titulo_atual": "Picada de escorpião: o que fazer e quando procurar ajuda",
+    "titulo_novo": "",
+    "resumo_novo": "Picada de escorpião: lave com água e sabão e leve a pessoa ao hospital sem demora, ainda mais se for criança. O soro é de graça no SUS. Veja os sinais.",
+    "abertura_nova": "Depois de uma picada de escorpião, acalme a pessoa, afaste-a do animal e lave o local com água e sabão. Em seguida, leve-a sem demora ao hospital de referência da região. Se for criança, vá na hora, mesmo que pareça leve: as crianças correm mais risco de envenenamento grave. Em emergência, ligue 192 (SAMU) ou 193 (Bombeiros). Não use receita caseira nem dê remédio por conta própria. O soro só é aplicado no hospital, e o tratamento na rede do SUS é gratuito.",
+    "acrescentar": [
+     "Trocar 'Este texto não indica remédio nem nada para passar ou fazer no local da picada' por 'Lave o local com água e sabão, como orienta o Ministério da Saúde. Não passe mais nada e não dê remédio: quem decide o tratamento é a equipe de saúde.'",
+     "Fundir com a pergunta frequente que já existe ('O tratamento com soro é gratuito?') a dúvida 'Mordida de escorpião: o que tomar?': não tomar nada por conta própria; o soro antiescorpiônico só é aplicado em hospital da rede do SUS, de graça, e nem todo hospital tem.",
+     "Uma frase com link para o guia /acidentes-em-casa/, na seção dos hospitais com soro no Rio.",
+     "Telefone do centro de intoxicações do estado (ver números)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Acalmar a pessoa, afastá-la do escorpião, limpar o local com água e sabão e levá-la sem demora ao ponto de atendimento de referência; não há evidência para tratamentos caseiros; o tratamento é feito só na rede do SUS e é gratuito; nem todo hospital tem soro",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/acidentes-por-escorpioes/faq"
+     },
+     {
+      "afirmacao": "Crianças são o grupo mais suscetível ao envenenamento grave; os sintomas gerais surgem de minutos até poucas horas (duas a três) depois",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/acidentes-por-escorpioes"
+     },
+     {
+      "afirmacao": "No estado do Rio, o Centro de Controle de Intoxicações de Niterói atende pelo 0800-722-6001",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/ciatox"
+     },
+     {
+      "afirmacao": "Lista dos hospitais de referência com soro no estado do Rio (publicada em 3/7/2026)",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/hospitais-de-referencia/rio-de-janeiro/view"
+     }
+    ]
+   },
+   {
+    "pagina": "/pressao-alta-e-pressao-baixa/",
+    "onde": "pagina-deste-site",
+    "prioridade": 1,
+    "dados": "573 aparições, 0 cliques, posição 7,3",
+    "buscas": [
+     "o que fazer quando a pressão baixa está alta",
+     "pressão alta: quando é o caso de emergência e onde ir no rj?",
+     "o que fazer quando a tensão baixa está alta",
+     "tensão baixa alta o que fazer",
+     "o que fazer quando a pressão mínima está alta",
+     "pressão alta e baixa"
+    ],
+    "diagnostico": "A busca que mais aparece é 'o que fazer quando a pressão baixa está alta' (14 aparições, posição 8,3), com variações como 'tensão baixa alta' e 'pressão mínima alta': é a pessoa cujo número de baixo, a mínima, deu alto. O guia explica a mínima numa seção do meio. A resposta curta já existe no primeiro parágrafo da seção 'Pressão alta ou pressão baixa: o que fazer', mas antes dela vêm cerca de 210 palavras (convite, caixa do PDF e sumário). O lead passa a ser a resposta. O título termina em '– Cruz Vermelha RJ', forma de nome que a convenção do README não aceita em texto visível.",
+    "titulo_atual": "Pressão alta e pressão baixa: o que fazer – Cruz Vermelha RJ",
+    "titulo_novo": "Pressão alta ou baixa: o que fazer e quando ligar 192",
+    "resumo_novo": "Pressão alta, baixa ou só a mínima alta: o que fazer na hora, o que os números significam, quando ligar 192 e como medir em casa. Com diário em PDF.",
+    "abertura_nova": "Mediu e a pressão deu muito alta, mas você se sente bem? Sente-se ou deite-se, descanse de 5 a 10 minutos e meça de novo. Se continuar alta, procure atendimento nas horas seguintes. Só a mínima, o número de baixo, deu 9 ou mais? Ela também conta para a pressão alta: anote e mostre ao médico do posto. A pressão caiu e veio a tontura? Sente-se ou deite-se e levante as pernas. Dor no peito, falta de ar, boca torta, fala enrolada, confusão ou dor de cabeça muito forte: ligue 192.",
+    "acrescentar": [
+     "Pergunta frequente 'A mínima, o número de baixo, está alta: o que fazer?': pela Diretriz Brasileira de Hipertensão de 2025, mínima de 90 (9) ou mais entra na faixa de pressão alta, mesmo com a máxima normal; quem confirma é o médico, com medidas em pelo menos duas ocasiões. Meça do jeito certo, anote no diário e leve ao posto de saúde. Com dor no peito, falta de ar, boca torta, fala enrolada ou dor de cabeça muito forte, ligue 192.",
+     "Pergunta frequente 'Pressão alta: quando é emergência?': o SAMU inclui as crises hipertensivas e a dor no peito que aparece de repente entre os casos de chamar.",
+     "O primeiro parágrafo da seção 'o-que-e' repete o lead novo: encurtar para não dizer a mesma coisa duas vezes.",
+     "Link 'Desidratação' para a matéria da desidratação (ver links)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Pressão alta: 140 ou mais e/ou 90 ou mais, em pelo menos duas ocasiões; pressão muito alta sem sintomas: sentar ou deitar, descansar 5–10 minutos e medir de novo; se persistir, procurar avaliação nas próximas horas",
+      "url": "https://sbn.org.br/conteudos/Diretriz-Brasileira-Hipertensao-Arterial/Diretriz-Brasileira-Hipertensao-2025_MaterialPublicoLeigo.pdf"
+     },
+     {
+      "afirmacao": "Pressão baixa com sintomas: elevar as pernas e tomar líquido; desidratação e sangramento podem causar hipotensão",
+      "url": "https://www.coren-mt.gov.br/sinais-de-hipertensao-se-confundem-com-pressao-baixa-entenda/"
+     },
+     {
+      "afirmacao": "SAMU 192 em crises hipertensivas e dor no peito de aparecimento súbito",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/queimadura-de-agua-viva-o-que-fazer/",
+    "onde": "materia-palacio",
+    "prioridade": 1,
+    "dados": "264 aparições, 1 clique, posição 7,7",
+    "buscas": [
+     "queimadura de agua viva",
+     "o que passar em queimadura de agua viva",
+     "agua viva o que fazer quando queima",
+     "o que fazer quando for queimado por agua viva",
+     "agua viva queimadura"
+    ],
+    "diagnostico": "Poucas aparições, mas o verão começa agora, e a página tem um problema de conteúdo. Quem busca quer saber o que passar ('o que passar em queimadura de agua viva'; 'queimadura de agua viva' está na posição 10,0). A matéria segue só a diretriz da IFRC (calor para aliviar a dor; vinagre só em algumas espécies) e não cita o Ministério da Saúde, que orienta compressa gelada de água do mar, tirar os tentáculos, lavar com vinagre sem esfregar e nunca usar água doce. O guia /queimaduras/ segue o Ministério e diz que faz isso porque trata das espécies do litoral brasileiro. Hoje o site dá duas respostas diferentes para a mesma queimadura. Só a lista de notícias liga para a matéria. Ela sai no caderno 'Rio de Janeiro' porque 'queimadura' e 'água-viva' não estão na regra de editoria (lib/site/editorias.ts).",
+    "titulo_atual": "Queimadura de água-viva: o que fazer e o que evitar",
+    "titulo_novo": "",
+    "resumo_novo": "Queimadura de água-viva ou caravela: compressa gelada de água do mar, vinagre sem esfregar e nunca água doce. Veja quando ligar 192 ou 193.",
+    "abertura_nova": "Na queimadura de água-viva ou de caravela, o Ministério da Saúde orienta começar com compressas geladas, de água do mar gelada ou bolsa fria. Nunca use água doce: ela pode piorar o envenenamento. Depois, tire os tentáculos com pinça ou com a mão protegida por luva e lave o local com bastante vinagre, sem esfregar. Em seguida, procure atendimento médico. Com falta de ar ou sinais de alergia grave, ligue 192 (SAMU) ou 193 (Bombeiros).",
+    "acrescentar": [
+     "Seção 'O que fazer, segundo o Ministério da Saúde' no topo. A orientação da IFRC vem depois, explicando a diferença, como faz o guia /queimaduras/.",
+     "Sintomas: dor e ardência que podem durar de 30 minutos a 24 horas (Ministério da Saúde).",
+     "Depois de alinhar o texto, receber o link do guia /queimaduras/ (ver links)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Primeiro, compressas geladas de água do mar gelada ou bolsa fria; não usar água doce, que pode piorar o envenenamento; tirar os tentáculos com pinça, lâmina ou mão enluvada; lavar com vinagre (ácido acético a 5%) sem esfregar; procurar assistência médica; dor e ardência de 30 minutos a 24 horas",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/acidentes-por-aguas-vivas-e-caravelas"
+     },
+     {
+      "afirmacao": "Diretriz internacional: o calor pode aliviar a dor; compressa fria aceitável sem calor; água do mar e vinagre só para algumas espécies; atendimento imediato com sinais de alergia grave (tópico Aquatic animal injuries)",
+      "url": "https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/picada-de-cobra-o-que-fazer/",
+    "onde": "materia-palacio",
+    "prioridade": 2,
+    "dados": "781 aparições, 1 clique, posição 7,7",
+    "buscas": [
+     "pode fazer torniquete em picada de cobra",
+     "picada de jararaca",
+     "picada de cobra o que fazer",
+     "o que fazer em caso de picada de cobra",
+     "torniquete picada de cobra",
+     "picada de cobra jararaca"
+    ],
+    "diagnostico": "O título já responde à dúvida mais buscada: 'pode fazer torniquete em picada de cobra' tem 16 aparições na posição 8,3, e a matéria já tem a pergunta frequente 'Posso fazer torniquete em picada de cobra?'. 'Picada de jararaca' (15 + 6 + 4 aparições) fica na posição 1 sem clique, e o texto não usa a palavra jararaca nenhuma vez. O Ministério da Saúde explica o torniquete justamente pela jararaca, que causa a maior parte dos acidentes no Brasil. O antiveneno gratuito pelo SUS já está no texto; falta dizer onde há soro no Rio. Só 2 páginas ligam para a matéria. O guia /acidentes-em-casa/ disputa a busca com o título.",
+    "titulo_atual": "Picada de cobra: o que fazer e por que não usar torniquete",
+    "titulo_novo": "",
+    "resumo_novo": "Picada de cobra, como a de jararaca: ligue 192 ou 193 e deixe a pessoa deitada e parada. Torniquete, corte e sucção podem piorar. Veja o que fazer.",
+    "abertura_nova": "",
+    "acrescentar": [
+     "Na pergunta frequente que já existe ('Posso fazer torniquete em picada de cobra?'), acrescentar: no Brasil, a maior parte dos acidentes com cobra é causada por jararacas; amarrar ou fazer torniquete deixa o veneno concentrado no local e aumenta a chance de amputação.",
+     "Uma frase com link para os hospitais com soro no Rio, no guia /acidentes-em-casa/.",
+     "Telefone do centro de intoxicações do estado (ver números)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Não amarrar nem fazer torniquete: a maior parte dos acidentes ofídicos no Brasil é por jararacas, e o torniquete concentra o veneno, acentua o efeito necrosante e aumenta a chance de amputação; tratamento só na rede do SUS e gratuito",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/acidentes-ofidicos/faq"
+     },
+     {
+      "afirmacao": "Centro de Controle de Intoxicações de Niterói (RJ): 0800-722-6001",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/ciatox"
+     },
+     {
+      "afirmacao": "Hospitais de referência com soro no estado do Rio",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/hospitais-de-referencia/rio-de-janeiro/view"
+     }
+    ]
+   },
+   {
+    "pagina": "/acidentes-em-casa/",
+    "onde": "pagina-deste-site",
+    "prioridade": 2,
+    "dados": "Sem dado no período (abaixo de 188 aparições; fora da lista de totais e da amostra)",
+    "buscas": [
+     "picada de cobra o que fazer",
+     "picada de escorpião",
+     "acidentes em casa"
+    ],
+    "diagnostico": "O título 'Picada de cobra ou escorpião: o que fazer' disputa as duas buscas com as matérias que o Google já mostra (781 e 641 aparições). O H1 já fala de outra coisa ('Acidentes em casa: picadas e choque elétrico'). O que só o guia tem é a lista dos hospitais com soro no Rio, o telefone do centro de intoxicações de Niterói e o cartaz. Mudando o título, cada busca fica com uma página só, e o guia já liga para as duas matérias. O título atual também termina em '– Cruz Vermelha RJ'.",
+    "titulo_atual": "Picada de cobra ou escorpião: o que fazer – Cruz Vermelha RJ",
+    "titulo_novo": "Acidentes em casa: picadas, choque e onde há soro no Rio",
+    "resumo_novo": "Picada de cobra, de escorpião ou de aranha e choque elétrico em casa: o primeiro passo, o que não fazer, os hospitais com soro no Rio e o cartaz em PDF.",
+    "abertura_nova": "",
+    "acrescentar": [
+     "Manter os links que já existem para as matérias da cobra, do escorpião e do choque no começo das seções.",
+     "Passa a receber links das matérias da cobra e do escorpião na frase sobre hospitais com soro (ver atualizar dessas matérias)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Lista dos hospitais de referência com soro no estado do Rio",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/hospitais-de-referencia/rio-de-janeiro/view"
+     },
+     {
+      "afirmacao": "Centro de Controle de Intoxicações de Niterói (RJ): 0800-722-6001",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/ciatox"
+     }
+    ]
+   },
+   {
+    "pagina": "/febre-em-crianca/",
+    "onde": "pagina-deste-site",
+    "prioridade": 2,
+    "dados": "289 aparições, 0 cliques, posição 10,2",
+    "buscas": [
+     "febre 38 graus criança precisa dar remédio",
+     "febre em criança",
+     "estado febril criança",
+     "37.1 é febre em criança de 2 anos",
+     "bebê com febre o que fazer",
+     "como baixar a febre de uma criança"
+    ],
+    "diagnostico": "As buscas pedem o número e o remédio: 'febre 38 graus criança precisa dar remédio' (4 aparições, posição 8,2), '37.1 é febre em criança de 2 anos', 'febre em criança' (posição 20–24). O guia tem as respostas: 37,5 °C na axila, e o remédio serve para aliviar o desconforto, não para chegar a um número. Mas antes delas vêm cerca de 245 palavras (convite, caixa do PDF e sumário). O lead passa a ser a resposta. Nenhuma matéria liga para o guia no texto. O título termina em '– Cruz Vermelha RJ'.",
+    "titulo_atual": "Febre em criança: o que fazer em casa – Cruz Vermelha RJ",
+    "titulo_novo": "Febre em criança: a partir de quantos graus e o que fazer",
+    "resumo_novo": "Febre em criança: é febre a partir de 37,5 °C na axila. Veja o que fazer em casa, o que não fazer, os sinais de alerta e quando ligar 192. Com guia em PDF.",
+    "abertura_nova": "Em criança, febre é temperatura de 37,5 °C ou mais, medida na axila. Em casa: roupa leve, água e líquidos à vontade e nova medida em 30 minutos. Remédio, só o que o pediatra indicou: ele serve para aliviar o desconforto, não para chegar a um número. O jeito da criança conta mais que o termômetro. Bebê com menos de 3 meses com febre, convulsão, dificuldade para respirar ou criança difícil de acordar: vá à emergência na hora ou ligue 192.",
+    "acrescentar": [
+     "Pergunta frequente 'Febre de 38 graus: precisa dar remédio?': a SBP diz que criança febril não quer dizer que é preciso medicar. Antes, tirar o excesso de roupa, dar líquidos e medir de novo em 30 minutos; remédio, só o que o pediatra indicou."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Febre é 37,5 °C ou mais, medida na axila; antitérmico indicado quando a febre vem com desconforto",
+      "url": "https://www.sbp.com.br/fileadmin/user_upload/sbp/2025/maio/16/24896f-DC_-Abordag_Febre_Aguda_em_Pediatria_e_Reflexoes_VIRTUAL.pdf"
+     },
+     {
+      "afirmacao": "Criança febril não quer dizer que é preciso medicar; desagasalhar, hidratar e medir de novo após 30 minutos; antitérmico não baseado em números; bebê com menos de 3 meses com temperatura acima de 38 °C pede alerta maior",
+      "url": "https://www.sbp.com.br/pediatria-para-familias/cuidados-com-a-saude/febre-cuidado-com-a-febrefobia/"
+     },
+     {
+      "afirmacao": "Sinais de perigo para procurar o serviço de saúde imediatamente: convulsão, dificuldade para respirar, criança muito sonolenta e com dificuldade para acordar",
+      "url": "https://www.saude.pr.gov.br/Pagina/Sinais-de-Perigo"
+     },
+     {
+      "afirmacao": "SAMU 192: quando chamar",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/o-que-e-dea-desfibrilador/",
+    "onde": "materia-palacio",
+    "prioridade": 2,
+    "dados": "222 aparições, 0 cliques, posição 7,5",
+    "buscas": [
+     "dea",
+     "dea o que significa",
+     "dea o que é",
+     "dea sigla",
+     "significado dea",
+     "o que é dea em primeiros socorros"
+    ],
+    "diagnostico": "Quase todas as buscas perguntam o que a sigla quer dizer: a amostra tem 44 buscas (97 aparições), com mediana na posição 9. A abertura responde na primeira frase. O título, porém, começa por 'Como usar o DEA', que não é a pergunta, e a linha fina não diz o que a sigla significa. A matéria não liga para a matéria da lei estadual do desfibrilador, que liga para ela. Com o título novo a editoria não muda (continua 'Rio de Janeiro').",
+    "titulo_atual": "Como usar o DEA: o que é e quem pode usar",
+    "titulo_novo": "DEA: o que é, o que significa a sigla e quem pode usar",
+    "resumo_novo": "DEA é a sigla de desfibrilador externo automático: o aparelho que analisa o coração na parada cardíaca e guia quem está perto. Veja quem pode usar.",
+    "abertura_nova": "",
+    "acrescentar": [
+     "Uma frase sobre onde o aparelho é obrigatório no estado do Rio (Lei estadual nº 7.275/2016: centros de treinamento desportivo, clínicas e laboratórios que fazem teste de esforço), com link para /noticias/desfibrilador-obrigatorio-no-rj-o-que-diz-a-lei/.",
+     "Passa a receber links do guia de RCP e da matéria do infarto (ver links)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "O DEA orienta o operador por mensagens sonoras e visuais (cartilha da Anvisa, PDF na página)",
+      "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/monitoramento/tecnovigilancia/cartilha-de-seguranca-e-desempenho-desfibrilador-automatico-externo"
+     },
+     {
+      "afirmacao": "Lei estadual nº 7.275/2016, com a redação da Lei 9.491/2021: desfibrilador obrigatório em centros de treinamento desportivo, clínicas, laboratórios e similares que fazem teste de esforço",
+      "url": "http://alerjln1.alerj.rj.gov.br/contlei.nsf/f25edae7e64db53b032564fe005262ef/60f22fe7c5f95df183257fb700666331?OpenDocument"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/primeiros-socorros-o-que-fazer-nas-emergencias-mais-comuns/",
+    "onde": "materia-palacio",
+    "prioridade": 3,
+    "dados": "558 aparições, 5 cliques, posição 6,4",
+    "buscas": [
+     "primeiros socorros",
+     "mal súbito",
+     "sinais de primeiros socorros",
+     "definição de primeiros socorros"
+    ],
+    "diagnostico": "Já está na posição 2 para 'primeiros socorros' e 'mal súbito' (poucas aparições na amostra). A linha fina tem 168 caracteres, acima do limite de 160, e o site a corta no meio. O texto diz 'por vários minutos' na queimadura, quando a diretriz citada dá o número. É a página que mais cita outros temas sem ligar para eles: omissão de socorro, febre e queimadura.",
+    "titulo_atual": "Primeiros socorros: o que fazer nas emergências mais comuns",
+    "titulo_novo": "",
+    "resumo_novo": "Segurança, quando ligar 192, parada cardíaca, engasgo, sangramento, queimadura e convulsão: o que fazer, segundo as orientações oficiais.",
+    "abertura_nova": "",
+    "acrescentar": [
+     "Número na queimadura (ver números).",
+     "3 links de texto: omissão de socorro, febre em criança e queimaduras (ver links)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Resfriar a queimadura com água corrente por pelo menos 10 minutos, de preferência 20 (tópico Burns, ação-chave)",
+      "url": "https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/o-que-fazer-ao-presenciar-um-acidente/",
+    "onde": "materia-palacio",
+    "prioridade": 3,
+    "dados": "232 aparições, 1 clique, posição 5,1",
+    "buscas": [
+     "se você presenciar um acidente qual atitude correta",
+     "se você presenciar um acidente qual a atitude correta",
+     "ao presenciar um sinistro"
+    ],
+    "diagnostico": "30 das aparições vêm da pergunta de prova 'se você presenciar um acidente qual (a) atitude correta', na posição 2,4, sem clique. A abertura responde ('a primeira atitude é cuidar da sua segurança'). O título não usa a palavra da pergunta. A matéria tem 2 ocorrências do link velho do SAMU (404). Com o título novo a editoria continua 'Primeiros socorros'.",
+    "titulo_atual": "O que fazer ao presenciar um acidente: guia seguro",
+    "titulo_novo": "O que fazer ao presenciar um acidente: a atitude correta",
+    "resumo_novo": "",
+    "abertura_nova": "",
+    "acrescentar": [
+     "Trocar as 2 ocorrências do link velho do SAMU (404) pelo endereço atual.",
+     "Link 'choque elétrico' para a matéria do choque (ver links)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Endereço atual da página do SAMU 192",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192"
+     }
+    ]
+   }
+  ],
+  "numeros": [
+   {
+    "pagina": "/noticias/primeiros-socorros-o-que-fazer-nas-emergencias-mais-comuns/",
+    "frase_vaga": "é resfriar a área com água corrente, por vários minutos, e não só por um instante",
+    "troca": "é resfriar a área com água corrente por pelo menos 10 minutos e, de preferência, 20",
+    "fonte_do_numero": "IFRC, International First Aid, Resuscitation and Education Guidelines 2020, tópico Burns, ação-chave 'Cool the burn with running water for at least 10 minutes, ideally 20 minutes' (https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf), já citada na matéria; o mesmo número está em site/institucional.json, guia 'queimaduras'"
+   },
+   {
+    "pagina": "/noticias/o-que-fazer-quando-alguem-desmaia/",
+    "frase_vaga": "O Ministério da Saúde também recomenda deitar com as pernas elevadas ao sentir que algo está estranho.",
+    "troca": "O Ministério da Saúde também recomenda deitar com as pernas elevadas ao sentir que algo está estranho. A IFRC fala em levantar as pernas de 30 a 60 graus.",
+    "fonte_do_numero": "IFRC, Guidelines 2020, tópico Feeling faint, p. 299 ('raise the person's legs (30-60 degrees)'), já citada na matéria"
+   },
+   {
+    "pagina": "/noticias/o-que-fazer-quando-alguem-desmaia/",
+    "frase_vaga": "Nesse caso, verifique a respiração dela enquanto o socorro é acionado e siga as orientações de quem atender a ligação.",
+    "troca": "Nesse caso, olhe por até 10 segundos se o peito dela sobe e desce normalmente, enquanto o socorro é acionado, e siga as orientações de quem atender a ligação.",
+    "fonte_do_numero": "IFRC, Guidelines 2020, tópico Unresponsiveness ('take up to ten seconds to check for normal breathing'), já citada na matéria; o mesmo número está em site/institucional.json, guia 'rcp-e-manobra-de-heimlich'"
+   },
+   {
+    "pagina": "/noticias/picada-de-escorpiao-o-que-fazer/",
+    "frase_vaga": "Os sintomas gerais podem surgir depois de alguns minutos ou de poucas horas, principalmente em crianças.",
+    "troca": "Os sintomas gerais podem surgir depois de alguns minutos ou em até duas a três horas, principalmente em crianças.",
+    "fonte_do_numero": "Ministério da Saúde, Acidentes por escorpiões ('Após intervalo de minutos até poucas horas (duas a três)'): https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/acidentes-por-escorpioes; também em site/institucional.json, guia 'acidentes-em-casa'"
+   },
+   {
+    "pagina": "/noticias/picada-de-escorpiao-o-que-fazer/",
+    "frase_vaga": "O número muda conforme a região: a página oficial reúne os contatos de cada centro.",
+    "troca": "No estado do Rio, o centro é o Centro de Controle de Intoxicações de Niterói, no 0800 722 6001. A página oficial reúne os contatos dos outros estados.",
+    "fonte_do_numero": "Ministério da Saúde, CIATox (Rio de Janeiro: CCIn de Niterói, emergência 0800-722-6001): https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/ciatox; também em site/institucional.json, guia 'acidentes-em-casa'"
+   },
+   {
+    "pagina": "/noticias/picada-de-cobra-o-que-fazer/",
+    "frase_vaga": "e procurar o Centro de Informação e Assistência Toxicológica (CIATox) da região",
+    "troca": "e procurar o Centro de Informação e Assistência Toxicológica (CIATox) da região; no estado do Rio, é o Centro de Controle de Intoxicações de Niterói, no 0800 722 6001",
+    "fonte_do_numero": "Ministério da Saúde, CIATox: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/ciatox; site/institucional.json, guia 'acidentes-em-casa'"
+   },
+   {
+    "pagina": "/noticias/suspeita-de-fratura-o-que-fazer/",
+    "frase_vaga": "Reduzir o movimento já ajuda a diminuir a dor, e quem atende pelo 192 ou pelo 193 orienta o que fazer em cada caso.",
+    "troca": "Reduzir o movimento já ajuda a diminuir a dor. Gelo ou algo frio, envolto em pano, por até 20 minutos, também ajuda. Quem atende pelo 192 ou pelo 193 orienta o que fazer em cada caso.",
+    "fonte_do_numero": "IFRC, Guidelines 2020, tópico Fractures, sprains and strains, p. 224 ('Apply ice or something cold for up to 20 minutes'; 'Always wrap an icepack in a cloth'), já citada na matéria"
+   }
+  ]
+ },
+ "cortes": [
+  {
+   "item": "Alvo /acidentes-em-casa/ (busca 'acidentes em casa', irmãs 'acidentes domésticos' e 'hospitais com soro no rio')",
+   "motivo": "Sem nenhum dado no Search Console. O guia trata só de picadas e choque, e 'acidentes em casa'/'acidentes domésticos' quer dizer sobretudo quedas, queimaduras e intoxicação: o link levaria a pessoa ao lugar errado. 'hospitais com soro' só aparece no próprio guia. A troca de título (a parte que desfaz a disputa) continua em atualizar."
+  },
+  {
+   "item": "Termos 'acidentes em casa', 'acidentes domésticos' e 'hospitais com soro'",
+   "motivo": "Saem com o alvo: os dois primeiros são mais amplos que o guia; o terceiro não aparece em nenhuma outra matéria nem página."
+  },
+  {
+   "item": "Termo 'fratura exposta'",
+   "motivo": "Não aparece em nenhuma matéria nem página do site."
+  },
+  {
+   "item": "Termo 'soro antiofídico'",
+   "motivo": "Não aparece em nenhuma matéria nem página do site."
+  },
+  {
+   "item": "Termos 'picadas de escorpião' e 'soro antiescorpiônico'",
+   "motivo": "Não aparecem em nenhuma matéria nem página do site."
+  },
+  {
+   "item": "Termos 'picadas de abelha' e 'ferroada de abelha'",
+   "motivo": "Não aparecem em nenhuma matéria nem página do site ('ferroada de abelha' continua como busca irmã, porque está na amostra)."
+  },
+  {
+   "item": "Termo 'caravela'",
+   "motivo": "Só aparece na própria matéria e no guia /queimaduras/, e sozinha também quer dizer o barco (risco de link absurdo numa matéria de história)."
+  },
+  {
+   "item": "Termos 'bebê engasgado' e 'engasgo em bebês'",
+   "motivo": "'bebê engasgado' não aparece em lugar nenhum; 'engasgo em bebês' só aparece numa matéria marcada como publicada que não tem página no site ('Curso de Primeiros Socorros: Domine com Poucas Aulas', sem slug)."
+  },
+  {
+   "item": "Termo 'engasgo em adultos'",
+   "motivo": "Não aparece em nenhuma matéria nem página do site."
+  },
+  {
+   "item": "Termo 'crise hipertensiva'",
+   "motivo": "Não aparece em nenhuma matéria nem página do site."
+  },
+  {
+   "item": "Termos 'art. 135 do código penal' e 'artigo 135 do código penal'",
+   "motivo": "Só aparecem na própria matéria da omissão de socorro; as outras escrevem 'Código Penal (art. 135)', que não casa com a frase."
+  },
+  {
+   "item": "Termo 'acidente com vítima'",
+   "motivo": "A única ocorrência em matéria é 'acidente com vítima presa', na lista do 193 do pilar: o link cortaria a expressão ao meio e mandaria para outra situação (resgate)."
+  },
+  {
+   "item": "Termos 'hemorragia' e 'hemorragias' (trocados por 'controle de hemorragias')",
+   "motivo": "'hemorragia' só aparece na própria matéria e pode ser nasal (há matéria própria) ou cerebral (AVC); a forma específica 'controle de hemorragias' é a que aparece de fato, em 6 matérias."
+  },
+  {
+   "item": "Atualizar /noticias/sinais-de-avc-como-reconhecer-e-quando-ligar-192/",
+   "motivo": "Não muda nada na página: o próprio plano dizia 'nada no texto'. Os 4 links que ela recebe já estão em links."
+  },
+  {
+   "item": "Atualizar /noticias/sinais-de-infarto-o-que-nao-ignorar/",
+   "motivo": "Não muda título, linha fina nem abertura; a única ação (link para o DEA) já está em links."
+  },
+  {
+   "item": "Número da cadeia de sobrevivência ('Está em vários espaços públicos.' → Lei estadual nº 7.275/2016)",
+   "motivo": "Não é troca de frase vaga por número: troca uma afirmação (o DEA está em vários espaços públicos) por outra (a lei obriga só onde há teste de esforço). A frase sobre a lei, com link para a matéria do desfibrilador obrigatório, fica no atualizar do DEA."
+  },
+  {
+   "item": "Buscas irmãs sem dado: 'a partir de quantos graus é febre em criança', 'como reconhecer um avc', 'suspeita de avc' (como irmã), 'engasgo em adulto o que fazer', 'insolação o que fazer', 'golpe de calor' (como irmã), 'desfibrilador externo automático' (como irmã) e a forma cortada 'pressão alta: quando é o caso de emergência'",
+   "motivo": "Não estão no gsc_pagina_busca.json; foram trocadas por buscas que estão na amostra ou retiradas."
+  }
+ ],
+ "correcoes": [
+  "Números conferidos no gsc_paginas_28d.tsv e no gsc_pagina_busca.json: totais, posições e a soma de 7.773 aparições e 23 cliques batem. Corrigidos: escorpião recebe 7 links, 4 de matérias (não 3); infarto recebe links de 5 matérias (não 3); desmaio recebe 11 links, 6 de matérias (não 'quase todos de caixas dos guias'); engasgo em adulto está nas posições 5 a 52 (não 10 a 29); 'quando ligar para o 192' aparece em 11 matérias (não 10); DEA tem 44 buscas na amostra, não 44 variações de uma pergunta; abelha: a matéria da reação alérgica grave já cita e liga para ela; bebê: 'bebê engasga' aparece em 5 matérias, todas já com link.",
+  "Regra automática: além de intertítulos e perguntas em negrito, ela tem de pular texto que já é link e a seção 'Fontes e referências'. Das 11 ocorrências de 'quando ligar para o 192', 4 são a descrição da fonte do Ministério da Saúde nessa lista (raios, leptospirose, onda de calor, dengue) e 1 fica dentro de um link que já existe (pilar). Sem essa exclusão, a regra poria um link para o nosso guia no lugar da fonte oficial.",
+  "Desmaio: o título novo mantém o começo atual, que é a busca principal exata ('o que fazer quando alguém desmaia', 26 + 21 + 19 aparições). Em vez de 'Desmaio: …', acrescenta 'primeiros socorros', que soma 55 aparições na amostra. Na abertura, 'passa quase na hora' (é o que a IFRC diz) substitui 'em poucos segundos', e levantar as pernas vale só se a pessoa não se machucou na queda (IFRC: 'provided they are uninjured').",
+  "Fratura: na abertura, 'na posição em que dói menos' segue a IFRC ('support the injury in a comfortable position'); 'a própria pessoa pode segurá-lo' já está no texto atual da matéria.",
+  "Omissão de socorro: 'quem não sabe socorrer cumpre a lei ao ligar' virou 'é uma das condutas que o artigo menciona', como diz a própria matéria, que avisa não ser parecer jurídico. Na linha fina, 'já conta' virou 'já é ajudar'. O Planalto não respondeu daqui (conexão sem resposta, também por http). O texto do art. 135 e a pena já estão na matéria com esse link; conferir no navegador antes de publicar.",
+  "Choque elétrico: o bloco 'Levei um choque leve' e a abertura agora têm fonte para quem levou o choque. Segundo o Corpo de Bombeiros de MT, a pessoa deita-se ou fica numa posição confortável, observa os sintomas e procura atendimento diante de sinais graves. A fonte foi acrescentada à lista.",
+  "Pressão: a abertura e a pergunta nova aplicavam a '14 por 9' a orientação da Diretriz para 'pressão muito alta sem sintomas' (descansar, medir de novo, procurar atendimento em horas). 14 por 9 é o limite do diagnóstico, que se confirma em duas ocasiões. Agora: 'muito alta' para a conduta da hora; mínima de 9 ou mais 'conta para a pressão alta', com anotar e mostrar ao médico do posto. Observação: a resposta curta já existe no primeiro parágrafo da seção 'o-que-e'. O lead passa a ser a resposta e aquele parágrafo é encurtado.",
+  "Água-viva: a abertura e a linha fina atribuíam ao Ministério da Saúde o 'saia do mar', que a página do Ministério não diz. A ordem agora é a do Ministério: compressa gelada, nunca água doce, tirar os tentáculos, vinagre sem esfregar, atendimento. A linha fina tinha 163 caracteres e agora tem 139.",
+  "Picada de cobra: a pergunta frequente sobre torniquete já existe na matéria. O plano agora acrescenta a frase da jararaca à pergunta existente, em vez de criar outra. O antiveneno gratuito pelo SUS já está no texto: só o link para os hospitais com soro é novo. Na linha fina, 'pioram o quadro' virou 'podem piorar', como na fonte e na linha fina atual.",
+  "Picada de escorpião: a pergunta nova ('o que tomar') se funde com a que já existe ('O tratamento com soro é gratuito?').",
+  "Febre: a fonte de 'bebê com menos de 3 meses' passou do PDF da SBP de 2025, que não traz isso como alerta para a família, para a página da SBP para as famílias ('Bebês abaixo de 3 meses de idade com temperaturas acima de 38º').",
+  "DEA: na frase sobre a lei, entram centros de treinamento desportivo, clínicas e laboratórios (redação da Lei 9.491/2021, conferida na ALERJ). O diagnóstico registra que a matéria não liga de volta para a do desfibrilador obrigatório.",
+  "A busca principal do alvo 'presenciar um acidente' passa a ser a pergunta real ('se você presenciar um acidente qual atitude correta', 25 aparições). 'o que fazer ao presenciar um acidente' não está na amostra.",
+  "Fontes abertas com curl: SAMU (200), Bombeiros de MS e de MT, FAQ e página do escorpião, CIATox (0800-722-6001 do CCIn de Niterói confirmado), hospitais de referência do RJ (publicado em 3/7/2026), água-viva, FAQ ofídica, SBN, Coren-MT, SBP (PDF e página), Paraná, cartilha da Anvisa (PDF baixado) e ALERJ: todas dizem o que a frase afirma. No PDF da IFRC foram conferidos 30–60 graus (p. 299), 10 segundos, gelo por até 20 minutos (p. 224), 10 a 20 minutos na queimadura, queimadura elétrica e água-viva. O link velho do SAMU responde 404 e está em 19 matérias. A troca é mecânica e vale fazer nas 19 de uma vez, não só nas 3 do plano. A BVS respondeu 403.",
+  "Editoria: aplicadas as regras de lib/site/editorias.ts ao título novo e ao slug das 6 matérias com título novo. Nenhuma muda de caderno (desmaio, fratura, choque e acidente continuam em Primeiros socorros; omissão e DEA, em Rio de Janeiro), então o convite do fim da matéria também não muda.",
+  "Links: as 37 âncoras foram conferidas, uma a uma, no corpo das matérias (materias.json) e nas secoes do site/institucional.json. Todas estão na frase citada. Nenhuma fica dentro de um link existente, nenhuma origem já liga para o alvo no texto, nenhuma origem é o próprio alvo e nenhuma passa de 3 links. Nenhum link nem termo aponta para matrícula ou escola.",
+  "Fora deste assunto, mas encontrado: 39 dos 40 titulo_seo de site/institucional.json terminam em '– Cruz Vermelha RJ', que a convenção de nome do README não aceita. Tirar o sufixo só dos 3 guias deste plano deixa os outros 36 como estão; vale um ajuste em lote no JSON e uma nova geração."
+ ]
+}

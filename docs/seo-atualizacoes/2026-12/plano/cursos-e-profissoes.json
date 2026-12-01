@@ -1,0 +1,1355 @@
+{
+ "plano": {
+  "resumo": "As matérias deste assunto têm muitas aparições e poucos cliques por dois motivos: a resposta não está no começo da página e há páginas do próprio site disputando a mesma busca. Exemplos: a da homologação (2.305 aparições, posição 5,6) não leva à consulta pública da DGST, que cerca de 200 aparições procuram; a do SBV (2.057 aparições, 0,5% de cliques) já tem 'o que significa' no título e na linha fina, mas a primeira frase do texto não responde. As buscas de curso caem na matrícula ('curso de primeiros socorros', 278 aparições), que fica fora do mapa pelo achado C7; no noticiário, os guias de 27/11 passam a ser as páginas principais, e as matérias que disputavam com eles ganham foco próprio (duração do curso de bombeiro civil no RJ, o que é socorrista, o curso que a Lei Lucas exige). A simulação foi refeita com o próprio código de lib/site/links-de-assunto.ts nas 104 matérias publicadas (19 páginas com frases, na ordem da lista, já com as 3 trocas de destino): 37 links automáticos em 28 matérias, nenhuma com mais de 3; 4 deles vão para matérias que já ligam para o alvo e ficam fora da lista, que traz ainda 7 links manuais nas matérias e 5 nas páginas do site. O Planalto e o Coren-RJ não responderam daqui e a BVS respondeu 403, então essas fontes saíram do plano; e, fora deste plano, 39 das 40 páginas de site/institucional.json, inclusive os 7 guias novos, têm 'Cruz Vermelha RJ' no título, o que a convenção de nome proíbe.",
+  "alvos": [
+   {
+    "busca": "homologação bombeiro civil",
+    "buscas_irmas": [
+     "cbmerj homologação bombeiro civil",
+     "homologação bombeiro civil rj",
+     "site homologação bombeiro civil",
+     "consultar homologação bombeiro civil rj",
+     "ver homologação bombeiro civil",
+     "homologação bombeiro civil cbmerj",
+     "credenciamento bombeiro civil rj",
+     "dgst bombeiro civil"
+    ],
+    "alvo": "/noticias/homologacao-de-bombeiro-civil-no-cbmerj-como-funciona/",
+    "motivo": "É a página que o Google já mostra: 2.305 aparições, 45 cliques, posição 5,6. Só 'homologação bombeiro civil' teve 477 aparições (posição 5,2, 12 cliques), e as 23 buscas de homologação, CBMERJ, consulta e credenciamento somam 1.019 aparições na amostra dela. O /guia-do-bombeiro-civil/ aparece para as mesmas buscas (24 aparições, posição 6,2, 0 clique). Hoje as frases só aparecem em matérias que já ligam para ela; servem às matérias novas.",
+    "termos_para_link": [
+     "homologação de bombeiro civil",
+     "homologada pelo cbmerj",
+     "homologação e habilitação"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/guia-do-bombeiro-civil/",
+      "acao": "Fica com o passo a passo no Rio (do curso ao trabalho), com título sem 'homologação' (ver atualizar). Já liga para a matéria: manter."
+     },
+     {
+      "pagina": "/curso-de-bombeiro-civil/",
+      "acao": "Ligar 'homologada pelo CBMERJ' para a matéria (ver links)."
+     }
+    ]
+   },
+   {
+    "busca": "o que significa sbv",
+    "buscas_irmas": [
+     "sbv significado",
+     "sbv o que significa",
+     "o que é sbv em primeiros socorros",
+     "o que significa sbv na enfermagem",
+     "curso sbv",
+     "suporte básico de vida",
+     "curso de suporte básico de vida"
+    ],
+    "alvo": "/noticias/curso-de-suporte-basico-de-vida-o-que-e-e-quem-deveria-fazer/",
+    "motivo": "2.057 aparições, 11 cliques (0,5%), posição 7,7. As 21 buscas de significado somam 484 aparições na posição 8,4 e 1 clique. É a única página em português do site para 'sbv' (a versão em inglês fica perto da posição 47; a página da escola, entre 47 e 50 para 'curso suporte básico de vida'). Onze matérias já ligam para ela, e o mapa acrescenta a da cadeia de sobrevivência.",
+    "termos_para_link": [
+     "curso de suporte básico de vida",
+     "suporte básico de vida",
+     "sbv"
+    ],
+    "concorrentes": []
+   },
+   {
+    "busca": "brigadista e bombeiro civil é a mesma coisa",
+    "buscas_irmas": [
+     "diferença entre bombeiro civil e brigadista",
+     "bombeiro civil e brigadista é a mesma coisa",
+     "brigadista é bombeiro civil",
+     "bombeiro brigadista",
+     "brigadista significado",
+     "brigadista o que é"
+    ],
+    "alvo": "/noticias/bombeiro-civil-ou-brigadista-qual-a-diferenca/",
+    "motivo": "593 aparições, 2 cliques (0,3%), posição 6,8. As 27 buscas com 'brigadista' somam 166 aparições na posição 8,0 e caem todas nesta página; nenhuma outra página do site aparece para elas. Os guias novos de brigada e de bombeiro civil têm uma seção sobre a diferença e podem passar a disputar a busca. As frases do mapa hoje só aparecem dentro de links que já vão para ela.",
+    "termos_para_link": [
+     "diferença entre bombeiro civil e brigadista",
+     "bombeiro civil e brigadista",
+     "bombeiro civil ou brigadista"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/brigada-de-incendio/",
+      "acao": "A seção 'Brigadista e bombeiro civil: a diferença' fica curta e já liga para a matéria. O guia fica com 'brigada de incêndio' e 'curso de brigadista'."
+     },
+     {
+      "pagina": "/curso-de-bombeiro-civil/",
+      "acao": "A seção sobre a diferença fica como está; ela não repete a matéria."
+     }
+    ]
+   },
+   {
+    "busca": "curso de bombeiro civil",
+    "buscas_irmas": [
+     "curso bombeiro civil",
+     "curso bombeiro civil rj",
+     "curso de bombeiro civil rio de janeiro",
+     "bombeiro civil o que faz",
+     "como ser bombeiro civil",
+     "quanto ganha um bombeiro civil"
+    ],
+    "alvo": "/curso-de-bombeiro-civil/",
+    "motivo": "Guia novo de 27/11, feito para essa busca e com campanha no Ad Grants. As buscas de curso de bombeiro civil somam 316 aparições no site (posição 9,4, 6 cliques); a forma exata, 76 (posição 12,2, os 3 cliques na home). A matéria antiga, de título quase igual ao do guia, fica perto da posição 20 nessas buscas, sem clique, e perto da 10 para 'bombeiro civil o que faz'. O guia passa a receber 7 links de matérias: 4 automáticos e 3 trocas de destino.",
+    "termos_para_link": [
+     "curso de bombeiro civil",
+     "profissão de bombeiro civil"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/curso-de-bombeiro-civil-o-que-faz-e-como-se-formar/",
+      "acao": "Passa a mirar 'quanto tempo dura o curso de bombeiro civil no RJ' (título novo) e liga para o guia logo depois da abertura. Os 5 links 'Para saber tudo sobre a formação, leia...' que outras matérias dão a ela com o título antigo ('o que faz e como se formar') ficam como estão nesta rodada; acompanhar no Search Console."
+     },
+     {
+      "pagina": "/guia-do-bombeiro-civil/",
+      "acao": "Fica com o caminho no Rio. Já liga para o guia no bloco 'Mais guias gratuitos': nenhum link novo."
+     },
+     {
+      "pagina": "/",
+      "acao": "A home aparece na posição 1,1 para 'curso de bombeiro civil' (27 aparições, 3 cliques), provavelmente pelo resultado local. Não mexer."
+     }
+    ]
+   },
+   {
+    "busca": "quanto tempo dura o curso de bombeiro civil",
+    "buscas_irmas": [
+     "como funciona o curso de bombeiro civil",
+     "curso de bombeiro civil quanto tempo",
+     "bombeiro civil quanto tempo de curso",
+     "quanto tempo leva o curso de bombeiro civil",
+     "como é o curso de bombeiro civil",
+     "quanto tempo para se formar em bombeiro civil"
+    ],
+    "alvo": "/noticias/curso-de-bombeiro-civil-o-que-faz-e-como-se-formar/",
+    "motivo": "É a busca em que a matéria já está na primeira página: cerca de 30 buscas sobre duração e 'como é o curso', perto de 150 aparições, posição 6,4, 2 cliques (a página toda tem 1.789 aparições, posição 8,1). A resposta é a carga horária do Rio (80 horas-aula, NT 2-11); o guia nacional explica que cada estado tem a sua. A frase do mapa hoje só aparece em matérias que já ligam para ela; depois da troca de destino na matéria 'credenciado: como escolher', a regra automática cria lá o link sozinha.",
+    "termos_para_link": [
+     "curso de formação de bombeiro civil"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/curso-de-bombeiro-civil/",
+      "acao": "Na seção 'Como é o curso... cada estado', ligar o exemplo do Rio ('Curso de formação de bombeiro civil') para a matéria (ver links)."
+     }
+    ]
+   },
+   {
+    "busca": "curso de coleta de sangue",
+    "buscas_irmas": [
+     "curso de coleta de sangue rj",
+     "curso de coleta",
+     "curso coleta de sangue",
+     "curso de coleta de sangue presencial rj",
+     "quem pode fazer coleta de sangue",
+     "qual profissional pode fazer coleta de sangue"
+    ],
+    "alvo": "/noticias/curso-de-coleta-de-sangue-quem-pode-coletar-e-como-se-capacitar/",
+    "motivo": "1.428 aparições, 54 cliques (3,8%), posição 5,3. As buscas de coleta somam 278 aparições na posição 7,2, com 16 cliques. Nenhuma outra página do site disputa as buscas de curso de coleta. A matéria já recebe links da punção venosa, do acesso venoso e do guia dos cursos.",
+    "termos_para_link": [
+     "curso de coleta de sangue",
+     "quem pode coletar sangue"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/curso-de-puncao-venosa-para-quem-e-e-o-que-aprofunda/",
+      "acao": "Aparece para buscas de coleta e punção (11 aparições, posição 19) e já liga para a coleta: manter."
+     }
+    ]
+   },
+   {
+    "busca": "curso de primeiros socorros básico",
+    "buscas_irmas": [],
+    "alvo": "/noticias/curso-de-primeiros-socorros-basico-para-o-dia-a-dia-em-casa/",
+    "motivo": "27 matérias já ligam para ela, quase sempre com 'curso de primeiros socorros básico', que é o nome do curso da escola. No Search Console não há nenhuma busca com 'básico': a página tem 286 aparições, 9 cliques, posição 9,3, quase todas em buscas com a marca, que são da matrícula (posição 2,9 no conjunto e 1,3 em 'curso primeiros socorros cruz vermelha rj'), onde a matéria fica na 9,1 sem clique. O papel dela no mapa é receber o nome do curso, para ele não virar link para o guia nem para a escola. Por isso vem antes do guia de primeiros socorros.",
+    "termos_para_link": [
+     "curso de primeiros socorros básico"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/matricula-cursos-presenciais/",
+      "acao": "Fica com as buscas de curso com a marca; fora do mapa automático (C7)."
+     }
+    ]
+   },
+   {
+    "busca": "quem pode ministrar curso de primeiros socorros lei lucas",
+    "buscas_irmas": [
+     "quem pode dar curso de primeiros socorros",
+     "lei lucas quem pode ministrar"
+    ],
+    "alvo": "/noticias/quem-pode-ministrar-o-curso-de-primeiros-socorros-da-lei-lucas/",
+    "motivo": "543 aparições, 23 cliques (4,2%), posição 3,4. 'Quem pode dar curso de primeiros socorros' teve 9 aparições, posição 7,2. Três matérias da Lei Lucas já ligam para ela. No mapa, vem antes da matéria do curso da Lei Lucas: assim, em 'quem pode ministrar o curso de primeiros socorros da Lei Lucas', o link vai para cá, e não para a outra matéria. As duas frases aparecem hoje em links e negritos de matérias da Lei Lucas.",
+    "termos_para_link": [
+     "quem pode ministrar o curso de primeiros socorros",
+     "quem pode ministrar o curso da lei lucas"
+    ],
+    "concorrentes": []
+   },
+   {
+    "busca": "curso de primeiros socorros lei lucas",
+    "buscas_irmas": [
+     "curso lei lucas",
+     "formação lei lucas",
+     "lei lucas curso",
+     "lei lucas treinamento"
+    ],
+    "alvo": "/noticias/curso-de-primeiros-socorros-lei-lucas-o-que-a-lei-exige-das-escolas/",
+    "motivo": "O endereço já é 'curso-de-primeiros-socorros-lei-lucas', e 8 matérias ligam para ela, quase sempre com 'curso de primeiros socorros Lei Lucas'. A página tem 475 aparições, 7 cliques, posição 7,5, mas fica na 29,2 para 'lei lucas' e na 25,8 para 'curso de primeiros socorros lei lucas'. Com o título novo, ela deixa a busca geral para o guia e fica com a busca do curso. No mapa, vem depois de 'quem pode ministrar' e antes de /curso-de-primeiros-socorros/ e de 'lei lucas', para 'curso de Primeiros Socorros – Lei Lucas' não virar link para a página errada.",
+    "termos_para_link": [
+     "curso de primeiros socorros da lei lucas",
+     "curso de primeiros socorros lei lucas",
+     "curso de primeiros socorros – lei lucas",
+     "curso da lei lucas"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/quem-pode-ministrar-o-curso-de-primeiros-socorros-da-lei-lucas/",
+      "acao": "Aparece na posição 3 para 'curso lei lucas' (2 aparições); fica com 'quem pode ministrar'."
+     },
+     {
+      "pagina": "/escola-presencial/lei-lucas/",
+      "acao": "Página do curso na escola; fora do mapa (C7)."
+     }
+    ]
+   },
+   {
+    "busca": "curso de primeiros socorros",
+    "buscas_irmas": [
+     "curso primeiros socorros",
+     "cursos de primeiros socorros",
+     "curso de primeiros socorros gratuito",
+     "curso de primeiros socorros online",
+     "quantas horas tem um curso de primeiros socorros"
+    ],
+    "alvo": "/curso-de-primeiros-socorros/",
+    "motivo": "Guia novo de 27/11, feito para essa busca e com campanha no Ad Grants. Hoje a busca cai na matrícula (278 aparições, posição 6,1, 16 cliques), que não entra no mapa. As formas sem 'rj' e sem a marca ('curso de primeiros socorros', 'curso primeiros socorros', 'cursos de primeiros socorros' e variações) somam 451 aparições no site, posição 6,4, 30 cliques, quase todas na matrícula. O mapa usa só o plural: no singular, a frase quase sempre é o nome de um curso da escola ('Básico', 'Lei Lucas'). As duas frases genéricas no singular entram como link manual.",
+    "termos_para_link": [
+     "cursos de primeiros socorros"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/matricula-cursos-presenciais/",
+      "acao": "Fica com 'curso de primeiros socorros rj' e com quem quer se matricular; fora do mapa automático (C7). O guia já liga para ela. Risco: hoje é a matrícula que leva os cliques da busca sem 'rj'; acompanhar no Search Console se o guia toma o lugar dela."
+     },
+     {
+      "pagina": "/noticias/curso-de-primeiros-socorros-basico-para-o-dia-a-dia-em-casa/",
+      "acao": "Aparece na posição 8,4 para a busca (23 aparições); ganha título novo, com 'básico' e sem o nome curto."
+     },
+     {
+      "pagina": "/guia-dos-cursos/",
+      "acao": "Catálogo da escola. Já liga para o guia no bloco 'Mais guias gratuitos': nenhum link novo."
+     },
+     {
+      "pagina": "/cursos-gratuitos/",
+      "acao": "Fica com 'curso primeiros socorros rj gratuito', em que é a primeira página do site (posição 8,4). O guia trata do curso gratuito fora da filial e já liga para ela."
+     }
+    ]
+   },
+   {
+    "busca": "curso de primeiros socorros rj",
+    "buscas_irmas": [
+     "curso primeiros socorros rj",
+     "curso primeiros socorros cruz vermelha rj",
+     "curso de primeiros socorros cruz vermelha rj",
+     "curso primeiros socorros presencial rj"
+    ],
+    "alvo": "/matricula-cursos-presenciais/",
+    "motivo": "O Google já mostra a matrícula: 'curso de primeiros socorros rj' teve 229 aparições, posição 3,3, 22 cliques; com a marca, as buscas de curso de primeiros socorros dão 140 aparições na posição 2,9 e 54 cliques. É a resposta para quem quer se matricular no Rio. Fica sem frases porque, pelo achado C7 do Ad Grants, o noticiário não liga para a matrícula. Os guias e as páginas do site já ligam para ela.",
+    "termos_para_link": [],
+    "concorrentes": [
+     {
+      "pagina": "/curso-de-primeiros-socorros/",
+      "acao": "Fica com a busca sem 'rj' (como escolher, gratuito, online). Acompanhar no Search Console se o guia passa a aparecer no lugar da matrícula nas buscas com 'rj'."
+     }
+    ]
+   },
+   {
+    "busca": "lei lucas",
+    "buscas_irmas": [
+     "lei lucas nas escolas",
+     "lei lucas na escola",
+     "o que é a lei lucas",
+     "lei lucas planalto",
+     "lei lucas atualizada",
+     "lei 13722 de 2018"
+    ],
+    "alvo": "/lei-lucas-para-escolas/",
+    "motivo": "As buscas com 'Lei Lucas' tiveram 153 aparições e 0 clique, divididas entre quatro páginas: 'Quem pode ministrar...' 66 (posição 2,7), 'Lei Lucas: o que é...' 40 (29,2), este guia 30 (8,0) e o kit escolar 14 (6,0). A página que o Google mostra primeiro responde a outra pergunta e não leva clique. O guia foi feito para 'o que a lei pede e como se adequar' e é a página do site que aparece para 'lei lucas na(s) escola(s)' (13 aparições, posição 8,2). O mapa liga 'Lei Lucas' para ele em 9 matérias; em 3 delas a caixa do guia já liga para ele.",
+    "termos_para_link": [
+     "lei lucas"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/quem-pode-ministrar-o-curso-de-primeiros-socorros-da-lei-lucas/",
+      "acao": "Fica com 'quem pode ministrar'. Já tem a caixa do guia; a regra automática ainda acrescenta o link 'Lei Lucas' no texto, dentro do nome do curso da escola."
+     },
+     {
+      "pagina": "/noticias/curso-de-primeiros-socorros-lei-lucas-o-que-a-lei-exige-das-escolas/",
+      "acao": "Ganha título novo, voltado ao curso; a abertura liga 'Lei Lucas' para o guia."
+     },
+     {
+      "pagina": "/noticias/kit-de-primeiros-socorros-escolar-lei-lucas/",
+      "acao": "Fica com 'kit de primeiros socorros para escola' (21 aparições, posição 7,7)."
+     }
+    ]
+   },
+   {
+    "busca": "curso de socorrista",
+    "buscas_irmas": [
+     "curso socorrista",
+     "curso de socorrista rj",
+     "como ser socorrista",
+     "curso de aph",
+     "aph curso presencial",
+     "curso de socorrista samu",
+     "o que precisa para ser socorrista"
+    ],
+    "alvo": "/como-ser-socorrista/",
+    "motivo": "Guia novo de 27/11, feito para essa busca. As buscas de curso de socorrista e de APH somam cerca de 280 aparições: 182 na matrícula (posição 9,1, 14 cliques), que fica fora do mapa; 55 na home; e 29 na matéria 'Curso de socorrista' (posição 32,8, 0 clique). A escola não tem curso de APH. O guia diz isso e mostra os quatro caminhos para trabalhar na área.",
+    "termos_para_link": [
+     "curso de socorrista",
+     "curso de aph",
+     "socorrista profissional"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/curso-de-socorrista-o-que-e-e-o-que-um-curso-livre-ensina/",
+      "acao": "Passa a mirar 'o que é socorrista' e 'socorrista leigo' (posição 2,8). O link automático em 'curso de APH', no 1º parágrafo, leva ao guia."
+     },
+     {
+      "pagina": "/matricula-cursos-presenciais/",
+      "acao": "Fora do mapa (C7)."
+     }
+    ]
+   },
+   {
+    "busca": "o que é dea",
+    "buscas_irmas": [
+     "dea",
+     "dea o que significa",
+     "dea sigla",
+     "significado dea",
+     "dea primeiros socorros",
+     "como usar o dea"
+    ],
+    "alvo": "/noticias/o-que-e-dea-desfibrilador/",
+    "motivo": "222 aparições, 0 clique, posição 7,5. As buscas de significado somam perto de 70 aparições na posição 8,6. Nenhuma outra página do site aparece para elas. O mapa liga 'desfibrilador externo automático' para a matéria em 5 matérias.",
+    "termos_para_link": [
+     "desfibrilador externo automático",
+     "como usar o dea"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/desfibrilador-obrigatorio-no-rj-o-que-diz-a-lei/",
+      "acao": "Trata da lei estadual e já liga para a matéria: manter."
+     }
+    ]
+   },
+   {
+    "busca": "curso de punção venosa",
+    "buscas_irmas": [
+     "curso de punção venosa presencial rj",
+     "curso de punção venosa rj",
+     "curso de punção venosa presencial",
+     "curso de coleta e punção venosa"
+    ],
+    "alvo": "/noticias/curso-de-puncao-venosa-para-quem-e-e-o-que-aprofunda/",
+    "motivo": "225 aparições, 13 cliques (5,8%), posição 8,7. As buscas de punção e acesso venoso somam 89 aparições: 47 nesta matéria (posição 16), 14 no subdomínio puncaovenosav1 (posição 6) e 6 na matéria do acesso venoso (posição 5,8). As matérias vizinhas já ligam para ela.",
+    "termos_para_link": [
+     "curso de punção venosa"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/curso-de-acesso-venoso-para-quem-e/",
+      "acao": "Fica com 'curso de acesso venoso' (posição 5,8) e já liga para a punção."
+     },
+     {
+      "pagina": "https://puncaovenosav1.cruzvermelhariodejaneiro.org/",
+      "acao": "Subdomínio fora destes repositórios; aparece na posição 6 para buscas de punção venosa. Não mexer daqui."
+     }
+    ]
+   },
+   {
+    "busca": "brigada de incêndio",
+    "buscas_irmas": [
+     "curso de brigadista",
+     "o que é brigada de incêndio",
+     "quem precisa ter brigada de incêndio",
+     "quantos brigadistas",
+     "validade do curso de brigadista"
+    ],
+    "alvo": "/brigada-de-incendio/",
+    "motivo": "Guia novo de 27/11, ainda sem dados. No período, 'brigadista' (24 aparições, posição 10,8) e 'brigadista significado' (19, posição 9,7) caíram na matéria da diferença, que segue como principal para 'é a mesma coisa'. O guia fica com 'brigada de incêndio' e 'curso de brigadista'. O mapa liga 4 matérias para ele.",
+    "termos_para_link": [
+     "brigada de incêndio",
+     "brigadas de incêndio",
+     "curso de brigadista"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/bombeiro-civil-ou-brigadista-qual-a-diferenca/",
+      "acao": "Mantém o foco na diferença; o link automático em 'brigada de incêndio' (na definição da NT 2-11) leva ao guia."
+     }
+    ]
+   },
+   {
+    "busca": "curso de cuidador de idosos",
+    "buscas_irmas": [
+     "curso cuidador de idosos",
+     "curso de cuidador de idosos rj",
+     "curso de cuidador de idosos cruz vermelha",
+     "curso de cuidador de idosos gratuito",
+     "curso para cuidador de idosos"
+    ],
+    "alvo": "/curso-de-cuidador-de-idosos/",
+    "motivo": "Guia novo de 27/11, feito para essa busca. Hoje o site quase não aparece: as buscas de curso de cuidador somam 122 aparições, 92 delas na página da escola (posição 46,8) e 23 na matrícula (posição 6,3). A matéria 'Curso de cuidador de idosos da Cruz Vermelha no RJ' não teve nenhuma aparição na amostra, embora 7 matérias liguem para ela. O mapa liga o guia em 8 matérias.",
+    "termos_para_link": [
+     "curso de cuidador de idosos"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/curso-de-cuidador-de-idosos-o-que-faz-e-como-se-capacitar/",
+      "acao": "Fica como a matéria do curso da escola (160 horas) e recebe, no 1º parágrafo, o link para o guia. O título dela começa pela mesma busca, mas ela não teve aparição na amostra: não mexer agora e acompanhar no Search Console. Os links que outras matérias dão a ela com o título ficam como estão."
+     },
+     {
+      "pagina": "/cuidador-de-idosos/",
+      "acao": "Fica com o cuidado em casa. Já liga para o guia no bloco 'Mais guias gratuitos': nenhum link novo."
+     }
+    ]
+   },
+   {
+    "busca": "quanto ganha um cuidador de idosos",
+    "buscas_irmas": [
+     "cuidador de idosos salário",
+     "o que faz um cuidador de idosos",
+     "como ser cuidador de idosos",
+     "cuidador de idosos direitos",
+     "profissão de cuidador de idosos é regulamentada"
+    ],
+    "alvo": "/profissao-cuidador-de-idosos/",
+    "motivo": "Guia novo de 27/11, ainda sem dados. É a única página do site sobre salário, direitos e regulamentação da função. A frase do mapa hoje só aparece em negrito (pergunta frequente da matéria do curso). 'Profissão de cuidador', sozinha, fica fora do mapa porque também serve ao cuidador infantil e ao de pessoa com deficiência; na matéria do curso, o link para o guia entra à mão, na frase sobre o veto de 2019.",
+    "termos_para_link": [
+     "profissão de cuidador de idosos"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/curso-de-cuidador-de-idosos-o-que-faz-e-como-se-capacitar/",
+      "acao": "Mantém as seções 'O que o cuidador faz e o que não faz' e 'A profissão é regulamentada?'; o link manual em 'profissão de cuidador' leva ao guia."
+     }
+    ]
+   },
+   {
+    "busca": "curso de babá",
+    "buscas_irmas": [
+     "curso de cuidador infantil",
+     "curso de babá gratuito",
+     "primeiros socorros para babá",
+     "quanto ganha uma babá"
+    ],
+    "alvo": "/curso-de-baba/",
+    "motivo": "Guia novo de 27/11, ainda sem dados (as buscas com 'babá' tiveram 3 aparições no período). 'Curso de babá' ainda não aparece nas matérias: entra no mapa para as próximas. 'Babás', sozinha, fica fora, porque 'babá eletrônica' é aparelho. Na matéria de primeiros socorros infantil, o link em 'babás' entra à mão.",
+    "termos_para_link": [
+     "curso de babá"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/curso-de-primeiros-socorros-infantil/",
+      "acao": "Fica com 'primeiros socorros infantil' e recebe, à mão, o link 'babás' para o guia."
+     }
+    ]
+   },
+   {
+    "busca": "bombeiro civil rj",
+    "buscas_irmas": [
+     "bombeiro civil rio de janeiro",
+     "bombeiro civil no rio de janeiro"
+    ],
+    "alvo": "/guia-do-bombeiro-civil/",
+    "motivo": "É o passo a passo do Rio: requisitos, empresa credenciada, homologação, documentos e atualização. 'Bombeiro civil rj' teve 10 aparições nas páginas do domínio, na posição 41 (7 na matéria do curso, 3 neste guia), e 6 na página da escola (posição 73,5); a busca é pequena e nenhuma página ganhou espaço. Com o guia nacional no ar, este fica com o 'no RJ'. A frase do mapa hoje só aparece em negrito.",
+    "termos_para_link": [
+     "bombeiro civil no rio de janeiro"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/curso-de-bombeiro-civil/",
+      "acao": "Nacional; já liga para cá com 'guia do bombeiro civil no Rio de Janeiro'."
+     }
+    ]
+   },
+   {
+    "busca": "como cuidar de idoso em casa",
+    "buscas_irmas": [
+     "cuidado com idosos",
+     "como cuidar de um idoso",
+     "cuidados com o idoso",
+     "como cuidar de idoso acamado"
+    ],
+    "alvo": "/cuidador-de-idosos/",
+    "motivo": "Na amostra, o guia teve 21 aparições em 11 buscas, quase todas de cuidado com idoso (posições de 4 a 39); as matérias de cuidado quase não aparecem para elas. Com os dois guias novos, este fica com o cuidado em casa. A frase não aparece no texto das matérias, e as matérias de cuidado já trazem a caixa do guia.",
+    "termos_para_link": [],
+    "concorrentes": [
+     {
+      "pagina": "/profissao-cuidador-de-idosos/",
+      "acao": "Fica com trabalho e salário; o título deste guia deixa de começar por 'Guia do cuidador de idosos'."
+     }
+    ]
+   },
+   {
+    "busca": "cruz vermelha cursos gratuitos",
+    "buscas_irmas": [
+     "cruz vermelha rj cursos gratuitos",
+     "curso primeiros socorros rj gratuito",
+     "cursos gratuitos cruz vermelha rj"
+    ],
+    "alvo": "/cursos-gratuitos/",
+    "motivo": "As buscas com 'gratuito' somam 220 aparições: 90 na matrícula (posição 4,7, 11 cliques), 78 nesta página (5,1, 4 cliques) e 36 na home. Para 'cruz vermelha rj cursos gratuitos', a matrícula aparece antes (posição 1,7 contra 5,7). A resposta correta está aqui, e esta é a página feita para a pergunta: não há curso gratuito aberto ao público, só a formação de voluntários. Fica sem frases no mapa: elas não aparecem no texto das matérias, e os links vêm dos guias.",
+    "termos_para_link": [],
+    "concorrentes": [
+     {
+      "pagina": "/matricula-cursos-presenciais/",
+      "acao": "Fica para quem quer o curso pago; fora do mapa (C7)."
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "origem": "/noticias/bombeiro-civil-ou-brigadista-qual-a-diferenca/",
+    "alvo": "/curso-de-bombeiro-civil/",
+    "ancora": "curso de bombeiro civil",
+    "frase": "O curso de bombeiro civil da Escola de Educação e Saúde CVB-RJ prepara para a função profissional descrita pela lei e pela norma do CBMERJ.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/bombeiro-civil-ou-brigadista-qual-a-diferenca/",
+    "alvo": "/brigada-de-incendio/",
+    "ancora": "brigada de incêndio",
+    "frase": "A NT 2-11 define a brigada de incêndio como o grupo organizado de pessoas treinadas para a prevenção e o combate a incêndio e para orientar a saída das pessoas.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/sobrecarga-do-cuidador-quem-cuida-tambem-precisa-de-cuidado/",
+    "alvo": "/curso-de-cuidador-de-idosos/",
+    "ancora": "Curso de Cuidador de Idosos",
+    "frase": "O Curso de Cuidador de Idosos da Escola trata do cuidado com a pessoa idosa: higiene, alimentação, prevenção de acidentes, técnicas de mobilização e noções de primeiros socorros, além de aspectos físicos, emocionais e sociais do envelhecimento.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/conhecimento-tambem-salva-vidas-cruz-vermelha-brasileira-rio-de-janeiro-leva/",
+    "alvo": "/noticias/o-que-e-dea-desfibrilador/",
+    "ancora": "desfibrilador externo automático",
+    "frase": "RCP e uso do DEA, o desfibrilador externo automático.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/curso-de-socorrista-o-que-e-e-o-que-um-curso-livre-ensina/",
+    "alvo": "/como-ser-socorrista/",
+    "ancora": "curso de APH",
+    "frase": "A Escola de Educação e Saúde CVB-RJ não tem curso de APH e não forma socorrista profissional.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/curso-de-socorrista-o-que-e-e-o-que-um-curso-livre-ensina/",
+    "alvo": "/noticias/o-que-e-dea-desfibrilador/",
+    "ancora": "desfibrilador externo automático",
+    "frase": "reanimação cardiopulmonar (RCP) e uso do desfibrilador externo automático (DEA);",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/banho-no-leito-do-idoso/",
+    "alvo": "/curso-de-cuidador-de-idosos/",
+    "ancora": "curso de Cuidador de Idosos",
+    "frase": "O curso de Cuidador de Idosos da Escola de Educação e Saúde CVB-RJ acrescenta a este tema o estudo do cuidado integral da pessoa idosa, com higiene e cuidados pessoais entre os conteúdos.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/cadeia-de-sobrevivencia-o-que-e/",
+    "alvo": "/noticias/curso-de-suporte-basico-de-vida-o-que-e-e-quem-deveria-fazer/",
+    "ancora": "curso de Suporte Básico de Vida",
+    "frase": "A Escola de Educação e Saúde CVB-RJ oferece o curso de Suporte Básico de Vida, voltado ao atendimento nos primeiros momentos de uma emergência, como parte do compromisso da Cruz Vermelha Brasileira com a saúde e com a proteção da vida.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/caderneta-da-pessoa-idosa-para-que-serve/",
+    "alvo": "/curso-de-cuidador-de-idosos/",
+    "ancora": "curso de Cuidador de Idosos",
+    "frase": "O curso de Cuidador de Idosos da Escola de Educação e Saúde CVB-RJ acrescenta a formação para quem quer cuidar de pessoas idosas com mais preparo e segurança.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/como-cuidar-de-idoso-com-alzheimer-no-dia-a-dia/",
+    "alvo": "/curso-de-cuidador-de-idosos/",
+    "ancora": "curso de cuidador de idosos",
+    "frase": "O curso de cuidador de idosos da Escola de Educação e Saúde CVB-RJ trabalha o cuidado no cotidiano da pessoa idosa.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/curso-de-bombeiro-civil-credenciado-como-escolher/",
+    "alvo": "/brigada-de-incendio/",
+    "ancora": "brigadas de incêndio",
+    "frase": "A NT 2-11 do CBMERJ trata das brigadas de incêndio e fixa as regras para a formação de bombeiros civis e brigadistas voluntários no estado.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/curso-de-bombeiro-civil-o-que-faz-e-como-se-formar/",
+    "alvo": "/curso-de-bombeiro-civil/",
+    "ancora": "curso de bombeiro civil",
+    "frase": "Quem pensa em fazer um curso de bombeiro civil precisa conhecer essas regras antes de escolher onde estudar.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/curso-de-cuidador-de-idosos-o-que-faz-e-como-se-capacitar/",
+    "alvo": "/curso-de-cuidador-de-idosos/",
+    "ancora": "curso de cuidador de idosos",
+    "frase": "É esse conjunto de competências que um curso de cuidador de idosos se propõe a ensinar, seja para quem quer atuar profissionalmente, seja para quem cuida de um familiar em casa.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/curso-de-primeiros-socorros-basico-para-o-dia-a-dia-em-casa/",
+    "alvo": "/curso-de-primeiros-socorros/",
+    "ancora": "cursos de primeiros socorros",
+    "frase": "Ao comparar cursos de primeiros socorros, confira:",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/curso-de-primeiros-socorros-basico-para-o-dia-a-dia-em-casa/",
+    "alvo": "/lei-lucas-para-escolas/",
+    "ancora": "Lei Lucas",
+    "frase": "Este curso tem foco geral, para o dia a dia de qualquer pessoa, e também atende à Lei Lucas.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/curso-de-primeiros-socorros-basico-para-o-dia-a-dia-em-casa/",
+    "alvo": "/noticias/o-que-e-dea-desfibrilador/",
+    "ancora": "desfibrilador externo automático",
+    "frase": "Uso do desfibrilador externo automático (DEA)",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/curso-de-primeiros-socorros-infantil/",
+    "alvo": "/curso-de-primeiros-socorros/",
+    "ancora": "cursos de primeiros socorros",
+    "frase": "A Lei nº 13.722/2018, a Lei Lucas, reconhece isso: no art. 2º, § 1º, diz que o conteúdo dos cursos de primeiros socorros básicos deve ser condizente com a natureza e a faixa etária do público atendido nos estabelecimentos de ensino ou de recreação.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/curso-de-primeiros-socorros-infantil/",
+    "alvo": "/lei-lucas-para-escolas/",
+    "ancora": "Lei Lucas",
+    "frase": "O curso de Primeiros Socorros – Lei Lucas da Escola de Educação e Saúde CVB-RJ tem 8 horas, é presencial e combina teoria e prática, com certificado.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/curso-de-primeiros-socorros-lei-lucas-o-que-a-lei-exige-das-escolas/",
+    "alvo": "/lei-lucas-para-escolas/",
+    "ancora": "Lei Lucas",
+    "frase": "A Lei nº 13.722/2018, conhecida como Lei Lucas, determina que escolas de educação básica, públicas e privadas, e estabelecimentos de recreação infantil da rede privada capacitem professores e funcionários em noções de primeiros socorros, com um curso oferecido todo ano.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/curso-de-suporte-basico-de-vida-o-que-e-e-quem-deveria-fazer/",
+    "alvo": "/lei-lucas-para-escolas/",
+    "ancora": "Lei Lucas",
+    "frase": "Para cumprir a Lei Lucas, os cursos indicados são o de Primeiros Socorros – Lei Lucas, voltado a emergências com crianças, e o de Primeiros Socorros Básico, de conteúdo geral.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/curso-de-suporte-basico-de-vida-o-que-e-e-quem-deveria-fazer/",
+    "alvo": "/noticias/o-que-e-dea-desfibrilador/",
+    "ancora": "desfibrilador externo automático",
+    "frase": "Suporte Básico de Vida (SBV) é o conjunto de ações iniciais tomadas diante de uma emergência grave: reconhecer que a pessoa está em risco, acionar o socorro, iniciar a reanimação cardiopulmonar quando necessário e usar um desfibrilador externo automático (DEA) até a chegada do atendimento especializado.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/curso-de-suporte-basico-de-vida-o-que-e-e-quem-deveria-fazer/",
+    "alvo": "/brigada-de-incendio/",
+    "ancora": "brigada de incêndio",
+    "frase": "Em locais que mantêm brigada de incêndio ou bombeiros civis, o SBV reforça a resposta às emergências médicas.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/hidratacao-do-idoso-cuidados-do-cuidador/",
+    "alvo": "/curso-de-cuidador-de-idosos/",
+    "ancora": "curso de cuidador de idosos",
+    "frase": "O curso de cuidador de idosos da Escola de Educação e Saúde CVB-RJ aprofunda o cuidado diário com a pessoa idosa, em que a hidratação é uma parte, junto da alimentação, da higiene e da observação de mudanças.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/kit-de-primeiros-socorros-escolar-lei-lucas/",
+    "alvo": "/lei-lucas-para-escolas/",
+    "ancora": "Lei Lucas",
+    "frase": "O art. 2º da Lei Lucas trata da capacitação e do kit no mesmo artigo.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/lesao-por-pressao-em-idoso-acamado/",
+    "alvo": "/curso-de-cuidador-de-idosos/",
+    "ancora": "curso de cuidador de idosos",
+    "frase": "Quem cuida em casa pode aprender esses cuidados, inclusive em um curso de cuidador de idosos como o da Escola de Educação e Saúde CVB-RJ.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/maus-tratos-a-pessoa-idosa-como-reconhecer/",
+    "alvo": "/curso-de-cuidador-de-idosos/",
+    "ancora": "curso de Cuidador de Idosos",
+    "frase": "O curso de Cuidador de Idosos da Escola de Educação e Saúde CVB-RJ aprofunda o cuidado cotidiano, a observação atenta e a relação respeitosa com a pessoa idosa e a família, temas que ajudam a prevenir situações de risco.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/picada-de-abelha-o-que-fazer/",
+    "alvo": "/noticias/curso-de-primeiros-socorros-basico-para-o-dia-a-dia-em-casa/",
+    "ancora": "curso de Primeiros Socorros Básico",
+    "frase": "O curso de Primeiros Socorros Básico da Escola de Educação e Saúde CVB-RJ trabalha situações assim, do dia a dia.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/plano-de-emergencia-contra-incendio-e-panico-pecip/",
+    "alvo": "/curso-de-bombeiro-civil/",
+    "ancora": "curso de Bombeiro Civil",
+    "frase": "A Escola de Educação e Saúde CVB-RJ oferece o curso de Bombeiro Civil, com a formação prática para quem quer atuar na prevenção.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/primeiros-socorros-o-que-fazer-nas-emergencias-mais-comuns/",
+    "alvo": "/lei-lucas-para-escolas/",
+    "ancora": "Lei Lucas",
+    "frase": "Inclui o conteúdo da Lei Lucas e pede só o ensino fundamental.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/reciclagem-de-bombeiro-civil-no-rj/",
+    "alvo": "/curso-de-bombeiro-civil/",
+    "ancora": "profissão de bombeiro civil",
+    "frase": "A lei que regulamenta a profissão de bombeiro civil lista, entre os direitos da categoria, uniforme especial, seguro de vida em grupo, adicional de periculosidade e \"o direito à reciclagem periódica\", conforme o art. 6º da Lei nº 11.901/2009.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/reciclagem-de-bombeiro-civil-no-rj/",
+    "alvo": "/brigada-de-incendio/",
+    "ancora": "brigadas de incêndio",
+    "frase": "No Rio de Janeiro, a referência é a Nota Técnica NT 2-11 do CBMERJ, sobre brigadas de incêndio.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/sinais-de-avc-como-reconhecer-e-quando-ligar-192/",
+    "alvo": "/curso-de-primeiros-socorros/",
+    "ancora": "cursos de primeiros socorros",
+    "frase": "Quem quiser se preparar melhor para esse momento encontra o tema em cursos de primeiros socorros e de suporte básico de vida.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/sinais-de-infarto-o-que-nao-ignorar/",
+    "alvo": "/noticias/o-que-e-dea-desfibrilador/",
+    "ancora": "desfibrilador externo automático",
+    "frase": "A Escola de Educação e Saúde CVB-RJ oferece o curso de Suporte Básico de Vida, presencial, no Centro do Rio de Janeiro, com 4 horas, que combina teoria e prática e aborda avaliação da pessoa, reanimação cardiopulmonar, uso do desfibrilador externo automático e outras urgências.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/homologacao-de-bombeiro-civil-no-cbmerj-como-funciona/",
+    "alvo": "/curso-de-bombeiro-civil/",
+    "ancora": "curso de bombeiro civil",
+    "frase": "Quem pretende atuar no estado precisa entender essa sequência antes de escolher um [curso de bombeiro civil](/noticias/curso-de-bombeiro-civil-o-que-faz-e-como-se-formar/).",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/lei-kiss-o-que-mudou-na-prevencao-de-incendio/",
+    "alvo": "/curso-de-bombeiro-civil/",
+    "ancora": "bombeiro civil",
+    "frase": "Quem trabalha ou frequenta esses espaços, ou pensa em atuar na área, como [bombeiro civil](/noticias/curso-de-bombeiro-civil-o-que-faz-e-como-se-formar/), encontra aqui o essencial do que a lei estabelece.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/curso-de-bombeiro-civil-credenciado-como-escolher/",
+    "alvo": "/curso-de-bombeiro-civil/",
+    "ancora": "curso de bombeiro civil",
+    "frase": "Os requisitos para exercer a função, a carga horária mínima e a atualização periódica já estão explicados no guia sobre [curso de bombeiro civil](/noticias/curso-de-bombeiro-civil-o-que-faz-e-como-se-formar/).",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/crianca-bateu-a-cabeca-o-que-fazer/",
+    "alvo": "/curso-de-primeiros-socorros/",
+    "ancora": "curso de primeiros socorros",
+    "frase": "Reconhecer sinais de alerta e saber a hora de pedir ajuda é parte do que se ensina em um curso de primeiros socorros.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/desidratacao-sintomas-e-o-que-fazer/",
+    "alvo": "/curso-de-primeiros-socorros/",
+    "ancora": "curso de primeiros socorros",
+    "frase": "Reconhecer os sinais de desidratação e saber quando pedir ajuda faz parte do que se estuda em um curso de primeiros socorros.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/curso-de-cuidador-de-idosos-o-que-faz-e-como-se-capacitar/",
+    "alvo": "/profissao-cuidador-de-idosos/",
+    "ancora": "profissão de cuidador",
+    "frase": "Ainda assim, não existe uma lei federal que regulamente a profissão: um projeto que criava e regulamentava a profissão de cuidador foi vetado integralmente em 2019, e o veto foi mantido pelo Congresso.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/curso-de-primeiros-socorros-infantil/",
+    "alvo": "/curso-de-baba/",
+    "ancora": "babás",
+    "frase": "Pais, avós, babás e outros cuidadores também podem se beneficiar do conteúdo.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/curso-de-bombeiro-civil/",
+    "alvo": "/noticias/homologacao-de-bombeiro-civil-no-cbmerj-como-funciona/",
+    "ancora": "homologada pelo CBMERJ",
+    "frase": "O curso é dado por empresa formadora credenciada no CBMERJ, e a turma precisa ser homologada pelo CBMERJ (item 5.1.1).",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/curso-de-bombeiro-civil/",
+    "alvo": "/noticias/curso-de-bombeiro-civil-o-que-faz-e-como-se-formar/",
+    "ancora": "Curso de formação de bombeiro civil",
+    "frase": "Curso de formação de bombeiro civil, nível básico: no mínimo 80 horas-aula, em até 4 meses, com no máximo 8 horas-aula por dia (NT 2-11 do CBMERJ, item 5.6.1).",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/brigada-de-incendio/",
+    "alvo": "/noticias/homologacao-de-bombeiro-civil-no-cbmerj-como-funciona/",
+    "ancora": "homologação no CBMERJ",
+    "frase": "No Rio, o curso de formação tem no mínimo 80 horas-aula, e o profissional precisa de homologação no CBMERJ (NT 2-11 do CBMERJ, itens 4.2 e 5.6.1).",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/cursos-gratuitos/",
+    "alvo": "/curso-de-primeiros-socorros/",
+    "ancora": "curso de primeiros socorros",
+    "frase": "Se você quer um curso de primeiros socorros com data marcada e certificado, o caminho são os cursos pagos da escola (veja o quadro mais abaixo).",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/empresas-e-orgaos-publicos/",
+    "alvo": "/curso-de-bombeiro-civil/",
+    "ancora": "atuar como bombeiro civil",
+    "frase": "Bombeiro Civil (80 horas): para quem vai atuar como bombeiro civil.",
+    "onde": "pagina-deste-site"
+   }
+  ],
+  "atualizar": [
+   {
+    "pagina": "/noticias/homologacao-de-bombeiro-civil-no-cbmerj-como-funciona/",
+    "onde": "materia-palacio",
+    "prioridade": 1,
+    "dados": "2.305 aparições, 45 cliques (2,0%), posição 5,6 (31/10 a 27/11/2026)",
+    "buscas": [
+     "homologação bombeiro civil (477 aparições, posição 5,2, 12 cliques)",
+     "cbmerj homologação bombeiro civil (93, 6,9)",
+     "homologação bombeiro civil rj (83, 4,7)",
+     "site homologação bombeiro civil (61, 7,1)",
+     "consultar homologação bombeiro civil rj (57, 8,9)",
+     "ver homologação bombeiro civil (38, 7,5)",
+     "consultar homologação bombeiro civil (29, 8,4)",
+     "cbmerj consulta bombeiro civil (13, 10,2)",
+     "credenciamento bombeiro civil rj (9, 9,7)"
+    ],
+    "diagnostico": "O Google já escolhe esta página para o tema, e ela está na primeira página. Mas cerca de 200 aparições (5 buscas com 'consultar', 'ver' e 'site', posição 8,1, 1 clique) vêm de quem quer conferir uma homologação. O texto só diz que a DGST 'dá publicidade' aos atos no site do CBMERJ, sem dar o endereço nem o passo a passo. A abertura define o termo, mas não responde à busca prática, e o título termina em 'como funciona', sem prometer a consulta. A editoria não muda (Cursos), nem o convite.",
+    "titulo_atual": "Homologação de bombeiro civil no CBMERJ: como funciona",
+    "titulo_novo": "Homologação de bombeiro civil no CBMERJ: como consultar",
+    "resumo_novo": "Onde consultar se a turma do bombeiro civil foi homologada pelo CBMERJ, quem pede a homologação, o que ela comprova e por quanto tempo vale.",
+    "abertura_nova": "Para saber se um bombeiro civil está homologado no Rio de Janeiro, consulte a relação de bombeiros civis homologados e habilitados no Portal do Requerente da Diretoria-Geral de Serviços Técnicos (DGST) do CBMERJ: escolha a empresa formadora e o ano, e aparecem os concludentes das turmas homologadas (NT 1-01, item 6.1.17.3). A homologação é o ato em que o Corpo de Bombeiros Militar do Estado do Rio de Janeiro reconhece o curso de formação e o certificado. Quem pede é a empresa formadora, não o aluno. No ato da homologação, o bombeiro civil fica habilitado por 2 anos.",
+    "acrescentar": [
+     "A abertura nova substitui as três primeiras frases do 1º parágrafo. As duas últimas ficam, num parágrafo logo abaixo: a do link 'curso de bombeiro civil', que passa a ir para /curso-de-bombeiro-civil/ (ver links), e a do curso de formação da escola.",
+     "Seção 'Como consultar a homologação', logo depois da abertura: link para a relação da DGST (https://dgst.cbmerj.rj.gov.br/cbmerj/listaCadastrados, página 'Relação de cadastrados' do Portal do Requerente). O leitor escolhe a empresa formadora e o ano. Se o nome não aparecer, deve perguntar à empresa formadora se ela já pediu a homologação da turma, porque o pedido é dela (NT 1-01, item 6.1.17.1).",
+     "Na mesma seção, link para a relação das empresas e profissionais cadastrados no CBMERJ (https://dgst.cbmerj.rj.gov.br/cbmerj/listaCredenciado; as formadoras de bombeiro civil estão no item 05), para quem busca 'credenciamento bombeiro civil rj'.",
+     "Pergunta frequente: 'O CBMERJ emite carteira de bombeiro civil?' Resposta: não. A NT 1-01, item 6.1.17.4, diz que o CBMERJ não emite carteira de identidade para quem concluiu o curso de formação.",
+     "Trocar 'valida periodicamente' pelas 24 horas-aula e pelo prazo de 2 anos (ver números)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "A página 'Relação de cadastrados' da DGST lista os concludentes do curso de formação de bombeiro civil que estão homologados e habilitados, por empresa formadora e ano (respondeu 200 em 30/11/2026)",
+      "url": "https://dgst.cbmerj.rj.gov.br/cbmerj/listaCadastrados"
+     },
+     {
+      "afirmacao": "As turmas homologadas ficam em consulta pública na página da DGST e mostram os concludentes (item 6.1.17.3); quem pede a homologação é a empresa formadora (6.1.17.1); o CBMERJ não emite carteira de identidade para bombeiro civil (6.1.17.4). Texto conferido no PDF em 30/11/2026",
+      "url": "https://www.cbmerj.rj.gov.br/wp-content/uploads/2026/01/NT_1-01_Parte1_alterada_Portaria_1317_2025.pdf"
+     },
+     {
+      "afirmacao": "Homologação reconhece o curso de formação e o certificado (item 4.11); no ato da homologação, o bombeiro civil fica habilitado nos 2 primeiros anos (5.8.1); a DGST publica os atos no site do CBMERJ (5.8.3). Conferido no PDF em 30/11/2026",
+      "url": "https://www.cbmerj.rj.gov.br/wp-content/uploads/2022/04/NT-2-11-Brigadas-de-incendio.pdf"
+     },
+     {
+      "afirmacao": "Relação das empresas e profissionais cadastrados no CBMERJ, com a seção das empresas formadoras de bombeiro civil e brigadista (respondeu 200 em 30/11/2026)",
+      "url": "https://dgst.cbmerj.rj.gov.br/cbmerj/listaCredenciado"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/curso-de-suporte-basico-de-vida-o-que-e-e-quem-deveria-fazer/",
+    "onde": "materia-palacio",
+    "prioridade": 1,
+    "dados": "2.057 aparições, 11 cliques (0,5%), posição 7,7",
+    "buscas": [
+     "sbv significado (101, 8,8)",
+     "o que significa sbv (100, 8,4)",
+     "sbv o que significa (48, 7,0)",
+     "oq significa sbv (35, 8,3)",
+     "oq e sbv (31, 9,0)",
+     "o que é sbv em primeiros socorros (26, 5,2)",
+     "curso sbv (25, 5,7)",
+     "o que significa sbv na enfermagem (21, 8,0)",
+     "o que é sbv na enfermagem (12, 8,7)",
+     "suporte basico de vida (30, 40,3)"
+    ],
+    "diagnostico": "As 21 buscas de significado somam 484 aparições na posição 8,4 e deram 1 clique. O título ('SBV: o que significa...') e a linha fina ('SBV significa Suporte Básico de Vida...') já respondem à pergunta, então trocar o título não resolve e pode custar 'curso sbv' (posição 5,7). O que falta é o texto: a primeira frase define Suporte Básico de Vida, mas não diz 'SBV significa', e as variações 'na enfermagem' e 'na educação física' (cerca de 45 aparições) não têm resposta. Parte do problema é que o Google responde na própria página de busca. A lista de fontes ainda aponta para o endereço antigo do SAMU no gov.br, que responde 404 (conferido em 30/11/2026). A editoria continua Cursos.",
+    "titulo_atual": "SBV: o que significa e quem deveria fazer o curso",
+    "titulo_novo": "",
+    "resumo_novo": "",
+    "abertura_nova": "SBV significa Suporte Básico de Vida. É o conjunto de ações iniciais diante de uma emergência grave: reconhecer que a pessoa está em risco, ligar para o 192 (SAMU) ou o 193 (Bombeiros), começar a reanimação cardiopulmonar (RCP) quando for preciso e usar um desfibrilador externo automático (DEA) até a equipe chegar. No SAMU 192, a ambulância de suporte básico leva, no mínimo, um condutor socorrista e um técnico ou auxiliar de enfermagem; a de suporte avançado leva condutor, enfermeiro e médico.",
+    "acrescentar": [
+     "A abertura nova substitui só a primeira frase do 1º parágrafo; a frase seguinte é a da troca de número (ver números).",
+     "Pergunta frequente 'O que significa SBV na enfermagem?' Resposta: na enfermagem, SBV também é Suporte Básico de Vida. No SAMU 192, a Unidade de Suporte Básico tem no mínimo um condutor socorrista e um técnico ou auxiliar de enfermagem (Ministério da Saúde).",
+     "Nas fontes, trocar 'SAMU 192 — Ministério da Saúde' (gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/samu-192, que responde 404) por https://www.gov.br/saude/pt-br/composicao/saes/samu-192."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "A Unidade de Suporte Básico tem no mínimo um condutor socorrista e um técnico ou auxiliar de enfermagem; a de Suporte Avançado, condutor socorrista, enfermeiro e médico (texto conferido em 30/11/2026)",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2024/agosto/samu-192-conheca-os-tipos-de-servicos-prestados-pelo-atendimento-movel-de-urgencia"
+     },
+     {
+      "afirmacao": "SAMU 192 no endereço atual (respondeu 200), no lugar do que responde 404; o serviço é gratuito e deve ser chamado em problemas cardiorrespiratórios",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192"
+     },
+     {
+      "afirmacao": "O DEA analisa o ritmo do coração e orienta o choque só quando ele é indicado (cartilha da Anvisa, edição de 2025; página e PDF responderam 200)",
+      "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/monitoramento/tecnovigilancia/cartilha-de-seguranca-e-desempenho-desfibrilador-automatico-externo"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/curso-de-bombeiro-civil-o-que-faz-e-como-se-formar/",
+    "onde": "materia-palacio",
+    "prioridade": 1,
+    "dados": "1.789 aparições, 12 cliques (0,7%), posição 8,1",
+    "buscas": [
+     "quanto tempo dura o curso de bombeiro civil (25, 6,6)",
+     "como funciona o curso de bombeiro civil (14, 6,8)",
+     "curso de bombeiro civil quanto tempo (13, 9,2)",
+     "bombeiro civil quanto tempo de curso (12, 4,1)",
+     "quanto tempo leva o curso de bombeiro civil (8, 5,1)",
+     "como é o curso de bombeiro civil (7, 5,4, 1 clique)",
+     "curso de bombeiro civil (46, 16,7)",
+     "curso bombeiro civil rj (26, 23,3)",
+     "bombeiro civil (20, 12,1)"
+    ],
+    "diagnostico": "É a matéria que mais disputa com o guia novo /curso-de-bombeiro-civil/: os dois títulos dizem 'Bombeiro civil: o que faz... e como é o curso'. A matéria só vai bem nas buscas sobre a duração do curso (perto de 150 aparições, posição 6,4). Na busca principal, fica perto da posição 20, sem clique, e em 'o que faz', perto da 10. A abertura fala da profissão e não diz a carga horária, que é a resposta procurada: as 80 horas-aula só aparecem na terceira seção. Com o título novo, a editoria continua Cursos.",
+    "titulo_atual": "Bombeiro civil: o que faz e como é o curso de 80h no RJ",
+    "titulo_novo": "Quanto tempo dura o curso de bombeiro civil no RJ",
+    "resumo_novo": "No Rio, o curso de formação de bombeiro civil tem no mínimo 80 horas-aula, em até 4 meses. Veja as quatro provas, a homologação e a atualização a cada 2 anos.",
+    "abertura_nova": "No estado do Rio de Janeiro, o curso de formação de bombeiro civil tem no mínimo 80 horas-aula e dura no máximo 4 meses, com até 8 horas-aula por dia, segundo a Nota Técnica NT 2-11 do Corpo de Bombeiros Militar (CBMERJ, item 5.6.1). No fim, há quatro provas: duas teóricas e duas práticas, de combate a incêndio e de primeiros socorros (item 5.6.7). Depois vêm a homologação no CBMERJ e, a cada 2 anos, a atualização, de no mínimo 24 horas-aula (itens 5.6.2 e 5.6.3).",
+    "acrescentar": [
+     "Manter, logo depois da abertura, a frase 'Quem pensa em fazer um curso de bombeiro civil precisa conhecer essas regras antes de escolher onde estudar.' É nela que o mapa liga para /curso-de-bombeiro-civil/, o guia sobre o que o bombeiro civil faz e quanto ganha.",
+     "Pergunta frequente 'Quanto tempo dura o curso de bombeiro civil?', com os números da NT 2-11 e a observação de que cada estado define a sua carga horária.",
+     "Trocar o 'treinamento mais curto' do brigadista por 16 horas-aula (ver números)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Formação: no mínimo 80 horas-aula, até 4 meses, até 8 por dia (5.6.1); quatro provas, duas teóricas e duas práticas, de prevenção e combate a incêndio e de primeiros socorros (5.6.7); atualização de no mínimo 24 horas-aula em até 2 anos (5.6.2 e 5.6.3). Conferido no PDF em 30/11/2026",
+      "url": "https://www.cbmerj.rj.gov.br/wp-content/uploads/2022/04/NT-2-11-Brigadas-de-incendio.pdf"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/bombeiro-civil-ou-brigadista-qual-a-diferenca/",
+    "onde": "materia-palacio",
+    "prioridade": 2,
+    "dados": "593 aparições, 2 cliques (0,3%), posição 6,8",
+    "buscas": [
+     "brigadista e bombeiro civil é a mesma coisa (38, 7,1)",
+     "brigadista (24, 10,8)",
+     "brigadista significado (19, 9,7)",
+     "bombeiro civil e brigadista é a mesma coisa (9, 7,2)",
+     "bombeiro brigadista (8, 5,6)",
+     "brigadista é bombeiro civil (7, 4,3)",
+     "diferença entre bombeiro civil e brigadista (6, 5,0)"
+    ],
+    "diagnostico": "As 27 buscas com 'brigadista' somam 166 aparições na posição 8,0 e nenhum clique. Quem pergunta 'é a mesma coisa?' quer um 'não' e a diferença numa linha. O título fala em 'na empresa', o que estreita o assunto, e a abertura não traz os números que separam as duas funções: 16 e 80 horas-aula só aparecem na seção 'A diferença na formação'. Quem busca 'brigadista significado' não encontra a definição no começo. A editoria continua Cursos.",
+    "titulo_atual": "Diferença entre bombeiro civil e brigadista na empresa",
+    "titulo_novo": "Brigadista e bombeiro civil: é a mesma coisa? A diferença",
+    "resumo_novo": "Não são a mesma coisa: no Rio, o curso de brigadista tem no mínimo 16 horas-aula; o bombeiro civil é profissão, com no mínimo 80 horas-aula e homologação.",
+    "abertura_nova": "Não. Brigadista e bombeiro civil são funções diferentes. Brigadista, ou brigadista voluntário de incêndio, é quem já faz parte do local, como um funcionário, e é treinado para prevenir e combater incêndio sem deixar a sua função. Bombeiro civil é profissão: trabalha só com prevenção e combate a incêndio, com salário (Lei nº 11.901/2009). No Rio de Janeiro, o curso de brigadista tem no mínimo 16 horas-aula e não pede registro no Corpo de Bombeiros; o de bombeiro civil tem no mínimo 80 horas-aula e exige homologação no CBMERJ (NT 2-11, itens 4.2, 4.6, 5.6.1, 5.6.4 e 5.8.4).",
+    "acrescentar": [
+     "Manter o link da Lei nº 11.901/2009 que a seção 'O que é o bombeiro civil' já tem (o Planalto não respondeu daqui em 30/11; conferir no navegador). A definição também está no item 4.2 da NT 2-11, que responde.",
+     "Pergunta frequente 'O que é brigadista?', com a definição do item 4.6 da NT 2-11: pessoa da população fixa do local, treinada para prevenção e combate a incêndio, sem exclusividade.",
+     "Pôr numa lista lado a lado as duas atualizações: bombeiro civil, 24 horas-aula em até 2 anos; brigadista, 8 horas-aula em até 1 ano (itens 5.6.2, 5.6.3, 5.6.5 e 5.6.6). Os números já estão no texto.",
+     "O link automático em 'brigada de incêndio' leva ao guia /brigada-de-incendio/, que fica com 'brigada de incêndio' e 'curso de brigadista'."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Bombeiro civil é quem, habilitado nos termos da Lei nº 11.901/2009, exerce em caráter habitual função remunerada e exclusiva de prevenção e combate a incêndio, e precisa de homologação e habilitação no CBMERJ (4.2); brigadista voluntário de incêndio pertence à população fixa do local e atua sem exclusividade (4.6); curso de 16 horas-aula (5.6.4); atualização de 8 horas-aula em até 1 ano (5.6.5 e 5.6.6); sem registro na DGST (5.8.4); bombeiro civil com 80 horas-aula (5.6.1). Conferido no PDF em 30/11/2026",
+      "url": "https://www.cbmerj.rj.gov.br/wp-content/uploads/2022/04/NT-2-11-Brigadas-de-incendio.pdf"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/curso-de-coleta-de-sangue-quem-pode-coletar-e-como-se-capacitar/",
+    "onde": "materia-palacio",
+    "prioridade": 2,
+    "dados": "1.428 aparições, 54 cliques (3,8%), posição 5,3",
+    "buscas": [
+     "curso de coleta de sangue (110, 6,5, 8 cliques)",
+     "curso de coleta de sangue rj (55, 6,1)",
+     "curso de coleta (22, 7,3)",
+     "curso coleta de sangue (20, 7,5)",
+     "curso de coleta de sangue presencial rj (19, 8,6)",
+     "qual profissional pode fazer coleta de sangue (4, 8,5)",
+     "quem pode fazer coleta de sangue (2, 11)"
+    ],
+    "diagnostico": "A página já ganha cliques (3,8%), mas fica entre as posições 6 e 9 nas buscas de curso, muitas com 'rj' ou 'presencial'. O título não diz Rio. A abertura já diz quem pode coletar, mas não responde o que a pessoa procura em primeiro lugar: se o curso existe no Rio. O guia dos cursos do site já diz que o catálogo não tem curso com esse nome. A editoria continua Cursos.",
+    "titulo_atual": "Curso de coleta de sangue: quem pode coletar e a formação",
+    "titulo_novo": "Curso de coleta de sangue no RJ: quem pode coletar",
+    "resumo_novo": "Curso de coleta de sangue não autoriza ninguém a coletar: depende da profissão e do serviço. O que diz o parecer do Coren-RJ e o que um curso livre acrescenta.",
+    "abertura_nova": "Quem procura um curso de coleta de sangue no Rio precisa saber antes que o curso, sozinho, não autoriza ninguém a coletar: em serviço de saúde, isso depende da profissão e do serviço. Pelo parecer do Coren-RJ de 2015, profissionais de enfermagem podem coletar, com treinamento específico e supervisão do enfermeiro. A Escola de Educação e Saúde, ligada à Cruz Vermelha Brasileira Rio de Janeiro, não tem curso com esse nome. O tema vizinho é o curso de Punção Venosa: presencial, 8 horas, para quem tem Ensino Médio.",
+    "acrescentar": [
+     "Manter na abertura o link do parecer do Coren-RJ que já está no 1º parágrafo (o site do Coren-RJ não respondeu daqui em 30/11; conferir no navegador antes de publicar).",
+     "Subir para logo depois da abertura o resumo da seção 'O que um curso livre não faz' (já está no texto)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "O catálogo da escola não tem curso de coleta de sangue; o tema vizinho é a Punção Venosa (seção 'Procurou o curso por outro nome?', respondeu 200); Punção Venosa tem 8 horas e pede Ensino Médio (site/matricula-cursos-presenciais/cursos.json, campos carga_horaria e escolaridade)",
+      "url": "https://cruzvermelhariodejaneiro.org/guia-dos-cursos/"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/o-que-e-dea-desfibrilador/",
+    "onde": "materia-palacio",
+    "prioridade": 2,
+    "dados": "222 aparições, 0 clique, posição 7,5",
+    "buscas": [
+     "dea (13, 11,5)",
+     "dea o que significa (6, 9,7)",
+     "dea o que é (5, 9,8)",
+     "dea oq é (5, 9,6)",
+     "dea sigla (5, 10,2)",
+     "significado dea (4, 7,0)",
+     "dea primeiros socorros (3, 3,3)",
+     "como usar o dea (1, 10)"
+    ],
+    "diagnostico": "Quem busca quer o significado da sigla. O título começa por 'Como usar o DEA', que é outra pergunta, e nenhuma das 222 aparições virou clique. A abertura já responde ('O DEA, sigla de desfibrilador externo automático...'); falta o título e a linha fina dizerem o mesmo. A editoria continua Rio de Janeiro, a geral, como hoje.",
+    "titulo_atual": "Como usar o DEA: o que é e quem pode usar",
+    "titulo_novo": "O que é DEA: o significado da sigla e quem pode usar",
+    "resumo_novo": "DEA é a sigla de desfibrilador externo automático: analisa o coração na parada cardiorrespiratória e só libera o choque quando é indicado. Veja quem pode usar.",
+    "abertura_nova": "",
+    "acrescentar": [
+     "Pôr a pergunta 'O que significa DEA?' no início da lista de perguntas frequentes.",
+     "Recebe 5 links automáticos com 'desfibrilador externo automático', vindos das matérias do SBV, de socorrista, de primeiros socorros básico, de sinais de infarto e da semana de cursos.",
+     "Revisar a frase da abertura 'Ele foi feito para ser usado em uma emergência por quem está por perto': a cartilha da Anvisa diz que se dirige a profissionais de saúde, socorristas e demais usuários treinados, e não traz essa afirmação."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "O DEA faz sozinho a análise do ritmo do coração e, quando o choque é indicado, orienta o operador a aplicá-lo (cartilha da Anvisa, edição de 2025; página e PDF responderam 200)",
+      "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/monitoramento/tecnovigilancia/cartilha-de-seguranca-e-desempenho-desfibrilador-automatico-externo"
+     },
+     {
+      "afirmacao": "O SAMU 192 deve ser chamado em problemas cardiorrespiratórios; a ligação é gratuita (respondeu 200)",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/curso-de-primeiros-socorros-lei-lucas-o-que-a-lei-exige-das-escolas/",
+    "onde": "materia-palacio",
+    "prioridade": 2,
+    "dados": "475 aparições, 7 cliques (1,5%), posição 7,5",
+    "buscas": [
+     "lei lucas (24, 29,2)",
+     "curso de primeiros socorros lei lucas (4, 25,8)",
+     "formação lei lucas (4, 4,0)",
+     "lei de lucas (2, 54,5)",
+     "curso lei lucas (1, 10)"
+    ],
+    "diagnostico": "As buscas com 'Lei Lucas' tiveram 153 aparições e 0 clique, divididas entre quatro páginas. Esta fica na posição 29,2 para 'lei lucas' e disputa com o guia /lei-lucas-para-escolas/. O endereço e as âncoras que 8 matérias usam ('curso de primeiros socorros Lei Lucas') já dizem que o foco dela é o curso que a lei exige. O título 'Lei Lucas: o que é' a coloca na disputa geral. A editoria continua Cursos, porque vem do endereço.",
+    "titulo_atual": "Lei Lucas: o que é e o que exige das escolas",
+    "titulo_novo": "Curso de primeiros socorros Lei Lucas: o que a lei exige",
+    "resumo_novo": "A Lei Lucas manda escolas e recreação infantil capacitar parte da equipe em primeiros socorros todo ano. Quem dá o curso, as penalidades e o conteúdo.",
+    "abertura_nova": "O curso de primeiros socorros da Lei Lucas (Lei nº 13.722/2018) é obrigatório para escolas de educação básica, públicas e privadas, e para espaços de recreação infantil da rede privada. Todo ano, parte dos professores e funcionários precisa fazer o curso, como capacitação ou reciclagem. Na rede pública, quem dá o curso são entidades especializadas do município ou do estado; na privada, profissionais habilitados. O conteúdo deve combinar com a idade das crianças atendidas.",
+    "acrescentar": [
+     "A abertura só reorganiza o que a lista 'O que a lei exige, ponto a ponto' já diz. Manter nela o link para a Lei nº 13.722/2018 que a matéria já tem (o Planalto não respondeu daqui em 30/11; conferir no navegador antes de publicar).",
+     "O link automático em 'Lei Lucas' na abertura leva ao guia /lei-lucas-para-escolas/, que passa a ser a página principal da busca 'lei lucas'."
+    ],
+    "fontes": []
+   },
+   {
+    "pagina": "/lei-lucas-para-escolas/",
+    "onde": "pagina-deste-site",
+    "prioridade": 2,
+    "dados": "251 aparições, 5 cliques (2,0%), posição 6,0",
+    "buscas": [
+     "lei lucas na escola (7, 8,7)",
+     "lei lucas nas escolas (6, 7,7)",
+     "lei lucas planalto (6, 10)",
+     "lei luca (3, 14,7)",
+     "lei lucas (2, 3,5)",
+     "kit primeiros socorros para escolas lei lucas (2, 3,5)",
+     "lei lucas atualizada (2, 1)"
+    ],
+    "diagnostico": "Passa a ser a página principal de 'lei lucas', busca que teve 153 aparições divididas entre quatro páginas e 0 clique. O título usa o nome curto 'Cruz Vermelha RJ', que a convenção de nome proíbe, e gasta espaço com essa assinatura. O kit grátis é o diferencial e continua no título. O lead já responde à busca.",
+    "titulo_atual": "Lei Lucas para escolas: guia e kit grátis – Cruz Vermelha RJ",
+    "titulo_novo": "Lei Lucas nas escolas: o que a lei exige e kit grátis",
+    "resumo_novo": "",
+    "abertura_nova": "",
+    "acrescentar": [
+     "Recebe 9 links automáticos com 'Lei Lucas', vindos das matérias: 6 estão na lista de links; nas outras 3 (checklist, creche e quem pode ministrar) a caixa do guia já ligava para ele.",
+     "A mudança é no campo titulo_seo de site/institucional.json; depois, gerar de novo a página com scripts/gerar_institucional.py."
+    ],
+    "fontes": []
+   },
+   {
+    "pagina": "/cursos-gratuitos/",
+    "onde": "pagina-deste-site",
+    "prioridade": 2,
+    "dados": "657 aparições, 28 cliques (4,3%), posição 6,9",
+    "buscas": [
+     "cruz vermelha cursos (50, 7,1, 0 clique)",
+     "cruz vermelha rj cursos gratuitos (39, 5,7, 1)",
+     "cruz vermelha cursos gratuitos (28, 3,2, 3)",
+     "cruz vermelha rj cursos (21, 10,0)",
+     "cbfi cruz vermelha (13, 3,8, 2)",
+     "curso primeiros socorros rj gratuito (9, 8,4)"
+    ],
+    "diagnostico": "É a página que responde a 'a Cruz Vermelha tem curso gratuito?'. Mas o título ('Formação de voluntários – Cruz Vermelha RJ') não tem 'cursos gratuitos' e usa o nome curto proibido. Nas buscas com 'gratuito' (220 aparições), a matrícula aparece antes (90 aparições, posição 4,7; 1,7 em 'cruz vermelha rj cursos gratuitos') e leva 11 cliques de pessoas que só lá descobrem que não há curso gratuito. O lead já responde na primeira frase.",
+    "titulo_atual": "Formação de voluntários – Cruz Vermelha RJ",
+    "titulo_novo": "Cursos gratuitos da Cruz Vermelha no Rio: quem pode fazer",
+    "resumo_novo": "A Cruz Vermelha Brasileira Rio de Janeiro não abre curso gratuito ao público. A formação gratuita é só para voluntários, com o CBFI quatro vezes por ano.",
+    "abertura_nova": "",
+    "acrescentar": [
+     "Trocar 'turmas poucas por ano' por 'quatro turmas por ano' (ver números).",
+     "Ligar 'curso de primeiros socorros' para /curso-de-primeiros-socorros/ (ver links). O guia explica onde há curso gratuito de verdade fora da filial.",
+     "As mudanças são nos campos titulo_seo, descricao_seo e secoes de site/institucional.json; depois, gerar de novo com scripts/gerar_institucional.py."
+    ],
+    "fontes": []
+   },
+   {
+    "pagina": "/noticias/curso-de-socorrista-o-que-e-e-o-que-um-curso-livre-ensina/",
+    "onde": "materia-palacio",
+    "prioridade": 3,
+    "dados": "634 aparições, 6 cliques (0,9%), posição 8,1",
+    "buscas": [
+     "socorrista leigo (5, 2,8)",
+     "o que é um socorrista (5, 11)",
+     "curso socorrista (5, 31,8)",
+     "quanto tempo dura um curso de socorrista (5, 47)",
+     "o que é preciso para ser socorrista (4, 9,8)",
+     "para ser socorrista precisa de qual curso (4, 9,0)",
+     "curso de socorrista rj (4, 64)"
+    ],
+    "diagnostico": "O título promete 'curso de socorrista', mas a escola não tem curso de APH. Nas buscas de curso, a matéria fica na posição 32,8 (29 aparições); essas buscas vão para a matrícula (182 aparições) e agora também têm o guia /como-ser-socorrista/. Onde ela vai bem é na definição: 'socorrista leigo' está na posição 2,8. A abertura já responde. A editoria continua Cursos, porque vem do endereço.",
+    "titulo_atual": "Curso de socorrista: o que é e o que um curso livre ensina",
+    "titulo_novo": "O que é socorrista: leigo, profissional e o curso livre",
+    "resumo_novo": "Socorrista leigo presta o primeiro atendimento até o socorro chegar; o profissional atua no atendimento pré-hospitalar, como no SAMU 192. Veja a diferença.",
+    "abertura_nova": "",
+    "acrescentar": [
+     "O link automático em 'curso de APH', no 1º parágrafo ('não tem curso de APH e não forma socorrista profissional'), leva ao guia /como-ser-socorrista/, que explica como trabalhar na área.",
+     "O link da Portaria GM/MS nº 2.048/2002 que a matéria já tem respondeu 403 daqui em 30/11; conferir no navegador."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "As ambulâncias do SAMU 192 têm equipes com condutor socorrista e profissionais de enfermagem e, no suporte avançado, médico (respondeu 200)",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2024/agosto/samu-192-conheca-os-tipos-de-servicos-prestados-pelo-atendimento-movel-de-urgencia"
+     }
+    ]
+   },
+   {
+    "pagina": "/noticias/curso-de-primeiros-socorros-basico-para-o-dia-a-dia-em-casa/",
+    "onde": "materia-palacio",
+    "prioridade": 3,
+    "dados": "286 aparições, 9 cliques (3,1%), posição 9,3",
+    "buscas": [
+     "curso de primeiros socorros (23, 8,4, 2 cliques)",
+     "cruz vermelha curso de primeiros socorros (14, 8,4)",
+     "curso primeiro socorros cruz vermelha (7, 8)",
+     "curso primeiros socorros cruz vermelha rj (7, 9,4)",
+     "curso de socorrista rj (6, 19,8)"
+    ],
+    "diagnostico": "O título usa 'Cruz Vermelha RJ', proibido em texto visível, e disputa 'curso de primeiros socorros' com o guia novo e com a matrícula. Nas buscas com a marca, a matrícula está à frente (posição 2,9 no conjunto) e esta matéria fica na 9,1 (51 aparições, 0 clique). Como 27 matérias a citam como 'curso de primeiros socorros básico', o foco certo para ela é o básico. A editoria continua Cursos.",
+    "titulo_atual": "Curso de Primeiros Socorros da Cruz Vermelha RJ: o básico",
+    "titulo_novo": "Curso de primeiros socorros básico: o que se aprende em 8h",
+    "resumo_novo": "O que fazer nos primeiros minutos de uma emergência em casa, quando ligar para o 192 ou o 193, o que ter no kit e o que se aprende no curso básico de 8h.",
+    "abertura_nova": "",
+    "acrescentar": [
+     "Recebe o link automático no nome do curso ('curso de Primeiros Socorros Básico') nas matérias que ainda não ligam para ela; hoje, só a da picada de abelha."
+    ],
+    "fontes": []
+   },
+   {
+    "pagina": "/guia-do-bombeiro-civil/",
+    "onde": "pagina-deste-site",
+    "prioridade": 3,
+    "dados": "Fora das 70 páginas com mais aparições. Na amostra, 27 aparições: 6 buscas de homologação e credenciamento (posição 6,2) e 'bombeiro civil rj' (posição 41)",
+    "buscas": [
+     "homologação bombeiro civil (10, 6,3)",
+     "homologação bombeiro civil rj (6, 4,5)",
+     "credenciamento bombeiro civil rj (4, 7,2)",
+     "bombeiro civil rj (3, 41)"
+    ],
+    "diagnostico": "Com o guia nacional /curso-de-bombeiro-civil/ no ar, este fica com o caminho no Rio. O título atual põe 'homologação' na disputa com a matéria que o Google prefere para essa busca (1.019 aparições contra 24) e usa o nome curto.",
+    "titulo_atual": "Bombeiro civil no RJ: curso e homologação – Cruz Vermelha RJ",
+    "titulo_novo": "Bombeiro civil no RJ: o passo a passo do curso ao trabalho",
+    "resumo_novo": "",
+    "abertura_nova": "",
+    "acrescentar": [
+     "Nenhum link novo: a página já liga para /curso-de-bombeiro-civil/ e /brigada-de-incendio/ no bloco 'Mais guias gratuitos'.",
+     "Manter o link que já existe para a matéria da homologação.",
+     "A mudança é no campo titulo_seo de site/institucional.json; depois, gerar de novo com scripts/gerar_institucional.py."
+    ],
+    "fontes": []
+   },
+   {
+    "pagina": "/cuidador-de-idosos/",
+    "onde": "pagina-deste-site",
+    "prioridade": 3,
+    "dados": "Fora das 70 páginas com mais aparições. Na amostra, 21 aparições em 11 buscas, quase todas de cuidado com idoso (posições entre 4 e 39)",
+    "buscas": [
+     "cuidado com idosos (3, 4)",
+     "cuidados com o idoso (3, 36,7)",
+     "como cuidar de um idoso (2, 7,5)",
+     "como cuidar de idosos em casa (1, 31)",
+     "cuidado de idosos (1, 12)"
+    ],
+    "diagnostico": "Com dois guias novos sobre cuidador (curso e profissão), este fica com o cuidado em casa. O título 'Guia do cuidador de idosos: rotina diária' disputa 'cuidador de idosos' com o guia da profissão, usa o nome curto e não usa a forma que as pessoas buscam ('como cuidar de idoso').",
+    "titulo_atual": "Guia do cuidador de idosos: rotina diária – Cruz Vermelha RJ",
+    "titulo_novo": "Como cuidar de idoso em casa: guia do cuidador",
+    "resumo_novo": "",
+    "abertura_nova": "",
+    "acrescentar": [
+     "Nenhum link novo: a página já liga para /curso-de-cuidador-de-idosos/ e /profissao-cuidador-de-idosos/ no bloco 'Mais guias gratuitos'.",
+     "A mudança é no campo titulo_seo de site/institucional.json; depois, gerar de novo com scripts/gerar_institucional.py."
+    ],
+    "fontes": []
+   },
+   {
+    "pagina": "/en/news/basic-first-aid-course-what-to-do-in-the-first-minutes/",
+    "onde": "traducao",
+    "prioridade": 3,
+    "dados": "6.281 aparições, 0 clique, posição 8,4",
+    "buscas": [
+     "first aid classes near me (5.634, 8,1)",
+     "how to start first aid (281, 10,3)",
+     "how to first aid for women (54, 2,4)",
+     "how to learn first aid (9, 6,8)"
+    ],
+    "diagnostico": "90% das aparições vêm de 'first aid classes near me', uma busca local feita por quem está longe do Rio: nenhum título vai transformar isso em clique útil. O título promete um curso presencial. Um título de guia, como a revisão de 16/11 já sugeriu, mira 'how to start first aid' e 'how to learn first aid'. A mudança é nos campos titulo_seo e linha_fina de traducoes/en/noticias/basic-first-aid-course-what-to-do-in-the-first-minutes.md.",
+    "titulo_atual": "First Aid Course at the Red Cross in Rio: the basics",
+    "titulo_novo": "First aid basics: what to do in the first minutes",
+    "resumo_novo": "How to act in the first minutes of an emergency: check the scene, call for help (192 or 193 in Brazil), what to keep in a kit, and where to train in Rio.",
+    "abertura_nova": "",
+    "acrescentar": [],
+    "fontes": []
+   }
+  ],
+  "numeros": [
+   {
+    "pagina": "/noticias/curso-de-bombeiro-civil-o-que-faz-e-como-se-formar/",
+    "frase_vaga": "**Brigadista:** funcionário que tem outra função principal na empresa (recepção, manutenção, administrativo) e recebe um treinamento mais curto para dar a primeira resposta até a chegada do socorro profissional.",
+    "troca": "**Brigadista:** funcionário que tem outra função principal na empresa (recepção, manutenção, administrativo) e, no Rio, faz um curso de no mínimo 16 horas-aula (o do bombeiro civil tem no mínimo 80) para dar a primeira resposta até a chegada do socorro profissional.",
+    "fonte_do_numero": "NT 2-11 do CBMERJ, itens 5.6.4 e 5.6.1 (https://www.cbmerj.rj.gov.br/wp-content/uploads/2022/04/NT-2-11-Brigadas-de-incendio.pdf, conferido em 30/11/2026). O mesmo número já está na matéria /noticias/bombeiro-civil-ou-brigadista-qual-a-diferenca/, seção 'A diferença na formação'"
+   },
+   {
+    "pagina": "/noticias/curso-de-suporte-basico-de-vida-o-que-e-e-quem-deveria-fazer/",
+    "frase_vaga": "Um curso de suporte básico de vida é uma capacitação enxuta, pensada para caber na rotina de quem trabalha, mas com impacto direto na segurança de quem está por perto.",
+    "troca": "Um curso de suporte básico de vida é curto: na Escola de Educação e Saúde, tem 4 horas, metade das 8 horas do Primeiros Socorros Básico, e cabe na rotina de quem trabalha.",
+    "fonte_do_numero": "site/matricula-cursos-presenciais/cursos.json, campo carga_horaria dos cursos suporte-basico-de-vida ('4 horas') e primeiros-socorros-basico ('8 horas'); a própria matéria já diz 'Carga horária: 4 horas' e '4 horas no SBV e 8 horas no Básico'. A frase fica logo depois da abertura nova"
+   },
+   {
+    "pagina": "/noticias/homologacao-de-bombeiro-civil-no-cbmerj-como-funciona/",
+    "frase_vaga": "Pela NT 2-11, a homologação reconhece o curso de formação e o certificado; a habilitação reconhece e valida periodicamente as rotinas profissionais, como as atualizações.",
+    "troca": "Pela NT 2-11, a homologação reconhece o curso de formação e o certificado; a habilitação reconhece e valida as rotinas profissionais, como as atualizações, que no Rio têm no mínimo 24 horas-aula e precisam ser feitas em até 2 anos.",
+    "fonte_do_numero": "NT 2-11 do CBMERJ, itens 5.6.2 e 5.6.3 (https://www.cbmerj.rj.gov.br/wp-content/uploads/2022/04/NT-2-11-Brigadas-de-incendio.pdf, conferido em 30/11/2026), já citados na própria matéria, na seção 'Quanto tempo vale e o que vem depois'"
+   },
+   {
+    "pagina": "/cursos-gratuitos/",
+    "frase_vaga": "Por isso tem seleção e turmas poucas por ano.",
+    "troca": "Por isso tem seleção e só quatro turmas por ano.",
+    "fonte_do_numero": "site/institucional.json, página cursos-gratuitos: campo lead ('o CBFI, que abre quatro vezes por ano') e campo descricao_seo ('quatro turmas por ano')"
+   }
+  ]
+ },
+ "cortes": [
+  {
+   "item": "Termo 'atendimento pré-hospitalar' (alvo /como-ser-socorrista/) e o link manual 'Atendimento pré-hospitalar' na matéria do curso de bombeiro civil",
+   "motivo": "Frase genérica: ligaria um item da lista de conteúdo do curso de bombeiro civil e textos futuros sobre o SAMU a um guia de carreira, e não traz a busca. Sem ela, a matéria do socorrista liga 'curso de APH', que é busca, na mesma frase do 1º parágrafo."
+  },
+  {
+   "item": "Termo 'formação de bombeiro civil' (alvo matéria do curso de bombeiro civil)",
+   "motivo": "Genérico demais e quase igual à busca do guia /curso-de-bombeiro-civil/. Fica só 'curso de formação de bombeiro civil'."
+  },
+  {
+   "item": "Termo 'curso de cuidador' (alvo /curso-de-cuidador-de-idosos/)",
+   "motivo": "Pega 'curso de cuidador infantil', que é o assunto do guia de babá: link para a página errada. 'Curso de cuidador de idosos' cobre as 8 matérias."
+  },
+  {
+   "item": "Termo 'profissão de cuidador' (alvo /profissao-cuidador-de-idosos/)",
+   "motivo": "Ambíguo: na própria matéria, o PL 76/2020 'regulamenta a profissão de cuidador, inclusive o de pessoa idosa' (vale também para cuidador infantil e de pessoa com deficiência). O link da frase do veto de 2019 vira manual."
+  },
+  {
+   "item": "Termo 'babás' (alvo /curso-de-baba/)",
+   "motivo": "Palavra solta: 'babás eletrônicas' é aparelho e viraria link para o guia de curso. Trocada por 'curso de babá'; o link na matéria de primeiros socorros infantil vira manual."
+  },
+  {
+   "item": "Termo 'punção venosa' sozinho (alvo matéria do curso de punção venosa)",
+   "motivo": "É o nome da técnica: uma matéria sobre doação de sangue ligaria para a matéria do curso. Fica 'curso de punção venosa'. Não muda nenhum link hoje."
+  },
+  {
+   "item": "Termo 'quem pode ministrar o curso'",
+   "motivo": "Pegaria 'quem pode ministrar o curso de brigadista'. Trocado por 'quem pode ministrar o curso de primeiros socorros' e 'quem pode ministrar o curso da lei lucas', que aparecem nas matérias."
+  },
+  {
+   "item": "10 links em páginas do site: /guia-dos-cursos/ (3), /cuidador-de-idosos/ (2), /guia-do-bombeiro-civil/ (2), /curso-de-primeiros-socorros/ (2) e /curso-de-baba/ (1)",
+   "motivo": "A origem já liga para o alvo, no bloco 'Mais guias gratuitos', com o nome do guia, que já traz a busca."
+  },
+  {
+   "item": "Links 'Lei Lucas' → /lei-lucas-para-escolas/ em /noticias/lei-lucas-na-pratica-checklist-para-escolas-e-creches/, /noticias/primeiros-socorros-em-creche-lei-lucas/ e /noticias/quem-pode-ministrar-o-curso-de-primeiros-socorros-da-lei-lucas/",
+   "motivo": "As três páginas já ligam para o guia pela caixa 'guia da Lei Lucas para escolas' (lib/site/caixa-de-material.ts). A regra automática só olha o texto e vai criar esses links mesmo assim."
+  },
+  {
+   "item": "Link 'curso de formação de bombeiro civil' de /noticias/curso-de-bombeiro-civil-credenciado-como-escolher/ para a matéria do curso de bombeiro civil",
+   "motivo": "A origem já liga hoje para o alvo. Depois da troca de destino do link 'curso de bombeiro civil' dessa matéria, a regra automática cria esse link sozinha."
+  },
+  {
+   "item": "Título novo e linha fina nova da matéria do SBV",
+   "motivo": "A premissa estava errada: o título atual já é 'SBV: o que significa...' e a linha fina já começa por 'SBV significa Suporte Básico de Vida'. O título novo tirava 'curso' ('curso sbv', posição 5,7), e a linha fina nova trazia 'o que muda no SAMU', que é vago."
+  },
+  {
+   "item": "Fontes do Planalto (Lei nº 11.901/2009 nas matérias do curso de bombeiro civil e da diferença; Lei nº 13.722/2018 na matéria do curso da Lei Lucas e em /lei-lucas-para-escolas/), do Coren-RJ (coleta) e da BVS (socorrista)",
+   "motivo": "Planalto e Coren-RJ não responderam daqui (nem pelo arquivo da web), e a BVS respondeu 403. Na matéria da diferença, a definição de bombeiro civil passa a ter como fonte o item 4.2 da NT 2-11, que cita a lei e respondeu. Os links que já estão nas matérias ficam, para conferir no navegador."
+  },
+  {
+   "item": "Na fonte da Anvisa (matéria do DEA), 'foi feito para uso por quem está por perto'",
+   "motivo": "A cartilha não diz isso: diz que se dirige a profissionais de saúde, socorristas e demais usuários treinados."
+  },
+  {
+   "item": "'curso primeiros socorros rj gratuito' nas buscas irmãs do guia /curso-de-primeiros-socorros/",
+   "motivo": "Estava em dois alvos. Fica com /cursos-gratuitos/, que o Google mostra primeiro (posição 8,4)."
+  },
+  {
+   "item": "Buscas com a marca nas buscas irmãs da matéria de primeiros socorros básico",
+   "motivo": "São da matrícula, que o próprio plano diz que fica com elas (posição 2,9 no conjunto): eram duas principais para a mesma busca. Não há nenhuma busca com 'básico' no Search Console."
+  },
+  {
+   "item": "Ação 'as seções O que o cuidador faz e A profissão é regulamentada? ficam curtas' na matéria do curso de cuidador",
+   "motivo": "É cortar texto de uma matéria sem nenhum dado (nem ela nem o guia da profissão têm aparições). Fica só o link manual."
+  }
+ ],
+ "correcoes": [
+  "Simulação refeita rodando o próprio ligarAssuntos (lib/site/links-de-assunto.ts e lib/content-blocks.ts copiados para o scratchpad, com node --experimental-strip-types) nas 104 matérias publicadas, com os endereços reais das 15 matérias que estão sem slug no banco. Com o mapa do plano, deu 40 links em 28 matérias. Com o mapa corrigido e as 3 trocas de destino: 37 automáticos em 28 matérias, no máximo 3 por matéria (o código permite 4). 33 estão na lista; os outros 4 vão para matérias que já ligam para o alvo.",
+  "Lista de links: 33 automáticos, 7 manuais nas matérias (3 trocas de destino, 2 'curso de primeiros socorros', 'profissão de cuidador' e 'babás') e 5 nas páginas do site. Nenhuma origem passa de 3 links. Todas as âncoras e frases foram conferidas no texto da origem.",
+  "Ordem do mapa: 'quem pode ministrar' passa para antes da matéria do curso da Lei Lucas. Sem isso, 'quem pode ministrar o curso de primeiros socorros da Lei Lucas' ligaria para a matéria do curso.",
+  "Matéria do socorrista: o link automático vai para 'curso de APH' (busca), e não para 'atendimento pré-hospitalar'.",
+  "Resumo: estava errado dizer que o título do SBV não diz 'o que significa'. O título e a linha fina do SBV ficam, e só a abertura muda. A troca de número do SBV passa a ser a frase logo depois da abertura nova; antes, as duas disputavam o mesmo parágrafo.",
+  "Números corrigidos com os arquivos: 'curso de bombeiro civil' exata tem 76 aparições (posição 12,2), não 196; 'bombeiro civil rj' teve 10 aparições no domínio (posição 41), não 12; Lei Lucas, 153 aparições; brigadista, 27 buscas e 166 aparições; /cuidador-de-idosos/, 21 aparições em 11 buscas (o alvo dizia 24 e 16, o que não batia com a própria atualização). O motivo do guia de primeiros socorros deixou de somar as buscas com 'rj', que são da matrícula: sem 'rj' e sem a marca, são 451 aparições, posição 6,4, 30 cliques.",
+  "Homologação: as fontes foram conferidas no ar e no PDF (DGST listaCadastrados e listaCredenciado, NT 1-01 itens 6.1.17.1, 6.1.17.3 e 6.1.17.4, NT 2-11 itens 4.11, 5.8.1 e 5.8.3). A página não se chama 'Relação de Bombeiros Civis Homologados e Habilitados': é 'Relação de cadastrados', no Portal do Requerente, e a abertura foi ajustada. Também foi dito onde a abertura entra: substitui as 3 primeiras frases, e as 2 últimas, com o link que muda de destino, ficam.",
+  "Troca de número da homologação: 'vencem a cada 2 anos' virou 'precisam ser feitas em até 2 anos', que é o texto do item 5.6.3.",
+  "Diferença: a abertura não fala mais em 'princípio de incêndio', que o item 4.6 da NT 2-11 não usa. A fonte da Lei nº 11.901 passa a ser a NT 2-11, item 4.2, que cita a lei. A linha fina diz 'no mínimo' 16 e 80 horas-aula, como a norma.",
+  "Coleta: a linha fina nova não cita o curso pago da escola (o noticiário não é vitrine de curso, achado C7) e tem 159 caracteres. A abertura mantém o link do parecer do Coren-RJ.",
+  "DEA: a fonte da Anvisa foi conferida no PDF (edição de 2025). A frase da abertura no ar 'feito para ser usado por quem está por perto' não tem apoio na cartilha e foi marcada para revisão.",
+  "Concorrentes atualizados: /guia-dos-cursos/, /cuidador-de-idosos/ e /guia-do-bombeiro-civil/ já ligam para os guias novos. 'Quem pode ministrar' já tem a caixa do guia da Lei Lucas. /cursos-gratuitos/ fica com 'curso primeiros socorros rj gratuito', e a matrícula aparece antes dela em 'cruz vermelha rj cursos gratuitos' (posição 1,7). Ficou registrado o risco de o guia de primeiros socorros tomar o lugar da matrícula na busca sem 'rj'.",
+  "Disputa que continua, registrada sem mexer: 5 matérias de bombeiro civil ligam para a matéria do curso com o título antigo ('o que faz e como se formar'); e a matéria 'Curso de cuidador de idosos da Cruz Vermelha no RJ' começa pela mesma busca do guia novo, embora não tenha tido aparições.",
+  "Link 'Lei Lucas' dentro do nome do curso da escola ('curso de Primeiros Socorros – Lei Lucas') nas matérias infantil e quem pode ministrar: fica, porque a regra pega a primeira ocorrência livre. Mas o texto do link fica estranho para quem lê.",
+  "Títulos novos conferidos: todos com até 58 caracteres, linhas finas com até 159 e aberturas com a resposta na primeira frase (até 98 palavras). Aplicando lib/site/editorias.ts ao título novo e ao endereço, nenhuma matéria muda de editoria: todas continuam Cursos, e o DEA continua Rio de Janeiro.",
+  "Fora do plano, para tarefa separada: 39 das 40 páginas de site/institucional.json, inclusive os 7 guias de 27/11, têm '– Cruz Vermelha RJ' no titulo_seo, o que a convenção de nome do README (19/09/2026) proíbe."
+ ]
+}

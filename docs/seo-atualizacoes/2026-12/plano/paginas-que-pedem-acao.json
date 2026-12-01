@@ -1,0 +1,651 @@
+{
+ "plano": {
+  "resumo": "As oito páginas somam 17.311 aparições e 1.146 cliques em 28 dias. A matrícula traz 615 cliques (posição 5,6, CTR de 12,2%). O texto do topo cita \"Cursos presenciais da Escola de Educação e Saúde\", mas horas, preço, local e certificado só vêm no cartão ao lado e mais abaixo. A abertura nova usa só o que o gerador já tem (4 a 160 horas; total à vista a partir de R$ 249, já com a inscrição de R$ 99; Praça da Cruz Vermelha, 10; PIX ou cartão; certificado da escola) e diz às claras que os cursos são pagos e da escola. Como a cópia da página é a da escola por decisão do dono, a troca pede o OK do responsável. /cursos-gratuitos/ (657 aparições, posição 6,9) perde \"cruz vermelha rj cursos gratuitos\" para a matrícula (posição 1,7 contra 5,7), porque o título não diz \"curso gratuito\". /voluntariado/ (603; 8,9) e o cadastro (337; 6,0) disputam \"voluntário cruz vermelha\", e quatro títulos deste grupo ainda usam \"Cruz Vermelha RJ\". A home responde às buscas de marca nas primeiras 60 palavras (\"cruz vermelha rj\": posição 1,1, CTR de 16%). Mas não responde às buscas por hospital (188 aparições na posição 1 a 2, com 8 cliques) nem dá horário a quem busca \"cruz vermelha centro\" (103 aparições, CTR de 3,9%). Nos links, 28 matérias já ligam para /voluntariado/, e o CBFI aparece sem link em 3 matérias. Para /doe/ não há frase segura nas matérias: a única correção é a do Setembro Amarelo, que ainda liga para /doacao.html.",
+  "alvos": [
+   {
+    "busca": "cruz vermelha cursos",
+    "buscas_irmas": [
+     "cruz vermelha rj cursos",
+     "cursos cruz vermelha rj",
+     "curso cruz vermelha rj",
+     "curso cruz vermelha",
+     "cursos na cruz vermelha rj",
+     "curso de primeiros socorros rj",
+     "curso primeiros socorros rj",
+     "curso primeiros socorros cruz vermelha rj",
+     "curso de primeiros socorros cruz vermelha rj",
+     "curso primeiros socorros presencial rj",
+     "cruz vermelha curso de primeiros socorros",
+     "valor do curso de primeiros socorros"
+    ],
+    "alvo": "/matricula-cursos-presenciais/",
+    "motivo": "É a página que o Google já mostra primeiro e a que mais converte. \"cruz vermelha cursos\": 252 aparições na posição 3,2, com 64 cliques (25%). \"cruz vermelha rj cursos\": 68 na 1,5, com 32. \"cursos cruz vermelha rj\": 39 na 1,5, com 24. \"curso de primeiros socorros rj\": 229 na 3,3, com 22. \"valor do curso de primeiros socorros\" (4 na 7,2) é busca de preço, e só esta página tem o preço. A home aparece nas mesmas buscas, mais abaixo: \"cruz vermelha cursos\" com 99 aparições na 6,1 e 1 clique; \"cursos cruz vermelha rj\" com 38 na 5,2 e nenhum. /cursos-gratuitos/ também aparece (\"cruz vermelha cursos\": 50 na 7,1, sem clique). Nenhuma frase entra no mapa automático: pelo achado C7 do Ad Grants, as matérias não ligam para a matrícula, e o próprio lib/site/links-de-assunto.ts proíbe. Ela recebe os links dos guias (/guia-dos-cursos/, /curso-de-primeiros-socorros/ e os outros de curso e profissão).",
+    "termos_para_link": [],
+    "concorrentes": [
+     {
+      "pagina": "/",
+      "acao": "Não disputar. A home continua 100% institucional (decisão de 19/10/2026, Ad Grants), sem curso nem preço na abertura. O cartão \"A escola ligada à filial\" segue ligando para a matrícula."
+     },
+     {
+      "pagina": "/cursos-gratuitos/",
+      "acao": "Diferenciar: o título novo responde a \"curso gratuito\" (só para voluntários) e não usa \"cursos da Cruz Vermelha\"."
+     },
+     {
+      "pagina": "escola.cruzvermelhariodejaneiro.org (apelido da escola)",
+      "acao": "Fora destes repositórios. Aparece nas mesmas buscas (posição 7,6 a 95). O apelido precisa responder 301 para o endereço oficial da escola (revisão de 16/11/2026, item 3.1)."
+     }
+    ]
+   },
+   {
+    "busca": "curso de primeiros socorros",
+    "buscas_irmas": [
+     "curso primeiros socorros",
+     "cursos de primeiros socorros",
+     "curso de primeiro socorros",
+     "onde fazer curso de primeiros socorros",
+     "curso de primeiros socorros gratuito",
+     "curso primeiros socorros rj gratuito",
+     "curso gratuito de primeiros socorros presencial"
+    ],
+    "alvo": "/curso-de-primeiros-socorros/",
+    "motivo": "Hoje quem aparece é a matrícula: 278 aparições na posição 6,1 e 16 cliques (5,8%). Atrás vêm a matéria do curso básico (23 na 8,4) e a home (11 na 6,0). O guia de 27/11 foi feito para essa busca e também para \"curso de primeiros socorros gratuito\" (notas internas do guia). Ele vale para qualquer cidade, recebe a campanha do Ad Grants e liga para a matrícula. Como as matérias não podem ligar para a matrícula (C7), o guia é a página principal do mapa, e a matrícula fica com a busca local e de compra. As buscas \"gratuito\" sem marca (\"curso primeiros socorros rj gratuito\": 9 aparições na 8,4, em /cursos-gratuitos/) também ficam com o guia, que diz onde há formação gratuita de verdade e liga para /cursos-gratuitos/. A frase \"curso de primeiros socorros\" aparece em 33 matérias publicadas, e nenhuma liga para o guia. Mas em quase todas a primeira ocorrência já é texto de outro link (para a matéria do curso básico ou para a escola). O módulo lib/site/links-de-assunto.ts pula esses casos, além de negrito, itálico, intertítulo, citação e imagem. Fora disso sobram 14 matérias. Em 10 delas a frase é o começo do nome de um curso (\"o curso de Primeiros Socorros Básico da Escola\", \"… Lei Lucas\"). O módulo precisa pular a ocorrência quando a palavra seguinte começa com maiúscula, senão o link sai partido no meio do nome. Ficam 4 ocorrências comuns (criança bateu a cabeça, desidratação, curso infantil, curso on-line). \"cursos de primeiros socorros\" soma mais 3 (matéria do curso básico, sinais de AVC, curso infantil). A 4ª está numa citação da Lei Lucas em itálico, que o módulo já pula.",
+    "termos_para_link": [
+     "curso de primeiros socorros",
+     "cursos de primeiros socorros"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/matricula-cursos-presenciais/",
+      "acao": "Não pôr \"curso de primeiros socorros\" no título (fica \"Cursos presenciais | ...\"). A abertura nova cita \"Primeiros socorros (8 horas)\" e o Centro do Rio, para a página ficar com a busca local e de compra."
+     },
+     {
+      "pagina": "/noticias/curso-de-primeiros-socorros-basico-para-o-dia-a-dia-em-casa/",
+      "acao": "Ligar para o guia com \"cursos de primeiros socorros\" (\"Ao comparar cursos de primeiros socorros, confira:\"; ver links). Manter o foco no curso básico para o dia a dia. A frase singular, nessa matéria, só aparece em link ou no nome do curso."
+     },
+     {
+      "pagina": "/guia-dos-cursos/",
+      "acao": "Diferenciar: é o guia de qual curso da escola fazer, mas o título começa com a mesma busca do guia novo (\"Guia dos cursos de primeiros socorros\"). O título novo deve dizer o foco real (qual curso presencial é para você), sem começar por \"curso(s) de primeiros socorros\"."
+     },
+     {
+      "pagina": "/cursos-gratuitos/",
+      "acao": "Fica com a pergunta da marca (\"cruz vermelha cursos gratuitos\"). O guia já liga para ela com \"Cursos gratuitos\", e a pergunta da página continua com \"aberto ao público\"."
+     }
+    ]
+   },
+   {
+    "busca": "como ser voluntário na cruz vermelha",
+    "buscas_irmas": [
+     "voluntário cruz vermelha",
+     "voluntario cruz vermelha",
+     "voluntariado cruz vermelha",
+     "cruz vermelha voluntariado",
+     "como ser voluntário da cruz vermelha",
+     "como trabalhar na cruz vermelha"
+    ],
+    "alvo": "/voluntariado/",
+    "motivo": "/voluntariado/ é a página feita para a busca, com o passo a passo, e é a que o Google mostra primeiro (\"como ser voluntário na cruz vermelha\": posição 3,5, contra 4,7 do cadastro). No total, 603 aparições na posição 8,9 e 40 cliques (6,6%), e 28 matérias já ligam para ela. Mas as buscas se espalham por quatro páginas. \"voluntário cruz vermelha\" (17 aparições): home na 2,3, cadastro na 3,8, /cursos-gratuitos/ na 3,0 e /voluntariado/ na 1,0. \"cruz vermelha voluntariado\" (12): home na 4,3, cadastro na 6,7 e /voluntariado/ na 4,5. O cadastro tem 337 aparições na 6,0 e recebe o botão \"Seja voluntário\" de 43 páginas. As três frases do mapa aparecem em matérias publicadas (18, 10 e 1). Hoje todas estão em matérias que já ligam, então servem para as próximas. \"ser voluntário da cruz vermelha\" só aparece dentro de pergunta em negrito, que o módulo pula. As buscas genéricas (\"voluntariado rio de janeiro\", \"quero ser voluntário\") ficam fora: são de quem procura qualquer ONG.",
+    "termos_para_link": [
+     "voluntariado na cruz vermelha brasileira rio de janeiro",
+     "voluntariado da cruz vermelha brasileira rio de janeiro",
+     "ser voluntário da cruz vermelha"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/voluntariado/cadastro/",
+      "acao": "Diferenciar: título \"Cadastro de voluntário da Cruz Vermelha no Rio\" (cadastro e inscrição). A página continua ligando para /voluntariado/ com \"Conheça o programa de voluntariado\". O botão \"Seja voluntário\" continua levando ao cadastro, porque é a ação."
+     },
+     {
+      "pagina": "/",
+      "acao": "Manter: já liga para /voluntariado/ (\"página do voluntariado\", \"Como funciona o voluntariado\")."
+     },
+     {
+      "pagina": "/cursos-gratuitos/",
+      "acao": "Manter o foco em \"curso gratuito\". Já liga para /voluntariado/."
+     }
+    ]
+   },
+   {
+    "busca": "cruz vermelha cursos gratuitos",
+    "buscas_irmas": [
+     "cruz vermelha rj cursos gratuitos",
+     "cruz vermelha curso de enfermagem gratuito"
+    ],
+    "alvo": "/cursos-gratuitos/",
+    "motivo": "É a página que responde de verdade: não há curso gratuito aberto ao público, e a formação gratuita é só para voluntários. Mas o título (\"Formação de voluntários – Cruz Vermelha RJ\") não tem a busca. Em \"cruz vermelha rj cursos gratuitos\" (96 aparições), a matrícula fica na 1,7 com 7 cliques, e esta página na 5,7 com 1. Em \"cruz vermelha cursos gratuitos\" (57), esta fica na 3,2 com 3 cliques, e a matrícula na 2,9 com 1. A matrícula não pode dar essa resposta, porque a trava de vocabulário dela proíbe \"voluntariado\". As buscas \"gratuito\" sem a marca (\"curso primeiros socorros rj gratuito\", \"curso gratuito de primeiros socorros presencial\") ficam com o guia /curso-de-primeiros-socorros/, para as duas páginas não disputarem. Nas matérias, a única frase que leva a este assunto é \"formações internas dos voluntários\" (1 matéria, sem link). \"curso gratuito\" não aparece em nenhuma.",
+    "termos_para_link": [
+     "formações internas dos voluntários"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/matricula-cursos-presenciais/",
+      "acao": "Não disputar: sem \"gratuito\" no título, na descrição e na abertura."
+     },
+     {
+      "pagina": "/",
+      "acao": "Na FAQ \"tem cursos gratuitos?\", o link para /cursos-gratuitos/ passa a ter a âncora \"Não há curso gratuito aberto ao público\" (hoje é \"formação de voluntários\")."
+     },
+     {
+      "pagina": "/curso-de-primeiros-socorros/",
+      "acao": "Fica com \"curso de primeiros socorros gratuito\" sem marca. A pergunta dele \"A Cruz Vermelha tem curso de primeiros socorros gratuito?\" continua mandando para /cursos-gratuitos/ (\"Cursos gratuitos\")."
+     }
+    ]
+   },
+   {
+    "busca": "cbfi cruz vermelha",
+    "buscas_irmas": [
+     "cbfi"
+    ],
+    "alvo": "/cbfi/",
+    "motivo": "A página feita para o CBFI (no ar desde o fim de outubro, no sitemap, indexável) não aparece no Search Console, e três outras dividem a busca. /cursos-gratuitos/: 13 aparições na 3,8, com 2 cliques, mais 4 de \"cbfi\" na 5,0. Home: 12 na 5,5. /voluntariado/: 10 na 10,2. A home, /voluntariado/, /cursos-gratuitos/ e o cadastro já ligam para /cbfi/ (\"Saiba mais sobre o CBFI\", \"veja como participar\"). Faltam as matérias. \"CBFI\" aparece em 5 publicadas, e nenhuma liga para /cbfi/. Em 3 (lei do voluntariado, termo de adesão, trabalho voluntário no Brasil) está no texto. Nas outras 2, só no crédito da foto (\"curso do CBFI, 10/10/2026\"), que é bloco de imagem e o módulo não toca. A sigla não tem outro sentido nas matérias.",
+    "termos_para_link": [
+     "cbfi"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/cursos-gratuitos/",
+      "acao": "Manter o link para /cbfi/ e não repetir aqui o detalhe da turma."
+     },
+     {
+      "pagina": "/voluntariado/",
+      "acao": "Manter \"Saiba mais sobre o CBFI\". O aviso da turma continua vindo do mesmo bloco automático."
+     }
+    ]
+   },
+   {
+    "busca": "doação cruz vermelha",
+    "buscas_irmas": [
+     "cruz vermelha doação",
+     "cruz vermelha doações"
+    ],
+    "alvo": "/doe/",
+    "motivo": "/doe/ é a primeira nessas buscas (posição 1,6 a 2,6) e tem 243 aparições na 7,0, com 11 cliques. Atrás aparecem a home (4,6 e 3,5) e a Campanha do Agasalho (8,8 a 10). Toda matéria já tem o botão \"Doe para a filial\" na coluna \"Como ajudar\", e todo guia tem \"Doe agora\". Dentro do texto, só 2 matérias ligam para /doe/. A do Setembro Amarelo liga \"como doar\" para /doacao.html (301): corrigir à mão (ver links). Nenhuma frase entra no mapa automático. \"doação em dinheiro\" e \"doação por pix\" aparecem em 1 matéria cada (já com link), mas são genéricas: num aviso de golpe (\"golpistas pedem doação por PIX\") ou num apelo de outra entidade, virariam link para a doação da filial. \"página de doação\" só aparece numa matéria parcial, já dentro de link. \"como doar\" pegaria \"como doar sangue\". O texto certo para um link novo é \"doar para a Cruz Vermelha Brasileira Rio de Janeiro\", que ainda não aparece em matéria.",
+    "termos_para_link": [],
+    "concorrentes": [
+     {
+      "pagina": "/campanha-agasalho.html",
+      "acao": "Diferenciar: a campanha é de roupas e cobertores e já manda quem quer doar dinheiro para /doe/ (\"página de doação\"). Corrigir \"é feita por PIX\" para \"por PIX ou cartão\"."
+     },
+     {
+      "pagina": "/",
+      "acao": "Manter \"Doe agora\" e \"Quero doar\"."
+     }
+    ]
+   },
+   {
+    "busca": "cruz vermelha doação de roupas",
+    "buscas_irmas": [
+     "doação de roupas rio de janeiro",
+     "campanha do agasalho",
+     "doação de agasalhos"
+    ],
+    "alvo": "/campanha-agasalho.html",
+    "motivo": "Hoje o Google mostra /doe/ primeiro (\"cruz vermelha doação de roupas\": 5 aparições na 1,8, sem clique) e a campanha depois (7 na 3,7). Mas /doe/ é só para dinheiro e fala de roupas apenas na FAQ do fim. A Campanha do Agasalho é a página que responde, e é para ela que a FAQ de /doe/ e a da home mandam quem quer doar roupas. Ela também aparece em \"campanha do agasalho\" (5 na 5,2). /doe/ pega \"doação de roupas rio de janeiro\" (9 na 12,1), sem clique. \"campanha do agasalho\" não aparece em nenhuma matéria, por isso não há frase para o mapa. \"onde doar roupas usadas\" fica fora: a campanha recebe só roupa de frio, cobertor e calçado. Roupa usada em geral é do bazar, cuja página ainda tem local, horário e lista a confirmar.",
+    "termos_para_link": [],
+    "concorrentes": [
+     {
+      "pagina": "/doe/",
+      "acao": "Não disputar: uma linha no alto manda roupas de frio, cobertores e calçados para a Campanha do Agasalho."
+     },
+     {
+      "pagina": "/bazar/",
+      "acao": "Diferenciar: o bazar fica com roupas e itens de casa em geral. Quando o assunto for frio, ligar para a Campanha do Agasalho."
+     }
+    ]
+   },
+   {
+    "busca": "hospital da cruz vermelha rj",
+    "buscas_irmas": [
+     "hospital cruz vermelha rj",
+     "hospital da cruz vermelha",
+     "cruz vermelha hospital",
+     "hospital cruz vermelha",
+     "hospital da cruz vermelha rio de janeiro",
+     "onde fica o hospital cruz vermelha"
+    ],
+    "alvo": "/noticias/hospital-da-cruz-vermelha-no-rio-de-janeiro-a-historia/",
+    "motivo": "São 414 aparições no grupo. A home aparece na posição 1 a 2 (188 aparições) e leva só 8 cliques, porque não responde: \"hospital cruz vermelha rj\" tem 66 aparições e 4 cliques; \"hospital da cruz vermelha rj\", 57 e 1. A matéria foi feita para a busca e abre com a resposta: hoje não há hospital da Cruz Vermelha funcionando no Rio; ele encerrou as atividades em 1977; em urgência, ligue 192 ou 193. Ela aparece na posição 2,8 a 4,4 (161 aparições, 5 cliques). A home continua primeira por ser a marca. Por isso ela responde no alto e manda para a matéria, e a matéria é a principal do mapa. /historia/ já liga para ela. A frase do mapa é \"hospital da cruz vermelha no rio\", e não a forma curta, que ligaria um hospital da Cruz Vermelha de outro lugar (Gaza, Curitiba) à história do Rio. Ela aparece em 3 matérias publicadas: as outras duas já ligam, e a terceira é a própria matéria.",
+    "termos_para_link": [
+     "hospital da cruz vermelha no rio"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/",
+      "acao": "Manter o título. Responder no alto (\"não somos hospital nem pronto-socorro: 192 ou 193\"). Na FAQ \"atende emergências?\", citar o hospital que funcionou até 1977, com link para a matéria."
+     },
+     {
+      "pagina": "/historia/",
+      "acao": "Manter: já liga para a matéria."
+     },
+     {
+      "pagina": "/quem-somos/",
+      "acao": "A abertura nova diz que a filial não é hospital (hoje a página fica na posição 36,6)."
+     }
+    ]
+   },
+   {
+    "busca": "cruz vermelha rj",
+    "buscas_irmas": [
+     "cruz vermelha rio de janeiro",
+     "cruz vermelha centro",
+     "cruz vermelha centro rj",
+     "cruz vermelha brasileira rio de janeiro",
+     "sede da cruz vermelha",
+     "endereço da cruz vermelha"
+    ],
+    "alvo": "/",
+    "motivo": "A home é a primeira e leva o clique. \"cruz vermelha rj\": 530 aparições na 1,1, com 85 cliques (16%). \"cruz vermelha rio de janeiro\": 142 na 1,8, com 14. \"cruz vermelha centro\": 103 na 1,1, com 4 (3,9%). A matrícula aparece em segundo nessas buscas (317, 106 e 84 aparições, na 8,8 a 9,6, com 5 cliques), e /quem-somos/ em terceiro (41 e 18 na 12). Não há frase no mapa: a home já recebe link do logotipo e do menu em todas as páginas, e ligar o nome da filial em cada matéria só faria ruído.",
+    "termos_para_link": [],
+    "concorrentes": [
+     {
+      "pagina": "/matricula-cursos-presenciais/",
+      "acao": "Nada a fazer: é o segundo resultado do domínio, e a abertura nova fala de cursos, não da filial."
+     },
+     {
+      "pagina": "/quem-somos/",
+      "acao": "Diferenciar: título \"Quem somos | ...\" e abertura com endereço, CNPJ e \"não é hospital\"."
+     },
+     {
+      "pagina": "/canais-oficiais/",
+      "acao": "Página do Palácio, fora deste repositório. Fica com \"telefone\" e \"endereço\" (11 e 6 aparições, na 4,8 a 5,2)."
+     }
+    ]
+   },
+   {
+    "busca": "história da cruz vermelha",
+    "buscas_irmas": [
+     "cruz vermelha historia",
+     "quando foi fundada",
+     "praça da cruz vermelha",
+     "predio da cruz vermelha rj"
+    ],
+    "alvo": "/historia/",
+    "motivo": "/historia/ tem 599 aparições na 8,1 e 15 cliques, quase tudo em buscas de marca em que a home é a principal (\"cruz vermelha\" na 19,3, \"cruz vermelha brasileira\" na 16,4). Para \"cruz vermelha historia\", fica na 28,2 (5 aparições), à frente da matéria de Solferino (42). As matérias de história já ligam para ela (5 com cada frase abaixo, sem nenhuma ocorrência solta). As frases entram no mapa para as próximas.",
+    "termos_para_link": [
+     "história da cruz vermelha brasileira",
+     "história da filial"
+    ],
+    "concorrentes": [
+     {
+      "pagina": "/noticias/batalha-de-solferino-a-origem-da-cruz-vermelha/",
+      "acao": "Diferenciar: conta a origem internacional (1859), que é outro assunto. Manter."
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "origem": "/noticias/conhecimento-tambem-salva-vidas-cruz-vermelha-brasileira-rio-de-janeiro-leva/",
+    "alvo": "/voluntariado/",
+    "ancora": "atuar como voluntário",
+    "frase": "Quem prefere atuar como voluntário deve preencher o cadastro oficial no site da Cruz Vermelha Brasileira Rio de Janeiro.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/setembro-amarelo-cruz-vermelha-rj-e-a-valorizacao-da-vida/",
+    "alvo": "/doe/",
+    "ancora": "como doar",
+    "frase": "Conheça a agenda de cursos e capacitações, acompanhe as ações e chamadas de voluntariado na central de notícias e saiba como doar para sustentar o trabalho humanitário no Rio de Janeiro.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/lei-do-voluntariado-o-que-diz-a-lei-9608/",
+    "alvo": "/cursos-gratuitos/",
+    "ancora": "formações internas dos voluntários",
+    "frase": "Segundo a página de voluntariado da Filial, o CBFI e as formações internas dos voluntários são gratuitos, e não é preciso comprar nenhum curso para ser voluntário.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/lei-do-voluntariado-o-que-diz-a-lei-9608/",
+    "alvo": "/cbfi/",
+    "ancora": "CBFI",
+    "frase": "Quem é aceito faz o CBFI, o curso de formação inicial dos voluntários, que não tem custo.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/termo-de-adesao-de-voluntario-o-que-e-e-o-que-deve-ter/",
+    "alvo": "/cbfi/",
+    "ancora": "CBFI",
+    "frase": "Pela página da Filial, o termo vem depois do cadastro, da ficha de entrevista e do CBFI, o curso de formação inicial, que não tem custo.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/trabalho-voluntario-no-brasil-o-que-dizem-os-numeros/",
+    "alvo": "/cbfi/",
+    "ancora": "CBFI",
+    "frase": "Na Cruz Vermelha Brasileira Rio de Janeiro, quem quer atuar começa pelo cadastro e passa pela formação inicial dos voluntários, o CBFI, que não tem custo.",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/noticias/curso-de-primeiros-socorros-basico-para-o-dia-a-dia-em-casa/",
+    "alvo": "/curso-de-primeiros-socorros/",
+    "ancora": "cursos de primeiros socorros",
+    "frase": "Ao comparar cursos de primeiros socorros, confira:",
+    "onde": "materia-palacio"
+   },
+   {
+    "origem": "/historia/",
+    "alvo": "/voluntariado/",
+    "ancora": "forma os próprios voluntários",
+    "frase": "Hoje, a Filial forma os próprios voluntários, atua em educação preventiva e organiza campanhas de apoio comunitário, como a Campanha do Agasalho.",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/equipe.html",
+    "alvo": "/voluntariado/",
+    "ancora": "forma os próprios voluntários",
+    "frase": "O voluntariado não exige formação na área da saúde: a filial forma os próprios voluntários, e há frentes para perfis diferentes.",
+    "onde": "pagina-deste-site"
+   },
+   {
+    "origem": "/curso-de-primeiros-socorros/",
+    "alvo": "/voluntariado/",
+    "ancora": "voluntariado da Cruz Vermelha",
+    "frase": "No voluntariado da Cruz Vermelha. A filial do Rio de Janeiro forma os próprios voluntários sem cobrar nada.",
+    "onde": "pagina-deste-site"
+   }
+  ],
+  "atualizar": [
+   {
+    "pagina": "/matricula-cursos-presenciais/",
+    "onde": "pagina-deste-site",
+    "prioridade": 1,
+    "dados": "5.058 aparições, 615 cliques (CTR de 12,2%), posição 5,6",
+    "buscas": [
+     "cruz vermelha rj (317; 9,6; 4 cliques)",
+     "curso de primeiros socorros (278; 6,1; 16)",
+     "cruz vermelha cursos (252; 3,2; 64)",
+     "curso de primeiros socorros rj (229; 3,3; 22)",
+     "cruz vermelha rio de janeiro (106; 9,4; 0)",
+     "curso primeiros socorros (95; 7,7; 9)",
+     "cruz vermelha centro (84; 8,8; 1)",
+     "curso primeiros socorros rj (80; 3,3; 9)",
+     "cruz vermelha rj cursos (68; 1,5; 32)",
+     "curso socorrista / curso de socorrista / curso de socorrista rj (148; 7,8 a 11,3; 9)"
+    ],
+    "diagnostico": "É a página com mais cliques do site, puxada pelas buscas de marca: CTR de 47% em \"cruz vermelha rj cursos\" e de 62% em \"cursos cruz vermelha rj\". Nas buscas sem marca, perde clique: \"curso de primeiros socorros\" tem 278 aparições na posição 6,1 e CTR de 5,8%. O título e a descrição dizem o essencial, mas a página abre com um slogan. O H1 é \"Capacitação que prepara para agir.\". O texto logo abaixo diz \"Cursos presenciais da Escola de Educação e Saúde\", mas termina em \"Formação prática, responsabilidade e conhecimento para situações que exigem preparo\": nada de horas, preço, local ou certificado. Esses fatos só aparecem no cartão da próxima turma e mais abaixo. O título fica: segue a convenção de nome, casa com \"cruz vermelha cursos\" (25% de CTR) e é decisão registrada no gerador (spec 1.1). As buscas \"cruz vermelha rj\", \"cruz vermelha rio de janeiro\" e \"cruz vermelha centro\" (507 aparições, posição 8,8 a 9,6, 5 cliques) são da home e não pedem mudança aqui.",
+    "titulo_atual": "Cursos presenciais | Cruz Vermelha Brasileira Rio de Janeiro",
+    "titulo_novo": "",
+    "resumo_novo": "Cursos presenciais no Centro do Rio: primeiros socorros, bombeiro civil, cuidador de idosos e mais. Certificado da escola. A partir de R$ 249, com a inscrição.",
+    "abertura_nova": "H1: «Cursos presenciais no Centro do Rio» (o vermelho fica em «Centro do Rio»). Texto logo abaixo: «Primeiros socorros (8 horas), suporte básico de vida (4 horas), bombeiro civil (80 horas), cuidador de idosos (160 horas) e outros: cursos pagos da Escola de Educação e Saúde, empresa ligada à Cruz Vermelha Brasileira Rio de Janeiro. Aulas na sede, na Praça da Cruz Vermelha, 10, Centro do Rio. Total à vista a partir de R$ 249, já com a inscrição de R$ 99. PIX ou cartão, à vista ou parcelado. Certificado da escola ao concluir os requisitos do curso.»",
+    "acrescentar": [
+     "Pede o OK do responsável antes: o cabeçalho de scripts/gerar_matricula_presencial.py diz que a cópia é a da página da escola, literal, pela spec \"pagar tudo\" e pelas decisões do dono de 08/10/2026. O H1 e o texto do topo fazem parte dessa cópia.",
+     "Gerar o texto no gerador, não à mão. As horas vêm de carga_horaria no cursos.json (NOME_CURTO ou nome). O preço vem de menor_total e da taxa (inscricao_centavos = 9900). \"à vista ou parcelado\" só entra com parcelado_no_ar = true (hoje true), pelo parc() que o gerador já tem. A descrição nova também sai de menor_total, na variável descricao. Sem data fixa: a próxima turma já aparece no cartão \"Próxima turma em destaque\", que o JavaScript esconde quando vence.",
+     "Nome oficial no que se vê: \"Cruz Vermelha Brasileira do Rio de Janeiro\" (texto do topo, destaque \"Formação presencial\" e FAQ do local) passa a \"Cruz Vermelha Brasileira Rio de Janeiro\". \"Cruz Vermelha RJ\" sai de SUSTENTA_TITULO, do item de menu e do selo \"Site da Cruz Vermelha RJ\", do título do rodapé e da faixa curta (v-faixa-mini). Conferir a faixa em 390 px.",
+     "Destaque \"Formação presencial\": \"Aulas práticas na sede da Cruz Vermelha Brasileira do Rio de Janeiro.\" passa a \"Aulas práticas na sede, na Praça da Cruz Vermelha, 10, Centro do Rio.\". O endereço responde às buscas com \"rj\" e \"centro\".",
+     "Não pôr \"gratuito\" nem \"socorrista\" na abertura. \"cruz vermelha cursos gratuitos\" é da /cursos-gratuitos/. \"curso socorrista\", \"curso de socorrista\" e \"curso de socorrista rj\" são do guia /como-ser-socorrista/. O curso livre não habilita socorrista profissional.",
+     "Conferir a trava PALAVRAS_PROIBIDAS: a abertura não usa \"voluntariado\", \"WhatsApp\", \"garantir vaga\" nem \"Inscrição R$\" (\"inscrição de R$ 99\" não casa com a trava). Ver em 390 px: são 81 palavras em 6 frases curtas, no limite do que cabe no topo do celular."
+    ],
+    "fontes": []
+   },
+   {
+    "pagina": "/cursos-gratuitos/",
+    "onde": "pagina-deste-site",
+    "prioridade": 1,
+    "dados": "657 aparições, 28 cliques (CTR de 4,3%), posição 6,9",
+    "buscas": [
+     "cruz vermelha cursos (50; 7,1; 0)",
+     "cruz vermelha rj cursos gratuitos (39; 5,7; 1)",
+     "cruz vermelha cursos gratuitos (28; 3,2; 3)",
+     "cruz vermelha rj cursos (21; 10,0; 0)",
+     "cbfi cruz vermelha (13; 3,8; 2)"
+    ],
+    "diagnostico": "O título não tem a palavra que as pessoas buscam (\"curso gratuito\"). Por isso, em \"cruz vermelha rj cursos gratuitos\" (96 aparições), a matrícula fica na 1,7 com 7 cliques, e esta página, que é a resposta certa, fica na 5,7 com 1. A abertura já responde nas primeiras 60 palavras (não há cursos gratuitos ao público; a formação gratuita é só para os próprios voluntários; o CBFI abre quatro vezes por ano) e fica como está. O título também usa a forma curta \"Cruz Vermelha RJ\", que a convenção não aceita em texto visível.",
+    "titulo_atual": "Formação de voluntários – Cruz Vermelha RJ",
+    "titulo_novo": "Curso gratuito da Cruz Vermelha no Rio: só para voluntários",
+    "resumo_novo": "Na Cruz Vermelha Brasileira Rio de Janeiro não há curso gratuito aberto ao público. A formação gratuita é só para voluntários: cadastro, entrevista e CBFI.",
+    "abertura_nova": "",
+    "acrescentar": [
+     "Pede o OK do responsável. Em 11/10/2026 ele tirou \"cursos gratuitos\" do título porque prometia o que não existe (notas_internas). O título novo dá a resposta no próprio título (\"só para voluntários\"). O H1, o menu e o olho continuam \"Formação de voluntários\".",
+     "A pergunta \"A Cruz Vermelha RJ tem curso gratuito de primeiros socorros aberto ao público?\" passa a \"A Cruz Vermelha Brasileira Rio de Janeiro tem curso gratuito de primeiros socorros aberto ao público?\". Fica com o nome oficial e mantém \"aberto ao público\", que é a resposta. Não mirar \"curso primeiros socorros rj gratuito\": essa busca sem marca é do guia /curso-de-primeiros-socorros/, que já tem a pergunta parecida e liga para cá.",
+     "Mudar titulo_seo e descricao_seo em site/institucional.json (página cursos-gratuitos) e gerar de novo com gerar_institucional.py.",
+     "Receber o link novo da matéria da Lei do Voluntariado (\"formações internas dos voluntários\")."
+    ],
+    "fontes": []
+   },
+   {
+    "pagina": "/voluntariado/",
+    "onde": "pagina-deste-site",
+    "prioridade": 1,
+    "dados": "603 aparições, 40 cliques (CTR de 6,6%), posição 8,9",
+    "buscas": [
+     "red cross volunteer (17; 2,1; 0)",
+     "cbfi cruz vermelha (10; 10,2; 0)",
+     "trabalho voluntario rj (10; 81; 0)",
+     "voluntariado rj (7; 74,7; 0)",
+     "socorrista voluntário (4; 2,5; 1)",
+     "como trabalhar na cruz vermelha (4; 3,5; 0)",
+     "voluntariado cruz vermelha (3; 3; 2)",
+     "voluntario cruz vermelha (3; 7; 2)"
+    ],
+    "diagnostico": "Quem vê, clica: CTR de 6,6% na posição 8,9. O título começa com \"Seja voluntário no Rio de Janeiro\", que mira a busca genérica \"voluntariado rj\", em que a página fica na 74,7. E termina com \"Cruz Vermelha RJ\", forma curta que a convenção não aceita. As buscas que dão clique juntam \"cruz vermelha\" e \"voluntário\" (\"voluntariado cruz vermelha\", posição 3, 2 cliques; \"voluntario cruz vermelha\", posição 7, 2 cliques). A abertura diz que não é preciso ser da área da saúde, mas o passo a passo, a idade mínima e a regra de morar na cidade só aparecem depois do sumário. O cadastro (337 aparições, posição 6,0) e a home disputam as mesmas buscas.",
+    "titulo_atual": "Seja voluntário no Rio de Janeiro – Cruz Vermelha RJ",
+    "titulo_novo": "Como ser voluntário da Cruz Vermelha no Rio de Janeiro",
+    "resumo_novo": "Como ser voluntário da Cruz Vermelha no Rio: cadastro no site, entrevista, CBFI gratuito e termo de adesão. A partir de 18 anos, para quem mora na cidade.",
+    "abertura_nova": "Para ser voluntário da Cruz Vermelha Brasileira Rio de Janeiro, faça o cadastro aqui no site: leva uns dez minutos. Depois, a equipe chama pelo WhatsApp para a ficha de entrevista. Quem é aceito faz o CBFI, curso gratuito na sede que abre quatro vezes por ano, e assina o termo de adesão. É preciso ter 18 anos ou mais e morar na cidade do Rio. Não é preciso ser da área da saúde.",
+    "acrescentar": [
+     "Mudar titulo_seo, descricao_seo e lead em site/institucional.json (página voluntariado) e gerar de novo. O lead é texto puro (gerar_institucional.py passa por esc()), então não leva link. O botão de cadastro logo abaixo já cumpre esse papel.",
+     "O lead também é o texto do cartão \"Veja também\" de /voluntariado/ em outras páginas. Conferir esses cartões em 390 px: o lead novo tem 74 palavras, contra 45 de hoje.",
+     "\"Quem é aceito\" fica de propósito: há seleção, e o cadastro sozinho não garante vaga (como diz /cursos-gratuitos/).",
+     "Não pôr a data das novas entradas (janeiro de 2027) na abertura. Ela já vem do aviso automático do CBFI logo abaixo e ficaria velha num texto fixo.",
+     "Não mirar \"voluntariado rj\" (7 aparições na 74,7), \"trabalho voluntario rj\" (10 na 81) nem \"red cross volunteer\" (17 na 2,1, sem clique). São pessoas que procuram qualquer ONG ou estão fora do Brasil, e o voluntariado da filial é só para quem mora na cidade do Rio, com 24 idas à sede em 6 meses.",
+     "Links novos chegando: /historia/, /equipe.html, /curso-de-primeiros-socorros/ e a matéria \"Conhecimento também salva vidas\" (ver links)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "O serviço voluntário é exercido mediante termo de adesão entre a entidade e o voluntário (Lei 9.608/1998, art. 2º)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9608.htm"
+     }
+    ]
+   },
+   {
+    "pagina": "/",
+    "onde": "pagina-deste-site",
+    "prioridade": 2,
+    "dados": "9.300 aparições, 417 cliques (CTR de 4,5%), posição 3,7",
+    "buscas": [
+     "cruz vermelha (1.551; 2,4; 125)",
+     "cruz vermelha rj (530; 1,1; 85)",
+     "cruz vermelha brasileira (147; 4,3; 4)",
+     "cruz vermelha rio de janeiro (142; 1,8; 14)",
+     "cruz vermelha centro (103; 1,1; 4)",
+     "cruz vermelha cursos (99; 6,1; 1)",
+     "hospital cruz vermelha rj (66; 1,0; 4)",
+     "hospital da cruz vermelha rj (57; 1,1; 1)",
+     "red cross volunteer (57; 2,1; 0)"
+    ],
+    "diagnostico": "A abertura responde às buscas de marca. O nome está no título, e nas primeiras 60 palavras vêm o que a filial é (associação sem fins lucrativos, parte do Movimento), o que faz, o endereço (Praça da Cruz Vermelha, 10, Centro) e o CNPJ. Por isso \"cruz vermelha rj\" tem CTR de 16%. Ela não responde a duas intenções grandes. (1) Hospital: as buscas por hospital somam 188 aparições na home, na posição 1 a 2, com 8 cliques (\"hospital cruz vermelha rj\" e \"hospital da cruz vermelha rj\": 123 aparições, 5 cliques). A resposta (a filial não é hospital; o hospital funcionou no prédio até 1977; emergência é 192 ou 193) está só na FAQ e na matéria. (2) \"cruz vermelha centro\" (103 aparições, posição 1,1, CTR de 3,9%): quem busca quer endereço, horário e contato. O horário (segunda a sexta, das 10h às 17h, para doações) e o contato por chat ou e-mail ficam lá embaixo. \"cruz vermelha cursos\" é da matrícula, e a home não deve disputar. \"cruz vermelha brasileira\" é busca pela nacional, e \"red cross volunteer\" vem de estrangeiros: sem ação.",
+    "titulo_atual": "Cruz Vermelha Brasileira Rio de Janeiro | Site oficial",
+    "titulo_novo": "",
+    "resumo_novo": "Cruz Vermelha Brasileira Rio de Janeiro: associação sem fins lucrativos que forma voluntários e faz campanhas. Sede na Praça da Cruz Vermelha, 10, Centro.",
+    "abertura_nova": "Somos a Cruz Vermelha Brasileira Rio de Janeiro, associação sem fins lucrativos e parte do Movimento Internacional da Cruz Vermelha. Nossa missão é prevenir e aliviar o sofrimento humano, com imparcialidade: formamos voluntários, fazemos campanhas humanitárias e educação preventiva no Rio. Não somos hospital nem pronto-socorro: em emergência, ligue 192 (SAMU) ou 193 (Corpo de Bombeiros).",
+    "acrescentar": [
+     "O texto do topo é escrito à mão em site/index.html. \"192 (SAMU)\" e \"193 (Corpo de Bombeiros)\" ganham link para as fontes abaixo (regra da casa), ou para o guia /quando-ligar-192/, que já as cita.",
+     "No cartão do topo (\"Palácio da Cruz Vermelha\"), depois do endereço: \"Doações de roupas: de segunda a sexta, das 10h às 17h. Contato pelo chat do site ou por contato@cruzvermelhariodejaneiro.org, com resposta em até 3 dias úteis.\" São fatos que já estão na FAQ e na seção Contato.",
+     "FAQ \"A Cruz Vermelha no Rio de Janeiro atende emergências ou marca consultas?\" (site/faq-home.json, gerar_faq_home.py e depois chat_widget.py): acrescentar \"Hoje não há hospital da Cruz Vermelha funcionando no Rio: o hospital funcionou no prédio da Praça até 1977. Veja a história do hospital da Cruz Vermelha no Rio.\", com link em \"história do hospital da Cruz Vermelha no Rio\" para a matéria. Escrever \"hospital da Cruz Vermelha\", não \"Hospital da Cruz Vermelha Brasileira\": a trava NACIONAL_SOZINHA do gerador recusa \"Cruz Vermelha Brasileira\" sem \"Rio de Janeiro\".",
+     "FAQ \"tem cursos gratuitos?\": a âncora do link para /cursos-gratuitos/ passa de \"formação de voluntários\" para \"Não há curso gratuito aberto ao público\".",
+     "Não pôr curso, preço nem \"gratuito\" na abertura: a home é 100% institucional (decisão de 19/10/2026, Ad Grants)."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Em emergência de saúde, ligue 192: o SAMU é gratuito e funciona 24 horas",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192"
+     },
+     {
+      "afirmacao": "193 é o Corpo de Bombeiros (salvamento e socorro)",
+      "url": "https://defesacivil.rj.gov.br/images/2022/09/CartaServicosCidadao-CSC.pdf"
+     },
+     {
+      "afirmacao": "O Hospital da CVB encerrou as atividades em 1977 (linha do tempo da filial)",
+      "url": "https://cruzvermelhariodejaneiro.org/historia/"
+     }
+    ]
+   },
+   {
+    "pagina": "/voluntariado/cadastro/",
+    "onde": "pagina-deste-site",
+    "prioridade": 2,
+    "dados": "337 aparições, 19 cliques (CTR de 5,6%), posição 6,0",
+    "buscas": [
+     "red cross volunteer (13; 1,9; 0)",
+     "voluntário cruz vermelha (5; 3,8; 1)",
+     "voluntariado rj (5; 17,4; 0)",
+     "voluntario cruz vermelha (4; 6,5; 0)",
+     "cruz vermelha rj (4; 6,5; 0)",
+     "como ser voluntário na cruz vermelha (3; 4,7; 0)",
+     "cruz vermelha voluntariado (3; 6,7; 0)"
+    ],
+    "diagnostico": "Disputa com /voluntariado/ as mesmas buscas (\"voluntário cruz vermelha\", \"como ser voluntário\"). Parte do motivo: o botão \"Seja voluntário\" de 43 páginas aponta para cá com as mesmas palavras do título de /voluntariado/. A abertura responde bem nas primeiras 60 palavras (cadastro, ficha de entrevista, CBFI quatro vezes por ano, termo de adesão, formação gratuita, idade mínima de 18 anos). O título usa a forma curta \"Cruz Vermelha RJ\".",
+    "titulo_atual": "Cadastro de voluntário – Cruz Vermelha RJ",
+    "titulo_novo": "Cadastro de voluntário da Cruz Vermelha no Rio",
+    "resumo_novo": "",
+    "abertura_nova": "",
+    "acrescentar": [
+     "Mudar TITULO em scripts/gerar_voluntariado_cadastro.py (o og:title usa o mesmo valor).",
+     "Os outros três \"Cruz Vermelha RJ\" visíveis no mesmo gerador também saem: a pergunta \"Como você conheceu a Cruz Vermelha RJ?\", o texto do aceite (\"como a Cruz Vermelha RJ usa os dados deste cadastro\") e a linha \"veja como a Cruz Vermelha RJ trata os seus dados\". O do aceite só muda depois de conferir se api/voluntarios.php ou o Palácio guardam ou comparam esse texto.",
+     "Manter no começo o link \"Conheça o programa de voluntariado\" para /voluntariado/. Ele separa as duas páginas: esta é a do cadastro, aquela é a de como ser voluntário."
+    ],
+    "fontes": []
+   },
+   {
+    "pagina": "/doe/",
+    "onde": "pagina-deste-site",
+    "prioridade": 2,
+    "dados": "243 aparições, 11 cliques (CTR de 4,5%), posição 7,0",
+    "buscas": [
+     "doação de roupas rio de janeiro (9; 12,1; 0)",
+     "doação cruz vermelha (5; 1,6; 2)",
+     "cruz vermelha doação de roupas (5; 1,8; 0)",
+     "cruz vermelha doações (5; 2,6; 0)",
+     "cruz vermelha doação (4; 2,2; 0)"
+    ],
+    "diagnostico": "Para doação em dinheiro, a página responde. O título tem a busca, e nas primeiras 40 palavras vêm PIX ou cartão, menos de um minuto, para onde vai o dinheiro e o CNPJ. Nas buscas de marca ela está na posição 1,6 a 2,6. Mas 15 das 39 aparições com busca conhecida são de quem quer doar roupas, sem nenhum clique. A página só fala de roupas na FAQ e num botão depois dos passos. A matéria do Setembro Amarelo liga \"como doar\" para /doacao.html, que responde 301 para /doe/. Na mesma frase, \"cursos e capacitações\" leva para /cursos.html (301 para a matrícula), o que o achado C7 desaconselha.",
+    "titulo_atual": "Doar para a Cruz Vermelha Brasileira Rio de Janeiro",
+    "titulo_novo": "",
+    "resumo_novo": "",
+    "abertura_nova": "Doe em menos de um minuto, por PIX ou cartão, a partir de R$ 5. No cartão, dá para doar todo mês. Sua doação sustenta a formação de voluntários, a capacitação em primeiros socorros e as ações humanitárias no estado do Rio. Quer doar roupas de frio, cobertores ou calçados? Entregue na sede, de segunda a sexta, das 10h às 17h, pela Campanha do Agasalho.",
+    "acrescentar": [
+     "O texto entra no @@LEAD@@ de scripts/gerar_doe.py, com link \"Campanha do Agasalho\" para /campanha-agasalho.html. \"No cartão, dá para doar todo mês\" segue a FAQ da própria página: a doação mensal é só no cartão. Se for citar o bazar para itens de casa, confirmar antes com a coordenação local, horário e lista: as notas internas de /bazar/ ainda pedem essa confirmação.",
+     "Matéria do Setembro Amarelo (Palácio): \"como doar\" passa de /doacao.html para /doe/, e \"cursos e capacitações\" perde o link para /cursos.html, que leva à matrícula (achado C7).",
+     "Campanha do Agasalho (site/campanha-agasalho.html, feita à mão): \"é feita por PIX na página de doação\" passa a \"por PIX ou cartão\", porque a página de doação aceita os dois. O título, o og:title e o twitter:title (\"Campanha do Agasalho | Cruz Vermelha Brasileira RJ\") perdem a forma curta: \"Campanha do Agasalho: doe roupas na Cruz Vermelha do Rio\" (56 caracteres), que também começa a responder à busca de doação de roupas."
+    ],
+    "fontes": []
+   },
+   {
+    "pagina": "/quem-somos/",
+    "onde": "pagina-deste-site",
+    "prioridade": 3,
+    "dados": "514 aparições, 1 clique (CTR de 0,2%), posição 8,8",
+    "buscas": [
+     "cruz vermelha rj (41; 12,2; 0)",
+     "cruz vermelha rio de janeiro (18; 12,5; 0)",
+     "cruz vermelha centro rj (12; 7,4; 0)",
+     "cruz vermelha brasileira rio de janeiro (5; 9,4; 0)",
+     "hospital cruz vermelha rj (5; 36,6; 0)",
+     "sede da cruz vermelha (3; 4,7; 0)",
+     "endereço da cruz vermelha (2; 7; 0)"
+    ],
+    "diagnostico": "A página aparece abaixo da home nas buscas de marca, e a home leva o clique. O CTR baixo é esperado e não é problema em si. O que dá para melhorar: o título usa a forma curta \"Cruz Vermelha RJ\", e a abertura promete mostrar \"onde estamos\" sem dizer o endereço, que só vem na seção \"Nossa sede\". Quem busca \"sede\", \"endereço\" ou \"cruz vermelha centro rj\" não vê a resposta no trecho do Google. A descrição atual serve e fica.",
+    "titulo_atual": "Quem somos: a filial do Rio de Janeiro – Cruz Vermelha RJ",
+    "titulo_novo": "Quem somos | Cruz Vermelha Brasileira Rio de Janeiro",
+    "resumo_novo": "",
+    "abertura_nova": "Somos a filial estadual da Cruz Vermelha Brasileira no Rio de Janeiro: uma associação privada sem fins lucrativos (CNPJ 08.560.973/0001-97), parte do Movimento Internacional da Cruz Vermelha e do Crescente Vermelho. A sede é o Palácio da Cruz Vermelha, na Praça da Cruz Vermelha, 10, Centro do Rio. Não somos hospital nem atendemos emergências: nesse caso, ligue 192 (SAMU) ou 193 (Corpo de Bombeiros).",
+    "acrescentar": [
+     "Mudar titulo_seo e lead em site/institucional.json (página quem-somos) e gerar de novo com gerar_institucional.py. O lead também aparece no cartão \"Veja também\" de outras páginas: conferir em 390 px. O resto da página já explica quem vende os cursos pagos e como a filial se financia."
+    ],
+    "fontes": [
+     {
+      "afirmacao": "Em emergência de saúde, ligue 192 (SAMU)",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192"
+     },
+     {
+      "afirmacao": "193 é o Corpo de Bombeiros",
+      "url": "https://defesacivil.rj.gov.br/images/2022/09/CartaServicosCidadao-CSC.pdf"
+     }
+    ]
+   }
+  ],
+  "numeros": [
+   {
+    "pagina": "/",
+    "frase_vaga": "Cadastro aqui no site, entrevista e formação gratuita na sede.",
+    "troca": "Cadastro aqui no site, em uns dez minutos, entrevista e formação gratuita na sede. A partir de 18 anos.",
+    "fonte_do_numero": "site/index.html, passo 1 do voluntariado (\"Aqui no site, leva uns dez minutos\"); scripts/gerar_voluntariado_cadastro.py e FAQ da home (\"A idade mínima é 18 anos\")"
+   }
+  ]
+ },
+ "cortes": [
+  {
+   "item": "numeros: matrícula, \"Formação prática, responsabilidade e conhecimento...\" → \"Cursos de 4 a 160 horas...\"",
+   "motivo": "Repete a abertura nova da mesma página, que já troca essa frase inteira. Seriam duas instruções diferentes para a mesma frase."
+  },
+  {
+   "item": "numeros: /voluntariado/, \"não é preciso ser da área da saúde: a filial forma os próprios voluntários\" → \"... no CBFI ... quatro vezes por ano\"",
+   "motivo": "A abertura nova de /voluntariado/ reescreve o lead inteiro e já traz o CBFI e as quatro turmas por ano. Ficaria em conflito."
+  },
+  {
+   "item": "numeros: home, H2 \"Uma filial histórica, conectada a uma missão mundial.\" → \"Sede num palácio de 1923, parte de um Movimento com 191 Sociedades Nacionais.\"",
+   "motivo": "Os dois números já estão logo ao lado na home (faixa \"1923\" e o texto do Movimento com \"191 Sociedades Nacionais\"). O intertítulo passaria de 51 para 76 caracteres no celular, sem ganho de busca. Com ele sai a fonte do CICV, que só servia a esse número."
+  },
+  {
+   "item": "links: Setembro Amarelo → /voluntariado/ com a âncora \"chamadas de voluntariado\"",
+   "motivo": "A frase diz que as chamadas de voluntariado estão \"na central de notícias\", e esse trecho já liga para /noticias/. O link levaria a outro lugar e ficaria colado ao da central. A matéria fica só com a correção de \"como doar\"."
+  },
+  {
+   "item": "links: /quando-ligar-192/ e mais 12 guias → /voluntariado/ com a âncora \"O voluntariado\" (apoio_bloco)",
+   "motivo": "É bloco repetido em 13 páginas, e a âncora não tem a busca. Os 13 guias já ligam para /voluntariado/ pelo menu e pelo rodapé. O botão do mesmo bloco leva ao cadastro."
+  },
+  {
+   "item": "termos_para_link de /voluntariado/: \"quem quer ser voluntário\", \"atuar como voluntário\", \"chamadas de voluntariado\", \"voluntariado da filial\"",
+   "motivo": "As três primeiras são genéricas e valem para qualquer entidade (\"atuar como voluntário em hospital\"). \"quem quer ser voluntário\" aparece em 2 matérias, não em 3. \"voluntariado da filial\" pode ser de outra filial e hoje só aparece numa resposta que já liga. O link manual de \"atuar como voluntário\" fica, porque ali o sentido é certo."
+  },
+  {
+   "item": "termos_para_link de /doe/: \"doação em dinheiro\", \"doação por pix\", \"página de doação\"",
+   "motivo": "Não ganham nenhum link hoje: as duas primeiras estão em matérias que já ligam, e a terceira só aparece numa matéria parcial, dentro de link existente. Para as próximas, são genéricas. Num aviso de golpe (\"golpistas pedem doação por PIX\") ou num apelo da IFRC, virariam link para a doação da filial."
+  },
+  {
+   "item": "buscas_irmas: \"voluntariado rio de janeiro\" e \"quero ser voluntário\" (alvo /voluntariado/)",
+   "motivo": "São genéricas e contradizem o próprio plano (\"não mirar voluntariado rj\"). Em \"voluntariado rio de janeiro\", a página fica na 58. \"quero ser voluntário\" é o H1 do cadastro."
+  },
+  {
+   "item": "buscas_irmas: \"curso primeiros socorros rj gratuito\" e \"curso gratuito de primeiros socorros presencial\" (alvo /cursos-gratuitos/)",
+   "motivo": "Sem a marca, essas buscas são do guia /curso-de-primeiros-socorros/, feito também para \"curso de primeiros socorros gratuito\" e com pergunta quase igual. Foram para o alvo do guia, para as duas páginas não disputarem."
+  },
+  {
+   "item": "buscas_irmas: \"valor do curso de primeiros socorros\" (alvo do guia)",
+   "motivo": "É busca de preço. O guia não dá preço, e a matrícula sim (4 aparições na 7,2). Foi para o alvo da matrícula."
+  },
+  {
+   "item": "buscas_irmas: \"onde doar roupas usadas perto de mim\" (alvo Campanha do Agasalho)",
+   "motivo": "Só a home aparece. A campanha recebe só roupa de frio, cobertor e calçado. Roupa usada em geral é do bazar, cuja página ainda tem local e lista a confirmar."
+  },
+  {
+   "item": "atualizar: /historia/ (título \"História da Cruz Vermelha Brasileira, fundada no Rio em 1908\")",
+   "motivo": "Não há ganho mostrado: \"cruz vermelha historia\" tem 5 aparições na 28,2, e o título atual já começa com a busca. A abertura já responde, como o próprio plano diz. O link de /historia/ para /voluntariado/ continua na lista de links."
+  },
+  {
+   "item": "resumo_novo de /quem-somos/",
+   "motivo": "Ficava quase igual à descrição nova da home (\"Cruz Vermelha Brasileira Rio de Janeiro: associação sem fins lucrativos...\"). Isso aproxima as duas páginas que o plano quer separar. A descrição atual já serve."
+  }
+ ],
+ "correcoes": [
+  "A regra automática já existe: lib/site/links-de-assunto.ts (30/11/2026, mapa LIGACOES_DE_ASSUNTO vazio, no máximo 4 links por matéria). Ela já pula negrito, itálico, link, intertítulo, citação e imagem, e nunca roda no advertorial da escola. Os avisos do plano sobre intertítulos e perguntas em negrito viraram notas sobre o que falta: pular nome de curso com maiúscula e a lista de fontes.",
+  "\"curso de primeiros socorros\": está em 33 matérias publicadas, mas em quase todas a primeira ocorrência já é texto de outro link. Sobram 14 ocorrências soltas, e 10 delas são o começo de nome de curso (\"curso de Primeiros Socorros Básico\"), que sairia como link partido. Acrescentei \"cursos de primeiros socorros\" (3 ocorrências úteis) e o link manual na matéria do curso básico. A regra automática não faria esse link, ao contrário do que o plano dizia.",
+  "CBFI: aparece em 5 matérias publicadas, não em 3. Nas outras 2 está só no crédito da foto, que é bloco de imagem e a regra não toca.",
+  "Hospital: a frase do mapa passou de \"hospital da cruz vermelha\" para \"hospital da cruz vermelha no rio\", para não ligar hospital da Cruz Vermelha de outro lugar à história do Rio. No resumo, as 414 aparições são do grupo inteiro: na home são 188, com 8 cliques.",
+  "Resumo: neste grupo são quatro títulos com \"Cruz Vermelha RJ\" (/cursos-gratuitos/, /voluntariado/, o cadastro e /quem-somos/), não três. O de /cbfi/ também usa essa forma e fica fora deste plano.",
+  "Matrícula, diagnóstico: o texto do topo já diz \"Cursos presenciais da Escola de Educação e Saúde\". O que falta são horas, preço, local e certificado.",
+  "Matrícula: o H1 e o texto do topo são cópia literal da página da escola, por decisão do dono (spec \"pagar tudo\"). A troca pede o OK do responsável.",
+  "Matrícula, linha fina: voltou \"com a inscrição\", porque o total de R$ 249 inclui a taxa de R$ 99 (159 caracteres). O certificado segue o texto do gerador (\"ao concluir os requisitos do curso\").",
+  "Matrícula: a lista de \"Cruz Vermelha RJ\" visível cresceu. Além de SUSTENTA_TITULO, entram o menu, o selo, o título do rodapé e a faixa curta.",
+  "/voluntariado/: a abertura ganhou \"Quem é aceito\" (há seleção) e o contato pelo WhatsApp. Saiu a instrução de pôr link no lead, porque o lead é texto puro (esc()) e também vira o cartão \"Veja também\" de outras páginas. A fonte da Lei 9.608 foi ajustada ao art. 2º.",
+  "/cursos-gratuitos/: o título passou a \"Curso gratuito da Cruz Vermelha no Rio: só para voluntários\" (59 caracteres), e a linha fina usa o nome oficial. A pergunta mantém \"aberto ao público\". A disputa com o guia /curso-de-primeiros-socorros/ por \"curso de primeiros socorros gratuito\" ficou resolvida nos dois alvos.",
+  "/doe/: \"uma vez ou todo mês\" passou a \"No cartão, dá para doar todo mês\". Pela FAQ da própria página, a doação mensal é só no cartão.",
+  "Campanha do Agasalho: o título \"Cruz Vermelha Brasileira RJ\" fere a convenção de nome. A troca entrou junto com a correção de \"por PIX ou cartão\".",
+  "Cadastro: além do TITULO, saem do gerador outros três \"Cruz Vermelha RJ\" visíveis. O do aceite só muda depois de conferir se o servidor guarda ou compara esse texto.",
+  "FAQ da home: o texto do hospital usa \"hospital da Cruz Vermelha\", porque a trava NACIONAL_SOZINHA recusa \"Cruz Vermelha Brasileira\" sem \"Rio de Janeiro\". A âncora leva a busca (\"história do hospital da Cruz Vermelha no Rio\"), e 192 e 193 no topo ganham link para a fonte.",
+  "Links: em /equipe.html a âncora passou de \"O voluntariado\" para \"forma os próprios voluntários\". Em /curso-de-primeiros-socorros/, de \"quem entra no voluntariado\" para \"voluntariado da Cruz Vermelha\", que é a busca.",
+  "/doe/: \"página de doação\" aparece em 1 matéria parcial, não em 2.",
+  "Matrícula: o apelido da escola aparece na posição 7,6 a 95, não 7,5 a 85.",
+  "Conferidos e mantidos: os números do Search Console de todas as páginas e buscas, a carga horária e os preços (cursos.json: 4, 8, 80 e 160 horas; R$ 150 + R$ 99), parcelado_no_ar = true, o mínimo de R$ 5 e o horário de doações das 10h às 17h. As quatro fontes respondem 200 e dizem o que a frase afirma: SAMU 24 horas e gratuito; 193 do CBMERJ na carta da Defesa Civil RJ; 191 Sociedades Nacionais no CICV; art. 2º da Lei 9.608. Nenhum título de matéria muda, então nenhuma editoria muda."
+ ]
+}
