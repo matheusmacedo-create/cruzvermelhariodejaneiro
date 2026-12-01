@@ -850,6 +850,17 @@
 <script>
   /* Material com e-mail: manda o pedido para a Redação e, aceito, mostra o botão de baixar (gerar_institucional.py). */
   (function () {
+    // Origem da visita (30/11/2026): só com "sim" para estatística no aviso de cookies; cópia, texto por texto, de
+    // FUNCAO_ORIGEM_DA_VISITA (Redação, lib/newsletter/origem-da-visita.ts). Mudou lá, muda aqui e em site/index.html.
+    function origemDaVisita(){
+          var m=window.cvrjMedicao,c=null;if(!m||typeof m.ler!=='function')return{};
+          try{c=m.ler()}catch(e){c=null}
+          if(!c||!c.estatistica)return{medicao:false};
+          var q=null,s={};try{q=new URLSearchParams(location.search)}catch(e){q=null}
+          try{s=JSON.parse(sessionStorage.getItem('mcp_origem')||'{}')||{}}catch(e){s={}}
+          function v(k){var x=(q&&q.get(k))||(typeof s[k]==='string'?s[k]:'');return String(x||'').slice(0,160)}
+          return{medicao:true,visita:{utm_source:v('utm_source'),utm_medium:v('utm_medium'),utm_campaign:v('utm_campaign'),utm_content:v('utm_content'),clique:(v('gclid')||v('gbraid')||v('wbraid'))?'google':(v('fbclid')?'meta':'')}}
+        }
     var caixas = [].slice.call(document.querySelectorAll('.inst-material')); if (!caixas.length) return;
     // A página pode ter duas caixas do mesmo material: a do alto e a da seção do PDF. O pedido aceito numa libera as duas.
     function liberar(recado) {
@@ -874,9 +885,10 @@
       ev.preventDefault();
       var b = f.querySelector('button[type=submit]'), rotulo = b.textContent, d = new FormData(f);
       b.disabled = true; b.textContent = 'Enviando…'; r.removeAttribute('data-erro'); r.textContent = '';
+      var o = origemDaVisita();
       fetch(f.action, { method: 'POST', headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email: d.get('email'), site: d.get('site'), consentimento: d.get('consentimento') === '1', material: d.get('material'), origem: 'materia',
-          whatsapp: String(d.get('whatsapp') || ''), consentimento_whatsapp: d.get('consentimento_whatsapp') === '1' }) })
+          whatsapp: String(d.get('whatsapp') || ''), consentimento_whatsapp: d.get('consentimento_whatsapp') === '1', medicao: o.medicao, visita: o.visita }) })
         .then(function (x) { return x.json().catch(function () { return {}; }); })
         .then(function (resp) {
           if (resp && resp.ok) {
@@ -886,6 +898,9 @@
             // Um evento só para todos os materiais (20/11/2026): é o que o Google Ads importa, em vez de um por guia.
             try { if (typeof gtag === 'function') gtag('event', 'material_pedido', { origem: 'pagina', tipo: String(d.get('material') || '') }); } catch (e) {}
             try { if (typeof gtag === 'function' && String(d.get('whatsapp') || '').replace(/\D/g, '')) gtag('event', 'whatsapp_deixado', { origem: 'pagina' }); } catch (e) {}
+            // Conversão do Google Ads direto pela tag (30/11/2026): "Cadastro no site (e-mail e WhatsApp)", principal.
+            // Não depende da importação do GA4; por isso o material_pedido NÃO deve ser importado (contaria duas vezes).
+            try { if (typeof gtag === 'function') { gtag('config', 'AW-18530820790', { send_page_view: false }); gtag('event', 'conversion', { send_to: 'AW-18530820790/iEQbCL-JhMIdELbFl4RF' }); } } catch (e) {}
             var a = baixar.querySelector('a'); if (a) a.focus();
           } else {
             r.setAttribute('data-erro', '1'); r.textContent = (resp && resp.erro) || 'Não foi possível concluir agora. Tente de novo.';

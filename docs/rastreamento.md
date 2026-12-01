@@ -457,7 +457,7 @@ Redação para a caixa das matérias), e a caixa do alto entra sozinha (`materia
   para o PDF antes do pedido; pedido com `material = kit-de-emergencia`; os dois botões liberados; `kit_pedir` e
   `material_pedido` na fila; sem erro de JavaScript nem rolagem lateral. Publicação: `scripts/publicacao-kit-email.txt`.
 
-## Todo cadastro de e-mail e WhatsApp manda `material_pedido` (30/11/2026; home publicada, matérias com a Redação)
+## Todo cadastro de e-mail e WhatsApp manda `material_pedido` e conta no Google Ads (30/11/2026)
 
 Em 30/11/2026 a lista da newsletter tinha 73 pessoas confirmadas (6 vindas da home, 67 de pedidos de material) e o
 Google Ads não contava nenhuma: o `material_pedido` nunca foi importado (aparece lá como ação oculta) e duas caixas não
@@ -473,22 +473,111 @@ o mandavam. Agora **toda** caixa que grava um contato manda o mesmo evento, com 
 O WhatsApp é opcional e vai na mesma inscrição do e-mail: conta uma vez só, pelo `material_pedido`. O
 `whatsapp_deixado` serve para ver no GA4 quantos deixaram o número; não é conversão.
 
-**No Google Ads (clique do responsável; a API não importa evento do GA4):** importar **só** `material_pedido` e
-deixá-lo como ação **principal**, na meta "Enviar formulário de lead", contagem **Uma**. Não importar `…_pedir`,
-`kit_baixar`, `whatsapp_deixado` nem `newsletter_inscrever`: contariam o mesmo cadastro de novo. O `newsletter_signup`
-(principal hoje; 7 no GA4 em 30 dias, todos na home) sai na mesma inscrição aceita da home e deve virar
-**secundária**. Ele vem de `/assets/medicao-eventos.js`, que o `consentimento.js` do ar carrega desde 02/11/2026 em
-todas as páginas (também mede `whatsapp_click`, `email_click`, `curso_interesse`, `guia_lido` etc.). Os dois
-arquivos entraram no Git em 30/11/2026, iguais aos do ar byte a byte (seção "Eventos de medição carregados pelo
-aviso de cookies", abaixo): publicar o `consentimento.js` do repositório já não desliga esses eventos. As 19
-campanhas usam as metas da conta, então nenhuma precisa de ajuste próprio.
+**No Google Ads: conversão direta pela tag, sem importar nada do GA4 (30/11/2026).** O responsável não conseguiu
+importar o `material_pedido` pela tela, e a API do Google Ads não importa evento do GA4. Por isso a conversão foi
+criada pela API e é enviada pelas próprias caixas:
 
-O que o Google Ads vai ver: um a um, só quem aceitou os cookies. Em 12 a 29/11 foram 4.132 cliques nos anúncios e 544
-visitas vindas deles no GA4 (13%). O resto chega como sinal sem cookie (consentimento avançado, seção abaixo), que o
-Google usa para estimar as conversões quando há volume. A contagem do Palácio continua sendo a real.
+- **Nome e ajustes:** "Cadastro no site (e-mail e WhatsApp)", ação `7923107007`, `send_to`
+  `AW-18530820790/iEQbCL-JhMIdELbFl4RF`. Ação **principal**, meta "Enviar formulário de lead", contagem **uma por
+  clique**.
+- **De onde sai:** só com o pedido aceito pela rota (nunca ao abrir a página nem no erro), na caixa dos 29 guias
+  (`scripts/gerar_institucional.py`) e nas caixas das matérias (Redação, `CONVERSAO_DO_GOOGLE_ADS` em
+  `lib/site/caixa-de-material.ts`).
+- **A home não manda:** lá a inscrição já conta pelo `newsletter_signup`, que é principal. Ele vem de
+  `/assets/medicao-eventos.js`, que o `consentimento.js` do ar carrega desde 02/11/2026 em todas as páginas (também
+  mede `whatsapp_click`, `email_click`, `curso_interesse`, `guia_lido` etc.). Os dois arquivos entraram no Git em
+  30/11/2026, iguais aos do ar byte a byte (seção "Eventos de medição carregados pelo aviso de cookies", abaixo):
+  publicar o `consentimento.js` do repositório já não desliga esses eventos.
+- **Não importar** no Google Ads o `material_pedido`, os `…_pedir`, o `kit_baixar`, o `whatsapp_deixado` nem o
+  `newsletter_inscrever`: contariam o mesmo cadastro de novo.
 
-Publicação: a home foi ao ar em 30/11/2026 (`scripts/publicacao-cadastro-google-ads.txt`). As matérias dependem do
-merge do PR da Redação e da regeração das páginas.
+As 19 campanhas usam as metas da conta, então nenhuma precisa de ajuste próprio.
+
+A tag do Google do site (`G-HDYZZ5JZHF`) já leva a conta do Google Ads `AW-18530820790` (o `page_view` sai para as
+duas). A caixa chama `gtag('config', 'AW-18530820790', { send_page_view: false })` antes da conversão mesmo assim,
+para não depender dessa ligação.
+
+O que o Google Ads vai ver:
+- **Guias:** usam o consentimento avançado (seção abaixo), então a conversão sai também sem escolha de cookies, como
+  sinal sem cookie, que o Google usa para estimar as conversões quando há volume. Um a um, conta só quem aceitou: em 12
+  a 29/11 foram 4.132 cliques nos anúncios e 544 visitas vindas deles no GA4 (13%).
+- **Matérias:** o `gtag.js` só é baixado com "sim" (`lib/site/analytics.ts` na Redação), então só conta quem aceitou.
+
+A contagem do Palácio continua sendo a real.
+
+Conferido num Chromium de 390 px, com o `gtag.js` de verdade e os envios ao Google barrados no fim, para nada ser
+contado:
+- guia sem escolha de cookies, matéria com o kit e matéria com a caixa de notícias (essas duas com cookies aceitos):
+  pedido aceito, **um** envio de conversão; recusado, nenhum.
+
+Publicação: a home foi ao ar em 30/11/2026 (`scripts/publicacao-cadastro-google-ads.txt`); os 29 guias com a
+conversão, no mesmo dia (`scripts/publicacao-conversao-google-ads.txt`). As matérias: PR da Redação no ar e páginas
+regeradas pelo responsável na madrugada de 30/11/2026 (registro daquela sessão: 100 de 107 matérias com a conversão;
+`alcoolicos-anonimos…` e `caps-e-capsi…` têm a caixa e ainda não foram regeradas).
+
+## Por que o Google Ads conta menos cadastros que o Palácio (conferido em 30/11/2026, às 17h30 de Brasília)
+
+Na tela da Newsletter, 30/11 tinha 9 inscrições; no Google Ads, 1 conversão. Conferido um a um: o Palácio pela hora e
+pelo material (sem ler e-mail), o GA4 pela hora, pela origem da sessão e pelo `tipo` do `material_pedido`, o Google
+Ads pela página de destino e pela hora.
+
+| Hora (Brasília) | Material | No GA4 | No Google Ads |
+| --- | --- | --- | --- |
+| 00h58 | lista do kit de primeiros socorros | não aparece (sem "sim" nos cookies) | não conta um a um |
+| 09h21 | cartaz Quando ligar 192 | `google / cpc` | **contou** (10h de Noronha, anúncio `quando-ligar-b`) |
+| 09h39 | guia do bombeiro civil | `google / organic` | não é dele |
+| 10h14 | guia da babá | `chatgpt.com` | não é dele |
+| 10h19 | guia Como ser socorrista | `google / organic` | não é dele |
+| 12h57 a 15h55 (4) | kit de primeiros socorros (2), bombeiro civil, Lei Lucas | o GA4 só tinha processado até as 12h | conferir no dia seguinte |
+
+A conversão funciona: das inscrições que o GA4 já tinha processado, a única vinda de anúncio foi contada, na hora
+certa. O que separa os dois números é do desenho, e não vai sumir:
+
+1. **Origem.** O Google Ads só conta quem chegou por anúncio (janela de 30 dias). O Palácio conta todo mundo: busca
+   orgânica, ChatGPT, Instagram, e-mail.
+2. **Consentimento.** Um a um, só quem aceitou os cookies (4 das 5 inscrições da manhã aceitaram). Nos guias, quem
+   não escolheu manda sinal sem cookie, e o Google pode estimar a conversão dias depois, se houver volume; nas
+   matérias, sem "sim" nada sai.
+3. **Fuso.** O Palácio usa Brasília; a conta do Google Ads, Noronha (1 h à frente: o "hoje" dela começa às 23h da
+   véspera em Brasília); a propriedade do GA4, Rio Branco (2 h atrás).
+4. **Data do clique.** A coluna Conversões do Google Ads põe a conversão no dia e na hora do clique, não do cadastro.
+5. **Atraso.** O GA4 levava mais de 5 h para processar o dia; o Google Ads leva até cerca de 3 h para mostrar a
+   conversão da tag.
+6. **Quem já está na lista** e pede outro material não ganha linha nova no Palácio (o gráfico conta pela criação da
+   linha), mas a caixa manda a conversão; se veio de anúncio, o Google Ads conta (uma por clique).
+
+O número comparável ao do Google Ads é "inscrições vindas de anúncio, de quem aceitou os cookies". O Palácio não grava
+a origem da visita na inscrição, então hoje esse número só sai cruzando com o GA4, como acima.
+
+## Origem da visita nas caixas de e-mail (preparado em 30/11/2026; ainda não publicado)
+
+Para o número comparável ao do Google Ads sair do próprio Palácio, sem cruzar com o GA4, toda caixa que grava um
+contato manda junto a origem da visita, com a mesma regra do chat e do cadastro de voluntário: **só com "sim" para
+estatística** no aviso de cookies (`window.cvrjMedicao.ler()`).
+
+| Escolha no aviso | O que o pedido à rota leva a mais |
+| --- | --- |
+| página sem o aviso | nada (o Palácio grava "não informou") |
+| sem escolha, ou "não" para estatística | `medicao: false` |
+| "sim" para estatística | `medicao: true` e `visita`: `utm_source`, `utm_medium`, `utm_campaign`, `utm_content` do endereço (ou da `mcp_origem` que o checkout guardou na sessão) e `clique` = `google` (gclid, gbraid ou wbraid no endereço) ou `meta` (fbclid) |
+
+O identificador do clique não sai do navegador: vai só "google" ou "meta". A função é uma só, `FUNCAO_ORIGEM_DA_VISITA`
+(Redação, `lib/newsletter/origem-da-visita.ts`), e o site tem cópias dela, texto por texto, na caixa dos guias
+(`scripts/gerar_institucional.py`) e na home (`site/index.html`): mudou lá, muda aqui. Ela não grava nada no navegador.
+
+No Palácio, a rota confere de novo (origem sem `medicao: true` é descartada, e o banco também a recusa) e grava em
+`newsletter_inscritos` `medicao_aceita` e `visita_fonte`, `_meio`, `_campanha`, `_conteudo` e `_anuncio`. Na aba
+"Inscritos", o quadro "De onde vieram" mostra, nos últimos 7 dias, o total, quem aceitou a medição e quem veio de
+anúncio do Google: **esta última coluna é a que se compara com a conversão "Cadastro no site"**. O que ainda separa os
+dois é de desenho: o Google Ads conta no dia do clique, no fuso de Noronha, horas depois, e conta também quem clicou
+num anúncio dias antes e voltou por outro caminho (o Palácio registra a visita do dia da inscrição).
+
+A política de privacidade, nas três línguas, mudou junto: a linha "Newsletter" (que ainda falava do link de
+confirmação de 72 horas, fora desde 19/11, e não citava o WhatsApp) e a linha "Origem da visita".
+
+Publicação, nesta ordem: a migração `20261130204000` e o PR da Redação; depois `scripts/publicacao-origem-da-visita.txt`
+(a política, a home e os 29 guias); por fim "Regerar as páginas das matérias" no Palácio. Conferência no navegador e
+validações: cabeçalho da lista.
 
 ## Um evento só para os pedidos de material: `material_pedido` (publicado em 21/11/2026)
 
@@ -509,9 +598,10 @@ material em separado no GA4; `origem` e `tipo` já são dimensões registradas.
 
 - **GA4:** `material_pedido` marcado como evento principal em 21/11/2026 (propriedade 544248603). Na lista de
   importação do Google Ads ele só aparece depois de o Google propagar a marcação (a ajuda fala em 24 a 48 horas).
-- **Google Ads:** importar só `material_pedido` (seção acima, de 30/11/2026). O `kit_baixar` ficou de fora: desde
-  29/11 o kit de emergência pede o e-mail antes do PDF. **Não** importar junto os `…_pedir` de cada material
-  (`mochila_pedir`, `leilucas_pedir`, `contingencia_pedir`): contaria o mesmo pedido duas vezes.
+- **Google Ads:** desde 30/11/2026 nada do GA4 é importado para os cadastros: a conversão vai direto pela tag (seção
+  acima). **Não** importar o `material_pedido` nem os `…_pedir` de cada material (`mochila_pedir`, `leilucas_pedir`,
+  `contingencia_pedir`): contariam o mesmo pedido duas vezes. O `kit_baixar` também fica de fora: desde 29/11 o kit
+  de emergência pede o e-mail antes do PDF.
 - A caixa das matérias (gerada pelo Palácio Virtual, `origem = materia`) não mandava `material_pedido` até 30/11/2026;
   agora manda (seção acima).
 - Sem JavaScript o pedido funciona igual, pela página de resposta da Redação, e nenhum dos dois eventos sai.

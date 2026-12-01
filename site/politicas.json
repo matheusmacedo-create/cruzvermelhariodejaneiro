@@ -104,7 +104,7 @@
   },
   "paginas": {
     "privacidade": {
-      "revisao": "2026-11-02",
+      "revisao": "2026-11-30",
       "pt": {
         "titulo_aba": "Privacidade | Cruz Vermelha Brasileira Rio de Janeiro",
         "descricao": "O que o site da Cruz Vermelha Brasileira Rio de Janeiro coleta na matrícula, no chat, na newsletter e no cadastro de voluntários, e seus direitos pela LGPD.",
@@ -159,8 +159,8 @@
                   },
                   {
                     "titulo": "Newsletter",
-                    "dados": "Nome, e-mail e o registro do consentimento: o texto aceito, a data, o endereço IP e a identificação do navegador.",
-                    "finalidade": "Enviar notícias, campanhas e informações sobre cursos, só depois de você confirmar a inscrição pelo link enviado ao seu e-mail (válido por 72 horas). Todo envio traz um link para sair da lista em um clique.",
+                    "dados": "Nome (quando o formulário pede), e-mail e, se você quiser deixar, o WhatsApp, cada um com o registro do consentimento: o texto aceito (no pedido de um material gratuito, como um guia em PDF, é o texto daquele material), a data, o endereço IP e a identificação do navegador. Também fica registrado se, naquele momento, você tinha dado a permissão de estatística no aviso de cookies.",
+                    "finalidade": "Entregar o material pedido e enviar notícias, campanhas e informações sobre cursos. Você entra na lista assim que envia o pedido com a autorização marcada, e todo envio traz um link para sair da lista em um clique. O WhatsApp só é usado se você marcou a autorização própria dele.",
                     "base": "Consentimento (art. 7º, I), que você pode retirar a qualquer momento."
                   },
                   {
@@ -183,8 +183,8 @@
                   },
                   {
                     "titulo": "Origem da visita, só com a permissão de estatística",
-                    "dados": "Os parâmetros de campanha do endereço da página (utm, fbclid e gclid), gravados junto com a inscrição, o contato ou a ficha de voluntário.",
-                    "finalidade": "Saber de onde vêm as inscrições, os contatos e as fichas de voluntário.",
+                    "dados": "Os parâmetros de campanha do endereço da página (utm, fbclid e gclid), gravados junto com a inscrição, o contato ou a ficha de voluntário. No pedido da newsletter ou de um material gratuito, ficam só a campanha (utm) e se a visita veio de um anúncio do Google ou da Meta, sem o identificador do clique.",
+                    "finalidade": "Saber de onde vêm as inscrições, os contatos, as fichas de voluntário e os pedidos da newsletter, e quais campanhas os trazem.",
                     "base": "Consentimento (art. 7º, I)."
                   },
                   {
@@ -429,8 +429,8 @@
                   },
                   {
                     "titulo": "Newsletter",
-                    "dados": "Name, e-mail and the record of consent: the text accepted, the date, the IP address and the browser identification.",
-                    "finalidade": "To send news, campaigns and course information, only after you confirm the subscription through the link sent to your e-mail (valid for 72 hours). Every e-mail has a one-click unsubscribe link.",
+                    "dados": "Name (when the form asks for it), e-mail and, if you choose to leave it, your WhatsApp number, each with the record of consent: the text accepted (when you request a free material, such as a PDF guide, it is the text for that material), the date, the IP address and the browser identification. We also record whether, at that moment, you had given statistics permission in the cookie notice.",
+                    "finalidade": "To deliver the material you requested and send news, campaigns and course information. You join the list as soon as you send the request with the permission ticked, and every e-mail has a one-click unsubscribe link. WhatsApp is only used if you ticked its own permission.",
                     "base": "Consent (Art. 7, I), which you can withdraw at any time."
                   },
                   {
@@ -453,8 +453,8 @@
                   },
                   {
                     "titulo": "Where the visit came from, only with statistics permission",
-                    "dados": "The campaign parameters in the page address (utm, fbclid and gclid), stored with the enrolment, the message or the volunteer form.",
-                    "finalidade": "To know where enrolments, messages and volunteer forms come from.",
+                    "dados": "The campaign parameters in the page address (utm, fbclid and gclid), stored with the enrolment, the message or the volunteer form. For newsletter or free material requests, we keep only the campaign (utm) and whether the visit came from a Google or Meta ad, without the click identifier.",
+                    "finalidade": "To know where enrolments, messages, volunteer forms and newsletter requests come from, and which campaigns bring them.",
                     "base": "Consent (Art. 7, I)."
                   },
                   {
@@ -699,8 +699,8 @@
                   },
                   {
                     "titulo": "Boletín",
-                    "dados": "Nombre, correo y el registro del consentimiento: el texto aceptado, la fecha, la dirección IP y la identificación del navegador.",
-                    "finalidade": "Enviar noticias, campañas e información sobre cursos, solo después de que usted confirme la suscripción con el enlace enviado a su correo (válido por 72 horas). Cada envío trae un enlace para darse de baja con un clic.",
+                    "dados": "Nombre (cuando el formulario lo pide), correo y, si usted quiere dejarlo, su WhatsApp, cada uno con el registro del consentimiento: el texto aceptado (en el pedido de un material gratuito, como una guía en PDF, es el texto de ese material), la fecha, la dirección IP y la identificación del navegador. También queda registrado si, en ese momento, usted había dado el permiso de estadística en el aviso de cookies.",
+                    "finalidade": "Entregar el material pedido y enviar noticias, campañas e información sobre cursos. Usted entra en la lista apenas envía el pedido con la autorización marcada, y cada envío trae un enlace para darse de baja con un clic. El WhatsApp solo se usa si usted marcó su autorización propia.",
                     "base": "Consentimiento (art. 7, I), que puede retirar en cualquier momento."
                   },
                   {
@@ -723,8 +723,8 @@
                   },
                   {
                     "titulo": "Origen de la visita, solo con el permiso de estadística",
-                    "dados": "Los parámetros de campaña de la dirección de la página (utm, fbclid y gclid), guardados junto con la inscripción, el mensaje o la ficha de voluntario.",
-                    "finalidade": "Saber de dónde vienen las inscripciones, los contactos y las fichas de voluntarios.",
+                    "dados": "Los parámetros de campaña de la dirección de la página (utm, fbclid y gclid), guardados junto con la inscripción, el mensaje o la ficha de voluntario. En el pedido del boletín o de un material gratuito, quedan solo la campaña (utm) y si la visita vino de un anuncio de Google o de Meta, sin el identificador del clic.",
+                    "finalidade": "Saber de dónde vienen las inscripciones, los contactos, las fichas de voluntarios y los pedidos del boletín, y qué campañas los traen.",
                     "base": "Consentimiento (art. 7, I)."
                   },
                   {

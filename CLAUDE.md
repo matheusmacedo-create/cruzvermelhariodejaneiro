@@ -73,7 +73,7 @@ pode quebrar:
 
 | O quê | Contrato |
 | --- | --- |
-| Newsletter e pedido de material dos guias | Os formulários mandam para `/api/newsletter/inscrever` do Palácio. O texto do aceite tem de ser idêntico ao que o Palácio confere |
+| Newsletter e pedido de material dos guias | Os formulários mandam para `/api/newsletter/inscrever` do Palácio. O texto do aceite tem de ser idêntico ao que o Palácio confere. A origem da visita (`medicao`, `visita`) sai da função `origemDaVisita`, cópia da `FUNCAO_ORIGEM_DA_VISITA` de lá (`docs/rastreamento.md`) |
 | `/verificar/` | Só a tela é daqui; consulta `POST /api/publico/verificar` do Palácio |
 | Fichas de voluntariado | O Palácio lê e decide por `api/redacao-voluntarios.php`, com Bearer `REDACAO_TOKEN` (em `api/config-redacao.php`, só no servidor). O site avisa ficha nova em `REDACAO_AVISO_URL` |
 | Bloco de medição e `traducoes/en/mapa-hreflang.json` | O Palácio guarda cópia dos dois. Mudou aqui, avise para mudar lá |
