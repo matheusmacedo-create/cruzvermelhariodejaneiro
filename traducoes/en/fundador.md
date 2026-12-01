@@ -4,11 +4,11 @@ titulo_seo: Who Founded the Red Cross? Henry Dunant and the 1863 Origins
 linha_fina: The Red Cross was founded by Henry Dunant and four other citizens of Geneva in 1863, four years after he saw the wounded left to die at Solferino. Here is the story, in plain words, and how it reached Brazil.
 descricao_seo: Henry Dunant and four other citizens of Geneva founded the Red Cross in 1863, after he saw the wounded left to die at Solferino. The story, in plain words.
 publicado: 2026-11-06T12:00:00-03:00
-modificado: 2026-11-06T12:00:00-03:00
+modificado: 2026-12-01T12:00:00-03:00
 ---
 ## The short answer
 
-The Red Cross was founded by **Henry Dunant** (1828–1910), a Swiss businessman from Geneva, together with four other citizens of the city. On 17 February 1863 the five of them formed the committee that became the **International Committee of the Red Cross (ICRC)**. In 1901 Dunant received the first Nobel Peace Prize.
+The Red Cross was founded by **[Henry Dunant](/en/news/henry-dunant-who-was-the-founder-of-the-red-cross/)** (1828–1910), a Swiss businessman from Geneva, together with four other citizens of the city. On 17 February 1863 the five of them formed the committee that became the **International Committee of the Red Cross (ICRC)**. In 1901 Dunant received the first Nobel Peace Prize.
 
 - **Founder:** Henry (Henri) Dunant, born in Geneva on 8 May 1828
 - **Founded:** 17 February 1863, in Geneva, Switzerland
@@ -21,7 +21,7 @@ The Red Cross was founded by **Henry Dunant** (1828–1910), a Swiss businessman
 
 ## Solferino, 1859
 
-On 24 June 1859 the armies of France and Sardinia fought the Austrian army near the village of Solferino, in northern Italy. In a single day, tens of thousands of soldiers were killed or wounded, far more than the army medical services could treat.
+On 24 June 1859 the armies of France and Sardinia fought the Austrian army near the village of Solferino, in northern Italy. In a single day, about 40,000 soldiers were killed or wounded, far more than the army medical services could treat.
 
 Dunant was travelling in the region on business and arrived the evening after the battle. In the nearby town of Castiglione delle Stiviere, he organised local people, many of them women, to bring water, food and care to the wounded, whichever army they had fought for. The volunteers' words *tutti fratelli*, "all are brothers", became a lasting image of that impartiality.
 
@@ -113,6 +113,9 @@ Today the Rio de Janeiro Branch works from that building in emergencies, communi
 
 - International Committee of the Red Cross, [The history of the emblems](https://www.icrc.org/en/article/history-emblems).
 - International Committee of the Red Cross, [Red cross, red crescent and red crystal: what do they mean?](https://www.icrc.org/en/document/red-cross-red-crescent-and-red-crystal-what-do-they-mean-one-word-protection)
+- International Committee of the Red Cross, [160 years of humanity](https://www.icrc.org/pt/quem-somos/historia/160-anos-humanidade) (in Portuguese): about 40,000 soldiers dead or wounded at Solferino.
+- International Committee of the Red Cross, [About the International Red Cross and Red Crescent Movement](https://www.icrc.org/pt/sobre-o-movimento-internacional-da-cruz-vermelha-e-do-crescente-vermelho) (in Portuguese): the ICRC, the IFRC and 191 National Societies.
+- International Committee of the Red Cross, [Our Fundamental Principles](https://www.icrc.org/pt/nossos-principios-fundamentais) (in Portuguese): the principle of independence.
 - The Nobel Prize, [Henry Dunant: facts](https://www.nobelprize.org/prizes/peace/1901/dunant/facts/) and [The Nobel Peace Prize 1901](https://www.nobelprize.org/prizes/peace/1901/summary/).
 - Brazilian Red Cross — Rio de Janeiro Branch, [History of the Red Cross in Brazil](/en/history/), with its own references for the Brazilian dates.
 
@@ -121,6 +124,10 @@ Today the Rio de Janeiro Branch works from that building in emergencies, communi
 ### Who founded the Red Cross?
 
 Henry Dunant, a Swiss businessman from Geneva, together with Gustave Moynier, Guillaume-Henri Dufour, Louis Appia and Théodore Maunoir. The five formed the committee that became the International Committee of the Red Cross on 17 February 1863.
+
+### Who owns the Red Cross?
+
+The Red Cross is not a single organisation. It is a worldwide network, the International Red Cross and Red Crescent Movement, made up of the ICRC, the IFRC and 191 National Societies. Under the Fundamental Principle of independence, the Movement is independent: each National Society helps the authorities of its own country in humanitarian work but must always keep its autonomy.
 
 ### When and where was the Red Cross founded?
 

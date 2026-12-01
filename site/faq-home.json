@@ -70,7 +70,7 @@
         },
         {
           "pergunta": "A Cruz Vermelha no Rio de Janeiro atende emergências ou marca consultas?",
-          "resposta": "Não. A Cruz Vermelha Brasileira Rio de Janeiro, sediada no Palácio da Cruz Vermelha, na Praça da Cruz Vermelha, 10, Centro do Rio, não agenda consultas nem faz atendimento de urgência: em uma emergência, ligue 192 (SAMU) ou 193 (Corpo de Bombeiros). O que a filial faz é educação preventiva, campanhas de apoio comunitário e a formação dos próprios voluntários, que aprendem a agir até a chegada do socorro. Quem quer um curso com certificado encontra os da escola ligada à filial. Para outros assuntos, fale com a equipe pelo chat do site, que responde por e-mail em até 3 dias úteis.",
+          "resposta": "Não. A Cruz Vermelha Brasileira Rio de Janeiro não agenda consultas nem faz atendimento de urgência: em uma emergência, ligue 192 (SAMU) ou 193 (Corpo de Bombeiros). Hoje não há hospital da Cruz Vermelha funcionando no Rio: o hospital funcionou no prédio da Praça da Cruz Vermelha até 1977. Veja a história do hospital da Cruz Vermelha no Rio. O que a filial faz é educação preventiva, campanhas de apoio comunitário e a formação dos próprios voluntários, que aprendem a agir até a chegada do socorro. Quem quer um curso com certificado encontra os da escola ligada à filial. Para outros assuntos, fale com a equipe pelo chat do site, que responde por e-mail em até 3 dias úteis.",
           "links": [
             {
               "texto": "formação dos próprios voluntários",
@@ -83,6 +83,10 @@
             {
               "texto": "chat do site",
               "url": "/#chat"
+            },
+            {
+              "texto": "história do hospital da Cruz Vermelha no Rio",
+              "url": "/noticias/hospital-da-cruz-vermelha-no-rio-de-janeiro-a-historia/"
             }
           ],
           "chat": [
@@ -258,10 +262,10 @@
         },
         {
           "pergunta": "A Cruz Vermelha Brasileira Rio de Janeiro tem cursos gratuitos?",
-          "resposta": "Não há curso gratuito aberto ao público. A filial, associação sem fins lucrativos, forma de graça só os próprios voluntários, e com seleção: quem quer entrar faz o cadastro, passa pela ficha de entrevista e, se for aceito, faz o CBFI, o curso de formação inicial dos voluntários, que abre quatro vezes por ano. Só depois dele o voluntário participa das formações internas, como as de primeiros socorros. Veja a formação de voluntários. Quem precisa de um curso com data marcada e certificado encontra os cursos presenciais pagos da Escola de Educação e Saúde, empresa ligada à filial, cujo resultado ajuda a manter o Palácio da Cruz Vermelha e as atividades da filial.",
+          "resposta": "Não há curso gratuito aberto ao público. A filial, associação sem fins lucrativos, forma de graça só os próprios voluntários, e com seleção: quem quer entrar faz o cadastro, passa pela ficha de entrevista e, se for aceito, faz o CBFI, o curso de formação inicial dos voluntários, que abre quatro vezes por ano. Só depois dele o voluntário participa das formações internas, como as de primeiros socorros. Quem precisa de um curso com data marcada e certificado encontra os cursos presenciais pagos da Escola de Educação e Saúde, empresa ligada à filial, cujo resultado ajuda a manter o Palácio da Cruz Vermelha e as atividades da filial.",
           "links": [
             {
-              "texto": "formação de voluntários",
+              "texto": "Não há curso gratuito aberto ao público",
               "url": "/cursos-gratuitos/"
             },
             {

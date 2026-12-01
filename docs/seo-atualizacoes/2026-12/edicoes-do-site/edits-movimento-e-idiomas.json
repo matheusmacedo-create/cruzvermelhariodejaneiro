@@ -1,0 +1,482 @@
+[
+  {
+    "arquivo": "site/institucional.json",
+    "slug": "emblema",
+    "campo": "titulo_seo",
+    "de": "Emblemas da Cruz Vermelha: símbolos e uso – Cruz Vermelha RJ",
+    "para": "Símbolo da Cruz Vermelha: o que significa e quem pode usar",
+    "motivo": "Plano: as buscas são por \"símbolo\", \"logo\" e \"placa\" com cruz vermelha (posições 8 a 10). Título com a busca no começo, 58 caracteres, sem o nome curto."
+  },
+  {
+    "arquivo": "site/institucional.json",
+    "slug": "emblema",
+    "campo": "descricao_seo",
+    "de": "Cruz, crescente, cristal e leão e sol vermelhos: a origem, o desenho e o uso de cada emblema, quem pode usá-los no Brasil e como avisar sobre uso indevido.",
+    "para": "A cruz vermelha sobre fundo branco é um sinal de proteção, não logotipo nem sinal de hospital. O que significa, os 3 emblemas e quem pode usar no Brasil.",
+    "motivo": "Plano (resumo_novo): a descrição responde o que o símbolo significa. Tudo já está na página (seções origem, usos, emblemas-do-mundo, quem-pode e nao-confunda)."
+  },
+  {
+    "arquivo": "site/institucional.json",
+    "slug": "emblema",
+    "campo": "h1",
+    "de": "Os emblemas da Cruz Vermelha no mundo: origem, desenho e uso",
+    "para": "O símbolo da Cruz Vermelha: significado, emblemas e uso",
+    "motivo": "Plano: H1 com \"símbolo\", a palavra que as pessoas buscam. O nome curto do cartão e da trilha (\"O emblema\") vem de NOMES_CURTOS e não muda."
+  },
+  {
+    "arquivo": "site/institucional.json",
+    "slug": "emblema",
+    "campo": "lead",
+    "de": "A cruz vermelha sobre fundo branco não é marca nem enfeite: é um sinal de proteção previsto em tratados e em lei brasileira. Veja de onde ela vem, como é desenhada, quais emblemas existem no mundo, quem pode usá-los no Brasil e como avisar sobre uso indevido.",
+    "para": "O símbolo da Cruz Vermelha é uma cruz vermelha sobre fundo branco. Não é logotipo nem sinal de hospital ou farmácia: é um emblema de proteção, previsto nas Convenções de Genebra. Numa guerra, marca as equipes, os veículos e os prédios de saúde protegidos. Há três emblemas com o mesmo valor: a cruz, o crescente e o cristal vermelhos. No Brasil, podem usar a cruz os serviços de saúde das Forças Armadas, a Cruz Vermelha Brasileira e suas filiais e organismos internacionais como o CICV. Particulares e empresas não podem usá-la. Para hospitais, a lei prevê outro sinal: o bastão serpentário vermelho. Para caixa de primeiros socorros, use o sinal E003 da ISO 7010.",
+    "motivo": "Plano (abertura_nova + a linha para \"placa com cruz vermelha\" e \"símbolo de hospital\"). Fatos já na página, com fonte: Convenções e uso protetor (seções origem e usos; o CICV, em Nossos emblemas, diz que o emblema é sinal da proteção dada aos serviços médicos, equipamentos e edifícios: por isso \"equipes, veículos e prédios de saúde\", e não \"quem é socorrido\", que a fonte não diz), três emblemas com o mesmo status (Protocolo III), quem pode usar (arts. 39 e 44 da I Convenção, Estatuto arts. 9º e 13), proibição a particulares e casas comerciais (art. 53), bastão serpentário (Lei 3.960/1961) e E003 (ISO 7010). O lead é texto puro (o gerador passa por esc()), então a linha da placa entra como texto; o link âncora para a seção fica no índice \"Nesta página\", logo abaixo do lead (\"Não confunda: os símbolos da saúde\" → #nao-confunda)."
+  },
+  {
+    "arquivo": "site/institucional.json",
+    "slug": "emblema",
+    "campo": "secoes.0.html",
+    "de": "o suíço Henry Dunant viu em Solferino",
+    "para": "o suíço <a href=\"/noticias/henry-dunant-quem-foi-o-fundador-da-cruz-vermelha/\">Henry Dunant</a> viu em Solferino",
+    "motivo": "Plano (links e concorrentes): \"Henry Dunant\" para a página principal dessa busca."
+  },
+  {
+    "arquivo": "site/institucional.json",
+    "slug": "emblema",
+    "campo": "secoes.0.html",
+    "de": "dezenas de milhares de soldados feridos ou mortos abandonados no campo, e em 1862",
+    "para": "cerca de 40 mil soldados mortos ou feridos abandonados no campo (<a href=\"https://www.icrc.org/pt/quem-somos/historia/160-anos-humanidade\">CICV</a>), e em 1862",
+    "motivo": "Plano (numeros): frase vaga trocada pelo número do CICV. Conferido com curl em 01/12/2026: a página \"160 anos de humanidade\" diz \"cerca de 40 mil soldados mortos ou feridos jaziam abandonados\". Fonte no próprio parágrafo, como nas outras citações da página."
+  },
+  {
+    "arquivo": "site/institucional.json",
+    "slug": "emblema",
+    "campo": "secoes.3.html",
+    "de": "o crescente vermelho (1929) e o cristal vermelho (2005)",
+    "para": "o <a href=\"/noticias/crescente-vermelho-o-que-e-e-por-que-existe/\">crescente vermelho</a> (1929) e o <a href=\"/noticias/cristal-vermelho-o-terceiro-emblema-do-movimento/\">cristal vermelho</a> (2005)",
+    "motivo": "Plano (links): \"crescente vermelho\" e \"cristal vermelho\" para as matérias principais de cada emblema. Com o de Henry Dunant, são três links novos na página."
+  },
+  {
+    "arquivo": "site/institucional.json",
+    "slug": "emblema",
+    "campo": "atualizado",
+    "de": "2026-10-15",
+    "para": "2026-12-01",
+    "motivo": "Título, H1, abertura, número e links mudaram: data de atualização. Pode sair, se o responsável preferir não mexer na data."
+  },
+  {
+    "arquivo": "site/institucional.json",
+    "slug": "emblema",
+    "campo": "notas_internas",
+    "de": "REDAÇÃO 15/10/2026 (imagens e emblemas do mundo): ",
+    "para": "SEO 01/12/2026 (plano de SEO revisado, pedido do responsável): titulo_seo \"Símbolo da Cruz Vermelha: o que significa e quem pode usar\", H1 com \"símbolo\", descrição e lead novos para \"símbolo\", \"logo\" e \"placa com cruz vermelha\". O lead diz \"marca as equipes, os veículos e os prédios de saúde protegidos\" (CICV, Nossos emblemas), não \"quem é socorrido\". A linha da placa (bastão serpentário e E003) entrou no lead como texto, porque o lead não leva link; o índice logo abaixo liga para #nao-confunda. \"Dezenas de milhares de soldados\" virou \"cerca de 40 mil\" (CICV, 160 anos de humanidade, conferido em 01/12/2026). Links novos: Henry Dunant, crescente vermelho e cristal vermelho (matérias). A fonte do número está no próprio parágrafo; a lista de fontes oficiais é um array e não muda por esta lista de edições. O lead também é o texto do cartão \"Veja também\" em outras páginas: conferir em 390 px. REDAÇÃO 15/10/2026 (imagens e emblemas do mundo): ",
+    "motivo": "Registro interno da mudança."
+  },
+  {
+    "arquivo": "site/institucional.json",
+    "slug": "direito-internacional-humanitario",
+    "campo": "titulo_seo",
+    "de": "Direito Internacional Humanitário (DIH) – Cruz Vermelha RJ",
+    "para": "DIH: o que é o Direito Internacional Humanitário",
+    "motivo": "Plano: as buscas perto da primeira página são pela sigla (\"o que é dih\", \"significado de dih\", posições 6 a 10). Título com a sigla no começo, 48 caracteres, sem o nome curto."
+  },
+  {
+    "arquivo": "site/institucional.json",
+    "slug": "direito-internacional-humanitario",
+    "campo": "descricao_seo",
+    "de": "O que é o Direito Internacional Humanitário, as Convenções de Genebra e seus Protocolos, os decretos que os promulgaram no Brasil e o papel da filial.",
+    "para": "DIH é a sigla de Direito Internacional Humanitário: as regras que limitam os efeitos da guerra. O que protege, as Convenções de Genebra e os tratados no Brasil.",
+    "motivo": "Plano (resumo_novo): a descrição já diz o que a sigla significa."
+  },
+  {
+    "arquivo": "site/institucional.json",
+    "slug": "direito-internacional-humanitario",
+    "campo": "h1",
+    "de": "Direito Internacional Humanitário e Convenções de Genebra",
+    "para": "Direito Internacional Humanitário (DIH): o que é",
+    "motivo": "Plano e concorrentes: o H1 antigo disputava \"convenção de genebra\" com a matéria principal dessa busca. O nome curto do cartão e da trilha vem de NOMES_CURTOS e não muda."
+  },
+  {
+    "arquivo": "site/institucional.json",
+    "slug": "direito-internacional-humanitario",
+    "campo": "lead",
+    "de": "O Direito Internacional Humanitário reúne as regras que limitam os efeitos da guerra. Aqui a filial explica, em linguagem simples, o que ele protege, quais tratados o Brasil adotou e por que a Cruz Vermelha ajuda a divulgá-lo.",
+    "para": "DIH é a sigla de Direito Internacional Humanitário: o conjunto de regras que, por razões humanitárias, limita os efeitos dos conflitos armados. Ele protege quem não participa dos combates, como civis e profissionais de saúde, e quem deixou de participar, como feridos e prisioneiros. Também restringe as armas e os métodos de guerra. Seu núcleo são as quatro Convenções de Genebra de 1949, que o Brasil promulgou em 1957. Aqui a filial explica, em linguagem simples, quais tratados o Brasil adotou e por que a Cruz Vermelha ajuda a divulgá-lo.",
+    "motivo": "Plano (abertura_nova): a sigla e a definição nas primeiras palavras. Tudo já está na página, com fonte: definição do CICV (seção o-que-e), quem é protegido (mesma seção), Convenções de 1949 (seção convencoes-de-genebra) e Decreto nº 42.121/1957 (seção no-brasil)."
+  },
+  {
+    "arquivo": "site/institucional.json",
+    "slug": "direito-internacional-humanitario",
+    "campo": "secoes.0.html",
+    "de": "Há armas e táticas proibidas, e os ataques",
+    "para": "Há <a href=\"/noticias/armas-proibidas-em-guerra-o-que-diz-o-dih/\">armas e táticas proibidas</a>, e os ataques",
+    "motivo": "Plano (links): âncora \"armas e táticas proibidas\" para a matéria das armas proibidas."
+  },
+  {
+    "arquivo": "site/institucional.json",
+    "slug": "direito-internacional-humanitario",
+    "campo": "secoes.0.html",
+    "de": "os dois se completam na proteção da vida e da dignidade.</p>",
+    "para": "os dois se completam na proteção da vida e da dignidade.</p><h3>E quando as regras são violadas?</h3><p>As violações graves do DIH são <a href=\"/noticias/o-que-e-crime-de-guerra/\">crimes de guerra</a>. Os responsáveis devem ser procurados, investigados e levados a julgamento. Essa tarefa cabe, principalmente, a cada país. Em alguns casos, um tribunal internacional também pode julgar (<a href=\"https://www.icrc.org/pt/document/perguntas-frequentes-sobre-normas-guerra\">CICV</a>).</p>",
+    "motivo": "Plano (acrescentar): parágrafo curto sobre violações, com link para a matéria do crime de guerra. Conferido com curl em 01/12/2026 no CICV (Perguntas frequentes sobre as normas da guerra): \"Violações graves do DIH constituem crimes de guerra\"; \"indivíduos responsáveis por crimes de guerra devem ser procurados, investigados e processados\"; \"A responsabilidade de prevenir e punir violações do DIH é, principalmente, dos Estados\"; \"podem ser investigados e julgados por qualquer Estado ou, em determinadas circunstâncias, por um tribunal internacional\". Intertítulo h3, como na página do emblema."
+  },
+  {
+    "arquivo": "site/institucional.json",
+    "slug": "direito-internacional-humanitario",
+    "campo": "secoes.1.html",
+    "de": "O núcleo do DIH são as quatro Convenções de Genebra, assinadas",
+    "para": "O núcleo do DIH são as <a href=\"/noticias/convencoes-de-genebra-o-que-sao-e-o-que-protegem/\">quatro Convenções de Genebra</a>, assinadas",
+    "motivo": "Plano (links e concorrentes): \"quatro Convenções de Genebra\" para a matéria principal de \"convenção de genebra\". Com armas e crime de guerra, são três links novos."
+  },
+  {
+    "arquivo": "site/institucional.json",
+    "slug": "direito-internacional-humanitario",
+    "campo": "atualizado",
+    "de": "2026-10-15",
+    "para": "2026-12-01",
+    "motivo": "Título, H1, abertura, parágrafo novo e links: data de atualização. Pode sair, se o responsável preferir."
+  },
+  {
+    "arquivo": "site/institucional.json",
+    "slug": "direito-internacional-humanitario",
+    "campo": "notas_internas",
+    "de": "REVISÃO 15/10/2026 (2ª rodada, achados da conferência",
+    "para": "SEO 01/12/2026 (plano de SEO revisado, pedido do responsável): titulo_seo \"DIH: o que é o Direito Internacional Humanitário\" e lead com a sigla no começo, para \"o que é dih\" e \"significado de dih\"; H1 \"Direito Internacional Humanitário (DIH): o que é\", para não disputar \"convenção de genebra\" com a matéria das Convenções. Parágrafo novo \"E quando as regras são violadas?\" (CICV, Perguntas frequentes sobre as normas da guerra, conferido em 01/12/2026). Links novos: quatro Convenções de Genebra, armas e táticas proibidas e crimes de guerra (matérias). Ficaram de fora, pelo limite de três links: Protocolos Adicionais e quem fiscaliza as Convenções. A fonte do parágrafo novo está nele mesmo; a lista de fontes oficiais é um array e não muda por esta lista de edições. REVISÃO 15/10/2026 (2ª rodada, achados da conferência",
+    "motivo": "Registro interno da mudança."
+  },
+  {
+    "arquivo": "site/institucional.json",
+    "slug": "principios-fundamentais",
+    "campo": "titulo_seo",
+    "de": "Os 7 Princípios Fundamentais – Cruz Vermelha RJ",
+    "para": "Os 7 Princípios Fundamentais da Cruz Vermelha",
+    "motivo": "Plano: título sem o nome curto, com \"da Cruz Vermelha\" (\"princípios da cruz vermelha\"), 45 caracteres."
+  },
+  {
+    "arquivo": "site/institucional.json",
+    "slug": "principios-fundamentais",
+    "campo": "lead",
+    "de": "Sete princípios guiam a Cruz Vermelha no mundo inteiro, inclusive no Rio de Janeiro. Aqui está o texto oficial de cada um e o que ele quer dizer no trabalho da filial.",
+    "para": "Os 7 Princípios Fundamentais da Cruz Vermelha são humanidade, imparcialidade, neutralidade, independência, voluntariado, unidade e universalidade. Foram proclamados em 1965, na 20ª Conferência Internacional da Cruz Vermelha, em Viena, e guiam a Cruz Vermelha no mundo inteiro, inclusive no Rio de Janeiro. Aqui está o texto oficial de cada um e o que ele quer dizer no trabalho da filial.",
+    "motivo": "Plano (abertura_nova): os sete nomes no lead. O plano dizia \"Conferência Internacional de Viena\"; ficou o nome que a própria página usa, com fonte (seção origem: \"proclamados na 20ª Conferência Internacional da Cruz Vermelha, em Viena, em 1965\", arquivos do CICV)."
+  },
+  {
+    "arquivo": "site/institucional.json",
+    "slug": "principios-fundamentais",
+    "campo": "atualizado",
+    "de": "2026-10-15",
+    "para": "2026-12-01",
+    "motivo": "Título e abertura mudaram: data de atualização. Pode sair, se o responsável preferir."
+  },
+  {
+    "arquivo": "site/institucional.json",
+    "slug": "principios-fundamentais",
+    "campo": "notas_internas",
+    "de": "VERIFICAÇÃO (11/10/2026): os 7 blockquotes e os 7 ",
+    "para": "SEO 01/12/2026 (plano de SEO revisado, pedido do responsável): titulo_seo \"Os 7 Princípios Fundamentais da Cruz Vermelha\" e lead com os sete nomes e a Conferência de Viena (1965), como na seção origem. Os links para cá vêm das matérias, pela regra automática do Palácio (\"princípios fundamentais\"). VERIFICAÇÃO (11/10/2026): os 7 blockquotes e os 7 ",
+    "motivo": "Registro interno da mudança."
+  },
+  {
+    "arquivo": "site/institucional.json",
+    "slug": "movimento-internacional",
+    "campo": "secoes.0.html",
+    "de": "Tudo começou com o Comitê Internacional da Cruz Vermelha (CICV), criado em 1863",
+    "para": "Tudo começou com o <a href=\"/noticias/cicv-o-que-e-o-comite-internacional-da-cruz-vermelha/\">Comitê Internacional da Cruz Vermelha (CICV)</a>, criado em 1863",
+    "motivo": "Plano (links e concorrentes): \"Comitê Internacional da Cruz Vermelha (CICV)\" para a matéria principal de \"cicv\" (URL publicada, conferida em paginas.json)."
+  },
+  {
+    "arquivo": "site/institucional.json",
+    "slug": "movimento-internacional",
+    "campo": "secoes.0.html",
+    "de": "Depois de ver os horrores da Batalha de Solferino, ele",
+    "para": "Depois de ver os horrores da <a href=\"/noticias/batalha-de-solferino-a-origem-da-cruz-vermelha/\">Batalha de Solferino</a>, ele",
+    "motivo": "Plano (links): \"Batalha de Solferino\" para a matéria de Solferino."
+  },
+  {
+    "arquivo": "site/institucional.json",
+    "slug": "movimento-internacional",
+    "campo": "secoes.3.html",
+    "de": "a cruz vermelha, o crescente vermelho e o cristal vermelho. O cristal",
+    "para": "a cruz vermelha, o <a href=\"/noticias/crescente-vermelho-o-que-e-e-por-que-existe/\">crescente vermelho</a> e o cristal vermelho. O cristal",
+    "motivo": "Plano (links e concorrentes): \"crescente vermelho\", na frase dos três emblemas, para a matéria principal dessa busca."
+  },
+  {
+    "arquivo": "site/institucional.json",
+    "slug": "movimento-internacional",
+    "campo": "notas_internas",
+    "de": "IMAGENS 15/10/2026 (revisadas no mesmo dia): 16 fig",
+    "para": "SEO 01/12/2026 (plano de SEO revisado, pedido do responsável): só links novos, sem mudar título nem texto: Comitê Internacional da Cruz Vermelha (CICV), Batalha de Solferino e crescente vermelho (matérias principais de cada busca). IMAGENS 15/10/2026 (revisadas no mesmo dia): 16 fig",
+    "motivo": "Registro interno da mudança."
+  },
+  {
+    "arquivo": "traducoes/en/noticias/basic-first-aid-course-what-to-do-in-the-first-minutes.md",
+    "slug": "",
+    "campo": "",
+    "de": "titulo_seo: First Aid Course at the Red Cross in Rio: the basics\n",
+    "para": "titulo_seo: First Aid Basics: What to Do in the First Minutes\n",
+    "motivo": "Plano (dois itens, o de prioridade 1): título de guia, para \"how to start first aid\" e \"how to learn first aid\". 90% das aparições vêm de \"first aid classes near me\", busca local de fora do Rio, que a página não atende. 49 caracteres. O H1 (titulo) não muda."
+  },
+  {
+    "arquivo": "traducoes/en/noticias/basic-first-aid-course-what-to-do-in-the-first-minutes.md",
+    "slug": "",
+    "campo": "",
+    "de": "linha_fina: What to do in the first minutes of an emergency at home, when to call 192 or 193 in Brazil, what to keep in a kit, and the 8-hour course in Rio.\n",
+    "para": "linha_fina: What to do in the first minutes of an emergency: check that the scene is safe, call for help (192 or 193 in Brazil) and give only the care you know.\n",
+    "motivo": "Plano (resumo_novo do item de prioridade 1): a descrição diz o que fazer. É também a linha fina da página."
+  },
+  {
+    "arquivo": "traducoes/en/noticias/basic-first-aid-course-what-to-do-in-the-first-minutes.md",
+    "slug": "",
+    "campo": "",
+    "de": "Most emergencies do not happen in a hospital. They happen at home, in the kitchen, in the garden, on the stairs. Choking during lunch, a fall that leaves a deep cut, sudden fainting: these are ordinary situations in which the minutes before specialised help arrives make all the difference. Knowing what to do in those minutes is what a basic first-aid course teaches.",
+    "para": "In the first minutes of an emergency, do three things. First, make sure the scene is safe for you: traffic, fire, electrical wires. Second, call for help as soon as you think it is needed. In Brazil, call 192 for the SAMU ambulance service, free and 24 hours a day, or 193 for the fire brigade. If you call from a mobile, put it on speaker and keep helping while you talk. Third, give only the care you know until help arrives. A basic first aid course teaches these steps with hands-on practice.",
+    "motivo": "Plano (abertura_nova): o primeiro parágrafo diz o que fazer, em vez de só dizer que um curso ensina. Conferido com curl em 01/12/2026: IFRC, International first aid, resuscitation, and education guidelines 2020 (\"assess the scene for dangers to themselves or others before providing help\"; \"access emergency medical services (EMS) as soon as they think help is needed. If using a phone, care ... should be provided simultaneously by activating the phone's speaker function\"); Ministério da Saúde (SAMU 192 \"gratuito\", \"24 horas por dia e 07 dias por semana\"); CBMERJ (\"Em caso de emergência, disque 193\"). \"Give only the care you know\" repete o que a página já diz (\"within the limits of what you know\"). A seção do curso fica mais abaixo, como está, dizendo que o curso é da Escola de Educação e Saúde e presencial."
+  },
+  {
+    "arquivo": "traducoes/en/noticias/basic-first-aid-course-what-to-do-in-the-first-minutes.md",
+    "slug": "",
+    "campo": "",
+    "de": "- [Penal Code — Decree-Law 2,848/1940 (consolidated text) — Planalto](https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm) — art. 135, failure to assist, in Portuguese.",
+    "para": "- [Penal Code — Decree-Law 2,848/1940 (consolidated text) — Planalto](https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm) — art. 135, failure to assist, in Portuguese.\n- [International first aid, resuscitation, and education guidelines 2020 — IFRC](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) — check the scene for dangers before helping, call emergency services as soon as you think help is needed and use the phone's speaker to keep giving care (PDF).\n- [Rio de Janeiro State Fire Brigade (CBMERJ)](https://www.cbmerj.rj.gov.br/) — in an emergency, call 193, in Portuguese.",
+    "motivo": "Plano (acrescentar): a diretriz da IFRC nas fontes, porque a página não tinha fonte para conferir a cena nem para o viva-voz; o CBMERJ, para o 193 da abertura. As duas abertas com curl em 01/12/2026 e dizem o que a frase afirma."
+  },
+  {
+    "arquivo": "traducoes/en/noticias/henry-dunant-who-was-the-founder-of-the-red-cross.md",
+    "slug": "",
+    "campo": "",
+    "de": "titulo_seo: Henry Dunant: who founded the Red Cross\n",
+    "para": "titulo_seo: Henry Dunant (1828–1910): Life, Solferino and the Red Cross\n",
+    "motivo": "Plano e concorrentes: o título puxava \"who founded the red cross\", que é do guia /en/who-founded-the-red-cross/. Vira biografia, 59 caracteres. H1 e slug não mudam."
+  },
+  {
+    "arquivo": "traducoes/en/noticias/henry-dunant-who-was-the-founder-of-the-red-cross.md",
+    "slug": "",
+    "campo": "",
+    "de": "linha_fina: Find out who Henry Dunant was, the Swiss businessman who proposed organised humanitarian aid, helped found the ICRC and received the first Nobel Peace Prize.\n",
+    "para": "linha_fina: Henry Dunant (1828–1910), the Swiss businessman who saw Solferino, co-founded the ICRC in Geneva in 1863 and won the first Nobel Peace Prize, in 1901.\n",
+    "motivo": "Plano (resumo_novo): as datas no resumo. Fontes já citadas na página (biografia do CICV, 160 anos de humanidade, NobelPrize.org)."
+  },
+  {
+    "arquivo": "traducoes/en/noticias/henry-dunant-who-was-the-founder-of-the-red-cross.md",
+    "slug": "",
+    "campo": "",
+    "de": "Henry Dunant was a Swiss businessman, born in Geneva, known as the father of the Red Cross. In 1859, he helped care for the wounded in northern Italy and then came to argue that humanitarian relief should be organised in advance and protected by an agreement among nations. His ideas led to the creation of the International Committee of the Red Cross and to the first Geneva Convention.",
+    "para": "Henry Dunant (1828–1910) was a Swiss businessman from Geneva, known as the father of the Red Cross. On 24 June 1859, after the Battle of Solferino, in northern Italy, he saw some 40,000 soldiers lying dead or wounded and organised local people to care for them. His book *A Memory of Solferino* (1862) led to the International Committee of the Red Cross, founded in Geneva on 17 February 1863 by Dunant and four other citizens, and to the first Geneva Convention, in 1864. In 1901 he received the first Nobel Peace Prize.",
+    "motivo": "Plano (abertura_nova): resumo com as datas no alto. Conferido com curl em 01/12/2026: CICV, biografia (\"pai da Cruz Vermelha\", 8/5/1828, Genebra, carreira empresarial); CICV, 160 anos de humanidade (24/6/1859, \"cerca de 40 mil soldados mortos ou feridos\", socorro \"com a ajuda da população civil\", livro de 1862, CICV criado em 17/2/1863 por Dunant \"e os outros quatro cidadãos de Genebra\", Convenção de 1864); NobelPrize.org (1901, morte em 30/10/1910). As três já estão nas Sources da página."
+  },
+  {
+    "arquivo": "traducoes/en/noticias/henry-dunant-who-was-the-founder-of-the-red-cross.md",
+    "slug": "",
+    "campo": "",
+    "de": "According to the ICRC, thousands of people were wounded and the available medical services were not enough.",
+    "para": "According to the ICRC, some 40,000 soldiers lay dead or wounded, and the available medical services were not enough.",
+    "motivo": "Plano (numeros): frase vaga trocada pelo número do CICV (160 anos de humanidade: \"cerca de 40 mil soldados mortos ou feridos\"), já nas Sources da página."
+  },
+  {
+    "arquivo": "traducoes/en/noticias/henry-dunant-who-was-the-founder-of-the-red-cross.md",
+    "slug": "",
+    "campo": "",
+    "de": "became the foundation of modern International Humanitarian Law.",
+    "para": "became the foundation of modern [International Humanitarian Law](/en/international-humanitarian-law/).",
+    "motivo": "Plano (links): link para o guia de DIH em inglês, que não recebia link de nenhuma notícia em inglês."
+  },
+  {
+    "arquivo": "traducoes/en/noticias/henry-dunant-who-was-the-founder-of-the-red-cross.md",
+    "slug": "",
+    "campo": "",
+    "de": "read the article on the [International Committee of the Red Cross (ICRC)](/noticias/cicv-o-que-e-o-comite-internacional-da-cruz-vermelha/) (in Portuguese).",
+    "para": "read the article on the [International Committee of the Red Cross (ICRC)](/en/news/icrc-what-is-the-international-committee-of-the-red-cross/).",
+    "motivo": "Plano (acrescentar): o link do CICV ia para a matéria em português; existe a versão em inglês. Sai o \"(in Portuguese)\"."
+  },
+  {
+    "arquivo": "traducoes/en/noticias/henry-dunant-who-was-the-founder-of-the-red-cross.md",
+    "slug": "",
+    "campo": "",
+    "de": "This is why Dunant is called the founder, or father, of the Red Cross:",
+    "para": "This is why Dunant is called the [founder, or father, of the Red Cross](/en/who-founded-the-red-cross/):",
+    "motivo": "Plano (links e concorrentes): a notícia liga para o guia que é a página principal de \"who founded the red cross\"."
+  },
+  {
+    "arquivo": "traducoes/en/fundador.md",
+    "slug": "",
+    "campo": "",
+    "de": "modificado: 2026-11-06T12:00:00-03:00\n",
+    "para": "modificado: 2026-12-01T12:00:00-03:00\n",
+    "motivo": "Pergunta frequente, número, link e fontes novos: data de modificação (dateModified e a data na página). Pode sair, se o responsável preferir."
+  },
+  {
+    "arquivo": "traducoes/en/fundador.md",
+    "slug": "",
+    "campo": "",
+    "de": "The Red Cross was founded by **Henry Dunant** (1828–1910)",
+    "para": "The Red Cross was founded by **[Henry Dunant](/en/news/henry-dunant-who-was-the-founder-of-the-red-cross/)** (1828–1910)",
+    "motivo": "Plano (links e concorrentes): \"Henry Dunant\" para a notícia em inglês, que agora liga de volta para cá. O gerador põe o negrito em volta do link."
+  },
+  {
+    "arquivo": "traducoes/en/fundador.md",
+    "slug": "",
+    "campo": "",
+    "de": "In a single day, tens of thousands of soldiers were killed or wounded,",
+    "para": "In a single day, about 40,000 soldiers were killed or wounded,",
+    "motivo": "Plano (numeros): número do CICV (160 anos de humanidade: \"cerca de 40 mil soldados mortos ou feridos\"), conferido com curl em 01/12/2026; a fonte entra nas Sources (edição abaixo)."
+  },
+  {
+    "arquivo": "traducoes/en/fundador.md",
+    "slug": "",
+    "campo": "",
+    "de": "### When and where was the Red Cross founded?",
+    "para": "### Who owns the Red Cross?\n\nThe Red Cross is not a single organisation. It is a worldwide network, the International Red Cross and Red Crescent Movement, made up of the ICRC, the IFRC and 191 National Societies. Under the Fundamental Principle of independence, the Movement is independent: each National Society helps the authorities of its own country in humanitarian work but must always keep its autonomy.\n\n### When and where was the Red Cross founded?",
+    "motivo": "Plano (acrescentar): \"who owns red cross\" (posição 6,9) era a única busca perto do topo sem resposta. Conferido com curl em 01/12/2026: CICV, Sobre o Movimento (\"rede humanitária global\", \"integrado pelo CICV, por 191 Sociedades Nacionais ... e pela FICV\"); CICV, Nossos princípios fundamentais (\"O Movimento é independente. As Sociedades Nacionais, enquanto auxiliares nos serviços humanitários dos seus governos ..., devem sempre manter a sua autonomia\"). Não afirma \"ninguém é dono\", que nenhuma fonte diz. 191 é o número que o guia já usa. REVISÃO: \"in humanitarian work\" e \"always\" entraram para a frase ficar fiel às duas fontes (\"auxiliares nos serviços humanitários dos seus governos\", \"devem sempre manter a sua autonomia\"; a página Sobre o Movimento diz \"que auxiliam as suas autoridades no âmbito humanitário\")."
+  },
+  {
+    "arquivo": "traducoes/en/fundador.md",
+    "slug": "",
+    "campo": "",
+    "de": "- International Committee of the Red Cross, [Red cross, red crescent and red crystal: what do they mean?](https://www.icrc.org/en/document/red-cross-red-crescent-and-red-crystal-what-do-they-mean-one-word-protection)",
+    "para": "- International Committee of the Red Cross, [Red cross, red crescent and red crystal: what do they mean?](https://www.icrc.org/en/document/red-cross-red-crescent-and-red-crystal-what-do-they-mean-one-word-protection)\n- International Committee of the Red Cross, [160 years of humanity](https://www.icrc.org/pt/quem-somos/historia/160-anos-humanidade) (in Portuguese): about 40,000 soldiers dead or wounded at Solferino.\n- International Committee of the Red Cross, [About the International Red Cross and Red Crescent Movement](https://www.icrc.org/pt/sobre-o-movimento-internacional-da-cruz-vermelha-e-do-crescente-vermelho) (in Portuguese): the ICRC, the IFRC and 191 National Societies.\n- International Committee of the Red Cross, [Our Fundamental Principles](https://www.icrc.org/pt/nossos-principios-fundamentais) (in Portuguese): the principle of independence.",
+    "motivo": "Plano (numeros e acrescentar): as fontes do número de Solferino, do Movimento e do princípio de independência, que não estavam nas Sources. As três abertas com curl em 01/12/2026."
+  },
+  {
+    "arquivo": "traducoes/en/noticias/icrc-what-is-the-international-committee-of-the-red-cross.md",
+    "slug": "",
+    "campo": "",
+    "de": "linha_fina: Understand what the ICRC is, what it does and how it relates to the International Federation and to National Societies such as the Brazilian Red Cross.\n",
+    "para": "linha_fina: ICRC stands for International Committee of the Red Cross, founded in Geneva in 1863. What it does and how it differs from the IFRC and National Societies.\n",
+    "motivo": "Plano (resumo_novo): a descrição anuncia o significado da sigla (\"icrc in full\", \"icrc meaning\") e a diferença para a IFRC. O título fica, porque já traz o nome por extenso. 1863 já está na página, com fonte (160 anos de humanidade)."
+  },
+  {
+    "arquivo": "traducoes/en/noticias/icrc-what-is-the-international-committee-of-the-red-cross.md",
+    "slug": "",
+    "campo": "",
+    "de": "became the basis of modern international humanitarian law.",
+    "para": "became the basis of modern [international humanitarian law](/en/international-humanitarian-law/).",
+    "motivo": "Plano (links): link para o guia de DIH em inglês."
+  },
+  {
+    "arquivo": "traducoes/en/noticias/geneva-conventions-what-they-are-and-what-they-protect.md",
+    "slug": "",
+    "campo": "",
+    "de": "titulo_seo: Geneva Conventions: what they are and who they protect\n",
+    "para": "titulo_seo: Geneva Conventions in Simple Terms: the 4 Treaties Explained\n",
+    "motivo": "Plano: as buscas mais perto do topo pedem explicação simples (\"in simple terms\", \"4 conventions\"). 60 caracteres. H1 e slug não mudam."
+  },
+  {
+    "arquivo": "traducoes/en/noticias/geneva-conventions-what-they-are-and-what-they-protect.md",
+    "slug": "",
+    "campo": "",
+    "de": "linha_fina: There are four Geneva Conventions of 1949. See who they protect, what common Article 3 establishes and how Brazil incorporated them into its law in 1957.\n",
+    "para": "linha_fina: There are four Geneva Conventions, signed on 12 August 1949, plus three Additional Protocols. Who each one protects and what common Article 3 says.\n",
+    "motivo": "Plano (resumo_novo): quantas são e os Protocolos, como a página já diz (fontes: CICV e o factsheet dos Protocolos)."
+  },
+  {
+    "arquivo": "traducoes/en/noticias/geneva-conventions-what-they-are-and-what-they-protect.md",
+    "slug": "",
+    "campo": "",
+    "de": "are the core of international humanitarian law (IHL), the branch",
+    "para": "are the core of [international humanitarian law (IHL)](/en/international-humanitarian-law/), the branch",
+    "motivo": "Plano (links): link para o guia de DIH em inglês."
+  },
+  {
+    "arquivo": "traducoes/en/noticias/geneva-conventions-what-they-are-and-what-they-protect.md",
+    "slug": "",
+    "campo": "",
+    "de": "They are supplemented by Additional Protocols adopted in 1977 and 2005.\n\n",
+    "para": "They are supplemented by Additional Protocols adopted in 1977 and 2005.\n\n**Why was the Geneva Convention created?** The first one, signed in 1864, turned into a treaty the ideas Henry Dunant set out after the Battle of Solferino: trained relief volunteers for the wounded, and an international agreement to protect their work. According to the ICRC, it became the basis of modern IHL.\n\n",
+    "motivo": "Plano (acrescentar): pergunta \"Why was the Geneva Convention created?\" (posição 11,5). Conferido com curl em 01/12/2026: CICV, 160 anos de humanidade (\"Formar voluntários nos comitês de socorro ... para que possam ajudar a cuidar dos feridos\"; \"Estabelecer um acordo internacional que reconheça esses comitês e garanta sua proteção\"; \"A Primeira Convenção de Genebra, assinada em 1864, materializou essas ideias e constituiu a base do Direito Internacional Humanitário moderno\"). Sem link novo: a página já liga para /en/who-founded-the-red-cross/."
+  },
+  {
+    "arquivo": "traducoes/en/noticias/geneva-conventions-what-they-are-and-what-they-protect.md",
+    "slug": "",
+    "campo": "",
+    "de": "- [The 1949 Geneva Conventions: a primer — Cross-Files, ICRC blog (7/8/2024)](https://blogs.icrc.org/cross-files/the-1949-geneva-conventions-a-primer/): \"now universally ratified\". Checked on 18/10/2026.",
+    "para": "- [The 1949 Geneva Conventions: a primer — Cross-Files, ICRC blog (7/8/2024)](https://blogs.icrc.org/cross-files/the-1949-geneva-conventions-a-primer/): \"now universally ratified\". Checked on 18/10/2026.\n- [160 years of humanity — ICRC](https://www.icrc.org/pt/quem-somos/historia/160-anos-humanidade) (in Portuguese): the 1864 Convention put Dunant's ideas into a treaty and became the basis of modern IHL. Checked on 01/12/2026.",
+    "motivo": "Fonte da pergunta nova, no formato das outras da lista."
+  },
+  {
+    "arquivo": "traducoes/en/dih.md",
+    "slug": "",
+    "campo": "",
+    "de": "titulo_seo: What Is International Humanitarian Law (IHL)? Plain Guide\n",
+    "para": "titulo_seo: International Humanitarian Law (IHL): Rules and Principles\n",
+    "motivo": "Plano: as buscas perto do topo são \"ihl principles\", \"international humanitarian law principles\" e \"rules of war\". 58 caracteres."
+  },
+  {
+    "arquivo": "traducoes/en/dih.md",
+    "slug": "",
+    "campo": "",
+    "de": "descricao_seo: International humanitarian law is the set of rules that limits the effects of war: what it protects, the Geneva Conventions and the three core principles.\n",
+    "para": "descricao_seo: International humanitarian law (IHL) is the set of rules that limits the effects of war: who it protects, its core principles and the Geneva Conventions.\n",
+    "motivo": "Plano (resumo_novo)."
+  },
+  {
+    "arquivo": "traducoes/en/dih.md",
+    "slug": "",
+    "campo": "",
+    "de": "modificado: 2026-11-12T12:00:00-03:00\n",
+    "para": "modificado: 2026-12-01T12:00:00-03:00\n",
+    "motivo": "Seção nova e título de seção: data de modificação. Pode sair, se o responsável preferir."
+  },
+  {
+    "arquivo": "traducoes/en/dih.md",
+    "slug": "",
+    "campo": "",
+    "de": "## Distinction, proportionality and precaution\n",
+    "para": "## The core principles of IHL: distinction, proportionality and precaution\n",
+    "motivo": "Plano (acrescentar): o intertítulo passa a ter \"principles\", a palavra que as pessoas buscam."
+  },
+  {
+    "arquivo": "traducoes/en/dih.md",
+    "slug": "",
+    "campo": "",
+    "de": "Both protect human life and dignity.\n\n",
+    "para": "Both protect human life and dignity.\n\n## Treaties and customary IHL\n\nIHL is not written only in treaties. According to the ICRC, IHL is part of public international law, which is made up mainly of treaties, customary international law and general principles of law. [Customary international humanitarian law](https://www.icrc.org/en/law-and-policy/customary-ihl) consists of rules that come from \"a general practice accepted as law\". These rules exist independently of treaties and fill gaps that treaties leave. The ICRC keeps a database of these rules and updates it periodically with new practice.\n\n",
+    "motivo": "Plano (acrescentar): parágrafo sobre DIH costumeiro (\"customary international humanitarian law\" na posição 7,6). Conferido com curl em 01/12/2026: CICV, What is IHL? (\"IHL is part of public international law, which is made up primarily of treaties, customary international law and general principles of law\": o plano atribuía a lista ao DIH; ficou como a fonte diz); CICV, Customary IHL (\"rules that come from 'a general practice accepted as law' and exist independent of treaty law\", \"fills gaps left by treaty law\", \"Customary IHL database (updated periodically with new State and international practice)\"). REVISÃO: a âncora passou a ser o nome por extenso, \"Customary international humanitarian law\", que é a busca do plano (posição 7,6) e as palavras da fonte; \"updated with new practice by states\" virou \"updates it periodically with new practice\", porque a fonte fala em prática \"State and international\", não só dos Estados."
+  },
+  {
+    "arquivo": "traducoes/en/dih.md",
+    "slug": "",
+    "campo": "",
+    "de": "- [ICRC, \"What is international humanitarian law?\"](https://www.icrc.org/en/document/what-international-humanitarian-law)\n",
+    "para": "- [ICRC, \"What is international humanitarian law?\"](https://www.icrc.org/en/document/what-international-humanitarian-law)\n- [ICRC, \"Customary IHL\"](https://www.icrc.org/en/law-and-policy/customary-ihl)\n",
+    "motivo": "Fonte do parágrafo novo (a página do CICV que o revisor pôs no lugar da base de dados em JavaScript)."
+  },
+  {
+    "arquivo": "traducoes/es/dih.md",
+    "slug": "",
+    "campo": "",
+    "de": "titulo_seo: Derecho internacional humanitario (DIH): qué es, qué protege\n",
+    "para": "titulo_seo: DIH: qué es el derecho internacional humanitario\n",
+    "motivo": "Plano: só as buscas pela sigla chegam perto da primeira página (\"dih significado\", \"dih traduccion\", posição 9). Sigla no começo, 48 caracteres."
+  },
+  {
+    "arquivo": "traducoes/es/dih.md",
+    "slug": "",
+    "campo": "",
+    "de": "descricao_seo: El derecho internacional humanitario limita los efectos de la guerra: qué protege, los Convenios de Ginebra, el CICR y por qué la Cruz Roja lo difunde.\n",
+    "para": "descricao_seo: DIH significa derecho internacional humanitario: las normas que limitan los efectos de la guerra. Qué protege, sus principios y los Convenios de Ginebra.\n",
+    "motivo": "Plano (resumo_novo)."
+  },
+  {
+    "arquivo": "traducoes/es/dih.md",
+    "slug": "",
+    "campo": "",
+    "de": "modificado: 2026-11-12T12:00:00-03:00\n",
+    "para": "modificado: 2026-12-01T12:00:00-03:00\n",
+    "motivo": "Abertura e título de seção novos: data de modificação. Pode sair, se o responsável preferir."
+  },
+  {
+    "arquivo": "traducoes/es/dih.md",
+    "slug": "",
+    "campo": "",
+    "de": "El **derecho internacional humanitario (DIH)** es el conjunto de normas que se aplica durante los conflictos armados. No discute",
+    "para": "**DIH** es la sigla de **derecho internacional humanitario**: el conjunto de normas que se aplica durante los conflictos armados y que, por razones humanitarias, trata de limitar sus efectos. Protege a quienes no combaten, como la población civil y el personal sanitario, y a quienes ya no combaten, como los heridos y los prisioneros. También limita las armas y los métodos de guerra. Su núcleo son los cuatro Convenios de Ginebra del 12 de agosto de 1949.\n\nEl DIH no discute",
+    "motivo": "Plano (abertura_nova, seção \"La respuesta corta\"): a sigla e a definição primeiro. O resto do parágrafo antigo (\"No discute...\", \"derecho de la guerra\") fica, logo abaixo. Conferido com curl em 01/12/2026 no PDF do CICR já citado em Fuentes (dih.es.pdf): \"un conjunto de normas que, por razones humanitarias, trata de limitar los efectos de los conflictos armados. Protege a las personas que no participan o que ya no participan en los combates y limita los medios y métodos de hacer la guerra\"; \"esencialmente contenido en los cuatro Convenios de Ginebra de 1949\". REVISÃO: \"No discute\" virou \"El DIH no discute\": com o parágrafo novo antes, o sujeito oculto ficava logo depois de \"Su núcleo son los cuatro Convenios\"."
+  },
+  {
+    "arquivo": "traducoes/es/dih.md",
+    "slug": "",
+    "campo": "",
+    "de": "## Distinción, proporcionalidad y precaución\n",
+    "para": "## Los principios del DIH: distinción, proporcionalidad y precaución\n",
+    "motivo": "Plano (acrescentar): o intertítulo passa a usar a palavra buscada (\"principios del dih\")."
+  }
+]

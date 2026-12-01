@@ -1,0 +1,74 @@
+[
+ {
+  "arquivo": "site/historia/index.html",
+  "slug": "",
+  "campo": "",
+  "de": "Hoje, a Filial forma os próprios voluntários, atua",
+  "para": "Hoje, a Filial <a href=\"/voluntariado/\">forma os próprios voluntários</a>, atua",
+  "motivo": "PÁGINA FEITA À MÃO (PAGINAS_MANUAIS de scripts/chat_widget.py e scripts/consentimento.py): o aplicador recusa todo .html fora a home, e a tarefa proíbe editar site/**/*.html. Fica para o agente principal decidir. Plano (links): /historia/ → /voluntariado/, âncora \"forma os próprios voluntários\". O link fica num p de .hv-corpo, que já tem estilo de link (vermelho, sublinhado)."
+ },
+ {
+  "arquivo": "site/historia/index.html",
+  "slug": "",
+  "campo": "",
+  "de": "em homenagem à Suíça, país de Henri Dunant, idealizador do Movimento",
+  "para": "em homenagem à Suíça, país de <a href=\"/noticias/henry-dunant-quem-foi-o-fundador-da-cruz-vermelha/\">Henri Dunant</a>, idealizador do Movimento",
+  "motivo": "PÁGINA FEITA À MÃO (PAGINAS_MANUAIS de scripts/chat_widget.py e scripts/consentimento.py): o aplicador recusa todo .html fora a home, e a tarefa proíbe editar site/**/*.html. Fica para o agente principal decidir. Plano (links, concorrente \"henry dunant\"): ligar a primeira ocorrência de \"Henri Dunant\" à matéria principal da busca (no ar, conferida em paginas.json)."
+ },
+ {
+  "arquivo": "site/historia/index.html",
+  "slug": "",
+  "campo": "",
+  "de": "em homenagem a Florence Nightingale e a Ana Nery (12 e 20 de maio)",
+  "para": "em homenagem a Florence Nightingale e a <a href=\"/noticias/ana-nery-quem-foi/\">Ana Nery</a> (12 e 20 de maio)",
+  "motivo": "PÁGINA FEITA À MÃO (PAGINAS_MANUAIS de scripts/chat_widget.py e scripts/consentimento.py): o aplicador recusa todo .html fora a home, e a tarefa proíbe editar site/**/*.html. Fica para o agente principal decidir. Plano (links, concorrente \"ana nery\"): primeira ocorrência de \"Ana Nery\" na página, para a matéria principal da busca (no ar)."
+ },
+ {
+  "arquivo": "site/historia/index.html",
+  "slug": "",
+  "campo": "",
+  "de": "foi professor da Escola de Enfermagem e diretor do Hospital da CVB",
+  "para": "foi professor da <a href=\"/noticias/escola-de-enfermagem-da-cruz-vermelha-no-rio-a-historia/\">Escola de Enfermagem</a> e diretor do Hospital da CVB",
+  "motivo": "PÁGINA FEITA À MÃO (PAGINAS_MANUAIS de scripts/chat_widget.py e scripts/consentimento.py): o aplicador recusa todo .html fora a home, e a tarefa proíbe editar site/**/*.html. Fica para o agente principal decidir. Plano (links, concorrente \"escola de enfermagem da cruz vermelha\"): na ficha do presidente Vivaldo Palma Lima Filho (article.hv-card dentro de .hv-corpo, com estilo de link), para a matéria principal da busca (no ar)."
+ },
+ {
+  "arquivo": "site/equipe.html",
+  "slug": "",
+  "campo": "",
+  "de": "filial forma os próprios voluntários, e há frentes para perfis diferentes.",
+  "para": "filial <a href=\"/voluntariado/\">forma os próprios voluntários</a>, e há frentes para perfis diferentes.",
+  "motivo": "PÁGINA FEITA À MÃO (PAGINAS_MANUAIS de scripts/chat_widget.py e scripts/consentimento.py): o aplicador recusa todo .html fora a home, e a tarefa proíbe editar site/**/*.html. Fica para o agente principal decidir. Plano (links): /equipe.html → /voluntariado/, âncora \"forma os próprios voluntários\" (revisor: era \"O voluntariado\"). Atenção: os links dentro de parágrafos de equipe.html não têm estilo próprio (a { color: inherit; text-decoration: none; }), como os que já existem ali (\"base legal\", \"formação de voluntários\"); o link novo também não vai se destacar."
+ },
+ {
+  "arquivo": "site/campanha-agasalho.html",
+  "slug": "",
+  "campo": "",
+  "de": "<title>Campanha do Agasalho | Cruz Vermelha Brasileira RJ</title>",
+  "para": "<title>Campanha do Agasalho: doe roupas na Cruz Vermelha do Rio</title>",
+  "motivo": "PÁGINA FEITA À MÃO (PAGINAS_MANUAIS de scripts/chat_widget.py e scripts/consentimento.py): o aplicador recusa todo .html fora a home, e a tarefa proíbe editar site/**/*.html. Fica para o agente principal decidir. Plano (/doe/, acrescentar): o título perde a forma curta \"Cruz Vermelha Brasileira RJ\" e passa a responder à busca de doação de roupas (56 caracteres)."
+ },
+ {
+  "arquivo": "site/campanha-agasalho.html",
+  "slug": "",
+  "campo": "",
+  "de": "<meta property=\"og:title\" content=\"Campanha do Agasalho | Cruz Vermelha Brasileira RJ\">",
+  "para": "<meta property=\"og:title\" content=\"Campanha do Agasalho: doe roupas na Cruz Vermelha do Rio\">",
+  "motivo": "PÁGINA FEITA À MÃO (PAGINAS_MANUAIS de scripts/chat_widget.py e scripts/consentimento.py): o aplicador recusa todo .html fora a home, e a tarefa proíbe editar site/**/*.html. Fica para o agente principal decidir. Plano (/doe/, acrescentar): o título perde a forma curta \"Cruz Vermelha Brasileira RJ\" e passa a responder à busca de doação de roupas (56 caracteres)."
+ },
+ {
+  "arquivo": "site/campanha-agasalho.html",
+  "slug": "",
+  "campo": "",
+  "de": "<meta name=\"twitter:title\" content=\"Campanha do Agasalho | Cruz Vermelha Brasileira RJ\">",
+  "para": "<meta name=\"twitter:title\" content=\"Campanha do Agasalho: doe roupas na Cruz Vermelha do Rio\">",
+  "motivo": "PÁGINA FEITA À MÃO (PAGINAS_MANUAIS de scripts/chat_widget.py e scripts/consentimento.py): o aplicador recusa todo .html fora a home, e a tarefa proíbe editar site/**/*.html. Fica para o agente principal decidir. Plano (/doe/, acrescentar): o título perde a forma curta \"Cruz Vermelha Brasileira RJ\" e passa a responder à busca de doação de roupas (56 caracteres)."
+ },
+ {
+  "arquivo": "site/campanha-agasalho.html",
+  "slug": "",
+  "campo": "",
+  "de": "é feita por PIX na <a href=",
+  "para": "é feita por PIX ou cartão na <a href=",
+  "motivo": "PÁGINA FEITA À MÃO (PAGINAS_MANUAIS de scripts/chat_widget.py e scripts/consentimento.py): o aplicador recusa todo .html fora a home, e a tarefa proíbe editar site/**/*.html. Fica para o agente principal decidir. Plano (/doe/ e concorrente da campanha): a página de doação aceita PIX e cartão (FAQ de scripts/gerar_doe.py)."
+ }
+]

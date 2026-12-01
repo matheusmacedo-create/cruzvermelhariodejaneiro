@@ -3,7 +3,7 @@ slug_pt: cicv-o-que-e-o-comite-internacional-da-cruz-vermelha
 grupo: noticia
 titulo: ICRC: what is the International Committee of the Red Cross
 titulo_seo: What is the ICRC? International Committee of the Red Cross
-linha_fina: Understand what the ICRC is, what it does and how it relates to the International Federation and to National Societies such as the Brazilian Red Cross.
+linha_fina: ICRC stands for International Committee of the Red Cross, founded in Geneva in 1863. What it does and how it differs from the IFRC and National Societies.
 publicado: 2026-10-16T15:15:50.878Z
 capa: fachada-da-sede-do-comite-internacional-da-cruz-vermelha-em.jpg
 capa_medidas: 1600x1060
@@ -17,7 +17,7 @@ The ICRC is the International Committee of the Red Cross, an impartial, neutral 
 
 On 24 June 1859, the Swiss businessman Henry Dunant witnessed the aftermath of the Battle of Solferino, in northern Italy, and helped organise relief for the wounded with the support of local people. In 1862 he published *A Memory of Solferino*, with two proposals: train relief volunteers in peacetime, and create an international agreement to protect their work.
 
-The ICRC was founded in Geneva on 17 February 1863 by Dunant and four other citizens. In 1864, the first Geneva Convention turned those ideas into a treaty and became the basis of modern international humanitarian law. The volunteer groups Dunant proposed gave rise to the first National Societies. The full story is in [who founded the Red Cross](/en/who-founded-the-red-cross/).
+The ICRC was founded in Geneva on 17 February 1863 by Dunant and four other citizens. In 1864, the first Geneva Convention turned those ideas into a treaty and became the basis of modern [international humanitarian law](/en/international-humanitarian-law/). The volunteer groups Dunant proposed gave rise to the first National Societies. The full story is in [who founded the Red Cross](/en/who-founded-the-red-cross/).
 
 ## What the ICRC does
 

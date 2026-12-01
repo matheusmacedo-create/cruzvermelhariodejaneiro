@@ -475,7 +475,7 @@ def main() -> int:
             .replace("@@GA4@@", partes["ga4"]).replace("@@PIXEL@@", partes["pixel"])
             .replace("@@HEADER@@", header).replace("@@FOOTER@@", partes["footer"]).replace("@@MENU_JS@@", partes["menu_js"])
             .replace("@@CHAT@@", chat_widget.tags())
-            .replace("@@H1@@", esc(H1)).replace("@@LEAD@@", "Em menos de um minuto, por PIX ou cartão. Sua doação sustenta a formação de voluntários, a capacitação em primeiros socorros e as ações humanitárias no estado do Rio.")
+            .replace("@@H1@@", esc(H1)).replace("@@LEAD@@", "Em menos de um minuto, por PIX ou cartão, a partir de R$ 5 (no cartão, também todo mês). Sua doação sustenta a formação de voluntários, a capacitação em primeiros socorros e as ações humanitárias no estado do Rio. Roupas de frio, cobertores e calçados vão para a <a href=\"/campanha-agasalho.html\" style=\"color:var(--red);text-decoration:underline;text-underline-offset:3px\">Campanha do Agasalho</a>, na sede.")
             .replace("@@CARTAO@@", CARTAO.replace("@@VALORES@@", valores))
             .replace("@@CONFIANCA@@", confianca).replace("@@IMPACTO@@", impacto)
             .replace("@@DADOS@@", dados).replace("@@PASSOS@@", passos).replace("@@FAQ@@", faq_html))

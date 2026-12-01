@@ -1,10 +1,10 @@
 ---
 titulo: What Is International Humanitarian Law? The Rules of War, Explained
-titulo_seo: What Is International Humanitarian Law (IHL)? Plain Guide
+titulo_seo: International Humanitarian Law (IHL): Rules and Principles
 linha_fina: International humanitarian law is the set of rules that limits the effects of war. Here is what it protects, how the Geneva Conventions and their Protocols work, the three principles behind every attack, and why the Red Cross helps spread it.
-descricao_seo: International humanitarian law is the set of rules that limits the effects of war: what it protects, the Geneva Conventions and the three core principles.
+descricao_seo: International humanitarian law (IHL) is the set of rules that limits the effects of war: who it protects, its core principles and the Geneva Conventions.
 publicado: 2026-11-12T12:00:00-03:00
-modificado: 2026-11-12T12:00:00-03:00
+modificado: 2026-12-01T12:00:00-03:00
 ---
 ## The short answer
 
@@ -69,7 +69,7 @@ Protocol I states one of the central ideas of IHL in a single line:
 
 > "In any armed conflict, the right of the Parties to the conflict to choose methods or means of warfare is not unlimited."
 
-## Distinction, proportionality and precaution
+## The core principles of IHL: distinction, proportionality and precaution
 
 According to the ICRC, the conduct of hostilities rests on three principles:
 
@@ -82,6 +82,10 @@ Weapons and methods that cause unnecessary suffering are prohibited.
 ## IHL and human rights
 
 IHL is not the same as human rights law, but the two work together. Human rights law applies in peace and in war. IHL applies only in armed conflict, and it binds every side equally, no matter who started the fighting. Both protect human life and dignity.
+
+## Treaties and customary IHL
+
+IHL is not written only in treaties. According to the ICRC, IHL is part of public international law, which is made up mainly of treaties, customary international law and general principles of law. [Customary international humanitarian law](https://www.icrc.org/en/law-and-policy/customary-ihl) consists of rules that come from "a general practice accepted as law". These rules exist independently of treaties and fill gaps that treaties leave. The ICRC keeps a database of these rules and updates it periodically with new practice.
 
 ## The emblems: red cross, red crescent, red crystal
 
@@ -141,6 +145,7 @@ The Brazilian Red Cross Rio de Janeiro Branch is a non-profit association, part 
 ## Sources
 
 - [ICRC, "What is international humanitarian law?"](https://www.icrc.org/en/document/what-international-humanitarian-law)
+- [ICRC, "Customary IHL"](https://www.icrc.org/en/law-and-policy/customary-ihl)
 - [ICRC, "The Geneva Conventions and their commentaries"](https://www.icrc.org/en/law-and-policy/geneva-conventions-and-their-commentaries)
 - [ICRC IHL Databases, Geneva Convention I (1949), Common Article 3](https://ihl-databases.icrc.org/en/ihl-treaties/gci-1949/article-3)
 - [ICRC IHL Databases, Additional Protocol I (1977), Article 35](https://ihl-databases.icrc.org/en/ihl-treaties/api-1977/article-35)

@@ -39,7 +39,7 @@ API = "/matricula-cursos-presenciais/api/voluntarios.php"
 # A mesma imagem de compartilhamento das páginas institucionais (gerar_institucional.py).
 IMAGEM_OG = f"{ORIGEM}/assets/otim/og-home.jpg"
 
-TITULO = "Cadastro de voluntário – Cruz Vermelha RJ"
+TITULO = "Cadastro de voluntário da Cruz Vermelha no Rio"
 H1 = "Quero ser voluntário da Cruz Vermelha no Rio"
 DESCRICAO = ("Cadastre-se como voluntário da Cruz Vermelha Brasileira Rio de Janeiro: "
              "entrevista, curso básico de formação (gratuito) e termo de adesão. A partir de 18 anos.")
@@ -365,7 +365,7 @@ def formulario() -> str:
              dica="Onde você já atuou, por quanto tempo e o que fazia. Se ainda não teve, escreva \"nenhuma\"."),
         area("habilidades", "Habilidades que você quer colocar à disposição", obrigatorio=True, atributos='minlength="3" maxlength="1000"',
              dica="Idiomas, fotografia, informática, direção, organização de eventos, o que vier à cabeça."),
-        selecao("como_conheceu", "Como você conheceu a Cruz Vermelha RJ?", COMO_CONHECEU, obrigatorio=True),
+        selecao("como_conheceu", "Como você conheceu a Cruz Vermelha Brasileira Rio de Janeiro?", COMO_CONHECEU, obrigatorio=True),
     ]) + "</div>")
     # Selfie obrigatória (27/10/2026; nasceu opcional no mesmo dia): só para a equipe reconhecer a pessoa na entrevista e no CBFI. Sem JavaScript vai como
     # arquivo (o formulário é multipart); com ele, cadastro.js reduz a foto no navegador e manda junto do JSON.
@@ -381,7 +381,7 @@ def formulario() -> str:
     consentimentos = cartao("vc-consentimentos", "Consentimentos", "", '<div class="vc-grade">' + "".join([
         caixa_unica("consentimento",
                     'Li e aceito a <a href="/privacidade/#voluntariado" target="_blank" rel="noopener">Política de Privacidade<span class="vc-sr"> (abre em nova aba)</span></a>, '
-                    "que explica como a Cruz Vermelha RJ usa os dados deste cadastro.", obrigatorio=True),
+                    "que explica como a Cruz Vermelha Brasileira Rio de Janeiro usa os dados deste cadastro.", obrigatorio=True),
         caixa_unica("aceita_contato", "Aceito receber contato por e-mail e telefone sobre o meu cadastro.", obrigatorio=False),
         caixa_unica("veracidade", "Declaro que as informações são verdadeiras.", obrigatorio=True),
     ]) + "</div>")
@@ -509,7 +509,7 @@ def main() -> int:
 
     <section class="vc-rodape-pagina" aria-label="Mais sobre o voluntariado">
       <div class="wrap">
-        <p>Ainda em dúvida? <a href="/voluntariado/">Conheça o programa de voluntariado</a> e veja como a Cruz Vermelha RJ trata os seus dados na <a href="/privacidade/">Política de Privacidade</a>.</p>
+        <p>Ainda em dúvida? <a href="/voluntariado/">Conheça o programa de voluntariado</a> e veja como a Cruz Vermelha Brasileira Rio de Janeiro trata os seus dados na <a href="/privacidade/">Política de Privacidade</a>.</p>
       </div>
     </section>
   </main>

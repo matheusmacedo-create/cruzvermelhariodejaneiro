@@ -2,8 +2,8 @@
 slug_pt: henry-dunant-quem-foi-o-fundador-da-cruz-vermelha
 grupo: noticia
 titulo: Henry Dunant: who was the founder of the Red Cross
-titulo_seo: Henry Dunant: who founded the Red Cross
-linha_fina: Find out who Henry Dunant was, the Swiss businessman who proposed organised humanitarian aid, helped found the ICRC and received the first Nobel Peace Prize.
+titulo_seo: Henry Dunant (1828–1910): Life, Solferino and the Red Cross
+linha_fina: Henry Dunant (1828–1910), the Swiss businessman who saw Solferino, co-founded the ICRC in Geneva in 1863 and won the first Nobel Peace Prize, in 1901.
 publicado: 2026-10-17T17:59:47.914Z
 capa: henry-dunant-quem-foi-o-fundador-da-cruz-vermelha-1.jpg
 capa_medidas: 1536x864
@@ -11,7 +11,7 @@ capa_alt: A wooden desk by a window overlooking Lake Geneva, with an oil lamp, a
 capa_legenda: 
 capa_credito: 
 ---
-Henry Dunant was a Swiss businessman, born in Geneva, known as the father of the Red Cross. In 1859, he helped care for the wounded in northern Italy and then came to argue that humanitarian relief should be organised in advance and protected by an agreement among nations. His ideas led to the creation of the International Committee of the Red Cross and to the first Geneva Convention.
+Henry Dunant (1828–1910) was a Swiss businessman from Geneva, known as the father of the Red Cross. On 24 June 1859, after the Battle of Solferino, in northern Italy, he saw some 40,000 soldiers lying dead or wounded and organised local people to care for them. His book *A Memory of Solferino* (1862) led to the International Committee of the Red Cross, founded in Geneva on 17 February 1863 by Dunant and four other citizens, and to the first Geneva Convention, in 1864. In 1901 he received the first Nobel Peace Prize.
 
 ## Who was Henry Dunant
 
@@ -21,7 +21,7 @@ At the same time, Dunant was building a career as a businessman. It was on a bus
 
 ## What happened in 1859
 
-On 24 June 1859, Dunant arrived in northern Italy on the same day as the Battle of Solferino. According to the ICRC, thousands of people were wounded and the available medical services were not enough. Dunant helped organise relief for the wounded, with the support of the local population.
+On 24 June 1859, Dunant arrived in northern Italy on the same day as the Battle of Solferino. According to the ICRC, some 40,000 soldiers lay dead or wounded, and the available medical services were not enough. Dunant helped organise relief for the wounded, with the support of the local population.
 
 From that moment on, according to the ICRC, his business and other interests took second place. He wanted to find a way to prevent, or at least reduce, such suffering in the future.
 
@@ -36,9 +36,9 @@ The proposal was received with enthusiasm. Dunant travelled to several European 
 
 ## How the ICRC was born
 
-The International Committee of the Red Cross was created in Geneva on 17 February 1863. Dunant and four other citizens of Geneva were among its founders. In 1864, the first Geneva Convention turned the ideas in the book into a treaty and became the foundation of modern International Humanitarian Law. To understand what the Committee does today and how it relates to the National Societies, read the article on the [International Committee of the Red Cross (ICRC)](/noticias/cicv-o-que-e-o-comite-internacional-da-cruz-vermelha/) (in Portuguese).
+The International Committee of the Red Cross was created in Geneva on 17 February 1863. Dunant and four other citizens of Geneva were among its founders. In 1864, the first Geneva Convention turned the ideas in the book into a treaty and became the foundation of modern [International Humanitarian Law](/en/international-humanitarian-law/). To understand what the Committee does today and how it relates to the National Societies, read the article on the [International Committee of the Red Cross (ICRC)](/en/news/icrc-what-is-the-international-committee-of-the-red-cross/).
 
-This is why Dunant is called the founder, or father, of the Red Cross: the idea that brought people together was his, the book that spread it was his, and so was the initial impetus for the Committee. Building the Committee and the treaty, however, was collective work.
+This is why Dunant is called the [founder, or father, of the Red Cross](/en/who-founded-the-red-cross/): the idea that brought people together was his, the book that spread it was his, and so was the initial impetus for the Committee. Building the Committee and the treaty, however, was collective work.
 
 ## His last years and the Nobel Peace Prize
 

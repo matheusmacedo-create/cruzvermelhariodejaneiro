@@ -117,6 +117,27 @@ as três telas do checkout (`noindex`) e a API; e `/verificar/`, escondida de pr
    o sitemap da escola.
 3. Publicar no Instagram/Facebook e na bio o atalho `cruzvermelhariodejaneiro.org/escola`.
 
+## Links internos e fila de atualização de SEO (01/12/2026, NÃO publicado)
+
+Pedido do responsável depois de um vídeo de dicas de SEO: para cada busca, uma página principal e as outras apontando
+para ela; atualizar as páginas que já aparecem nas posições 5 a 15 em vez de só escrever novas; resposta nas primeiras
+100 palavras; número com fonte no lugar de frase vaga. Tudo em [`docs/seo-links-internos-2026-11.md`](docs/seo-links-internos-2026-11.md)
+(o mapa de 79 páginas principais, o motivo de cada uma e as decisões pendentes) e em `docs/seo-atualizacoes/2026-12/`
+(planos revisados, listas de edição aplicadas aqui, os 55 pacotes das matérias e a [fila](docs/seo-atualizacoes/2026-12/fila-das-materias.md)).
+
+- **Neste repositório**: 185 edições em `site/institucional.json` (17 títulos novos, sem "– Cruz Vermelha RJ"),
+  traduções (`traducoes/en`, `traducoes/es`), home e FAQ da home, matrícula (topo com cursos, horas, local, preço e
+  certificado: pede o OK do responsável, porque troca a cópia da escola decidida em 08/10), cadastro de voluntário,
+  `/doe/`, história, equipe e Campanha do Agasalho. Todas as páginas geradas de novo na ordem abaixo. Lista:
+  `scripts/publicacao-seo-links-e-atualizacoes.txt` (cabeçalho com o que decidir antes e o que foi conferido).
+- **No Palácio** (branch `claude/focused-dirac-y6zdfe` da Redação): a regra de links automáticos no texto das matérias
+  (`lib/site/links-de-assunto.ts`), a troca dos endereços oficiais que mudaram (SAMU 192 e "Saiba como agir" do MDR,
+  404 em 22 matérias), três editorias corrigidas e a importação "atualizar" para matérias cujo pacote não guarda o
+  endereço. Chega às matérias no ar com o merge e o "Regerar as páginas das notícias"; os pacotes entram pela
+  importação, em Publicações.
+- Os títulos de 22 páginas institucionais ainda terminam em "– Cruz Vermelha RJ": a troca espera a decisão do
+  responsável.
+
 ## Checkout reformulado para converter mais (publicado em 24/11/2026)
 
 De cerca de 290 pessoas que chegaram ao checkout em 27/10 a 24/11/2026, 50 começaram a preencher, 33 enviaram e 24

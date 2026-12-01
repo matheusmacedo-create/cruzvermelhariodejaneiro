@@ -122,6 +122,9 @@ GARANTIA_7_DIAS = ("Você pode desistir em até 7 dias corridos, contados do pag
 ORDEM_EXIBICAO = ["primeiros-socorros-basico", "suporte-basico-de-vida", "primeiros-socorros-lei-lucas",
                   "puncao-venosa", "curativos-e-tratamento-de-feridas", "bombeiro-civil", "cuidador-de-idosos"]
 NOME_CURTO = {"primeiros-socorros-lei-lucas": "Primeiros Socorros Lei Lucas", "cuidador-de-idosos": "Cuidador de Idosos"}
+# Cursos citados no texto do topo do modo geral, com a carga horária do cursos.json (plano de SEO de 01/12/2026: a página
+# abre dizendo o que é, quanto dura, onde é e quanto custa). Curso que sair do catálogo sai do texto sozinho.
+CURSOS_DO_TOPO = ["primeiros-socorros-basico", "suporte-basico-de-vida", "bombeiro-civil", "cuidador-de-idosos"]
 # Descrição curta de cada curso, literal da escola (spec 1.5): linha sob o título do card e linha de apoio da ficha.
 BENEFICIO = {
     "primeiros-socorros-basico": "(+Lei Lucas)",
@@ -255,7 +258,7 @@ CERT_DESTAQUE = "primeiros-socorros-basico"  # o certificado de exemplo da seç�
 # O mesmo conteúdo de /quem-somos/#como-nos-financiamos (site/institucional.json), sem número novo: a política do Ad
 # Grants aceita venda limitada se a página disser como a receita sustenta a ONG. Vai perto do topo (modo geral), junto
 # do Investimento de cada curso, no "Quem somos" da escola e no rodapé. Sem as palavras da trava (PALAVRAS_PROIBIDAS).
-SUSTENTA_TITULO = "Como esta escola sustenta a Cruz Vermelha RJ"
+SUSTENTA_TITULO = "Como esta escola sustenta a Cruz Vermelha Brasileira Rio de Janeiro"
 SUSTENTA_URL = "/quem-somos/#como-nos-financiamos"
 SUSTENTA_TEXTO = ("Os cursos são vendidos pela Escola de Educação e Saúde, a O-CVB Filial Rio de Janeiro Ensino Ltda (CNPJ "
                   "67.733.551/0001-35), empresa ligada à Cruz Vermelha Brasileira – Filial do Estado do Rio de Janeiro "
@@ -1061,7 +1064,7 @@ CSS_PAGINA = """
     @media (max-width: 380px) {
       .v-faixa-curta { display: none; }
       .v-faixa-mini { display: inline; }
-      .v-faixa-topo a { white-space: nowrap; }
+      .v-faixa-topo a { white-space: nowrap; letter-spacing: .02em; }
     }
     @media (max-width: 360px) {
       .v-cab-barra { gap: 10px; }
@@ -2150,7 +2153,7 @@ def main() -> int:
         FAQ_GERAL.append(("Posso parcelar?", faq4, esc(faq4) + f' <span class="v-inv-exemplo" data-exemplo="{exemplo}"></span>'))
     FAQ_GERAL += [
         item_faq("Onde acontecem as aulas?",
-                 "Na sede da Cruz Vermelha Brasileira do Rio de Janeiro: Praça da Cruz Vermelha, 10, Centro. As orientações da turma "
+                 "Na sede da Cruz Vermelha Brasileira Rio de Janeiro: Praça da Cruz Vermelha, 10, Centro. As orientações da turma "
                  "chegam por e-mail antes da primeira aula."),
         item_faq("Preciso criar conta?",
                  "Não. Você preenche nome, CPF, e-mail e telefone celular e paga. Se você ainda não tem conta na área do aluno, no site "
@@ -2219,11 +2222,11 @@ def main() -> int:
     nav = "".join(f'<li><a href="#{a.split("|")[0]}" data-alvo="{a}">{rotulos(g, c)}</a></li>' for a, g, c in nav_itens)
     menu_itens = "".join(f'<li><a href="#{a.split("|")[0]}" data-alvo="{a}"><small>0{i}</small>{rotulos(g, c)}</a></li>'
                          for i, (a, g, c) in enumerate(nav_itens, 1))
-    menu_itens += '<li><a href="/"><small>05</small>Site da Cruz Vermelha RJ</a></li>'
+    menu_itens += '<li><a href="/"><small>05</small>Site da Cruz Vermelha Brasileira Rio de Janeiro</a></li>'
     faixa_topo = f'''
   <div class="v-faixa-topo">
     <div class="v-wrap">
-      <a href="/"><span class="v-faixa-longa">Cruz Vermelha Brasileira · Filial do Estado do Rio de Janeiro</span><span class="v-faixa-curta">Cruz Vermelha Brasileira · Rio de Janeiro</span><span class="v-faixa-mini">Cruz Vermelha RJ</span>{SVG["externo"]}</a>
+      <a href="/"><span class="v-faixa-longa">Cruz Vermelha Brasileira · Filial do Estado do Rio de Janeiro</span><span class="v-faixa-curta">Cruz Vermelha Brasileira · Rio de Janeiro</span><span class="v-faixa-mini">Cruz Vermelha Brasileira Rio de Janeiro</span>{SVG["externo"]}</a>
       <p>Praça da Cruz Vermelha, 10 · Centro · Rio de Janeiro</p>
     </div>
   </div>'''
@@ -2271,14 +2274,15 @@ def main() -> int:
     hero_cartao = f'''
         <div class="v-hero-cartao">{"".join(destaques_topo)}
         </div>''' if destaques_topo else ""
+    topo_cursos = ", ".join(f'{NOME_CURTO.get(s, cursos[s]["nome"])} ({cursos[s]["carga_horaria"]})' for s in CURSOS_DO_TOPO if s in cursos)
     hero = f'''
     <section class="v-hero v-escuro-fundo v-so-geral" aria-labelledby="v-titulo" data-secao="topo">
       {foto_topo()}
       <div class="v-hero-grade">
         <div class="v-hero-texto">
           <p class="v-olho">Formação presencial no Rio de Janeiro</p>
-          <h1 class="v-hero-h1" id="v-titulo" tabindex="-1">Capacitação que prepara para&nbsp;<em class="v-vermelho">agir.</em></h1>
-          <p class="v-hero-lead">Cursos presenciais da Escola de Educação e Saúde, empresa ligada à Cruz Vermelha Brasileira do Rio de Janeiro. Formação prática, responsabilidade e conhecimento para situações que exigem preparo.</p>
+          <h1 class="v-hero-h1" id="v-titulo" tabindex="-1">Cursos presenciais no&nbsp;<em class="v-vermelho">Centro do Rio</em></h1>
+          <p class="v-hero-lead">{esc(topo_cursos)} e outros: cursos pagos da Escola de Educação e Saúde, empresa ligada à Cruz Vermelha Brasileira Rio de Janeiro. Aulas na sede, na Praça da Cruz Vermelha, 10, Centro do Rio. Total à vista a partir de {menor_total}, já com a inscrição de {taxa}. {parc("PIX ou cartão, à vista ou parcelado.", "PIX ou cartão, à vista.")} Certificado da escola ao concluir os requisitos do curso.</p>
           <div class="v-hero-acoes">
             <a class="v-btn v-btn-vermelho v-btn-grande" href="#cursos">Ver cursos disponíveis {SVG["seta"]}</a>
             <a class="v-btn v-btn-contorno-branco v-btn-grande" href="#escola">Conheça a Escola</a>
@@ -2308,7 +2312,7 @@ def main() -> int:
     <section class="v-destaques v-so-geral" aria-label="Destaques da Escola" data-secao="destaques">
       <div class="v-wrap">
         <ul>
-          <li><h2>{SVG["predio"]}Formação presencial</h2><p>Aulas práticas na sede da Cruz Vermelha Brasileira do Rio de Janeiro.</p></li>
+          <li><h2>{SVG["predio"]}Formação presencial</h2><p>Aulas práticas na sede, na Praça da Cruz Vermelha, 10, Centro do Rio.</p></li>
           <li><h2>{SVG["medalha"]}Certificação</h2><p>Certificado da Escola de Educação e Saúde ao concluir os requisitos do curso.</p></li>
           <li><h2>{SVG["calendario"]}Turmas e datas</h2><p>Veja as turmas abertas e as datas antes de fazer sua inscrição.</p></li>
           <li><h2>{SVG["chat"]}Atendimento humano</h2><p>A secretaria orienta pelo <a href="#chat" data-abrir-chat data-assunto="matricula" data-local="destaques">chat</a> e por e-mail, do primeiro contato à aula.</p></li>
@@ -2774,7 +2778,7 @@ def main() -> int:
       <div class="v-rodape-marca">
         <a class="v-marca" href="/matricula-cursos-presenciais/" data-voltar="">{marca}</a>
         <p>Capacitação presencial para quem quer cuidar, prevenir e agir com responsabilidade.</p>
-        <a class="v-selo-link" href="/"><span class="v-cruz">{SVG["cruz"]}</span>Site da Cruz Vermelha RJ {SVG["externo"]}</a>
+        <a class="v-selo-link" href="/"><span class="v-cruz">{SVG["cruz"]}</span>Cruz Vermelha Brasileira Rio de Janeiro {SVG["externo"]}</a>
       </div>
       <nav aria-label="Rodapé">
         <p class="v-rodape-titulo">Navegação</p>
@@ -2787,7 +2791,7 @@ def main() -> int:
         </ul>
       </nav>
       <nav aria-label="Cruz Vermelha Brasileira Rio de Janeiro">
-        <p class="v-rodape-titulo">Cruz Vermelha RJ</p>
+        <p class="v-rodape-titulo">Cruz Vermelha Brasileira Rio de Janeiro</p>
         <ul class="v-rodape-lista">
           <li><a href="/">Site da filial</a></li>
           <li><a href="{SUSTENTA_URL}">Como a escola sustenta a filial</a></li>
@@ -2953,8 +2957,8 @@ def main() -> int:
           .replace("__API_PARCELAS__", json.dumps(API_PARCELAS))
           .replace("__INFO_PRAZO__", JS_INFO_PRAZO if parcelado else "").replace("__JS_PRAZO__", JS_PRAZO if parcelado else JS_PRAZO_DESLIGADO)
           .replace("__EXEMPLO__", json.dumps(exemplo)))
-    descricao = (f"Primeiros socorros, bombeiro civil, cuidador de idosos e mais, com certificado da escola. Total à vista a "
-                 f"partir de {menor_total}, já com a taxa de inscrição.")
+    descricao = (f"Cursos presenciais no Centro do Rio: primeiros socorros, bombeiro civil, cuidador de idosos e mais. Certificado "
+                 f"da escola. A partir de {menor_total}, com a inscrição.")
 
     pagina = f"""<!DOCTYPE html>
 <html lang="pt-BR">

@@ -1,0 +1,298 @@
+[
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "lei-lucas-para-escolas",
+  "campo": "titulo_seo",
+  "de": "Lei Lucas para escolas: guia e kit grátis – Cruz Vermelha RJ",
+  "para": "Lei Lucas nas escolas: o que a lei exige e kit grátis",
+  "motivo": "Plano (cursos-e-profissoes): a página passa a ser a principal de \"lei lucas\"; título com a busca no começo, kit grátis mantido e sem o nome curto."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "lei-lucas-para-escolas",
+  "campo": "notas_internas",
+  "de": "CRIADA 11/11/2026 (Claude, pedido do responsável: alca",
+  "para": "SEO 01/12/2026 (plano de SEO revisado, pedido do responsável): titulo_seo trocado por \"Lei Lucas nas escolas: o que a lei exige e kit grátis\", sem o nome curto. A página é a principal da busca \"lei lucas\" e recebe das matérias do Palácio os links automáticos com \"Lei Lucas\". CRIADA 11/11/2026 (Claude, pedido do responsável: alca",
+  "motivo": "Registro interno da mudança (notas_internas nunca vão ao ar)."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "cursos-gratuitos",
+  "campo": "titulo_seo",
+  "de": "Formação de voluntários – Cruz Vermelha RJ",
+  "para": "Curso gratuito da Cruz Vermelha no Rio: só para voluntários",
+  "motivo": "Plano (paginas-que-pedem-acao, prioridade 1): o título não tinha \"curso gratuito\", e a matrícula levava esses cliques. A resposta vai no próprio título (\"só para voluntários\"), para não prometer o que não existe. PEDE O OK DO MATHEUS: ele tirou \"cursos gratuitos\" do título em 11/10/2026."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "cursos-gratuitos",
+  "campo": "descricao_seo",
+  "de": "A formação gratuita da Cruz Vermelha no Rio é só para voluntários: cadastro, ficha de entrevista e o CBFI, com quatro turmas por ano. Não há curso aberto.",
+  "para": "Na Cruz Vermelha Brasileira Rio de Janeiro não há curso gratuito aberto ao público. A formação gratuita é só para voluntários: cadastro, entrevista e CBFI.",
+  "motivo": "Plano: descrição que responde à busca \"cruz vermelha cursos gratuitos\" já na primeira frase, com o nome completo."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "cursos-gratuitos",
+  "campo": "secoes.0.html",
+  "de": "Por isso tem seleção e turmas poucas por ano.",
+  "para": "Por isso tem seleção, e o CBFI abre só quatro vezes por ano.",
+  "motivo": "Plano (números): frase vaga trocada por número que já está na página (lead: \"o CBFI, que abre quatro vezes por ano\"; quadro: \"O CBFI abre quatro vezes por ano\"). Escrito como \"o CBFI abre\" porque as formações internas vêm depois e não têm número."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "cursos-gratuitos",
+  "campo": "secoes.0.html",
+  "de": "Se você quer um curso de primeiros socorros com data marcada",
+  "para": "Se você quer um <a href=\"/curso-de-primeiros-socorros/\">curso de primeiros socorros</a> com data marcada",
+  "motivo": "Plano (links): liga para o guia, que explica onde há curso gratuito de verdade fora da filial e como escolher."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "cursos-gratuitos",
+  "campo": "secoes.1.html",
+  "de": "<a href=\"/cbfi/\">veja como participar</a>",
+  "para": "<a href=\"/cbfi/\">veja como participar do CBFI</a>",
+  "motivo": "Plano (concorrente /cbfi/): manter o link para /cbfi/ com \"CBFI\" no texto da âncora, como em /voluntariado/. Revisor: o link está dentro de <span data-cbfi=\"ate\">; gerar depois de 28/11 tira o bloco inteiro, então a âncora só aparece quando o scripts/cbfi.py tiver turma nova."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "cursos-gratuitos",
+  "campo": "perguntas.0.pergunta",
+  "de": "A Cruz Vermelha RJ tem",
+  "para": "A Cruz Vermelha Brasileira Rio de Janeiro tem",
+  "motivo": "Plano: pergunta com o nome oficial, mantendo \"aberto ao público\", que é a resposta."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "cursos-gratuitos",
+  "campo": "atualizado",
+  "de": "2026-10-15",
+  "para": "2026-12-01",
+  "motivo": "Texto visível mudou (frase do CBFI e pergunta 1): a data \"Atualizado em\" acompanha, como nas mudanças anteriores."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "cursos-gratuitos",
+  "campo": "notas_internas",
+  "de": "REESCRITA (11/10/2026, pedido do responsável): a págin",
+  "para": "SEO 01/12/2026 (plano de SEO revisado, pedido do responsável): o titulo_seo volta a ter \"curso gratuito\", mas com a resposta no próprio título (\"só para voluntários\"), para não prometer o que não existe, que foi o motivo da troca de 11/10/2026. Confirmar com o o responsável. H1, menu e olho continuam \"Formação de voluntários\". Descrição nova; \"turmas poucas por ano\" virou \"o CBFI abre só quatro vezes por ano\"; \"curso de primeiros socorros\" liga para o guia /curso-de-primeiros-socorros/; a âncora do /cbfi/ ganhou \"CBFI\" (ela fica no bloco data-cbfi da turma de 28/11, que o gerador tira depois dessa data: só volta a aparecer com turma nova em scripts/cbfi.py, e até lá a página gerada fica sem link para /cbfi/); a pergunta 1 usa o nome completo. REESCRITA (11/10/2026, pedido do responsável): a págin",
+  "motivo": "Registro interno da mudança. Revisor: a nota avisa que a âncora do /cbfi/ só aparece com turma nova no scripts/cbfi.py."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "guia-do-bombeiro-civil",
+  "campo": "titulo_seo",
+  "de": "Bombeiro civil no RJ: curso e homologação – Cruz Vermelha RJ",
+  "para": "Bombeiro civil no RJ: o passo a passo do curso ao trabalho",
+  "motivo": "Plano: com o guia nacional /curso-de-bombeiro-civil/ no ar, este fica com o caminho no Rio. Sai \"homologação\", que o Google prefere mostrar na matéria do Palácio (1.019 aparições contra 24), e sai o nome curto."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "guia-do-bombeiro-civil",
+  "campo": "notas_internas",
+  "de": "CRIADA 12/11/2026 (Claude, pedido do responsável): gui",
+  "para": "SEO 01/12/2026 (plano de SEO revisado, pedido do responsável): titulo_seo sem \"homologação\", de propósito, para não disputar \"homologação bombeiro civil\" com a matéria do Palácio, que o Google prefere. Esta página fica com o passo a passo no Rio; o guia nacional é /curso-de-bombeiro-civil/. Manter o link para a matéria da homologação. CRIADA 12/11/2026 (Claude, pedido do responsável): gui",
+  "motivo": "Registro interno da mudança, para ninguém pôr \"homologação\" de volta no título."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "cuidador-de-idosos",
+  "campo": "titulo_seo",
+  "de": "Guia do cuidador de idosos: rotina diária – Cruz Vermelha RJ",
+  "para": "Como cuidar de idoso em casa: guia do cuidador",
+  "motivo": "Plano: fica com o cuidado em casa, na forma que as pessoas buscam, e deixa \"cuidador de idosos\" para o guia da profissão e o do curso. Sai o nome curto."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "cuidador-de-idosos",
+  "campo": "secoes.3.html",
+  "de": "Uma queda pode causar fratura e tirar",
+  "para": "Uma queda pode causar <a href=\"/noticias/suspeita-de-fratura-o-que-fazer/\">fratura</a> e tirar",
+  "motivo": "Plano (links): liga \"fratura\" para a matéria principal do assunto (Fratura: o que fazer na suspeita até o socorro chegar, publicada). A frase já tem a fonte do Ministério da Saúde."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "cuidador-de-idosos",
+  "campo": "notas_internas",
+  "de": "CRIADA 12/11/2026 (Claude, pedido do responsável): gui",
+  "para": "SEO 01/12/2026 (plano de SEO revisado, pedido do responsável): titulo_seo \"Como cuidar de idoso em casa: guia do cuidador\", para ficar com o cuidado em casa e não disputar \"cuidador de idosos\" com /profissao-cuidador-de-idosos/ e /curso-de-cuidador-de-idosos/. \"fratura\" passou a ligar para /noticias/suspeita-de-fratura-o-que-fazer/. CRIADA 12/11/2026 (Claude, pedido do responsável): gui",
+  "motivo": "Registro interno da mudança."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "curso-de-bombeiro-civil",
+  "campo": "secoes.3.html",
+  "de": "e a turma precisa ser homologada pelo CBMERJ (item 5.1.1)",
+  "para": "e a turma precisa ser <a href=\"/noticias/homologacao-de-bombeiro-civil-no-cbmerj-como-funciona/\">homologada pelo CBMERJ</a> (item 5.1.1)",
+  "motivo": "Plano (links e concorrente): liga \"homologada pelo CBMERJ\" para a matéria principal da busca \"homologação bombeiro civil\"."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "curso-de-bombeiro-civil",
+  "campo": "secoes.3.html",
+  "de": "<li>Curso de formação de bombeiro civil, nível básico: no mínimo <strong>80",
+  "para": "<li><a href=\"/noticias/curso-de-bombeiro-civil-o-que-faz-e-como-se-formar/\">Curso de formação de bombeiro civil</a>, nível básico: no mínimo <strong>80",
+  "motivo": "Plano (links e concorrente): no exemplo do Rio, liga \"Curso de formação de bombeiro civil\" para a matéria principal de \"quanto tempo dura o curso de bombeiro civil\"."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "brigada-de-incendio",
+  "campo": "secoes.5.html",
+  "de": "o profissional precisa de homologação no CBMERJ (",
+  "para": "o profissional precisa de <a href=\"/noticias/homologacao-de-bombeiro-civil-no-cbmerj-como-funciona/\">homologação no CBMERJ</a> (",
+  "motivo": "Plano (links): liga \"homologação no CBMERJ\" para a matéria principal da busca. A seção da diferença continua curta."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "empresas-e-orgaos-publicos",
+  "campo": "secoes.1.html",
+  "de": "para quem vai atuar como bombeiro civil.",
+  "para": "para quem vai <a href=\"/curso-de-bombeiro-civil/\">atuar como bombeiro civil</a>.",
+  "motivo": "Plano (links): liga para o guia nacional /curso-de-bombeiro-civil/, página principal de \"curso de bombeiro civil\"."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "guia-dos-cursos",
+  "campo": "titulo_seo",
+  "de": "Guia dos cursos de primeiros socorros – Cruz Vermelha RJ",
+  "para": "Qual curso presencial é para você: guia dos cursos",
+  "motivo": "Plano (concorrente /curso-de-primeiros-socorros/): o título começava com a busca do guia novo. O novo diz o foco real (qual curso presencial é para você), sem começar por \"curso(s) de primeiros socorros\", e sem o nome curto."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "guia-dos-cursos",
+  "campo": "notas_internas",
+  "de": "CRIADA 12/11/2026 (Claude, pedido do responsável): gui",
+  "para": "SEO 01/12/2026 (plano de SEO revisado, pedido do responsável): titulo_seo \"Qual curso presencial é para você: guia dos cursos\", sem começar por \"curso(s) de primeiros socorros\", busca do guia /curso-de-primeiros-socorros/. CRIADA 12/11/2026 (Claude, pedido do responsável): gui",
+  "motivo": "Registro interno da mudança."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "curso-de-primeiros-socorros",
+  "campo": "secoes.3.html",
+  "de": "<strong>No voluntariado da Cruz Vermelha.</strong>",
+  "para": "<strong>No <a href=\"/voluntariado/\">voluntariado da Cruz Vermelha</a>.</strong>",
+  "motivo": "Plano (links): liga para /voluntariado/, página principal de \"como ser voluntário\". O link para /cursos-gratuitos/ continua."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "curso-de-baba",
+  "campo": "secoes.7.html",
+  "de": "<strong>Engasgo em bebê e em criança.</strong>",
+  "para": "<strong><a href=\"/noticias/o-que-fazer-quando-o-bebe-engasga/\">Engasgo em bebê</a> e em criança.</strong>",
+  "motivo": "Plano (links): liga \"Engasgo em bebê\" para a matéria principal do assunto. O link para o passo a passo da manobra continua."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "curso-de-baba",
+  "campo": "secoes.6.html",
+  "de": "Pouca água já basta para um afogamento.",
+  "para": "Pouca água já basta para um <a href=\"/noticias/afogamento-prevencao-e-o-que-fazer/\">afogamento</a>.",
+  "motivo": "Plano (links): liga \"afogamento\" para a matéria principal do assunto."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "voluntariado",
+  "campo": "titulo_seo",
+  "de": "Seja voluntário no Rio de Janeiro – Cruz Vermelha RJ",
+  "para": "Como ser voluntário da Cruz Vermelha no Rio de Janeiro",
+  "motivo": "Plano (os dois assuntos): título com a busca que dá clique (\"como ser voluntário\" + \"cruz vermelha\"), sem o nome curto."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "voluntariado",
+  "campo": "descricao_seo",
+  "de": "Como ser voluntário da Cruz Vermelha no Rio: o que o voluntário faz, cadastro, ficha de entrevista, CBFI, termo de adesão e o que diz a Lei 9.608/1998.",
+  "para": "Como ser voluntário da Cruz Vermelha no Rio: cadastro no site, entrevista, CBFI gratuito e termo de adesão. A partir de 18 anos, para quem mora na cidade.",
+  "motivo": "Plano: descrição com os passos e as duas regras que mais filtram. Sai \"o que diz a Lei 9.608/1998\", busca da matéria da lei (concorrente)."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "voluntariado",
+  "campo": "lead",
+  "de": "Para ser voluntário da Cruz Vermelha Brasileira – Filial do Estado do Rio de Janeiro, não é preciso ser da área da saúde: a filial forma os próprios voluntários. Veja o que faz um voluntário, como entrar e o que a lei diz sobre o serviço voluntário.",
+  "para": "Para ser voluntário da Cruz Vermelha Brasileira Rio de Janeiro, faça o cadastro no formulário oficial do site. Leva uns dez minutos. Depois, a equipe do voluntariado chama pelo WhatsApp para a ficha de entrevista. Quem é aceito faz o CBFI, a formação inicial gratuita, que abre quatro vezes por ano, e assina o termo de adesão. Não é preciso ser da área da saúde. É preciso ter 18 anos ou mais e morar na cidade do Rio.",
+  "motivo": "Plano (as duas aberturas, juntas): o passo a passo, a idade e a regra da cidade sobem para antes do sumário. Fatos já no material: formulário oficial, WhatsApp, ficha, CBFI quatro vezes por ano, termo e área da saúde (página); \"Leva uns dez minutos\" e \"A partir de 18 anos\" (scripts/gerar_voluntariado_cadastro.py); \"mora na cidade do Rio de Janeiro e tem 18 anos ou mais\" (scripts/gerar_institucional.py). Sem data de entrada, para não envelhecer. Texto puro, sem link (o gerador passa o lead por esc())."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "voluntariado",
+  "campo": "secoes.4.html",
+  "de": "regulado pela Lei nº 9.608, de 18 de fevereiro de 1998.",
+  "para": "regulado pela <a href=\"/noticias/lei-do-voluntariado-o-que-diz-a-lei-9608/\">Lei nº 9.608, de 18 de fevereiro de 1998</a>.",
+  "motivo": "Plano (links e concorrente): liga para a matéria principal da busca \"lei do voluntariado\". O link para o texto no Planalto continua na citação."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "voluntariado",
+  "campo": "secoes.2.html",
+  "de": "assina um termo de adesão ao serviço voluntário, como manda",
+  "para": "assina um <a href=\"/noticias/termo-de-adesao-de-voluntario-o-que-e-e-o-que-deve-ter/\">termo de adesão ao serviço voluntário</a>, como manda",
+  "motivo": "Plano (links e concorrente): liga para a matéria principal da busca \"termo de adesão voluntário\"."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "voluntariado",
+  "campo": "secoes.2.html",
+  "de": "<a href=\"/cbfi/\">veja como participar</a>",
+  "para": "<a href=\"/cbfi/\">veja como participar do CBFI</a>",
+  "motivo": "Plano (concorrente /cbfi/): âncora com \"CBFI\". Revisor: mesmo caso da edição do /cursos-gratuitos/: o link está em <span data-cbfi=\"ate\"> e só aparece com turma nova no scripts/cbfi.py."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "voluntariado",
+  "campo": "atualizado",
+  "de": "2026-11-09",
+  "para": "2026-12-01",
+  "motivo": "Texto visível mudou (lead): a data \"Atualizado em\" acompanha."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "voluntariado",
+  "campo": "notas_internas",
+  "de": "SÓ CAPITAL (09/11/2026, coordenação do voluntariad",
+  "para": "SEO 01/12/2026 (plano de SEO revisado, pedido do responsável): titulo_seo \"Como ser voluntário da Cruz Vermelha no Rio de Janeiro\"; descrição sem \"o que diz a Lei 9.608/1998\" (a matéria da lei é a principal dessa busca); lead novo com os passos e as regras (\"Leva uns dez minutos\" e \"A partir de 18 anos\" vêm de scripts/gerar_voluntariado_cadastro.py; o resto já estava na página). A data das novas entradas fica fora do lead, de propósito, para não envelhecer. Links novos para as matérias da Lei 9.608 e do termo de adesão; a âncora do /cbfi/ ganhou \"CBFI\" (ela fica no bloco data-cbfi da turma de 28/11, como o \"Saiba mais sobre o CBFI\", e o gerador tira os dois depois dessa data: até haver turma nova em scripts/cbfi.py, a página gerada fica sem link para /cbfi/). O lead também é o texto do cartão \"Veja também\" em outras páginas: conferir em 390 px. Não mirar \"voluntariado rj\" nem \"red cross volunteer\". SÓ CAPITAL (09/11/2026, coordenação do voluntariad",
+  "motivo": "Registro interno da mudança. Revisor: a nota avisa que os links para /cbfi/ ficam no bloco data-cbfi e somem ao gerar depois de 28/11."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "quem-somos",
+  "campo": "titulo_seo",
+  "de": "Quem somos: a filial do Rio de Janeiro – Cruz Vermelha RJ",
+  "para": "Quem somos | Cruz Vermelha Brasileira Rio de Janeiro",
+  "motivo": "Plano: título no formato da convenção (\"Assunto | Cruz Vermelha Brasileira Rio de Janeiro\"), sem o nome curto, diferente da home."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "quem-somos",
+  "campo": "lead",
+  "de": "Somos a filial estadual da Cruz Vermelha Brasileira no Rio de Janeiro: uma associação privada sem fins lucrativos, parte do Movimento Internacional da Cruz Vermelha e do Crescente Vermelho. Aqui você vê o que fazemos, onde estamos e quem nos dirige.",
+  "para": "Somos a filial estadual da Cruz Vermelha Brasileira no Rio de Janeiro: uma associação privada sem fins lucrativos (CNPJ 08.560.973/0001-97), parte do Movimento Internacional da Cruz Vermelha e do Crescente Vermelho. A sede é o Palácio da Cruz Vermelha, na Praça da Cruz Vermelha, 10, no Centro do Rio. Não somos hospital e não atendemos emergências. Em emergência, ligue 192 (SAMU) ou 193 (Corpo de Bombeiros).",
+  "motivo": "Plano: a abertura prometia \"onde estamos\" sem dizer o endereço. Agora traz CNPJ, sede e \"não somos hospital\", para quem busca sede, endereço ou hospital. Tudo já está na página (seção 0, seção da sede e a pergunta \"A filial atende emergências ou marca consultas? Não.\"); hoje não há hospital da Cruz Vermelha funcionando no Rio (matéria do hospital). A última frase foi partida em duas, para o público 50+."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "quem-somos",
+  "campo": "secoes.1.html",
+  "de": "chamar o socorro certo e evitar improvisos perigosos.",
+  "para": "chamar o socorro certo (<a href=\"https://www.gov.br/saude/pt-br/composicao/saes/samu-192\">192, do SAMU</a>, ou <a href=\"https://defesacivil.rj.gov.br/images/2022/09/CartaServicosCidadao-CSC.pdf\">193, do Corpo de Bombeiros</a>) e evitar improvisos perigosos.",
+  "motivo": "Fontes do plano para \"ligue 192 (SAMU) ou 193 (Corpo de Bombeiros)\" do lead novo, que não leva link e é afirmação de segurança. Abertas com curl em 01/12/2026: a página do Ministério da Saúde descreve o SAMU 192 e o atendimento pelo chamado telefônico; a Carta de Serviços do CBMERJ (5.1) diz que o socorro e o salvamento são acionados pelo telefone 193. As duas URLs já são usadas em outras páginas do institucional.json."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "quem-somos",
+  "campo": "atualizado",
+  "de": "2026-10-19",
+  "para": "2026-12-01",
+  "motivo": "Texto visível mudou (lead e item Educação preventiva): a data \"Atualizado em\" acompanha."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "quem-somos",
+  "campo": "notas_internas",
+  "de": "19/10/2026 (Ad Grants, etapa site 1): doação em di",
+  "para": "SEO 01/12/2026 (plano de SEO revisado, pedido do responsável): titulo_seo \"Quem somos | Cruz Vermelha Brasileira Rio de Janeiro\" e lead novo com CNPJ, endereço da sede e \"não somos hospital\" (bate com a pergunta das emergências e com a matéria do hospital, que diz que hoje não há hospital da Cruz Vermelha funcionando no Rio), para quem busca sede, endereço ou hospital. As fontes de 192 e 193 entraram como links no item \"Educação preventiva\", porque o lead não leva link. O lead também é o texto do cartão \"Veja também\" em outras páginas: conferir em 390 px. 19/10/2026 (Ad Grants, etapa site 1): doação em di",
+  "motivo": "Registro interno da mudança."
+ }
+]

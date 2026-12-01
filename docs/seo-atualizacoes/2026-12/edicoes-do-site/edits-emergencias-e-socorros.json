@@ -1,0 +1,418 @@
+[
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "kit-de-emergencia",
+  "campo": "titulo_seo",
+  "de": "Kit de emergência 72 horas: lista em PDF – Cruz Vermelha RJ",
+  "para": "Kit de emergência 72 horas: lista em PDF para imprimir",
+  "motivo": "Título do plano: busca no começo, sem a forma curta do nome (convenção de nome)."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "kit-de-emergencia",
+  "campo": "descricao_seo",
+  "de": "Kit de emergência para 72 horas: lista em PDF para imprimir, quanta água guardar, kit de primeiros socorros e quando usar a mochila de emergência.",
+  "para": "Kit de emergência para 72 horas, como pede a Defesa Civil: a lista em PDF, 2 litros de água por pessoa por dia, primeiros socorros e quando usar a mochila.",
+  "motivo": "Descrição do plano: põe \"Defesa Civil\" (20 das 99 buscas da amostra) e o número da água, que a página já traz com fonte (Defesa Civil Nacional; Defesa Civil do Paraná, lida de novo em 01/12: \"Água – 2litros por pessoa, por dia\")."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "kit-de-emergencia",
+  "campo": "lead",
+  "de": "O kit de emergência é o que a família",
+  "para": "O kit de emergência, o kit 72 horas que a Defesa Civil Nacional recomenda, é o que a família",
+  "motivo": "Abertura do plano: a página passa a ser a do \"kit 72 horas\" (busca que hoje cai na mochila)."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "kit-de-emergencia",
+  "campo": "lead",
+  "de": "sem poder sair: água, comida",
+  "para": "sem poder sair: água (2 litros por pessoa, por dia), comida",
+  "motivo": "Troca de frase vaga por número com fonte (seções \"lista-emergencia\" e \"agua\" e pergunta 5 da própria página; Defesa Civil do Paraná conferida em 01/12)."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "kit-de-emergencia",
+  "campo": "secoes.3.html",
+  "de": "muita gente chama de <strong>kit 72 horas</strong> ou <strong>kit de sobrevivência</strong> a mochila pronta para sair de casa.",
+  "para": "muita gente chama de <strong>kit de sobrevivência</strong> a mochila pronta para sair de casa; o <strong>kit 72 horas</strong> da Defesa Civil Nacional é o de casa, desta página.",
+  "motivo": "Plano (e ação pedida pela mochila): deixar de dizer que a mochila é o \"kit 72 horas\". O kit para 72 horas dos cartões da Defesa Civil Nacional é o de casa (já dito e citado na seção kit-72-horas)."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "kit-de-emergencia",
+  "campo": "perguntas.2.resposta",
+  "de": "que muita gente chama de kit de sobrevivência ou kit 72 horas, é o que você leva se precisar sair às pressas, com o que dá para carregar.",
+  "para": "que muita gente chama de kit de sobrevivência, é o que você leva se precisar sair às pressas, com o que dá para carregar. O kit 72 horas da Defesa Civil Nacional é o de casa, desta página.",
+  "motivo": "Mesma troca na pergunta frequente, como pede o plano."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "kit-de-emergencia",
+  "campo": "secoes.0.html",
+  "de": "<a href=\"/noticias/plano-familiar-de-emergencia-no-rio/\">plano familiar de emergência</a>",
+  "para": "<a href=\"/plano-familiar-de-emergencia/\">plano familiar de emergência</a>",
+  "motivo": "Plano: o link \"plano familiar de emergência\" passa da matéria para o guia /plano-familiar-de-emergencia/, página principal da busca."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "kit-de-emergencia",
+  "campo": "atualizado",
+  "de": "2026-11-10",
+  "para": "2026-12-01",
+  "motivo": "Abertura, nome do kit e pergunta frequente mudaram: data de atualização da página (dateModified e \"Atualizado em\"). Pode sair, se o responsável preferir não mexer na data."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "mochila-de-emergencia",
+  "campo": "titulo_seo",
+  "de": "Mochila de emergência: lista do kit 72h – Cruz Vermelha RJ",
+  "para": "Mochila de emergência: lista de itens para sair de casa",
+  "motivo": "Título do plano: tira \"kit 72h\" (a busca fica com /kit-de-emergencia/) e a forma curta do nome; as buscas da mochila pedem \"lista de itens\"."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "mochila-de-emergencia",
+  "campo": "descricao_seo",
+  "de": "Mochila de emergência (kit de sobrevivência ou kit 72 horas): o que levar, quanta água, documentos, onde deixar e quando sair de casa. Lista item por item.",
+  "para": "Mochila de emergência (ou kit de sobrevivência): a lista de itens para sair de casa às pressas, quanta água levar, documentos e quando sair. PDF grátis.",
+  "motivo": "Descrição do plano, sem \"kit 72 horas\". O PDF gratuito já existe (seção baixar e pergunta 9)."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "mochila-de-emergencia",
+  "campo": "lead",
+  "de": "que muita gente chama de kit de sobrevivência, mochila de sobrevivência ou kit 72 horas, é o que",
+  "para": "que muita gente chama de kit de sobrevivência ou mochila de sobrevivência, é o que",
+  "motivo": "Abertura do plano: tira \"kit 72 horas\" do lead."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "mochila-de-emergencia",
+  "campo": "lead",
+  "de": "Veja a lista completa, onde deixar a mochila e quando sair.",
+  "para": "Veja a lista completa, onde deixar a mochila e quando sair. O estoque de quem fica em casa, o kit 72 horas da Defesa Civil Nacional, está no guia do kit de emergência.",
+  "motivo": "Abertura do plano: manda para o kit quem busca o estoque de casa. O lead é texto puro (o gerador o escapa), por isso o link pedido para ele foi para a seção kit-72-horas."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "mochila-de-emergencia",
+  "campo": "secoes.3.html",
+  "de": "Os nomes se misturam: o kit para 72 horas da Defesa Civil Nacional é o de casa, e muita gente chama de kit 72 horas ou kit de sobrevivência a mochila de sair. Para o estoque de quem fica, veja o <a href=\"/kit-de-emergencia/\">guia do kit de emergência</a>.",
+  "para": "Os nomes se misturam: o <a href=\"/kit-de-emergencia/\">kit para 72 horas da Defesa Civil Nacional</a> é o de casa, e muita gente chama de kit 72 horas ou kit de sobrevivência a mochila de sair. Para o estoque de quem fica, veja o guia do kit de emergência.",
+  "motivo": "Plano: o link para o kit passa para a frase \"kit para 72 horas da Defesa Civil Nacional\" (âncora com as palavras da busca); sai do \"guia do kit de emergência\", para não haver dois links iguais no mesmo parágrafo."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "mochila-de-emergencia",
+  "campo": "perguntas.0.resposta",
+  "de": "kit de sobrevivência, mochila de sobrevivência ou kit 72 horas.",
+  "para": "kit de sobrevivência ou mochila de sobrevivência.",
+  "motivo": "Plano: tirar \"ou kit 72 horas\" da pergunta frequente \"O que é a mochila de emergência?\"."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "mochila-de-emergencia",
+  "campo": "secoes.4.html",
+  "de": "<a href=\"/noticias/plano-familiar-de-emergencia-no-rio/\">plano familiar de emergência</a>",
+  "para": "<a href=\"/plano-familiar-de-emergencia/\">plano familiar de emergência</a>",
+  "motivo": "Plano: o link passa da matéria para o guia /plano-familiar-de-emergencia/."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "mochila-de-emergencia",
+  "campo": "secoes.7.html",
+  "de": "<a href=\"/noticias/plano-familiar-de-emergencia-no-rio/\">plano familiar</a>",
+  "para": "<a href=\"/plano-familiar-de-emergencia/\">plano familiar</a>",
+  "motivo": "Plano: o link passa da matéria para o guia /plano-familiar-de-emergencia/."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "mochila-de-emergencia",
+  "campo": "notas_internas",
+  "de": "(buscada também como kit de sobrevivência, mochila de sobrevivência e kit 72 horas, destino dos anúncios desses termos)",
+  "para": "(buscada também como kit de sobrevivência e mochila de sobrevivência, destino dos anúncios desses termos; em 01/12/2026, pelo plano de SEO, \"kit 72 horas\" saiu do título, da descrição, do lead e da pergunta \"O que é a mochila de emergência?\" e ficou com /kit-de-emergencia/; levar para lá os anúncios de \"kit 72 horas\" espera a decisão do responsável)",
+  "motivo": "Plano: atualizar a nota interna que faz da mochila o destino dos anúncios de \"kit 72 horas\". Nota interna, não vai ao ar."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "mochila-de-emergencia",
+  "campo": "atualizado",
+  "de": "2026-11-11",
+  "para": "2026-12-01",
+  "motivo": "Título, abertura e pergunta frequente mudaram: data de atualização. Pode sair, se o responsável preferir."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "el-nino",
+  "campo": "titulo_seo",
+  "de": "El Niño 2026: como se preparar – Cruz Vermelha RJ",
+  "para": "El Niño 2026: como se preparar para o calor e a chuva",
+  "motivo": "Título do plano: diz para o quê se preparar, como a descrição; sem a forma curta do nome."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "el-nino",
+  "campo": "secoes.2.html",
+  "de": "<td>Cadastre o seu CEP no 40199</td>",
+  "para": "<td><a href=\"/noticias/sms-40199-como-receber-alertas-da-defesa-civil-no-rio/\">Cadastre o seu CEP no 40199</a></td>",
+  "motivo": "Link do plano: tabela do checklist para a matéria do SMS 40199 (página principal da busca)."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "el-nino",
+  "campo": "secoes.2.html",
+  "de": "<td>Saiba como chega o alerta no celular</td>",
+  "para": "<td><a href=\"/noticias/alerta-da-defesa-civil-no-celular-como-funciona-no-rio/\">Saiba como chega o alerta no celular</a></td>",
+  "motivo": "Link do plano: tabela do checklist para a matéria do alerta no celular."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "checklist-dengue",
+  "campo": "titulo_seo",
+  "de": "Checklist contra a dengue em casa – Cruz Vermelha RJ",
+  "para": "Checklist de prevenção da dengue: 10 minutos por semana",
+  "motivo": "Título do plano: \"checklist\" e \"prevenção\" das buscas no começo; \"10 minutos por semana\" já é o H1; sem a forma curta do nome."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "plano-de-contingencia",
+  "campo": "secoes.1.html",
+  "de": "basta mandar o CEP por SMS para o número <strong>40199</strong>.",
+  "para": "basta <a href=\"/noticias/sms-40199-como-receber-alertas-da-defesa-civil-no-rio/\">mandar o CEP por SMS para o número <strong>40199</strong></a>.",
+  "motivo": "Link do plano para a matéria do SMS 40199."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "plano-de-contingencia",
+  "campo": "secoes.1.html",
+  "de": "sirene, SMS e alerta no celular,",
+  "para": "sirene, SMS e <a href=\"/noticias/alerta-da-defesa-civil-no-celular-como-funciona-no-rio/\">alerta no celular</a>,",
+  "motivo": "Link do plano para a matéria do alerta no celular."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "plano-familiar-de-emergencia",
+  "campo": "secoes.4.html",
+  "de": "o que fazer numa queda de luz (",
+  "para": "o que fazer numa <a href=\"/noticias/falta-de-luz-o-que-fazer/\">queda de luz</a> (",
+  "motivo": "Link do plano para a matéria da falta de luz (página principal de \"falta de luz\"/\"queda de luz\")."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "verao-seguro",
+  "campo": "secoes.9.html",
+  "de": "risco de alagamento ou deslizamento nas chuvas de verão",
+  "para": "risco de <a href=\"/noticias/o-que-fazer-em-alagamento/\">alagamento</a> ou deslizamento nas chuvas de verão",
+  "motivo": "Link do plano para a matéria do alagamento."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "verao-seguro",
+  "campo": "secoes.0.html",
+  "de": "pode causar desidratação,",
+  "para": "pode causar <a href=\"/noticias/desidratacao-sintomas-e-o-que-fazer/\">desidratação</a>,",
+  "motivo": "Link do plano para a matéria da desidratação (a seção do verão fica como resumo)."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "queimaduras",
+  "campo": "secoes.12.html",
+  "de": "<li>mangueira do gás dentro da validade.</li>",
+  "para": "<li><a href=\"/noticias/vazamento-de-gas-o-que-fazer/\">mangueira do gás dentro da validade</a>.</li>",
+  "motivo": "Link do plano para a matéria do vazamento de gás (ela diz quando trocar a mangueira e o registro)."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "kit-de-primeiros-socorros",
+  "campo": "secoes.6.html",
+  "de": "<li><strong>Sangramento forte:</strong>",
+  "para": "<li><strong><a href=\"/noticias/hemorragia-o-que-fazer/\">Sangramento forte</a>:</strong>",
+  "motivo": "Link do plano para a matéria da hemorragia."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "kit-de-primeiros-socorros",
+  "campo": "secoes.6.html",
+  "de": "Queimadura grave, afogamento, choque elétrico",
+  "para": "Queimadura grave, <a href=\"/noticias/afogamento-prevencao-e-o-que-fazer/\">afogamento</a>, choque elétrico",
+  "motivo": "Link do plano para a matéria do afogamento."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "pressao-alta-e-pressao-baixa",
+  "campo": "titulo_seo",
+  "de": "Pressão alta e pressão baixa: o que fazer – Cruz Vermelha RJ",
+  "para": "Pressão alta ou baixa: o que fazer e quando ligar 192",
+  "motivo": "Título do plano; sem a forma curta do nome."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "pressao-alta-e-pressao-baixa",
+  "campo": "descricao_seo",
+  "de": "O que fazer na hora quando a pressão sobe ou cai, o que os números significam, como medir em casa, quando ligar 192 e os mitos. Com diário da pressão em PDF.",
+  "para": "Pressão alta, baixa ou só a mínima alta: o que fazer na hora, o que os números significam, quando ligar 192 e como medir em casa. Com diário em PDF.",
+  "motivo": "Descrição do plano: responde à busca mais vista (\"o que fazer quando a pressão baixa está alta\", a mínima)."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "pressao-alta-e-pressao-baixa",
+  "campo": "lead",
+  "de": "A pressão subiu ou caiu e você não sabe o que fazer? Veja o que os números significam, como medir em casa do jeito certo, o que fazer na hora em cada caso, quando ligar 192 e o cuidado de todo dia. No fim, um diário da pressão para imprimir e levar à consulta.",
+  "para": "Mediu e a pressão deu muito alta, mas você se sente bem? Sente-se ou deite-se, descanse de 5 a 10 minutos e meça de novo. Se continuar alta, procure atendimento nas horas seguintes. Só a mínima, o número de baixo, deu 9 ou mais? Ela também conta para a pressão alta: anote e mostre ao médico do posto. A pressão caiu e veio a tontura? Sente-se ou deite-se e, deitado, levante as pernas. Dor no peito, falta de ar, boca torta, fala enrolada, confusão ou dor de cabeça muito forte: ligue 192.",
+  "motivo": "Abertura do plano: a resposta vem primeiro. Conferido em 01/12 (curl): Diretriz 2025 para leigos (\"pressão muito alta sem sintomas, sente-se ou deite-se ... descanse 5–10 min. e meça novamente. Se persistir ... procure avaliação nas próximas horas\"; hipertensão com \"maior ou igual 140 mmHg e/ou maior ou igual a 90 mmHg\"; sinais para ligar 192); Coren-MT (\"elevar as pernas\"). As fontes ficam com link na seção o-que-e, logo abaixo (o lead é texto puro). Revisão: volta o \"e, deitado,\" que a página já usa no parágrafo antigo, na pergunta 2 e na seção baixa (levantar as pernas é com a pessoa deitada; diretrizes da IFRC, já nas fontes)."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "pressao-alta-e-pressao-baixa",
+  "campo": "secoes.0.html",
+  "de": "<p>Mediu e a pressão deu alta, mas você se sente bem? Sente-se, descanse de 5 a 10 minutos e meça de novo. Se continuar alta, procure atendimento nas horas seguintes. A pressão caiu e veio a tontura? Sente-se ou deite-se e, deitado, levante as pernas. Em qualquer dos dois casos, dor no peito, falta de ar, boca torta, fala enrolada, confusão ou dor de cabeça muito forte são caso de ligar 192 (<a href=\"https://sbn.org.br/conteudos/Diretriz-Brasileira-Hipertensao-Arterial/Diretriz-Brasileira-Hipertensao-2025_MaterialPublicoLeigo.pdf\">Diretriz Brasileira de Hipertensão de 2025</a>; <a href=\"https://www.coren-mt.gov.br/sinais-de-hipertensao-se-confundem-com-pressao-baixa-entenda/\">Conselho Regional de Enfermagem de Mato Grosso</a>; <a href=\"https://www.gov.br/saude/pt-br/composicao/saes/samu-192\">Ministério da Saúde, SAMU 192</a>).</p>",
+  "para": "<p>As orientações do alto desta página seguem a <a href=\"https://sbn.org.br/conteudos/Diretriz-Brasileira-Hipertensao-Arterial/Diretriz-Brasileira-Hipertensao-2025_MaterialPublicoLeigo.pdf\">Diretriz Brasileira de Hipertensão de 2025</a>, o <a href=\"https://www.coren-mt.gov.br/sinais-de-hipertensao-se-confundem-com-pressao-baixa-entenda/\">Conselho Regional de Enfermagem de Mato Grosso</a> e o <a href=\"https://www.gov.br/saude/pt-br/composicao/saes/samu-192\">Ministério da Saúde, SAMU 192</a>. O passo a passo de cada caso está em <a href=\"#alta-na-hora\">pressão alta: o que fazer na hora</a> e em <a href=\"#baixa\">pressão baixa: o que fazer na hora</a>.</p>",
+  "motivo": "Plano: o primeiro parágrafo da seção repetia o lead novo; fica curto, mantendo as três fontes da abertura com link e levando ao passo a passo de cada caso."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "pressao-alta-e-pressao-baixa",
+  "campo": "secoes.1.html",
+  "de": "<h3>E a pressão baixa?</h3>",
+  "para": "<h3>A mínima, o número de baixo, está alta: o que fazer?</h3><p>Pela <a href=\"https://sbn.org.br/conteudos/Diretriz-Brasileira-Hipertensao-Arterial/Diretriz-Brasileira-Hipertensao-2025_MaterialPublicoLeigo.pdf\">Diretriz Brasileira de Hipertensão de 2025</a>, a mínima de 90 (9) ou mais já entra na faixa de pressão alta, mesmo com a máxima normal. Quem confirma é o médico, com medidas em pelo menos duas ocasiões. <a href=\"#medir\">Meça do jeito certo</a>, anote no <a href=\"#diario\">diário da pressão</a> e leve ao posto de saúde. Com dor no peito, falta de ar, boca torta, fala enrolada ou dor de cabeça muito forte, ligue 192.</p><h3>E a pressão baixa?</h3>",
+  "motivo": "Plano (pergunta \"A mínima está alta: o que fazer?\"). Entra como intertítulo na seção dos números porque o aplicador não acrescenta item novo em \"perguntas\". Conferido em 01/12 no PDF da Diretriz 2025 para leigos: \"maior ou igual 140 mmHg e/ou maior ou igual a 90 mmHg em pelo menos duas ocasiões diferentes\" e a lista de sinais para ir à UPA ou ligar 192."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "pressao-alta-e-pressao-baixa",
+  "campo": "perguntas.6.pergunta",
+  "de": "Quando a pressão alta é caso de ligar 192?",
+  "para": "Pressão alta: quando é emergência e quando ligar 192?",
+  "motivo": "Plano (pergunta \"Pressão alta: quando é emergência?\"): a pergunta que já existia ganha as palavras da busca."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "pressao-alta-e-pressao-baixa",
+  "campo": "perguntas.6.resposta",
+  "de": "O SAMU 192 é gratuito e atende 24 horas.",
+  "para": "O Ministério da Saúde inclui as crises hipertensivas e a dor no peito que aparece de repente entre os casos de chamar o SAMU 192, que é gratuito e atende 24 horas.",
+  "motivo": "Plano. Conferido em 01/12 (curl) na página do SAMU 192 do Ministério da Saúde, já nas fontes do guia: \"Crises hipertensivas e dores no peito de aparecimento súbito\"."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "pressao-alta-e-pressao-baixa",
+  "campo": "secoes.7.html",
+  "de": "Desidratação e sangramento estão entre as causas",
+  "para": "<a href=\"/noticias/desidratacao-sintomas-e-o-que-fazer/\">Desidratação</a> e sangramento estão entre as causas",
+  "motivo": "Link do plano para a matéria da desidratação."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "pressao-alta-e-pressao-baixa",
+  "campo": "atualizado",
+  "de": "2026-11-12",
+  "para": "2026-12-01",
+  "motivo": "Abertura e conteúdo novo (mínima alta, emergência): data de atualização. Pode sair, se o responsável preferir."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "acidentes-em-casa",
+  "campo": "titulo_seo",
+  "de": "Picada de cobra ou escorpião: o que fazer – Cruz Vermelha RJ",
+  "para": "Acidentes em casa: picadas, choque e onde há soro no Rio",
+  "motivo": "Título do plano: o tema do H1 e o que só o guia tem (hospitais com soro no Rio); deixa \"picada de cobra/escorpião o que fazer\" para as matérias, sem disputa. Sem a forma curta do nome."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "acidentes-em-casa",
+  "campo": "descricao_seo",
+  "de": "O que fazer e o que não fazer em picada de cobra, de escorpião e de aranha e em choque elétrico, os hospitais com soro no Rio e quando ligar 192 ou 193.",
+  "para": "Picada de cobra, de escorpião ou de aranha e choque elétrico em casa: o primeiro passo, o que não fazer, os hospitais com soro no Rio e o cartaz em PDF.",
+  "motivo": "Descrição do plano; tudo já está na página (seções resumo, nao-fazer, onde-levar e baixar)."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "febre-em-crianca",
+  "campo": "titulo_seo",
+  "de": "Febre em criança: o que fazer em casa – Cruz Vermelha RJ",
+  "para": "Febre em criança: a partir de quantos graus e o que fazer",
+  "motivo": "Título do plano: as buscas pedem o número; sem a forma curta do nome."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "febre-em-crianca",
+  "campo": "descricao_seo",
+  "de": "Febre em criança: a partir de que temperatura, como medir, o que fazer em casa, o que não fazer, sinais de alerta, convulsão febril e quando ligar 192.",
+  "para": "Febre em criança: é febre a partir de 37,5 °C na axila. Veja o que fazer em casa, o que não fazer, os sinais de alerta e quando ligar 192. Com guia em PDF.",
+  "motivo": "Descrição do plano. 37,5 °C na axila conferido em 01/12 no Documento Científico da SBP de 2025 (\"temperatura igual ou superior a 37,5°C\")."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "febre-em-crianca",
+  "campo": "lead",
+  "de": "Para pais, avós e cuidadores. Veja a partir de que temperatura é febre, como medir, o que fazer em casa, o que não fazer, quais sinais pedem atendimento na hora e como agir numa convulsão febril. No fim, um guia em PDF com a ficha para anotar a temperatura e levar ao médico.",
+  "para": "Em criança, febre é temperatura de 37,5 °C ou mais, medida na axila. Em casa: roupa leve, água e líquidos à vontade e nova medida em 30 minutos. Remédio, só o que o pediatra indicou: ele serve para aliviar o desconforto, não para chegar a um número. O jeito da criança conta mais que o termômetro. Bebê com menos de 3 meses com febre, convulsão, dificuldade para respirar ou criança difícil de acordar: vá à emergência na hora ou ligue 192.",
+  "motivo": "Abertura do plano: a resposta vem primeiro. Conferido em 01/12 (curl): SBP 2025 (37,5 °C na axila; antitérmico quando há desconforto evidente); SBP para famílias (desagasalhar, hidratar e medir de novo após 30 minutos; antitérmico \"não baseado em números\"); Saúde do Paraná, Sinais de Perigo (convulsão, dificuldade para respirar, \"muito sonolenta, com dificuldade para acordar\"). Todas já estão nas fontes do guia, com link nas seções."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "febre-em-crianca",
+  "campo": "secoes.2.html",
+  "de": "<h3>Remédio para febre</h3><p><strong>",
+  "para": "<h3>Febre de 38 graus: precisa dar remédio?</h3><p>Nem sempre. A <a href=\"https://www.sbp.com.br/pediatria-para-familias/cuidados-com-a-saude/febre-cuidado-com-a-febrefobia/\">SBP</a> explica que ter febre não quer dizer que a criança precisa de remédio. A decisão não vem de um número, como 38 °C, e sim do estado geral da criança. Antes, tire o excesso de roupa, dê líquidos e meça de novo em 30 minutos. <strong>",
+  "motivo": "Plano (pergunta \"Febre de 38 graus: precisa dar remédio?\"). Entra no intertítulo do remédio porque o aplicador não acrescenta item novo em \"perguntas\". Conferido em 01/12 na página da SBP para famílias: \"o que não quer dizer que temos que medicar\", \"desagasalhe ... hidrate ... medir novamente a temperatura após 30 minutos\" e antitérmicos \"não baseado em números, por exemplo, chegou nos 38º tem que dar\". Revisão: saiu a frase entre aspas (“chegou a 38 °C, tem que dar”), que não é a frase literal da SBP (\"chegou nos 38º tem que dar\"); o sentido fica, sem aspas."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "febre-em-crianca",
+  "campo": "atualizado",
+  "de": "2026-11-12",
+  "para": "2026-12-01",
+  "motivo": "Abertura e resposta nova (38 graus): data de atualização. Pode sair, se o responsável preferir."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "quando-ligar-192",
+  "campo": "secoes.0.html",
+  "de": "<li>afogamento e choque elétrico;</li>",
+  "para": "<li>afogamento e <a href=\"/noticias/choque-eletrico-o-que-fazer/\">choque elétrico</a>;</li>",
+  "motivo": "Link do plano para a matéria do choque elétrico."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "quando-ligar-192",
+  "campo": "secoes.8.html",
+  "de": "Afogamento, acidente de trânsito",
+  "para": "<a href=\"/noticias/afogamento-prevencao-e-o-que-fazer/\">Afogamento</a>, acidente de trânsito",
+  "motivo": "Link do plano para a matéria do afogamento."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "quando-ligar-192",
+  "campo": "secoes.9.html",
+  "de": "o que fazer em engasgos e desmaios.",
+  "para": "o que fazer em engasgos e <a href=\"/noticias/o-que-fazer-quando-alguem-desmaia/\">desmaios</a>.",
+  "motivo": "Link do plano para a matéria do desmaio (guia para matéria; não é link novo para a matrícula)."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "rcp-e-manobra-de-heimlich",
+  "campo": "secoes.5.html",
+  "de": "DEA é o desfibrilador externo automático.",
+  "para": "DEA é o <a href=\"/noticias/o-que-e-dea-desfibrilador/\">desfibrilador externo automático</a>.",
+  "motivo": "Link do plano para a matéria do DEA."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "rcp-e-manobra-de-heimlich",
+  "campo": "secoes.4.html",
+  "de": "como no afogamento e no engasgo",
+  "para": "como no <a href=\"/noticias/afogamento-prevencao-e-o-que-fazer/\">afogamento</a> e no engasgo",
+  "motivo": "Link do plano para a matéria do afogamento."
+ },
+ {
+  "arquivo": "site/institucional.json",
+  "slug": "intoxicacao-alimentar",
+  "campo": "secoes.0.html",
+  "de": "O maior perigo é a desidratação,",
+  "para": "O maior perigo é a <a href=\"/noticias/desidratacao-sintomas-e-o-que-fazer/\">desidratação</a>,",
+  "motivo": "Link do plano para a matéria da desidratação."
+ }
+]

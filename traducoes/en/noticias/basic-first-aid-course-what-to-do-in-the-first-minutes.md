@@ -2,8 +2,8 @@
 slug_pt: curso-de-primeiros-socorros-basico-para-o-dia-a-dia-em-casa
 grupo: curso
 titulo: First Aid Course at the Brazilian Red Cross in Rio: the basics
-titulo_seo: First Aid Course at the Red Cross in Rio: the basics
-linha_fina: What to do in the first minutes of an emergency at home, when to call 192 or 193 in Brazil, what to keep in a kit, and the 8-hour course in Rio.
+titulo_seo: First Aid Basics: What to Do in the First Minutes
+linha_fina: What to do in the first minutes of an emergency: check that the scene is safe, call for help (192 or 193 in Brazil) and give only the care you know.
 publicado: 2026-09-24T21:20:38.451Z
 capa: kit-de-primeiros-socorros-aberto-sobre-a-bancada-de-uma-cozi.png
 capa_medidas: 1536x864
@@ -11,7 +11,7 @@ capa_alt: An open first-aid kit on a kitchen worktop.
 capa_legenda: An open first-aid kit on a kitchen worktop.
 capa_credito: Photo: AI-generated illustrative image
 ---
-Most emergencies do not happen in a hospital. They happen at home, in the kitchen, in the garden, on the stairs. Choking during lunch, a fall that leaves a deep cut, sudden fainting: these are ordinary situations in which the minutes before specialised help arrives make all the difference. Knowing what to do in those minutes is what a basic first-aid course teaches.
+In the first minutes of an emergency, do three things. First, make sure the scene is safe for you: traffic, fire, electrical wires. Second, call for help as soon as you think it is needed. In Brazil, call 192 for the SAMU ambulance service, free and 24 hours a day, or 193 for the fire brigade. If you call from a mobile, put it on speaker and keep helping while you talk. Third, give only the care you know until help arrives. A basic first aid course teaches these steps with hands-on practice.
 
 ## The first step is not to act: it is to look
 
@@ -113,3 +113,5 @@ Bear in mind that the certificate attests to training in first response to every
 - [SAMU 192 — Brazilian Ministry of Health](https://www.gov.br/saude/pt-br/composicao/saes/samu-192) — how the service works and when to call it, in Portuguese.
 - [Burns — Health Tips — Ministry of Health Virtual Health Library](https://bvsms.saude.gov.br/bvs/dicas/54queimaduras.html) — what to do and what not to do with a burn, in Portuguese.
 - [Penal Code — Decree-Law 2,848/1940 (consolidated text) — Planalto](https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm) — art. 135, failure to assist, in Portuguese.
+- [International first aid, resuscitation, and education guidelines 2020 — IFRC](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) — check the scene for dangers before helping, call emergency services as soon as you think help is needed and use the phone's speaker to keep giving care (PDF).
+- [Rio de Janeiro State Fire Brigade (CBMERJ)](https://www.cbmerj.rj.gov.br/) — in an emergency, call 193, in Portuguese.

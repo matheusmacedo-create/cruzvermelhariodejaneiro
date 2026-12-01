@@ -1,0 +1,147 @@
+# SEO de dezembro de 2026: links internos e fila de atualização nas páginas do site (01/12/2026, pedido do responsável:
+# "pode preparar a lista e o mapa de links vamos implementar tudo para melhorar ainda mais nosso site"). Motivo, mapa e
+# fila: docs/seo-links-internos-2026-11.md; os planos revisados, as listas de edição aplicadas e os pacotes das matérias
+# estão em docs/seo-atualizacoes/2026-12/.
+# ESTADO: NÃO PUBLICADO. Pede o OK do responsável e a credencial temporária da Hostinger.
+# DECIDIR ANTES (tirar a edição da lista em docs/seo-atualizacoes/2026-12/edicoes-do-site/ e gerar de novo, se recusar):
+#   - matrícula: o topo novo (H1 "Cursos presenciais no Centro do Rio", texto com cursos, horas, local, preço e
+#     certificado) troca a cópia literal da escola decidida em 08/10/2026 (edições 11, 12, 13 e 22 da lista
+#     edits-home-matricula-e-outras.json); o resto da matrícula não depende disso;
+#   - /cursos-gratuitos/: título "Curso gratuito da Cruz Vermelha no Rio: só para voluntários" (em 11/10/2026 "cursos
+#     gratuitos" saiu do título; o novo responde à objeção dizendo "só para voluntários").
+# Entram juntos de propósito: kit de emergência e mochila (a mochila deixa de disputar "kit 72 horas").
+# Vem junto, sem ser deste trabalho: as páginas citam o consentimento.js pelo hash do arquivo que está no ar
+# (commit 68667aa mudou o arquivo sem gerar as páginas de novo), o rodapé do dia das crianças ganhou o link
+# "Como produzimos nosso conteúdo", e a home traz as 6 notícias mais recentes. O scripts/cbfi.py troca sozinho o texto
+# do CBFI pela data das novas entradas (janeiro de 2027) em /cbfi/, /voluntariado/ e /cursos-gratuitos/.
+# Conferido antes (01/12): validar_jsonld.py 0 erros em 127; conferir_ad_grants.py 0 falhas; testar_checkout.php 895/0,
+# testar_doacao.php 70/0, testar_voluntarios.php 151/0; conferir_links.py --local: nenhum problema novo além de links
+# para /noticias/ (do Palácio, fora do Git; os 16 novos respondem 200 no ar); as 118 páginas mudadas e a home sem
+# rolagem lateral em 390 px. NÃO conferido: num celular de verdade, com o aviso de cookies e o carrossel da home.
+# Ordem: chat.js primeiro (as páginas citam o hash novo), depois as páginas, a home e o faq-home.json.
+# Antes, a cópia do ar:
+#   scripts/publicar_hostinger.sh --copiar-do-ar /tmp/no-ar-seo-dez $(grep -vE '^(#|$)' scripts/publicacao-seo-links-e-atualizacoes.txt)
+# Publicar: scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-seo-links-e-atualizacoes.txt)
+# Depois: limpar o cache, conferir com scripts/conferir_publicacao.sh scripts/publicacao-seo-links-e-atualizacoes.txt
+# e rodar scripts/gerar_sitemaps.py.
+# Desfazer: scripts/desfazer_publicacao.sh 36baf65 scripts/publicacao-seo-links-e-atualizacoes.txt e limpar o cache.
+site/chat/chat.js
+site/404.html
+site/acidentes-em-casa/index.html
+site/base-legal/index.html
+site/bazar/index.html
+site/bio/index.html
+site/brigada-de-incendio/index.html
+site/campanha-agasalho.html
+site/cartaz-da-cruz-vermelha/index.html
+site/cbfi/index.html
+site/checklist-dengue/index.html
+site/como-produzimos-nosso-conteudo/index.html
+site/como-ser-socorrista/index.html
+site/cookies/index.html
+site/cuidador-de-idosos/index.html
+site/curso-de-baba/index.html
+site/curso-de-bombeiro-civil/index.html
+site/curso-de-cuidador-de-idosos/index.html
+site/curso-de-primeiros-socorros/index.html
+site/cursos-gratuitos/index.html
+site/dia-das-criancas/index.html
+site/direito-internacional-humanitario/index.html
+site/doacao-indisponivel.html
+site/doacao.html
+site/doe/index.html
+site/doe/obrigado/index.html
+site/el-nino/index.html
+site/emblema/index.html
+site/empresas-e-orgaos-publicos/index.html
+site/en/404.html
+site/en/archive/index.html
+site/en/cookies/index.html
+site/en/courses/index.html
+site/en/donate/index.html
+site/en/faq/index.html
+site/en/history/index.html
+site/en/how-we-produce-our-content/index.html
+site/en/index.html
+site/en/international-humanitarian-law/index.html
+site/en/news/7-september-parade-registration-of-branch-volunteers/index.html
+site/en/news/alcoholics-anonymous-sign-language-meeting-in-leblon-marks-79-years/index.html
+site/en/news/basic-first-aid-course-what-to-do-in-the-first-minutes/index.html
+site/en/news/basic-life-support-bls-course-what-it-is-and-who-it-is-for/index.html
+site/en/news/branch-welcomes-the-rio-de-janeiro-state-civil-firefighters-association/index.html
+site/en/news/caps-and-capsi-public-mental-health-services-in-mare-alemao-and-penha/index.html
+site/en/news/carer-for-older-people-course-what-carers-do-and-how-to-train/index.html
+site/en/news/choco-ifrc-emergency-appeal-supports-the-colombian-red-cross/index.html
+site/en/news/civil-firefighter-course-what-the-job-involves-and-how-to-qualify-in-rio/index.html
+site/en/news/deam-digital-rj-how-to-report-domestic-violence-online/index.html
+site/en/news/fire-brigade-helicopter-on-the-beach-what-to-do-and-what-to-avoid/index.html
+site/en/news/geneva-conventions-what-they-are-and-what-they-protect/index.html
+site/en/news/health-in-schools-quiz-on-vaping-hpv-and-condoms-in-rio/index.html
+site/en/news/henry-dunant-who-was-the-founder-of-the-red-cross/index.html
+site/en/news/icrc-what-is-the-international-committee-of-the-red-cross/index.html
+site/en/news/index.html
+site/en/news/knowledge-saves-lives-too-the-branch-takes-its-courses-to-the-public/index.html
+site/en/news/lucas-law-what-it-requires-of-brazilian-schools-and-how-to-train-staff/index.html
+site/en/news/peripheral-iv-cannulation-course-who-it-is-for-and-what-you-learn/index.html
+site/en/news/tim-maia-cycle-path-closed-on-2-september-due-to-heavy-surf/index.html
+site/en/news/yellow-september-and-suicide-prevention/index.html
+site/en/our-team/index.html
+site/en/privacy/index.html
+site/en/refunds/index.html
+site/en/terms/index.html
+site/en/who-founded-the-red-cross/index.html
+site/en/winter-clothing-drive/index.html
+site/equipe.html
+site/es/404.html
+site/es/acervo/index.html
+site/es/como-producimos-nuestro-contenido/index.html
+site/es/cookies/index.html
+site/es/cursos/index.html
+site/es/derecho-internacional-humanitario/index.html
+site/es/donar/index.html
+site/es/index.html
+site/es/nuestro-equipo/index.html
+site/es/preguntas-frecuentes/index.html
+site/es/privacidad/index.html
+site/es/reembolsos/index.html
+site/es/terminos/index.html
+site/escola-presencial/lei-lucas/index.html
+site/febre-em-crianca/index.html
+site/gestao/index.html
+site/guia-do-bombeiro-civil/index.html
+site/guia-dos-cursos/index.html
+site/historia/index.html
+site/intoxicacao-alimentar/index.html
+site/kit-de-emergencia/index.html
+site/kit-de-primeiros-socorros/index.html
+site/lei-lucas-para-escolas/index.html
+site/manual-de-identidade/index.html
+site/matricula-cursos-presenciais/checkout/index.html
+site/matricula-cursos-presenciais/comparecimento/index.html
+site/matricula-cursos-presenciais/conferir/index.html
+site/matricula-cursos-presenciais/horarios/index.html
+site/matricula-cursos-presenciais/index.html
+site/matricula-cursos-presenciais/pagar-matricula/index.html
+site/matricula-cursos-presenciais/parabens/index.html
+site/matricula-cursos-presenciais/pendente/index.html
+site/mochila-de-emergencia/index.html
+site/movimento-internacional/index.html
+site/onde-buscar-ajuda/index.html
+site/plano-de-contingencia/index.html
+site/plano-familiar-de-emergencia/index.html
+site/pressao-alta-e-pressao-baixa/index.html
+site/principios-fundamentais/index.html
+site/privacidade/index.html
+site/profissao-cuidador-de-idosos/index.html
+site/projetocores/index.html
+site/quando-ligar-192/index.html
+site/queimaduras/index.html
+site/quem-somos/index.html
+site/rcp-e-manobra-de-heimlich/index.html
+site/reembolso/index.html
+site/termos/index.html
+site/verao-seguro/index.html
+site/voluntariado/cadastro/index.html
+site/voluntariado/index.html
+site/index.html
+site/faq-home.json

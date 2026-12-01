@@ -1,14 +1,16 @@
 ---
 titulo: ¿Qué es el derecho internacional humanitario? Convenios de Ginebra, CICR y las reglas de la guerra
-titulo_seo: Derecho internacional humanitario (DIH): qué es, qué protege
+titulo_seo: DIH: qué es el derecho internacional humanitario
 linha_fina: El derecho internacional humanitario es el conjunto de normas que limita los efectos de la guerra. Aquí explicamos qué protege, cómo funcionan los Convenios de Ginebra y sus Protocolos, qué es el CICR y por qué la Cruz Roja ayuda a difundirlo.
-descricao_seo: El derecho internacional humanitario limita los efectos de la guerra: qué protege, los Convenios de Ginebra, el CICR y por qué la Cruz Roja lo difunde.
+descricao_seo: DIH significa derecho internacional humanitario: las normas que limitan los efectos de la guerra. Qué protege, sus principios y los Convenios de Ginebra.
 publicado: 2026-11-12T12:00:00-03:00
-modificado: 2026-11-12T12:00:00-03:00
+modificado: 2026-12-01T12:00:00-03:00
 ---
 ## La respuesta corta
 
-El **derecho internacional humanitario (DIH)** es el conjunto de normas que se aplica durante los conflictos armados. No discute si una guerra es justa o legítima. Lo que hace es poner límites: incluso en combate, no todo está permitido. También se le llama **derecho de la guerra** o **derecho de los conflictos armados**.
+**DIH** es la sigla de **derecho internacional humanitario**: el conjunto de normas que se aplica durante los conflictos armados y que, por razones humanitarias, trata de limitar sus efectos. Protege a quienes no combaten, como la población civil y el personal sanitario, y a quienes ya no combaten, como los heridos y los prisioneros. También limita las armas y los métodos de guerra. Su núcleo son los cuatro Convenios de Ginebra del 12 de agosto de 1949.
+
+El DIH no discute si una guerra es justa o legítima. Lo que hace es poner límites: incluso en combate, no todo está permitido. También se le llama **derecho de la guerra** o **derecho de los conflictos armados**.
 
 El Comité Internacional de la Cruz Roja (CICR) lo define así:
 
@@ -63,7 +65,7 @@ Después llegaron tres Protocolos adicionales:
 
 El Protocolo I deja clara una idea central del DIH: en todo conflicto armado, el derecho de las partes a elegir los métodos o medios de hacer la guerra no es ilimitado.
 
-## Distinción, proporcionalidad y precaución
+## Los principios del DIH: distinción, proporcionalidad y precaución
 
 Según el CICV, la conducción de las hostilidades se apoya en tres principios:
 

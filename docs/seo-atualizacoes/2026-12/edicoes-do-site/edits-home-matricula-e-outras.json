@@ -1,0 +1,218 @@
+[
+ {
+  "arquivo": "site/index.html",
+  "slug": "",
+  "campo": "",
+  "de": "<meta name=\"description\" content=\"Cruz Vermelha Brasileira, filial do Rio de Janeiro: associação sem fins lucrativos que forma voluntários e faz campanhas humanitárias. Sede no Centro do Rio.\">",
+  "para": "<meta name=\"description\" content=\"Cruz Vermelha Brasileira Rio de Janeiro: associação sem fins lucrativos que forma voluntários e faz campanhas. Sede na Praça da Cruz Vermelha, 10, Centro.\">",
+  "motivo": "Plano (paginas-que-pedem-acao, home): descrição nova (description), 154 caracteres, com o nome oficial no começo e o endereço da sede (Praça da Cruz Vermelha, 10, Centro), que responde a \"cruz vermelha centro\". Sem curso nem preço: a home segue 100% institucional (Ad Grants, 19/10/2026)."
+ },
+ {
+  "arquivo": "site/index.html",
+  "slug": "",
+  "campo": "",
+  "de": "<meta property=\"og:description\" content=\"Cruz Vermelha Brasileira, filial do Rio de Janeiro: associação sem fins lucrativos que forma voluntários e faz campanhas humanitárias. Sede no Centro do Rio.\">",
+  "para": "<meta property=\"og:description\" content=\"Cruz Vermelha Brasileira Rio de Janeiro: associação sem fins lucrativos que forma voluntários e faz campanhas. Sede na Praça da Cruz Vermelha, 10, Centro.\">",
+  "motivo": "Plano (paginas-que-pedem-acao, home): descrição nova (og:description), 154 caracteres, com o nome oficial no começo e o endereço da sede (Praça da Cruz Vermelha, 10, Centro), que responde a \"cruz vermelha centro\". Sem curso nem preço: a home segue 100% institucional (Ad Grants, 19/10/2026)."
+ },
+ {
+  "arquivo": "site/index.html",
+  "slug": "",
+  "campo": "",
+  "de": "<meta name=\"twitter:description\" content=\"Cruz Vermelha Brasileira, filial do Rio de Janeiro: associação sem fins lucrativos que forma voluntários e faz campanhas humanitárias. Sede no Centro do Rio.\">",
+  "para": "<meta name=\"twitter:description\" content=\"Cruz Vermelha Brasileira Rio de Janeiro: associação sem fins lucrativos que forma voluntários e faz campanhas. Sede na Praça da Cruz Vermelha, 10, Centro.\">",
+  "motivo": "Plano (paginas-que-pedem-acao, home): descrição nova (twitter:description), 154 caracteres, com o nome oficial no começo e o endereço da sede (Praça da Cruz Vermelha, 10, Centro), que responde a \"cruz vermelha centro\". Sem curso nem preço: a home segue 100% institucional (Ad Grants, 19/10/2026)."
+ },
+ {
+  "arquivo": "site/index.html",
+  "slug": "",
+  "campo": "",
+  "de": "<p>Somos uma associação sem fins lucrativos, parte do Movimento Internacional da Cruz Vermelha. Nossa missão é prevenir e aliviar o sofrimento humano, com imparcialidade: formamos voluntários, atuamos em campanhas humanitárias e levamos educação preventiva às comunidades do Rio de Janeiro.</p>",
+  "para": "<p>Somos a Cruz Vermelha Brasileira Rio de Janeiro, associação sem fins lucrativos e parte do Movimento Internacional da Cruz Vermelha. Nossa missão é prevenir e aliviar o sofrimento humano, com imparcialidade: formamos voluntários, fazemos campanhas humanitárias e educação preventiva no Rio. Não somos hospital nem pronto-socorro: em emergência, ligue <a href=\"https://www.gov.br/saude/pt-br/composicao/saes/samu-192\" target=\"_blank\" rel=\"noopener\">192 (SAMU)</a> ou <a href=\"https://www.cbmerj.rj.gov.br/\" target=\"_blank\" rel=\"noopener\">193 (Corpo de Bombeiros)</a>.</p>",
+  "motivo": "Plano (paginas-que-pedem-acao, home): abertura nova. Nome oficial na primeira frase e a resposta a quem busca \"hospital cruz vermelha rj\" (188 aparições na home, 8 cliques): não somos hospital; em emergência, 192 ou 193. 192 e 193 com link para a fonte oficial (regra da casa), as duas abertas de novo com curl em 01/12/2026, por volta das 2h: gov.br/saude SAMU 192 (\"O serviço é gratuito, acessado pelo número 192, funciona 24 horas\") e o site do Corpo de Bombeiros Militar do Estado do Rio de Janeiro (\"Em caso de emergência, disque 193\"). Troquei a Carta de Serviços em PDF do plano (7,4 MB, também diz \"pelo telefone 193\") pelo site do CBMERJ, mais leve no celular. Medido no Chrome sem interface (Inter carregada): em 360 e 390 px o parágrafo passa de 9 para 11 linhas (+48 px), sem rolagem lateral. Hoje o carrossel de banners das turmas vem antes do topo e nenhum dos dois botões está na primeira tela, antes ou depois da mudança. Sem o carrossel, \"Doe agora\" continua na primeira tela de 360x740 (termina em cerca de 723 px) e \"Seja voluntário\", que já ficava no limite (cerca de 743 px), desce para cerca de 791 px: a revisão de 19/10/2026 queria os dois na primeira tela. Conferir no celular de verdade, com o aviso de cookies."
+ },
+ {
+  "arquivo": "site/index.html",
+  "slug": "",
+  "campo": "",
+  "de": "    main#inicio { --muted: #5f6b7a; }",
+  "para": "    /* Links do texto do topo (192 e 193, com a fonte oficial) e do cartão da sede (chat): sublinhados, senão herdam a cor do\n       texto e não parecem link (a { color: inherit; text-decoration: none; }). O do cartão vem depois e vence o do topo. */\n    main#inicio .hero p a { color: #fff; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }\n    main#inicio .hero-card p a { color: var(--red); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }\n    /* De 921 a 1180 px o cartão da sede (absoluto, no canto de baixo) cobria o fim do texto do topo: já encostava 9 a 13 px\n       antes e, com o texto e o cartão maiores, cobriria cerca de 125 px em 940 e 1024 px. Nessa faixa ele desce para baixo dos\n       botões, como já acontece até 920 px (medido no Chrome sem interface, 01/12/2026). */\n    @media (max-width: 1180px) { main#inicio .hero .wrap { grid-template-columns: 1fr; } main#inicio .hero-card { position: static; margin-top: 28px; } }\n    main#inicio { --muted: #5f6b7a; }",
+  "motivo": "Suporte às duas edições acima. (1) Sem regra, o link herda a cor do texto (a { color: inherit; text-decoration: none; }) e não se vê: conferido no Chrome sem interface, 192 e 193 saem brancos e sublinhados, \"chat do site\" vermelho e sublinhado. (2) Medido no Chrome sem interface com a Inter: de 921 a 1180 px o .hero-card (position: absolute, bottom: 44px) já encostava 9 a 13 px no fim do parágrafo do topo; com a abertura nova (2 linhas a mais) e o cartão maior (201 para 304 px), passaria a cobrir cerca de 165 x 125 px do texto em 940 px e 81 x 129 px em 1024 px. Com a @media, nessa faixa o cartão desce para baixo dos botões, como já acontece até 920 px; de 1181 px para cima nada muda (sem sobreposição, medido em 1181 e 1280 px). Tudo no segundo <style>, só da home (os geradores copiam o primeiro)."
+ },
+ {
+  "arquivo": "site/index.html",
+  "slug": "",
+  "campo": "",
+  "de": "          <p style=\"margin-top:.55rem\"><b>CNPJ:</b> 08.560.973/0001-97</p>",
+  "para": "          <p style=\"margin-top:.55rem\"><b>Doações de roupas:</b> de segunda a sexta, das 10h às 17h. <b>Contato:</b> pelo <a href=\"/#chat\">chat do site</a> ou por contato@<wbr>cruzvermelhariodejaneiro.org, com resposta em até 3 dias úteis.</p>\n          <p style=\"margin-top:.55rem\"><b>CNPJ:</b> 08.560.973/0001-97</p>",
+  "motivo": "Plano (home, acrescentar): no cartão do topo, depois do endereço, horário de doações e contato, para \"cruz vermelha centro\" (103 aparições, posição 1,1, CTR de 3,9%). Fatos que já estão na própria home: FAQ (roupas e calçados de segunda a sexta, das 10h às 17h; chat ou contato@, resposta em até 3 dias úteis) e cartões da Campanha do Agasalho e do bazar. <wbr> depois da @, como na seção de contato, para o e-mail quebrar no celular."
+ },
+ {
+  "arquivo": "site/index.html",
+  "slug": "",
+  "campo": "",
+  "de": "<span>Cadastro aqui no site, entrevista e formação gratuita na sede.</span>",
+  "para": "<span>Cadastro aqui no site (uns dez minutos), entrevista e formação gratuita na sede. A partir de 18 anos.</span>",
+  "motivo": "Plano (numeros, home): frase vaga ganha os números que já estão no material: \"Aqui no site, leva uns dez minutos\" (passo 1 do voluntariado, na própria home) e idade mínima de 18 anos (FAQ da home e DESCRICAO de scripts/gerar_voluntariado_cadastro.py). Pus \"uns dez minutos\" entre parênteses, e não entre vírgulas como no plano, para não parecer que a entrevista dura dez minutos."
+ },
+ {
+  "arquivo": "site/faq-home.json",
+  "slug": "",
+  "campo": "",
+  "de": "\"resposta\": \"Não. A Cruz Vermelha Brasileira Rio de Janeiro, sediada no Palácio da Cruz Vermelha, na Praça da Cruz Vermelha, 10, Centro do Rio, não agenda consultas nem faz atendimento de urgência: em uma emergência, ligue 192 (SAMU) ou 193 (Corpo de Bombeiros). O que a filial faz",
+  "para": "\"resposta\": \"Não. A Cruz Vermelha Brasileira Rio de Janeiro não agenda consultas nem faz atendimento de urgência: em uma emergência, ligue 192 (SAMU) ou 193 (Corpo de Bombeiros). Hoje não há hospital da Cruz Vermelha funcionando no Rio: o hospital funcionou no prédio da Praça da Cruz Vermelha até 1977. Veja a história do hospital da Cruz Vermelha no Rio. O que a filial faz",
+  "motivo": "Plano (home, acrescentar; concorrente /noticias/hospital-da-cruz-vermelha-no-rio-de-janeiro-a-historia/): a FAQ \"atende emergências?\" cita o hospital que funcionou até 1977. Fatos da matéria publicada (\"Hoje não há um hospital da Cruz Vermelha funcionando no Rio de Janeiro... funcionou no edifício da Praça da Cruz Vermelha, no Centro, e encerrou as atividades em 1977\") e de /historia/. \"hospital da Cruz Vermelha\", e não \"Cruz Vermelha Brasileira\" sozinha (trava NACIONAL_SOZINHA). Para a resposta não passar de 120 palavras (aviso do gerador; nenhuma resposta da FAQ passa), saiu o endereço da primeira frase, que já está na própria frase nova (Praça da Cruz Vermelha) e nas respostas de doação e de endereço: fica com 119 palavras."
+ },
+ {
+  "arquivo": "site/faq-home.json",
+  "slug": "",
+  "campo": "",
+  "de": "              \"texto\": \"chat do site\",\n              \"url\": \"/#chat\"\n            }\n          ],\n          \"chat\": [\n            \"outro\"\n          ],\n          \"chatRotulo\": \"Vocês atendem emergência ou consulta?\"",
+  "para": "              \"texto\": \"chat do site\",\n              \"url\": \"/#chat\"\n            },\n            {\n              \"texto\": \"história do hospital da Cruz Vermelha no Rio\",\n              \"url\": \"/noticias/hospital-da-cruz-vermelha-no-rio-de-janeiro-a-historia/\"\n            }\n          ],\n          \"chat\": [\n            \"outro\"\n          ],\n          \"chatRotulo\": \"Vocês atendem emergência ou consulta?\"",
+  "motivo": "Link da frase nova para a matéria do hospital (principal de \"hospital da cruz vermelha rj\"), com a busca na âncora. Link interno: passa pela lista PERMITIDOS de gerar_faq_home.py. No chat a resposta vai sem link, como as outras."
+ },
+ {
+  "arquivo": "site/faq-home.json",
+  "slug": "",
+  "campo": "",
+  "de": "Só depois dele o voluntário participa das formações internas, como as de primeiros socorros. Veja a formação de voluntários. Quem precisa de um curso com data marcada e certificado encontra os cursos presenciais pagos da Escola de Educação e Saúde, empresa ligada à filial, cujo resultado ajuda a manter o Palácio da Cruz Vermelha e as atividades da filial.\",\n          \"links\": [\n            {\n              \"texto\": \"formação de voluntários\",",
+  "para": "Só depois dele o voluntário participa das formações internas, como as de primeiros socorros. Quem precisa de um curso com data marcada e certificado encontra os cursos presenciais pagos da Escola de Educação e Saúde, empresa ligada à filial, cujo resultado ajuda a manter o Palácio da Cruz Vermelha e as atividades da filial.\",\n          \"links\": [\n            {\n              \"texto\": \"Não há curso gratuito aberto ao público\",",
+  "motivo": "Plano (home, acrescentar; concorrente /cursos-gratuitos/): o link para /cursos-gratuitos/ passa da âncora \"formação de voluntários\" para \"Não há curso gratuito aberto ao público\", que tem a busca (\"cruz vermelha cursos gratuitos\"). Saiu a frase \"Veja a formação de voluntários.\", que ficaria sem link (o gerador liga a primeira ocorrência do texto do link). Fica com 108 palavras."
+ },
+ {
+  "arquivo": "scripts/gerar_matricula_presencial.py",
+  "slug": "",
+  "campo": "",
+  "de": "NOME_CURTO = {\"primeiros-socorros-lei-lucas\": \"Primeiros Socorros Lei Lucas\", \"cuidador-de-idosos\": \"Cuidador de Idosos\"}\n",
+  "para": "NOME_CURTO = {\"primeiros-socorros-lei-lucas\": \"Primeiros Socorros Lei Lucas\", \"cuidador-de-idosos\": \"Cuidador de Idosos\"}\n# Cursos citados no texto do topo do modo geral, com a carga horária do cursos.json (plano de SEO de 01/12/2026: a página\n# abre dizendo o que é, quanto dura, onde é e quanto custa). Curso que sair do catálogo sai do texto sozinho.\nCURSOS_DO_TOPO = [\"primeiros-socorros-basico\", \"suporte-basico-de-vida\", \"bombeiro-civil\", \"cuidador-de-idosos\"]\n",
+  "motivo": "PEDE O OK DO MATHEUS: o cabeçalho do gerador diz que a cópia do topo é a da página da escola, literal (spec \"pagar tudo\" e decisões do dono de 08/10/2026). Suporte do texto do topo novo: a lista de cursos citados; nome (NOME_CURTO ou nome) e horas (carga_horaria) saem do cursos.json na geração."
+ },
+ {
+  "arquivo": "scripts/gerar_matricula_presencial.py",
+  "slug": "",
+  "campo": "",
+  "de": "    hero = f'''\n    <section class=\"v-hero v-escuro-fundo v-so-geral\"",
+  "para": "    topo_cursos = \", \".join(f'{NOME_CURTO.get(s, cursos[s][\"nome\"])} ({cursos[s][\"carga_horaria\"]})' for s in CURSOS_DO_TOPO if s in cursos)\n    hero = f'''\n    <section class=\"v-hero v-escuro-fundo v-so-geral\"",
+  "motivo": "PEDE O OK DO MATHEUS: o cabeçalho do gerador diz que a cópia do topo é a da página da escola, literal (spec \"pagar tudo\" e decisões do dono de 08/10/2026). Monta \"Primeiros Socorros Básico (8 horas), Suporte Básico de Vida (4 horas), Bombeiro Civil (80 horas), Cuidador de Idosos (160 horas)\" a partir do cursos.json (conferido: 8, 4, 80 e 160 horas)."
+ },
+ {
+  "arquivo": "scripts/gerar_matricula_presencial.py",
+  "slug": "",
+  "campo": "",
+  "de": "<h1 class=\"v-hero-h1\" id=\"v-titulo\" tabindex=\"-1\">Capacitação que prepara para&nbsp;<em class=\"v-vermelho\">agir.</em></h1>\n          <p class=\"v-hero-lead\">Cursos presenciais da Escola de Educação e Saúde, empresa ligada à Cruz Vermelha Brasileira do Rio de Janeiro. Formação prática, responsabilidade e conhecimento para situações que exigem preparo.</p>",
+  "para": "<h1 class=\"v-hero-h1\" id=\"v-titulo\" tabindex=\"-1\">Cursos presenciais no&nbsp;<em class=\"v-vermelho\">Centro do Rio</em></h1>\n          <p class=\"v-hero-lead\">{esc(topo_cursos)} e outros: cursos pagos da Escola de Educação e Saúde, empresa ligada à Cruz Vermelha Brasileira Rio de Janeiro. Aulas na sede, na Praça da Cruz Vermelha, 10, Centro do Rio. Total à vista a partir de {menor_total}, já com a inscrição de {taxa}. {parc(\"PIX ou cartão, à vista ou parcelado.\", \"PIX ou cartão, à vista.\")} Certificado da escola ao concluir os requisitos do curso.</p>",
+  "motivo": "PEDE O OK DO MATHEUS: o cabeçalho do gerador diz que a cópia do topo é a da página da escola, literal (spec \"pagar tudo\" e decisões do dono de 08/10/2026). Plano (paginas-que-pedem-acao, prioridade 1): H1 \"Cursos presenciais no Centro do Rio\" (vermelho em \"Centro do Rio\") e texto do topo que responde nas primeiras 100 palavras: cursos e horas, que são pagos e da Escola de Educação e Saúde, local, preço e certificado. Tudo gerado: horas do cursos.json; {menor_total} = menor matrícula + inscrição (R$ 150 + R$ 99 = R$ 249); {taxa} = inscricao_centavos (R$ 99); \"à vista ou parcelado\" só com parcelado_no_ar = true, pelo parc() do gerador (hoje true); certificado no texto do destaque \"Certificação\". Nome oficial (saiu \"Cruz Vermelha Brasileira do Rio de Janeiro\"). Trava PALAVRAS_PROIBIDAS conferida: sem \"voluntariado\", \"WhatsApp\", \"garantir vaga\" nem \"Inscrição R$\". Sem \"gratuito\" nem \"socorrista\". Gerado numa cópia do repositório e medido no Chrome sem interface: o texto do topo vai de 165 para 330 px de altura em 390 px (cerca de 83 palavras), sem rolagem lateral; em 390x844 os dois botões (\"Ver cursos disponíveis\" e \"Conheça a Escola\") continuam na primeira tela (terminam em cerca de 765 px), mas em 360x740 o segundo passa da dobra (cerca de 785 px)."
+ },
+ {
+  "arquivo": "scripts/gerar_matricula_presencial.py",
+  "slug": "",
+  "campo": "",
+  "de": "<p>Aulas práticas na sede da Cruz Vermelha Brasileira do Rio de Janeiro.</p>",
+  "para": "<p>Aulas práticas na sede, na Praça da Cruz Vermelha, 10, Centro do Rio.</p>",
+  "motivo": "Plano (matrícula, acrescentar): o destaque \"Formação presencial\" ganha o endereço (responde às buscas com \"rj\" e \"centro\") e perde a forma \"Cruz Vermelha Brasileira do Rio de Janeiro\"."
+ },
+ {
+  "arquivo": "scripts/gerar_matricula_presencial.py",
+  "slug": "",
+  "campo": "",
+  "de": "\"Na sede da Cruz Vermelha Brasileira do Rio de Janeiro: Praça da Cruz Vermelha, 10, Centro. As orientações da turma \"",
+  "para": "\"Na sede da Cruz Vermelha Brasileira Rio de Janeiro: Praça da Cruz Vermelha, 10, Centro. As orientações da turma \"",
+  "motivo": "Plano (matrícula, acrescentar): nome oficial na FAQ \"Onde acontecem as aulas?\"."
+ },
+ {
+  "arquivo": "scripts/gerar_matricula_presencial.py",
+  "slug": "",
+  "campo": "",
+  "de": "SUSTENTA_TITULO = \"Como esta escola sustenta a Cruz Vermelha RJ\"",
+  "para": "SUSTENTA_TITULO = \"Como esta escola sustenta a Cruz Vermelha Brasileira Rio de Janeiro\"",
+  "motivo": "Plano (matrícula, acrescentar): \"Cruz Vermelha RJ\" sai do título da seção \"Como esta escola sustenta...\" e da nota do Investimento de cada curso (convenção de nome). Atenção: scripts/gerar_checkout.py importa SUSTENTA_TITULO e usa na nota \"ck-sustenta\" do checkout; a mudança vale lá também (o que a convenção pede), e o checkout tem de ser gerado de novo. gerar_escola_presencial.py não importa a constante."
+ },
+ {
+  "arquivo": "scripts/gerar_matricula_presencial.py",
+  "slug": "",
+  "campo": "",
+  "de": "<small>05</small>Site da Cruz Vermelha RJ</a></li>",
+  "para": "<small>05</small>Site da Cruz Vermelha Brasileira Rio de Janeiro</a></li>",
+  "motivo": "Plano (matrícula, acrescentar): nome oficial no item 05 do menu do celular. Medido no Chrome sem interface: o item, que já quebrava em 2 linhas com \"Site da Cruz Vermelha RJ\" (105 a 112 px), passa a 3 linhas (145 px em 360 px e 155 px em 390 px), sem rolagem lateral."
+ },
+ {
+  "arquivo": "scripts/gerar_matricula_presencial.py",
+  "slug": "",
+  "campo": "",
+  "de": "<span class=\"v-faixa-mini\">Cruz Vermelha RJ</span>",
+  "para": "<span class=\"v-faixa-mini\">Cruz Vermelha Brasileira Rio de Janeiro</span>",
+  "motivo": "Plano (matrícula, acrescentar): nome oficial na faixa curta do topo (só aparece até 380 px; em 390 px vale a v-faixa-curta, que já é \"Cruz Vermelha Brasileira · Rio de Janeiro\"). Medido no Chrome sem interface com a Inter 800 de 11 px: 287 px com o espaçamento atual, 261 px com o da edição seguinte."
+ },
+ {
+  "arquivo": "scripts/gerar_matricula_presencial.py",
+  "slug": "",
+  "campo": "",
+  "de": "      .v-faixa-topo a { white-space: nowrap; }",
+  "para": "      .v-faixa-topo a { white-space: nowrap; letter-spacing: .02em; }",
+  "motivo": "Suporte da edição anterior: até 380 px a faixa não quebra linha (nowrap), e o nome completo com o espaçamento de .08em (287 px + ícone) passaria da largura útil num celular de 320 px (288 px). Com .02em, 261 px + ícone = 282 px: cabe."
+ },
+ {
+  "arquivo": "scripts/gerar_matricula_presencial.py",
+  "slug": "",
+  "campo": "",
+  "de": "<span class=\"v-cruz\">{SVG[\"cruz\"]}</span>Site da Cruz Vermelha RJ {SVG[\"externo\"]}</a>",
+  "para": "<span class=\"v-cruz\">{SVG[\"cruz\"]}</span>Cruz Vermelha Brasileira Rio de Janeiro {SVG[\"externo\"]}</a>",
+  "motivo": "Plano (matrícula, acrescentar): o selo do rodapé perde a forma curta. Sem o \"Site da\" para caber numa linha em 390 px (medido no Chrome sem interface: 327 x 44 px; com \"Site da\" quebraria em duas). Em 360 px e menos o selo quebra em duas linhas (61 px de altura), legível e com alvo de toque maior que 44 px. A cruz e o ícone de link externo continuam dizendo que leva ao site da filial."
+ },
+ {
+  "arquivo": "scripts/gerar_matricula_presencial.py",
+  "slug": "",
+  "campo": "",
+  "de": "<p class=\"v-rodape-titulo\">Cruz Vermelha RJ</p>",
+  "para": "<p class=\"v-rodape-titulo\">Cruz Vermelha Brasileira Rio de Janeiro</p>",
+  "motivo": "Plano (matrícula, acrescentar): nome oficial no título da coluna do rodapé (o aria-label da mesma <nav> já usa o nome completo). Em 360 px e menos o título passa a 2 linhas (36 px), medido."
+ },
+ {
+  "arquivo": "scripts/gerar_matricula_presencial.py",
+  "slug": "",
+  "campo": "",
+  "de": "descricao = (f\"Primeiros socorros, bombeiro civil, cuidador de idosos e mais, com certificado da escola. Total à vista a \"\n                 f\"partir de {menor_total}, já com a taxa de inscrição.\")",
+  "para": "descricao = (f\"Cursos presenciais no Centro do Rio: primeiros socorros, bombeiro civil, cuidador de idosos e mais. Certificado \"\n                 f\"da escola. A partir de {menor_total}, com a inscrição.\")",
+  "motivo": "PEDE O OK DO MATHEUS: o cabeçalho do gerador diz que a cópia do topo é a da página da escola, literal (spec \"pagar tudo\" e decisões do dono de 08/10/2026). Plano (matrícula, resumo_novo): descrição com o Centro do Rio e o preço gerado de menor_total (R$ 249 já com a inscrição de R$ 99), 159 caracteres. Vai para description e og:description. Sem \"gratuito\" (a busca de curso gratuito é de /cursos-gratuitos/)."
+ },
+ {
+  "arquivo": "scripts/gerar_voluntariado_cadastro.py",
+  "slug": "",
+  "campo": "",
+  "de": "TITULO = \"Cadastro de voluntário – Cruz Vermelha RJ\"",
+  "para": "TITULO = \"Cadastro de voluntário da Cruz Vermelha no Rio\"",
+  "motivo": "Plano (paginas-que-pedem-acao e voluntariado-movimento-e-idiomas): título novo, 46 caracteres, sem a forma curta. Separa o cadastro (formulário) de /voluntariado/ (como ser voluntário). Vale para <title>, og:title e twitter:title."
+ },
+ {
+  "arquivo": "scripts/gerar_voluntariado_cadastro.py",
+  "slug": "",
+  "campo": "",
+  "de": "\"Como você conheceu a Cruz Vermelha RJ?\"",
+  "para": "\"Como você conheceu a Cruz Vermelha Brasileira Rio de Janeiro?\"",
+  "motivo": "Plano (cadastro, acrescentar): forma curta visível sai da pergunta do formulário."
+ },
+ {
+  "arquivo": "scripts/gerar_voluntariado_cadastro.py",
+  "slug": "",
+  "campo": "",
+  "de": "\"que explica como a Cruz Vermelha RJ usa os dados deste cadastro.\"",
+  "para": "\"que explica como a Cruz Vermelha Brasileira Rio de Janeiro usa os dados deste cadastro.\"",
+  "motivo": "Plano (cadastro, acrescentar): texto do aceite. Conferido antes, como o plano pede: api/voluntarios.php e api/lib/voluntarios.php guardam só consentimento_em e politica_versao (a revisão de politicas.json), não o texto; api/redacao-voluntarios.php manda ao Palácio só esses dois campos, e o repositório do Palácio não tem esse texto. Pode mudar."
+ },
+ {
+  "arquivo": "scripts/gerar_voluntariado_cadastro.py",
+  "slug": "",
+  "campo": "",
+  "de": "e veja como a Cruz Vermelha RJ trata os seus dados",
+  "para": "e veja como a Cruz Vermelha Brasileira Rio de Janeiro trata os seus dados",
+  "motivo": "Plano (cadastro, acrescentar): forma curta visível sai da linha do fim da página. O link \"Conheça o programa de voluntariado\" para /voluntariado/ continua no começo e no fim."
+ },
+ {
+  "arquivo": "scripts/gerar_doe.py",
+  "slug": "",
+  "campo": "",
+  "de": ".replace(\"@@LEAD@@\", \"Em menos de um minuto, por PIX ou cartão. Sua doação sustenta a formação de voluntários, a capacitação em primeiros socorros e as ações humanitárias no estado do Rio.\")",
+  "para": ".replace(\"@@LEAD@@\", \"Em menos de um minuto, por PIX ou cartão, a partir de R$ 5 (no cartão, também todo mês). Sua doação sustenta a formação de voluntários, a capacitação em primeiros socorros e as ações humanitárias no estado do Rio. Roupas de frio, cobertores e calçados vão para a <a href=\\\"/campanha-agasalho.html\\\" style=\\\"color:var(--red);text-decoration:underline;text-underline-offset:3px\\\">Campanha do Agasalho</a>, na sede.\")",
+  "motivo": "Plano (paginas-que-pedem-acao, /doe/): abertura nova. 15 das 39 aparições com busca conhecida são de quem quer doar roupas, sem clique; a linha do fim manda roupas de frio, cobertores e calçados para a Campanha do Agasalho, com link. Fatos da própria página: mínimo de R$ 5 (passo 1; DOACAO_MINIMO_CENTAVOS = 500), doação mensal só no cartão (FAQ \"Posso doar todo mês?\"), sede de segunda a sexta, das 10h às 17h (FAQ das roupas). Bazar não citado (local e lista ainda a confirmar). O link vai com style no próprio <a> porque nenhuma regra do CSS copiado da home nem do doe.css sublinha link no .lead do topo (a outra saída é uma regra .doe-hero .lead a no site/doe/static/doe.css, fora dos arquivos deste grupo). Gerado numa cópia e medido no Chrome sem interface: o link sai vermelho e sublinhado; em 390 px o texto do topo vai de 136 para 272 px e o cartão de doação desce 137 px. (Encurtada pelo agente principal em 01/12: o cartão de doação descia 137 px em 390 px; a abertura curta mantém o mínimo, a doação mensal e o caminho das roupas.)"
+ }
+]

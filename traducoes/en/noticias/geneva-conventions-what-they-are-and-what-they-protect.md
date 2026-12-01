@@ -2,8 +2,8 @@
 slug_pt: convencoes-de-genebra-o-que-sao-e-o-que-protegem
 grupo: noticia
 titulo: Geneva Conventions: what they are and what they protect
-titulo_seo: Geneva Conventions: what they are and who they protect
-linha_fina: There are four Geneva Conventions of 1949. See who they protect, what common Article 3 establishes and how Brazil incorporated them into its law in 1957.
+titulo_seo: Geneva Conventions in Simple Terms: the 4 Treaties Explained
+linha_fina: There are four Geneva Conventions, signed on 12 August 1949, plus three Additional Protocols. Who each one protects and what common Article 3 says.
 publicado: 2026-10-19T21:21:56.449Z
 capa: original-da-convencao-de-genebra-aberto-com-os-selos-de-cera.jpg
 capa_medidas: 1600x1306
@@ -15,7 +15,7 @@ The Geneva Conventions are international treaties containing the most important 
 
 ## What the Geneva Conventions are
 
-According to the International Committee of the Red Cross (ICRC), the Geneva Conventions and their Additional Protocols are the core of international humanitarian law (IHL), the branch of international law that regulates the conduct of armed conflict and seeks to limit its effects.
+According to the International Committee of the Red Cross (ICRC), the Geneva Conventions and their Additional Protocols are the core of [international humanitarian law (IHL)](/en/international-humanitarian-law/), the branch of international law that regulates the conduct of armed conflict and seeks to limit its effects.
 
 They do not have a single origin. The first Geneva Convention dates from 1864 and was revised over time. The 1949 texts revised, for example, the 1929 Convention on the wounded and sick. That is why people speak of "Conventions", in the plural, and always with the year: the set in force today is the one from 1949. For the story that led to the first treaty, read [who founded the Red Cross](/en/who-founded-the-red-cross/).
 
@@ -59,6 +59,8 @@ The link between the Red Cross and these treaties goes back to the beginning: th
 
 **How many Geneva Conventions are there?** Four, all signed in Geneva on 12 August 1949. They are supplemented by Additional Protocols adopted in 1977 and 2005.
 
+**Why was the Geneva Convention created?** The first one, signed in 1864, turned into a treaty the ideas Henry Dunant set out after the Battle of Solferino: trained relief volunteers for the wounded, and an international agreement to protect their work. According to the ICRC, it became the basis of modern IHL.
+
 **Who do the Geneva Conventions protect?** People who are not taking part in the hostilities (civilians, health workers and humanitarian workers) and people who are no longer taking part (the wounded, the sick, the shipwrecked and prisoners of war), according to the ICRC.
 
 **Did Brazil adopt the Geneva Conventions?** Yes. Congress approved them in 1956, Brazil ratified them in 1957, and they were promulgated by Decree No. 42,121 of 21 August 1957.
@@ -71,3 +73,4 @@ The link between the Red Cross and these treaties goes back to the beginning: th
 - [1977 Additional Protocols to the Geneva Conventions of 1949 — ICRC](https://www.icrc.org/en/document/additional-protocols-geneva-conventions-1949-factsheet): universally accepted treaties, gaps in the Conventions, the 1977 and 2005 Protocols. Checked on 15/10/2026.
 - [Decree No. 42,121 of 21 August 1957 — Brazilian Presidency](https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/d42121.htm) (in Portuguese): promulgation of the four Conventions, Legislative Decree No. 35/1956, ratification and deposit in 1957, common Article 3. Checked on 15/10/2026.
 - [The 1949 Geneva Conventions: a primer — Cross-Files, ICRC blog (7/8/2024)](https://blogs.icrc.org/cross-files/the-1949-geneva-conventions-a-primer/): "now universally ratified". Checked on 18/10/2026.
+- [160 years of humanity — ICRC](https://www.icrc.org/pt/quem-somos/historia/160-anos-humanidade) (in Portuguese): the 1864 Convention put Dunant's ideas into a treaty and became the basis of modern IHL. Checked on 01/12/2026.
