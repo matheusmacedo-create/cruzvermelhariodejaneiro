@@ -63,6 +63,41 @@ páginas, que abriram cada fonte nova. O que cada agente fez e as dúvidas que l
 - **Fontes que não abrem daqui** (Planalto, Coren-RJ, BVS, Carioca Digital, Alerta Rio, prefeitura.rio): abrir num
   navegador antes de importar as matérias que as citam; a fila diz quais.
 
+## Revisão final (01/12/2026)
+
+Três revisores independentes leram o resultado: o código do Palácio, as mudanças no site e a coerência entre pacotes e
+páginas. O que provaram e foi corrigido:
+
+- A regra de links deixava a prévia do editor do Palácio cerca de 100 ms mais lenta a cada tecla: agora lê cada trecho
+  uma vez só (5 ms numa matéria de 20 mil caracteres). Também passou a tratar acento separado da letra, nome de curso
+  em negrito, endereço solto no texto e formas equivalentes do endereço da página principal; a frase da Federação
+  Internacional passou a ser o nome inteiro.
+- O pacote do Setembro Amarelo desfazia a revisão de 25/09 (título com o nome completo e convite para o voluntariado,
+  feitos direto na página): agora parte do que está no ar.
+- Cinco matérias de curso diziam que o certificado é "emitido pela Cruz Vermelha Brasileira"; a matrícula e o guia
+  dizem que é da escola. Os pacotes passaram a dizer "emitida pela escola, a O-CVB Filial Rio de Janeiro Ensino Ltda".
+- A Campanha do Agasalho em inglês dizia que a doação é só por PIX (o português passou a dizer PIX ou cartão), e o DIH
+  em espanhol usava a sigla em português (CICV em vez de CICR).
+
+O que ficou para o responsável, porque o texto já estava assim antes e a mudança é de orientação de saúde, segurança
+ou negócio:
+
+- **Choque elétrico**: quem não sabe qual chave desligar é mandado ligar para o 192; o guia `/acidentes-em-casa/` manda
+  não se aproximar e ligar 193.
+- **DEA**: a matéria diz que a cartilha da Anvisa se dirige a profissionais e usuários treinados; o guia de RCP e a
+  matéria do SBV dizem que qualquer pessoa pode usar. Vale uma resposta só.
+- **Desmaio** aparece sem condição na lista do 192 da matéria do curso básico; a matéria do desmaio manda ligar se a
+  pessoa não voltar a responder logo.
+- **Convulsão** na matéria de primeiros socorros comuns: "mais de cinco minutos" e "febre alta"; o guia da febre diz
+  "5 minutos ou mais" e não usa a febre como critério.
+- **Links de venda antigos no noticiário**: a matéria de primeiros socorros comuns liga 4 vezes para a matrícula, e a
+  "Conhecimento também salva vidas", 2 (achado C7). Nenhum pacote cria link novo de venda.
+- **Turma fechada pelo WhatsApp** nas matérias da Lei Lucas e do SBV; os guias mandam para `/empresas-e-orgaos-publicos/`.
+- **Título da matéria do curso de cuidador** começa por "curso de cuidador de idosos", a busca do guia novo
+  `/curso-de-cuidador-de-idosos/`.
+- **Traduções em inglês** de primeiros socorros e das Convenções de Genebra ganharam trechos que o original em
+  português não tem (com fonte), mas o rodapé diz "Read the original".
+
 ## O que mudou nas páginas do site
 
 ### `/`

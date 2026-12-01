@@ -67,7 +67,7 @@ El Protocolo I deja clara una idea central del DIH: en todo conflicto armado, el
 
 ## Los principios del DIH: distinción, proporcionalidad y precaución
 
-Según el CICV, la conducción de las hostilidades se apoya en tres principios:
+Según el CICR, la conducción de las hostilidades se apoya en tres principios:
 
 - **Distinción:** distinguir siempre entre la población civil y los combatientes, y atacar solo a combatientes y objetivos militares.
 - **Proporcionalidad:** el daño esperado a la población civil no puede ser excesivo frente a la ventaja militar prevista.

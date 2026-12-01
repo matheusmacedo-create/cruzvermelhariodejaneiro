@@ -8,6 +8,8 @@ Um pacote por matéria, no modo "atualizar" do Palácio Virtual, em `pacotes/<en
 
 **Na mesma hora:** a das Convenções de Genebra e a dos prisioneiros de guerra (os títulos trocam de lugar a palavra "Convenção de Genebra").
 
+**Conferido em 01/12 contra a página no ar:** cada pacote parte do texto mestre do Palácio. Em todas as 55 matérias o mestre é igual ao que está no ar, a não ser pelos endereços do SAMU e do MDR (que os pacotes já trocam) e pela do Setembro Amarelo, ajustada abaixo. Na de sinais de deslizamento, o mestre tem um parágrafo a mais que a página (o link para os estágios operacionais), que volta com a importação.
+
 Prioridade: 1 = fazer já, 2 = depois, 3 = se sobrar tempo, — = só links ou números (sem mudança de título ou abertura).
 
 ## `/noticias/o-que-fazer-quando-alguem-desmaia/`
@@ -704,12 +706,8 @@ Prioridade — · sem dados no Search Console · pacote: `pacotes/voluntariado-c
 
 Prioridade — · sem dados no Search Console · pacote: `pacotes/setembro-amarelo-cruz-vermelha-rj-e-a-valorizacao-da-vida.json` · revisão: corrigido
 
-- No último parágrafo, o link 'como doar' agora leva direto à página de doação (https://cruzvermelhariodejaneiro.org/doe/). Antes levava a /doacao.html, que só redireciona (301) para /doe/. A âncora e a frase não mudaram.
-- Na mesma frase, 'cursos e capacitações' deixou de ser link. Antes levava a /cursos.html, que redireciona para a matrícula. O plano manda tirar esse link por causa do achado C7 do Ad Grants. O texto ficou igual.
-- Título, linha fina, intertítulos, fotos, o link da central de notícias e o resto do corpo ficaram como estavam.
-- **Para o responsável decidir ou conferir:**
-  - O título 'Setembro Amarelo: Cruz Vermelha RJ e a valorização da vida' usa a forma curta do nome. Ele já era assim, e o plano não pede para trocar. Corrigir para 'Cruz Vermelha Brasileira Rio de Janeiro' fica para o responsável decidir. O título teria de ser reescrito para continuar perto de 60 caracteres.
-  - O primeiro parágrafo escreve o nome com travessão: 'Cruz Vermelha Brasileira — Rio de Janeiro'. Já era assim e o plano não pede mudança.
-  - O CVV no 188 e os CAPS aparecem sem link para fonte oficial. A regra de saúde pede esse link, mas o trecho já estava no texto e o plano não trata dele. Nenhuma fonte foi aberta e nada foi acrescentado.
-  - A tirada do link de 'cursos e capacitações' está no plano, na atualização de /doe/, mas não está na ficha (spec) desta matéria, porque o campo atualizar dela veio vazio. O responsável pode conferir se é isso mesmo que quer: o texto continua citando a agenda de cursos, agora sem link.
+- O título fica como está no ar: "Setembro Amarelo: a Cruz Vermelha Brasileira Rio de Janeiro e a valorização da vida" (corrigido na revisão de 25/09 direto na página; o pacote do Palácio ainda guardava a forma curta, e importar sem isso a traria de volta).
+- O convite do fim fica como está no ar desde 25/09: "faça o cadastro no voluntariado", e não "como doar".
+- "cursos e capacitações" perde o link para `/cursos.html` (página antiga, que o servidor redireciona): o texto continua citando a agenda de cursos.
+- **Para o responsável decidir:** o CVV (188) e os CAPS aparecem sem link para fonte oficial; o trecho já estava no texto e o plano não trata dele.
 
