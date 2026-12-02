@@ -85,6 +85,20 @@ ORIGEM_CHAVES = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm
 PROXIMAS_ENTRADAS = cbfi.PROXIMAS_ENTRADAS
 CBFI_LINK = f'<a href="{cbfi.URL}">Saiba mais sobre o CBFI</a>'
 
+# Newsletter no cadastro (02/12/2026, pedido do Matheus: "mandar as newsletters para eles também", só para os próximos).
+# Caixa à parte, opcional e desmarcada: a ficha continua servindo só ao voluntariado, e a inscrição na newsletter é um
+# pedido separado, que o navegador manda ao Palácio (site/newsletter/popup.js, window.cvrjNewsletter) depois de a ficha
+# ser aceita. Quem não marcou vê, no fim, o convite em janela com o e-mail e o telefone já preenchidos. Sem JavaScript a
+# caixa não aparece (o envio comum vai só para a API do site). WhatsApp sempre junto (Matheus, no mesmo dia: "sempre
+# colete o WhatsApp também"): marcada a caixa, aparece a autorização do WhatsApp para o telefone da ficha, obrigatória
+# junto, e o telefone precisa ser celular. Os textos são, letra por letra, o TEXTO_DO_CONSENTIMENTO e o
+# TEXTO_DO_CONSENTIMENTO_WHATSAPP de lib/newsletter/inscricao.ts, no Palácio, os mesmos do popup.js: main() confere.
+ACEITE_NEWSLETTER = ("Autorizo a Cruz Vermelha Brasileira — Filial Rio de Janeiro a enviar para o meu e-mail notícias, campanhas "
+                     "e informações sobre cursos. Sei que posso sair da lista a qualquer momento pelo link presente em todas as mensagens.")
+ACEITE_WHATSAPP = ("Autorizo a Cruz Vermelha Brasileira — Filial Rio de Janeiro a enviar mensagens para este número pelo WhatsApp, "
+                   "com avisos de cursos, campanhas e orientações. Sei que posso pedir para parar a qualquer momento, respondendo à mensagem.")
+POPUP_JS = RAIZ / "site" / "newsletter" / "popup.js"
+
 # Só para quem mora na capital (coordenação do voluntariado, 09/11/2026): as atividades são presenciais, na sede, no Centro
 # do Rio, com 24 idas à sede em 6 meses (Matheus, 09/11/2026). O aviso vai no topo e no campo da cidade; o cadastro.js repete o aviso quando a cidade digitada é outra, e o
 # e-mail à equipe destaca a ficha (mcp_voluntario_fora_da_capital). A ficha de fora não é barrada.
@@ -181,6 +195,19 @@ def caixa_unica(nome: str, rotulo_html: str, *, obrigatorio: bool) -> str:
     return (f'<div class="vc-campo vc-campo-largo vc-consentimento" data-campo="{nome}">'
             f'<label class="vc-opcao" for="vc-{nome}"><input type="checkbox" id="vc-{nome}" name="{nome}" value="1"{req}>'
             f'<span>{rotulo_html}{marca}</span></label>{_erro(nome)}</div>')
+
+
+def caixa_newsletter() -> str:
+    """As caixas da newsletter: nascem escondidas; o cadastro.js mostra a primeira quando o popup.js carregou, e a do
+    WhatsApp quando a primeira é marcada."""
+    return ('<div class="vc-campo vc-campo-largo vc-consentimento vc-newsletter" data-campo="newsletter" hidden>'
+            '<label class="vc-opcao" for="vc-newsletter"><input type="checkbox" id="vc-newsletter" name="newsletter" value="1">'
+            '<span><span class="vc-news-titulo"><b>Quero receber as novidades da filial no WhatsApp e no e-mail</b> <small>(opcional)</small></span>'
+            f'{esc(ACEITE_NEWSLETTER)}</span></label></div>'
+            '<div class="vc-campo vc-campo-largo vc-consentimento vc-newsletter" data-campo="newsletter_whatsapp" data-rotulo="Autorização do WhatsApp" hidden>'
+            '<label class="vc-opcao" for="vc-newsletter_whatsapp"><input type="checkbox" id="vc-newsletter_whatsapp" name="newsletter_whatsapp" value="1">'
+            '<span><span class="vc-news-titulo"><b>No WhatsApp do celular que você informou acima</b></span>'
+            f'{esc(ACEITE_WHATSAPP)} <span class="vc-obrig" aria-hidden="true">*</span></span></label>{_erro("newsletter_whatsapp")}</div>')
 
 
 def cartao(id_: str, legenda: str, intro: str, conteudo: str) -> str:
@@ -292,6 +319,13 @@ CSS = """
     .vc-aprovacao { margin: 14px 0 0; padding: 12px 14px; border-radius: 12px; background: #fff7f7; border: 1px solid #f5c2c7; border-left: 4px solid var(--red); line-height: 1.55; }
     .vc-menor { padding: 12px 14px; border-radius: 12px; background: var(--soft); border: 1px solid var(--line); }
     .vc-sucesso h3 { margin: 22px 0 10px; color: var(--black); font-size: 1.1rem; }
+    .vc-news-titulo { display: block; margin-bottom: 4px; }
+    .vc-newsletter .vc-opcao .vc-news-titulo b, .vc-newsletter .vc-opcao .vc-news-titulo small { display: inline; margin: 0; }
+    .vc-news { margin: 14px 0 0; padding: 12px 14px; border-radius: 12px; background: #f0faf3; border: 1px solid #b7e4c7; line-height: 1.55; }
+    .vc-news[hidden] { display: none; }
+    .vc-news[data-erro] { background: #fff7e6; border-color: #f0c36d; }
+    .vc-news p { margin: 0; }
+    .vc-news .btn { margin-top: 10px; }
     .vc-passos { margin: 0; padding-left: 22px; display: grid; gap: 8px; }
     .vc-passos b { color: var(--black); }
     .vc-sucesso-acoes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
@@ -384,6 +418,7 @@ def formulario() -> str:
                     "que explica como a Cruz Vermelha RJ usa os dados deste cadastro.", obrigatorio=True),
         caixa_unica("aceita_contato", "Aceito receber contato por e-mail e telefone sobre o meu cadastro.", obrigatorio=False),
         caixa_unica("veracidade", "Declaro que as informações são verdadeiras.", obrigatorio=True),
+        caixa_newsletter(),
     ]) + "</div>")
     armadilha = ('<div class="vc-armadilha" aria-hidden="true"><label for="vc-site">Não preencha este campo</label>'
                  '<input type="text" id="vc-site" name="site" tabindex="-1" autocomplete="off"></div>')
@@ -411,6 +446,7 @@ def sucesso() -> str:
           <p><span data-vc="email-frase">Enviamos a confirmação para o e-mail que você informou.</span> Guarde o protocolo: ele identifica a sua ficha nas conversas com a equipe. <span data-vc="prazo-frase"></span></p>
           <p class="vc-aprovacao" role="note"><b>Seu cadastro ainda não é a aprovação.</b> Para ser aprovado(a), você passa pela coordenação do voluntariado. Se for aprovado(a), você recebe um <b>código de aprovação</b>; sem ele, a sua entrada no voluntariado ainda não está confirmada.</p>
           <p class="vc-menor" data-vc="menor" hidden><b>Você tem menos de 18 anos:</b> um responsável assina o termo de adesão com você. A equipe explica como fazer isso na entrevista.</p>
+          <div class="vc-news" data-vc="news" role="status" aria-live="polite" hidden></div>
           <h3>Próximos passos</h3>
           <ol class="vc-passos">
             <li><b>Contato da coordenação.</b> """ + cbfi.alternar(
@@ -528,6 +564,9 @@ def main() -> int:
     assert "970360264" not in baixo and "97036-0264" not in baixo and "api.whatsapp" not in baixo and "wa.me" not in baixo, "a página de cadastro não leva número nem link de WhatsApp"
     assert "cruzvermelharj.org.br" not in baixo, "domínio antigo na página de cadastro"
     assert "spotform" not in baixo, "formulário antigo na página de cadastro"
+    popup_js = POPUP_JS.read_text(encoding="utf-8")
+    assert f"var ACEITE = '{ACEITE_NEWSLETTER}';" in popup_js and f"var ACEITE_WHATSAPP = '{ACEITE_WHATSAPP}';" in popup_js, \
+        "os aceites da newsletter mudaram: os desta página e os de site/newsletter/popup.js têm de ser iguais (e iguais aos do Palácio)"
     assert baixo.count("contato@cruzvermelhariodejaneiro.org") == 1, "o e-mail de contato só aparece no rodapé"
     PASTA.mkdir(parents=True, exist_ok=True)
     SAIDA.write_text(pagina, encoding="utf-8")

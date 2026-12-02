@@ -104,7 +104,7 @@
   },
   "paginas": {
     "privacidade": {
-      "revisao": "2026-11-30",
+      "revisao": "2026-12-02",
       "pt": {
         "titulo_aba": "Privacidade | Cruz Vermelha Brasileira Rio de Janeiro",
         "descricao": "O que o site da Cruz Vermelha Brasileira Rio de Janeiro coleta na matrícula, no chat, na newsletter e no cadastro de voluntários, e seus direitos pela LGPD.",
@@ -159,7 +159,7 @@
                   },
                   {
                     "titulo": "Newsletter",
-                    "dados": "Nome (quando o formulário pede), e-mail e, se você quiser deixar, o WhatsApp, cada um com o registro do consentimento: o texto aceito (no pedido de um material gratuito, como um guia em PDF, é o texto daquele material), a data, o endereço IP e a identificação do navegador. Também fica registrado se, naquele momento, você tinha dado a permissão de estatística no aviso de cookies.",
+                    "dados": "Nome (quando o formulário pede), e-mail e o WhatsApp (opcional na caixa da página inicial e nas dos guias e matérias; pedido junto do e-mail no convite em janela das páginas e no cadastro de voluntário), cada um com o registro do consentimento: o texto aceito (no pedido de um material gratuito, como um guia em PDF, é o texto daquele material), a data, o endereço IP e a identificação do navegador. Também fica registrado se, naquele momento, você tinha dado a permissão de estatística no aviso de cookies. Fica também de qual formulário do site veio a inscrição (a página inicial, um guia ou uma matéria, o cadastro de voluntário ou a janela de convite das páginas).",
                     "finalidade": "Entregar o material pedido e enviar notícias, campanhas e informações sobre cursos. Você entra na lista assim que envia o pedido com a autorização marcada, e todo envio traz um link para sair da lista em um clique. O WhatsApp só é usado se você marcou a autorização própria dele.",
                     "base": "Consentimento (art. 7º, I), que você pode retirar a qualquer momento."
                   },
@@ -244,6 +244,7 @@
                 "lista": [
                   "**O que pedimos:** nome, data de nascimento, e-mail, telefone, cidade, bairro e estado, CPF (serve para preparar o termo de adesão e o cadastro no ponto de quem for aceito), escolaridade, profissão, se você tem formação na área da saúde e qual (uma pergunta sobre a sua profissão, não sobre a sua saúde), experiência e habilidades, as áreas em que quer atuar, os dias e períodos em que pode, a sua motivação e como conheceu a instituição. Com a ficha ficam a data e a hora em que você aceitou esta política e declarou que as informações são verdadeiras, a versão da política aceita e os dados técnicos do envio: o endereço IP, a página de onde você enviou e, só com a sua permissão de estatística, os parâmetros de campanha do endereço (utm, fbclid e gclid). Pedimos também uma **selfie** (obrigatória para enviar o cadastro): ela serve só para a equipe reconhecer você na entrevista e no CBFI. A foto é reduzida e regravada sem os metadados da câmera (como a localização), fica no banco de dados do site e aparece só na sua ficha, no portal da equipe; não vai para e-mails, para o PDF da ficha nem para a planilha, e nunca é publicada.",
                   "**Para quê:** selecionar e organizar o voluntariado. A equipe analisa a ficha, entra em contato pelo e-mail ou pelo telefone informado para marcar a entrevista e o Curso Básico de Formação Institucional (CBFI) e, se você for aceito, emite o termo de adesão ao serviço voluntário (Lei nº 9.608/1998) e cadastra você no ponto da sede. A ficha não é usada para outra finalidade. Quem for aprovado recebe um **código de aprovação**, em QR code: quem tiver o código confere em [cruzvermelhariodejaneiro.org/conferir](/conferir/) o nome, o CPF com só os dígitos do meio à mostra, a data da aprovação e se ela continua valendo. Só mostre o código a quem precisar conferir.",
+                  "**Novidades da filial, só se você quiser:** no fim do formulário há uma caixa à parte, opcional e desmarcada, para receber as novidades da filial no WhatsApp e no e-mail, com uma autorização para cada canal; quem não a marca vê, depois de enviar a ficha, um convite em janela com o mesmo pedido. A ficha não depende dessa escolha. Marcadas as autorizações, o seu navegador manda o seu nome, o seu e-mail e o telefone informado (que precisa ser um celular, para o WhatsApp) para a lista da newsletter, guardada no Palácio Virtual, com o registro de cada consentimento (o texto aceito, a data, o endereço IP e a identificação do navegador), como em qualquer outra inscrição (veja “Newsletter” em [Que dados tratamos](#dados)). Sem as autorizações, a ficha não entra na lista. Para parar, responda à mensagem no WhatsApp ou use o link no fim de cada e-mail; isso não muda nada na sua ficha.",
                   "**Base legal:** o seu consentimento, registrado com data, hora e a versão desta política (art. 7º, I), e os procedimentos preliminares ao termo de adesão, a seu pedido (art. 7º, V).",
                   "**Com quem é compartilhada:** com a equipe do voluntariado e a secretaria da filial, pelo portal interno e pelo Palácio Virtual, o sistema de gestão interno da filial, onde a coordenação analisa e aprova as fichas. Como operadores, que tratam os dados só em nosso nome e sob as nossas instruções: a **Hostinger**, onde ficam o site e o banco de dados; o **Google**, no Google Workspace da filial (Drive e Planilhas), onde guardamos a cópia da ficha em PDF e as exportações da secretaria; a **Vercel** e o **Supabase**, que hospedam o Palácio Virtual (a ficha, com a selfie e o CPF, vai para lá); e a **Resend**, que envia a confirmação a você e o aviso à equipe.",
                   "**Transferência para fora do Brasil:** a cópia no Drive e na planilha fica com o Google LLC, nos Estados Unidos; os e-mails saem por servidores da Resend fora do Brasil, e o Palácio Virtual roda em servidores da Vercel e do Supabase que podem ficar fora do Brasil. As transferências seguem o art. 33 da LGPD e a regulamentação da ANPD, com as cláusulas contratuais padrão do Google e as garantias contratuais da Resend, da Vercel e do Supabase, além das medidas de segurança desses serviços e do acesso restrito às contas da filial.",
@@ -429,7 +430,7 @@
                   },
                   {
                     "titulo": "Newsletter",
-                    "dados": "Name (when the form asks for it), e-mail and, if you choose to leave it, your WhatsApp number, each with the record of consent: the text accepted (when you request a free material, such as a PDF guide, it is the text for that material), the date, the IP address and the browser identification. We also record whether, at that moment, you had given statistics permission in the cookie notice.",
+                    "dados": "Name (when the form asks for it), e-mail and your WhatsApp number (optional in the home page box and in the guide and news article boxes; asked for together with the e-mail in the invitation window on the pages and in the volunteer form), each with the record of consent: the text accepted (when you request a free material, such as a PDF guide, it is the text for that material), the date, the IP address and the browser identification. We also record whether, at that moment, you had given statistics permission in the cookie notice. We also record which form on the site the subscription came from (the home page, a guide or a news article, the volunteer form or the invitation window on the pages).",
                     "finalidade": "To deliver the material you requested and send news, campaigns and course information. You join the list as soon as you send the request with the permission ticked, and every e-mail has a one-click unsubscribe link. WhatsApp is only used if you ticked its own permission.",
                     "base": "Consent (Art. 7, I), which you can withdraw at any time."
                   },
@@ -514,6 +515,7 @@
                 "lista": [
                   "**What we ask for:** name, date of birth, e-mail, phone number, city, neighbourhood and state, CPF (it is used to prepare the volunteer service agreement and the time clock registration of those accepted), education, occupation, whether you have training in the health field and which (a question about your occupation, not your health), experience and skills, the areas you want to work in, the days and periods you are available, your motivation and how you heard about us. Stored with the form are the date and time you accepted this policy and declared the information true, the version of the policy accepted and the technical data of the submission: the IP address, the page you sent it from and, only with your statistics permission, the campaign parameters in the address (utm, fbclid and gclid). We also ask for a **selfie** (required to submit the form): it is used only so the team can recognise you at the interview and at the CBFI. The photo is resized and saved again without the camera metadata (such as location), is kept in the site's database and appears only on your form, in the team's portal; it does not go into e-mails, the PDF copy of the form or the spreadsheet, and it is never published.",
                   "**Purpose:** to select and organise volunteering. The team reviews the form, contacts you by e-mail or by the phone number given to arrange the interview and the Basic Institutional Training Course (CBFI) and, if you are accepted, issues the volunteer service agreement (Law No. 9,608/1998) and registers you on the headquarters time clock. The form is not used for any other purpose. Those accepted receive an **approval code**, as a QR code: anyone holding the code can check, at [cruzvermelhariodejaneiro.org/conferir](/conferir/), the name, the CPF with only the middle digits shown, the approval date and whether it is still valid. Only show the code to whoever needs to check it.",
+                  "**Branch news, only if you want it:** at the end of the form there is a separate, optional, unticked box to receive the branch's news on WhatsApp and by e-mail, with one permission for each channel; if you leave it unticked, after you send the form a pop-up window offers the same. Your form does not depend on this choice. If you tick the permissions, your browser sends your name, your e-mail and the phone number you gave (which must be a mobile, for WhatsApp) to the newsletter list, kept in Palácio Virtual, with the record of each consent (the text accepted, the date, the IP address and the browser identification), as with any other subscription (see “Newsletter” under [What data we process](#data)). Without the permissions, your form does not go on the list. To stop, reply to the WhatsApp message or use the link at the end of every e-mail; that does not change your form.",
                   "**Legal basis:** your consent, recorded with the date, time and version of this policy (Art. 7, I), and the steps prior to the volunteer service agreement, at your request (Art. 7, V).",
                   "**Who receives it:** the volunteering team and the branch office, through the internal portal and through Palácio Virtual, the branch's internal management system, where the coordinators review and approve the forms. As processors, handling the data only on our behalf and under our instructions: **Hostinger**, which hosts the site and the database; **Google**, in the branch's Google Workspace (Drive and Sheets), where we keep a PDF copy of the form and the office's exports; **Vercel** and **Supabase**, which host Palácio Virtual (the form, with the selfie and the CPF, goes there); and **Resend**, which sends the confirmation to you and the notice to the team.",
                   "**Transfers outside Brazil:** the copy in Drive and in the spreadsheet is held by Google LLC, in the United States; the e-mails go out through Resend servers outside Brazil, and Palácio Virtual runs on Vercel and Supabase servers that may be outside Brazil. These transfers follow Article 33 of the LGPD and the ANPD's regulations, relying on Google's standard contractual clauses and the contractual safeguards of Resend, Vercel and Supabase, as well as the security measures of those services and restricted access to the branch's accounts.",
@@ -699,7 +701,7 @@
                   },
                   {
                     "titulo": "Boletín",
-                    "dados": "Nombre (cuando el formulario lo pide), correo y, si usted quiere dejarlo, su WhatsApp, cada uno con el registro del consentimiento: el texto aceptado (en el pedido de un material gratuito, como una guía en PDF, es el texto de ese material), la fecha, la dirección IP y la identificación del navegador. También queda registrado si, en ese momento, usted había dado el permiso de estadística en el aviso de cookies.",
+                    "dados": "Nombre (cuando el formulario lo pide), correo y su WhatsApp (opcional en la casilla de la página de inicio y en las de las guías y noticias; pedido junto con el correo en la ventana de invitación de las páginas y en el registro de voluntarios), cada uno con el registro del consentimiento: el texto aceptado (en el pedido de un material gratuito, como una guía en PDF, es el texto de ese material), la fecha, la dirección IP y la identificación del navegador. También queda registrado si, en ese momento, usted había dado el permiso de estadística en el aviso de cookies. También queda registrado de qué formulario del sitio vino la inscripción (la página de inicio, una guía o una noticia, el registro de voluntarios o la ventana de invitación de las páginas).",
                     "finalidade": "Entregar el material pedido y enviar noticias, campañas e información sobre cursos. Usted entra en la lista apenas envía el pedido con la autorización marcada, y cada envío trae un enlace para darse de baja con un clic. El WhatsApp solo se usa si usted marcó su autorización propia.",
                     "base": "Consentimiento (art. 7, I), que puede retirar en cualquier momento."
                   },
@@ -784,6 +786,7 @@
                 "lista": [
                   "**Qué pedimos:** nombre, fecha de nacimiento, correo, teléfono, ciudad, barrio y estado, CPF (sirve para preparar el acuerdo de adhesión y el registro en el control de asistencia de quien sea aceptado), escolaridad, profesión, si tiene formación en el área de la salud y cuál (una pregunta sobre su profesión, no sobre su salud), experiencia y habilidades, las áreas en las que quiere actuar, los días y horarios en que puede, su motivación y cómo conoció la institución. Con la ficha quedan la fecha y la hora en que usted aceptó esta política y declaró que la información es verdadera, la versión de la política aceptada y los datos técnicos del envío: la dirección IP, la página desde la que envió y, solo con su permiso de estadística, los parámetros de campaña de la dirección (utm, fbclid y gclid). También pedimos una **selfie** (obligatoria para enviar la ficha): sirve solo para que el equipo lo reconozca en la entrevista y en el CBFI. La foto se reduce y se vuelve a guardar sin los metadatos de la cámara (como la ubicación), queda en la base de datos del sitio y aparece solo en su ficha, en el portal del equipo; no va en los correos, en la copia en PDF de la ficha ni en la hoja de cálculo, y nunca se publica.",
                   "**Para qué:** seleccionar y organizar el voluntariado. El equipo analiza la ficha, se pone en contacto por el correo o el teléfono informado para fijar la entrevista y el Curso Básico de Formación Institucional (CBFI) y, si usted es aceptado, emite el acuerdo de adhesión al servicio voluntario (Ley n.º 9.608/1998) y lo registra en el control de asistencia de la sede. La ficha no se usa para ninguna otra finalidad. Quien sea aprobado recibe un **código de aprobación**, en código QR: quien tenga el código puede comprobar en [cruzvermelhariodejaneiro.org/conferir](/conferir/) el nombre, el CPF con solo los dígitos del medio visibles, la fecha de la aprobación y si sigue vigente. Muestre el código solo a quien necesite comprobarlo.",
+                  "**Novedades de la filial, solo si usted quiere:** al final del formulario hay una casilla aparte, opcional y sin marcar, para recibir las novedades de la filial por WhatsApp y por correo, con una autorización para cada canal; si no la marca, después de enviar la ficha aparece una ventana con la misma invitación. La ficha no depende de esa elección. Con las autorizaciones marcadas, su navegador envía su nombre, su correo y el teléfono informado (que debe ser un celular, para el WhatsApp) a la lista del boletín, guardada en el Palácio Virtual, con el registro de cada consentimiento (el texto aceptado, la fecha, la dirección IP y la identificación del navegador), como en cualquier otra inscripción (vea “Boletín” en [Qué datos tratamos](#datos)). Sin las autorizaciones, la ficha no entra en la lista. Para dejar de recibir, responda al mensaje en WhatsApp o use el enlace al final de cada correo; eso no cambia nada en su ficha.",
                   "**Base legal:** su consentimiento, registrado con fecha, hora y la versión de esta política (art. 7, I), y los pasos previos al acuerdo de adhesión, a su pedido (art. 7, V).",
                   "**Con quién se comparte:** con el equipo de voluntariado y la secretaría de la filial, por el portal interno y por el Palácio Virtual, el sistema de gestión interno de la filial, donde la coordinación analiza y aprueba las fichas. Como encargados, que tratan los datos solo en nuestro nombre y bajo nuestras instrucciones: **Hostinger**, donde están el sitio y la base de datos; **Google**, en el Google Workspace de la filial (Drive y Hojas de cálculo), donde guardamos la copia de la ficha en PDF y las exportaciones de la secretaría; **Vercel** y **Supabase**, que alojan el Palácio Virtual (la ficha, con la selfie y el CPF, va allí); y **Resend**, que envía la confirmación a usted y el aviso al equipo.",
                   "**Transferencia fuera de Brasil:** la copia en Drive y en la hoja de cálculo queda con Google LLC, en Estados Unidos; los correos salen por servidores de Resend fuera de Brasil, y el Palácio Virtual funciona en servidores de Vercel y Supabase que pueden estar fuera de Brasil. Las transferencias siguen el art. 33 de la LGPD y la reglamentación de la ANPD, con las cláusulas contractuales tipo de Google y las garantías contractuales de Resend, Vercel y Supabase, además de las medidas de seguridad de esos servicios y del acceso restringido a las cuentas de la filial.",
@@ -917,7 +920,7 @@
       }
     },
     "cookies": {
-      "revisao": "2026-11-02",
+      "revisao": "2026-12-02",
       "pt": {
         "titulo_aba": "Cookies | Cruz Vermelha Brasileira Rio de Janeiro",
         "descricao": "Quais cookies o site da Cruz Vermelha Brasileira Rio de Janeiro usa, para quê e por quanto tempo, e como aceitar, recusar ou mudar a sua escolha.",
@@ -1018,6 +1021,13 @@
                       "Necessário",
                       "Este site",
                       "No ponto da sede pelo celular, lembra que você já viu ou dispensou a dica de pôr o ponto na tela inicial",
+                      "Até você limpar o navegador"
+                    ],
+                    [
+                      "cvrj_newsletter (armazenamento local)",
+                      "Necessário",
+                      "Este site",
+                      "Lembra que você já viu o convite da newsletter, para ele não aparecer de novo antes de 30 dias, ou que já se inscreveu, para não aparecer mais",
                       "Até você limpar o navegador"
                     ],
                     [
@@ -1200,6 +1210,13 @@
                       "Until you clear your browser"
                     ],
                     [
+                      "cvrj_newsletter (local storage)",
+                      "Necessary",
+                      "This site",
+                      "Remembers that you have seen the newsletter invitation, so it does not appear again for 30 days, or that you have subscribed, so it no longer appears",
+                      "Until you clear your browser"
+                    ],
+                    [
                       "Palácio Virtual login cookies",
                       "Necessary (staff only)",
                       "Palácio Virtual",
@@ -1376,6 +1393,13 @@
                       "Necesaria",
                       "Este sitio",
                       "En el control de asistencia de la sede por el celular, recuerda que ya vio o descartó la sugerencia de poner el control en la pantalla de inicio",
+                      "Hasta que limpie el navegador"
+                    ],
+                    [
+                      "cvrj_newsletter (almacenamiento local)",
+                      "Necesaria",
+                      "Este sitio",
+                      "Recuerda que ya vio la invitación del boletín, para que no vuelva a aparecer antes de 30 días, o que ya se inscribió, para que no aparezca más",
                       "Hasta que limpie el navegador"
                     ],
                     [

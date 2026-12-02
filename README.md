@@ -117,6 +117,28 @@ as três telas do checkout (`noindex`) e a API; e `/verificar/`, escondida de pr
    o sitemap da escola.
 3. Publicar no Instagram/Facebook e na bio o atalho `cruzvermelhariodejaneiro.org/escola`.
 
+## Novidades da filial no cadastro de voluntário e convite da newsletter em janela (02/12/2026, NÃO publicado)
+
+Pedido do Matheus: mandar a newsletter também aos voluntários e criar um pop-up para as pessoas se cadastrarem. Decisões
+dele: **só os próximos voluntários** (quem já se cadastrou não autorizou), o pop-up **no fim do cadastro e para os
+visitantes do site**, e **o WhatsApp sempre junto do e-mail** ("e-mail nesse nicho não é muito forte").
+
+- **Cadastro de voluntário**: caixa opcional e desmarcada "Quero receber as novidades da filial no WhatsApp e no e-mail",
+  com a autorização do WhatsApp para o celular da ficha; quem não marca vê o convite em janela no fim, com os dados da
+  ficha já preenchidos. A inscrição vai do navegador ao Palácio, à parte da ficha (origem `voluntariado`).
+- **Convite em janela** (`site/newsletter/popup.js`, feito à mão, carregado junto do chat por `scripts/chat_widget.py`):
+  uma vez por pessoa, depois da resposta ao aviso de cookies e de metade da página lida (ou 25 s), fora de matrícula,
+  checkout, doação, cadastro, políticas, outras línguas e páginas com caixa de e-mail própria. Pede nome (opcional),
+  WhatsApp e e-mail, com as duas autorizações (origem `popup`). Manda a conversão "Cadastro no site" do Google Ads.
+- **Palácio** (branch `claude/busy-dijkstra-9mlmos`): migração `cvrj_newsletter_origem_voluntariado_popup` **aplicada em
+  produção em 02/12/2026**, com a autorização do responsável; a rota grava as duas origens novas e o WhatsApp de quem já
+  estava na lista pelo e-mail. Falta o PR e o deploy.
+- **Política de Privacidade e de Cookies** (PT/EN/ES, revisão 02/12/2026): item "Novidades da filial" na seção
+  Voluntariado, a linha "Newsletter" e o armazenamento local `cvrj_newsletter`.
+- Detalhes, medição e o que foi conferido: [docs/voluntariado.md](docs/voluntariado.md) ("Novidades da filial no cadastro
+  e convite do site") e [docs/rastreamento.md](docs/rastreamento.md) ("Convite da newsletter em janela"). Lista de
+  publicação: `scripts/publicacao-newsletter-convite.txt` (Palácio no ar primeiro).
+
 ## Checkout reformulado para converter mais (publicado em 24/11/2026)
 
 De cerca de 290 pessoas que chegaram ao checkout em 27/10 a 24/11/2026, 50 começaram a preencher, 33 enviaram e 24

@@ -1,0 +1,83 @@
+# Novidades da filial no cadastro de voluntário e convite da newsletter em janela (02/12/2026, pedido do Matheus:
+# newsletter para os próximos voluntários, pop-up para as pessoas se cadastrarem, WhatsApp sempre junto do e-mail).
+# Motivo e medição: docs/voluntariado.md ("Novidades da filial no cadastro e convite do site") e docs/rastreamento.md
+# ("Convite da newsletter em janela").
+# ESTADO: NÃO publicado.
+# ORDEM: primeiro o Palácio (branch claude/busy-dijkstra-9mlmos: a migração cvrj_newsletter_origem_voluntariado_popup
+# já está em produção desde 02/12/2026; falta o código no ar, pelo PR). Publicado antes, o site funciona, mas as
+# inscrições entram com a origem "home" e o WhatsApp de quem já está na lista pelo e-mail se perde.
+# O que vai: o convite (site/newsletter/, arquivo novo, com .htaccess de cache igual ao do chat), o chat.js (só tirou a
+# resposta da turma do CBFI de 28/11, que já tinha vencido), o cadastro.js e as 56 páginas regeradas. Nas páginas, além
+# da tag do convite e do hash novo do chat.js, o texto de janeiro do CBFI (voluntariado, cbfi, cursos-gratuitos e o
+# cadastro), que o navegador já mostrava depois de 28/11 e agora vem escrito, também no JSON-LD; e as políticas de
+# privacidade e de cookies em PT/EN/ES (revisão 02/12/2026). Fora da lista: site/politicas.json (fonte, não é servida).
+# As páginas de matrícula, checkout, escola, doação, bio e gestão não foram regeradas: ganham a tag na próxima vez (lá o
+# convite não abre sozinho de qualquer jeito).
+# Antes, a cópia do ar (conferir que cada página no ar é igual ao Git antes desta mudança, df750dc):
+#   scripts/publicar_hostinger.sh --copiar-do-ar /tmp/no-ar-convite $(grep -vE '^(#|$)' scripts/publicacao-newsletter-convite.txt)
+# Publicar: scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-newsletter-convite.txt)
+# Depois: limpar o cache, conferir com scripts/conferir_publicacao.sh scripts/publicacao-newsletter-convite.txt, abrir
+#   uma página num celular, aceitar os cookies e esperar o convite; fazer uma inscrição de verdade e ver a linha com a
+#   origem "Popup" e o WhatsApp em Newsletter › Inscritos, no Palácio. Depois, scripts/gerar_sitemaps.py.
+# Desfazer: scripts/desfazer_publicacao.sh df750dc scripts/publicacao-newsletter-convite.txt e limpar o cache. O
+#   popup.js novo é apagado; o site/newsletter/.htaccess fica (o script nunca apaga .htaccess), sem efeito.
+site/newsletter/.htaccess
+site/newsletter/popup.js
+site/chat/chat.js
+site/voluntariado/cadastro/cadastro.js
+site/404.html
+site/acidentes-em-casa/index.html
+site/base-legal/index.html
+site/bazar/index.html
+site/brigada-de-incendio/index.html
+site/campanha-agasalho.html
+site/cartaz-da-cruz-vermelha/index.html
+site/cbfi/index.html
+site/checklist-dengue/index.html
+site/como-produzimos-nosso-conteudo/index.html
+site/como-ser-socorrista/index.html
+site/cookies/index.html
+site/cuidador-de-idosos/index.html
+site/curso-de-baba/index.html
+site/curso-de-bombeiro-civil/index.html
+site/curso-de-cuidador-de-idosos/index.html
+site/curso-de-primeiros-socorros/index.html
+site/cursos-gratuitos/index.html
+site/direito-internacional-humanitario/index.html
+site/doacao.html
+site/el-nino/index.html
+site/emblema/index.html
+site/empresas-e-orgaos-publicos/index.html
+site/en/cookies/index.html
+site/en/privacy/index.html
+site/equipe.html
+site/es/cookies/index.html
+site/es/privacidad/index.html
+site/febre-em-crianca/index.html
+site/guia-do-bombeiro-civil/index.html
+site/guia-dos-cursos/index.html
+site/historia/index.html
+site/index.html
+site/intoxicacao-alimentar/index.html
+site/kit-de-emergencia/index.html
+site/kit-de-primeiros-socorros/index.html
+site/lei-lucas-para-escolas/index.html
+site/manual-de-identidade/index.html
+site/mochila-de-emergencia/index.html
+site/movimento-internacional/index.html
+site/onde-buscar-ajuda/index.html
+site/plano-de-contingencia/index.html
+site/plano-familiar-de-emergencia/index.html
+site/pressao-alta-e-pressao-baixa/index.html
+site/principios-fundamentais/index.html
+site/privacidade/index.html
+site/profissao-cuidador-de-idosos/index.html
+site/quando-ligar-192/index.html
+site/queimaduras/index.html
+site/quem-somos/index.html
+site/rcp-e-manobra-de-heimlich/index.html
+site/reembolso/index.html
+site/termos/index.html
+site/verao-seguro/index.html
+site/voluntariado/cadastro/index.html
+site/voluntariado/index.html
