@@ -117,7 +117,7 @@ as três telas do checkout (`noindex`) e a API; e `/verificar/`, escondida de pr
    o sitemap da escola.
 3. Publicar no Instagram/Facebook e na bio o atalho `cruzvermelhariodejaneiro.org/escola`.
 
-## Novidades da filial no cadastro de voluntário e convite da newsletter em janela (02/12/2026, NÃO publicado)
+## Novidades da filial no cadastro de voluntário e convite da newsletter em janela (publicado em 02/12/2026)
 
 Pedido do Matheus: mandar a newsletter também aos voluntários e criar um pop-up para as pessoas se cadastrarem. Decisões
 dele: **só os próximos voluntários** (quem já se cadastrou não autorizou), o pop-up **no fim do cadastro e para os
@@ -132,12 +132,16 @@ visitantes do site**, e **o WhatsApp sempre junto do e-mail** ("e-mail nesse nic
   WhatsApp e e-mail, com as duas autorizações (origem `popup`). Manda a conversão "Cadastro no site" do Google Ads.
 - **Palácio** (branch `claude/busy-dijkstra-9mlmos`): migração `cvrj_newsletter_origem_voluntariado_popup` **aplicada em
   produção em 02/12/2026**, com a autorização do responsável; a rota grava as duas origens novas e o WhatsApp de quem já
-  estava na lista pelo e-mail. PR: matheusmacedo-create/redacao-cruzvermelhariodejaneiro#433 (o merge publica).
+  estava na lista pelo e-mail. PR matheusmacedo-create/redacao-cruzvermelhariodejaneiro#433, no ar em 02/12/2026.
 - **Política de Privacidade e de Cookies** (PT/EN/ES, revisão 02/12/2026): item "Novidades da filial" na seção
   Voluntariado, a linha "Newsletter" e o armazenamento local `cvrj_newsletter`.
 - Detalhes, medição e o que foi conferido: [docs/voluntariado.md](docs/voluntariado.md) ("Novidades da filial no cadastro
   e convite do site") e [docs/rastreamento.md](docs/rastreamento.md) ("Convite da newsletter em janela"). Lista de
   publicação: `scripts/publicacao-newsletter-convite.txt` (Palácio no ar primeiro).
+- **Publicado em 02/12/2026, por volta das 11h55**, com o OK do Matheus: 59 arquivos, cache limpo, `conferir_publicacao.sh`
+  "Tudo certo." e os três sitemaps regerados e publicados. Foram junto o ícone do X no rodapé (f344a5e), que faltava no
+  resto do site, e, antes, o branch recebeu o "CBFI sem data" (PR 203, já no ar), para não voltar a "janeiro de 2027".
+  O que foi conferido no ar e o que não foi está no cabeçalho da lista.
 
 ## Guia do verão no Rio: `/guia-do-verao-no-rio/` (02/12/2026, rascunho, NÃO publicado)
 

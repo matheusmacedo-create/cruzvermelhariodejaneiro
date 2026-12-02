@@ -2,9 +2,18 @@
 # newsletter para os próximos voluntários, pop-up para as pessoas se cadastrarem, WhatsApp sempre junto do e-mail).
 # Motivo e medição: docs/voluntariado.md ("Novidades da filial no cadastro e convite do site") e docs/rastreamento.md
 # ("Convite da newsletter em janela").
-# ESTADO: NÃO publicado.
-# ORDEM: primeiro o Palácio (branch claude/busy-dijkstra-9mlmos: a migração cvrj_newsletter_origem_voluntariado_popup
-# já está em produção desde 02/12/2026; falta o código no ar, pelo PR). Publicado antes, o site funciona, mas as
+# ESTADO: PUBLICADO em 02/12/2026, por volta das 11h55 (horário de Brasília), com o OK do Matheus ("sim pode"), a partir
+#   de f1f0297, depois do PR 433 do Palácio no ar (11h46). Credencial e cache pela API da Hostinger. Cópia do ar tirada
+#   antes (o estado está logo abaixo); antes de publicar, o branch recebeu o PR 203 (CBFI sem data), para não desfazê-lo.
+#   Cache limpo; conferir_publicacao.sh "Tudo certo." (os 59 arquivos iguais ao repositório, byte a byte); popup.js com
+#   cache de um ano e o .htaccess novo respondendo 403. No ar, num Chromium de 390 px, com a rota do Palácio simulada
+#   (nada gravado): em /quem-somos/ o convite abre depois do aviso de cookies e pede o WhatsApp, sem rolagem lateral nem
+#   erro de JavaScript; no cadastro, a caixa das novidades aparece e, marcada, mostra a autorização do WhatsApp; /cbfi/ e
+#   /voluntariado/ continuam sem data. Depois, gerar_sitemaps.py e os três sitemaps publicados (ar igual ao Git antes;
+#   só o lastmod das 55 páginas mudou), conferidos no ar iguais ao repositório.
+#   NÃO conferido: uma inscrição de verdade chegando à tela da Newsletter do Palácio, iPhone real e a conversão no Google Ads.
+# ORDEM: primeiro o Palácio (PR 433, no ar desde 02/12/2026, 11h46; a migração cvrj_newsletter_origem_voluntariado_popup
+# entrou antes, às 11h02). Publicado antes, o site funciona, mas as
 # inscrições entram com a origem "home" e o WhatsApp de quem já está na lista pelo e-mail se perde.
 # O que vai: o convite (site/newsletter/, arquivo novo, com .htaccess de cache igual ao do chat), o chat.js (só tirou a
 # resposta da turma do CBFI de 28/11, que já tinha vencido), o cadastro.js e 55 páginas regeradas (a doacao.html, também regerada, fica de fora: responde 301 e está fora do ar). Nas páginas, além

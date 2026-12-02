@@ -659,7 +659,7 @@ para marketing.
   "Rejeitar", gtag.js uma vez, nenhum `_ga`, nenhum fbevents.js; com "Aceitar todos", gtag.js uma vez, `_ga`
   gravado e fbevents.js baixado.
 
-## Convite da newsletter em janela: `site/newsletter/popup.js` (02/12/2026, NÃO publicado)
+## Convite da newsletter em janela: `site/newsletter/popup.js` (publicado em 02/12/2026)
 
 Pedido do Matheus: um pop-up para as pessoas se cadastrarem na newsletter, nas páginas do site e no fim do cadastro de
 voluntário (esse, em [docs/voluntariado.md](voluntariado.md)), com o WhatsApp sempre junto do e-mail.
