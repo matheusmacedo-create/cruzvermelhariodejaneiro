@@ -7,19 +7,22 @@
 # já está em produção desde 02/12/2026; falta o código no ar, pelo PR). Publicado antes, o site funciona, mas as
 # inscrições entram com a origem "home" e o WhatsApp de quem já está na lista pelo e-mail se perde.
 # O que vai: o convite (site/newsletter/, arquivo novo, com .htaccess de cache igual ao do chat), o chat.js (só tirou a
-# resposta da turma do CBFI de 28/11, que já tinha vencido), o cadastro.js e as 56 páginas regeradas. Nas páginas, além
-# da tag do convite e do hash novo do chat.js, o texto de janeiro do CBFI (voluntariado, cbfi, cursos-gratuitos e o
-# cadastro), que o navegador já mostrava depois de 28/11 e agora vem escrito, também no JSON-LD; e as políticas de
+# resposta da turma do CBFI de 28/11, que já tinha vencido), o cadastro.js e 55 páginas regeradas (a doacao.html, também regerada, fica de fora: responde 301 e está fora do ar). Nas páginas, além
+# da tag do convite e do hash novo do chat.js: o ícone do X no rodapé (f344a5e, na main e combinado em 01/12 para ir com
+# o resto do site), o texto de depois da turma do CBFI no cadastro (janeiro de 2027, como a API ainda diz) e as políticas de
 # privacidade e de cookies em PT/EN/ES (revisão 02/12/2026). Fora da lista: site/politicas.json (fonte, não é servida).
 # As páginas de matrícula, checkout, escola, doação, bio e gestão não foram regeradas: ganham a tag na próxima vez (lá o
 # convite não abre sozinho de qualquer jeito).
-# Antes, a cópia do ar (conferir que cada página no ar é igual ao Git antes desta mudança, df750dc):
+# O ar antes desta publicação (cópia tirada em 02/12/2026): 47 arquivos iguais ao Git em 9715dcb (sem o X), 7 em df750dc,
+# as três páginas do CBFI sem data iguais a fc96633 (PR 203, publicado em 01/12 e trazido para este branch) e a
+# doacao.html antiga (fora da lista). Nada no ar mais novo que o Git.
+# Antes, a cópia do ar:
 #   scripts/publicar_hostinger.sh --copiar-do-ar /tmp/no-ar-convite $(grep -vE '^(#|$)' scripts/publicacao-newsletter-convite.txt)
 # Publicar: scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-newsletter-convite.txt)
 # Depois: limpar o cache, conferir com scripts/conferir_publicacao.sh scripts/publicacao-newsletter-convite.txt, abrir
 #   uma página num celular, aceitar os cookies e esperar o convite; fazer uma inscrição de verdade e ver a linha com a
 #   origem "Popup" e o WhatsApp em Newsletter › Inscritos, no Palácio. Depois, scripts/gerar_sitemaps.py.
-# Desfazer: scripts/desfazer_publicacao.sh df750dc scripts/publicacao-newsletter-convite.txt e limpar o cache. O
+# Desfazer: scripts/desfazer_publicacao.sh fc96633 scripts/publicacao-newsletter-convite.txt e limpar o cache. O
 #   popup.js novo é apagado; o site/newsletter/.htaccess fica (o script nunca apaga .htaccess), sem efeito.
 site/newsletter/.htaccess
 site/newsletter/popup.js
@@ -44,7 +47,6 @@ site/curso-de-cuidador-de-idosos/index.html
 site/curso-de-primeiros-socorros/index.html
 site/cursos-gratuitos/index.html
 site/direito-internacional-humanitario/index.html
-site/doacao.html
 site/el-nino/index.html
 site/emblema/index.html
 site/empresas-e-orgaos-publicos/index.html

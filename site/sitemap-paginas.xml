@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Páginas fixas do site institucional da Cruz Vermelha Brasileira, filial Rio de Janeiro.
-     Gerado por scripts/gerar_sitemaps.py em 2026-11-27T18:48:39+00:00. Não editar à mão. -->
+     Gerado por scripts/gerar_sitemaps.py em 2026-12-01T11:58:58+00:00. Não editar à mão. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/</loc>
@@ -8,7 +8,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://cruzvermelhariodejaneiro.org/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cruzvermelhariodejaneiro.org/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cruzvermelhariodejaneiro.org/"/>
-    <lastmod>2026-11-24T13:11:13+00:00</lastmod>
+    <lastmod>2026-11-30T00:26:22+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -1056,7 +1056,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/cursos-gratuitos/</loc>
-    <lastmod>2026-11-24T13:11:40+00:00</lastmod>
+    <lastmod>2026-12-01T11:53:34+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1115,7 +1115,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/voluntariado/</loc>
-    <lastmod>2026-11-24T13:13:38+00:00</lastmod>
+    <lastmod>2026-12-01T11:53:33+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1185,7 +1185,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/cbfi/</loc>
-    <lastmod>2026-11-24T13:11:32+00:00</lastmod>
+    <lastmod>2026-12-01T11:53:31+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -1204,9 +1204,13 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/kit-de-emergencia/</loc>
-    <lastmod>2026-11-27T18:42:41+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:38+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://cruzvermelhariodejaneiro.org/kit-de-emergencia/capa-kit-de-emergencia.webp</image:loc>
+      <image:title>Primeira folha da lista do kit de emergência: o logotipo da Cruz Vermelha Brasileira no Rio de Janeiro e os itens do kit, cada um com um quadradinho para marcar</image:title>
+    </image:image>
     <image:image>
       <image:loc>https://cruzvermelhariodejaneiro.org/assets/institucional/fotos/kit-alagamento-catete-960.webp</image:loc>
       <image:title>Rua alagada vista de baixo de um toldo, com vasos de plantas e um hidrante dentro da água e duas pessoas de guarda-chuva atravessando ao fundo</image:title>
@@ -1251,7 +1255,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/mochila-de-emergencia/</loc>
-    <lastmod>2026-11-27T18:42:47+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:44+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -1290,7 +1294,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/kit-de-primeiros-socorros/</loc>
-    <lastmod>2026-11-27T18:42:43+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:40+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -1325,7 +1329,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/quando-ligar-192/</loc>
-    <lastmod>2026-11-27T18:42:54+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:52+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -1344,7 +1348,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/verao-seguro/</loc>
-    <lastmod>2026-11-27T18:42:58+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:56+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -1363,7 +1367,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/el-nino/</loc>
-    <lastmod>2026-11-27T18:42:35+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:31+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1419,7 +1423,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/plano-familiar-de-emergencia/</loc>
-    <lastmod>2026-11-27T18:42:51+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:48+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -1438,7 +1442,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/cuidador-de-idosos/</loc>
-    <lastmod>2026-11-27T18:42:33+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:25+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -1457,7 +1461,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/acidentes-em-casa/</loc>
-    <lastmod>2026-11-27T18:42:29+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:17+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -1476,7 +1480,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/checklist-dengue/</loc>
-    <lastmod>2026-11-27T18:42:32+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:22+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -1495,7 +1499,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/cartaz-da-cruz-vermelha/</loc>
-    <lastmod>2026-11-27T18:42:31+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:20+00:00</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
     <image:image>
@@ -1514,7 +1518,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/guia-do-bombeiro-civil/</loc>
-    <lastmod>2026-11-27T18:42:37+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:34+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -1533,7 +1537,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/guia-dos-cursos/</loc>
-    <lastmod>2026-11-27T18:42:39+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:36+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image>
@@ -1552,7 +1556,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/curso-de-primeiros-socorros/</loc>
-    <lastmod>2026-11-27T18:42:20+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:30+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1571,7 +1575,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/curso-de-cuidador-de-idosos/</loc>
-    <lastmod>2026-11-27T18:42:21+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:29+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1590,7 +1594,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/profissao-cuidador-de-idosos/</loc>
-    <lastmod>2026-11-27T18:42:22+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:51+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -1609,7 +1613,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/curso-de-bombeiro-civil/</loc>
-    <lastmod>2026-11-27T18:42:24+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:27+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1628,7 +1632,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/brigada-de-incendio/</loc>
-    <lastmod>2026-11-27T18:42:25+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:19+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -1647,7 +1651,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/como-ser-socorrista/</loc>
-    <lastmod>2026-11-27T18:42:27+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:23+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -1666,7 +1670,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/curso-de-baba/</loc>
-    <lastmod>2026-11-27T18:42:28+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:26+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -1685,7 +1689,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/onde-buscar-ajuda/</loc>
-    <lastmod>2026-11-27T18:42:48+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:45+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -1704,7 +1708,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/rcp-e-manobra-de-heimlich/</loc>
-    <lastmod>2026-11-27T18:42:56+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:55+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1723,7 +1727,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/intoxicacao-alimentar/</loc>
-    <lastmod>2026-11-27T18:42:40+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:37+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1742,7 +1746,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/febre-em-crianca/</loc>
-    <lastmod>2026-11-27T18:42:36+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:33+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1761,7 +1765,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/pressao-alta-e-pressao-baixa/</loc>
-    <lastmod>2026-11-27T18:42:52+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:49+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1780,7 +1784,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/queimaduras/</loc>
-    <lastmod>2026-11-27T18:42:55+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:54+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1799,7 +1803,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/lei-lucas-para-escolas/</loc>
-    <lastmod>2026-11-27T18:42:44+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:41+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1818,7 +1822,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/plano-de-contingencia/</loc>
-    <lastmod>2026-11-27T18:42:49+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:46+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -1901,7 +1905,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/manual-de-identidade/</loc>
-    <lastmod>2026-11-27T18:42:45+00:00</lastmod>
+    <lastmod>2026-11-30T01:06:42+00:00</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
     <image:image>
@@ -1973,7 +1977,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/noticias/</loc>
-    <lastmod>2026-11-26T13:06:12+00:00</lastmod>
+    <lastmod>2026-11-30T13:05:54+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>

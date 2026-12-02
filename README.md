@@ -154,6 +154,31 @@ alagamento, calor, mar, depois da chuva, telefones), no molde do guia das chuvas
   estágios), os telefones da Light e da Naturgy e o prognóstico do INMET; decidir menu e sitemap, tirar o `noindex` e
   rever a sobreposição com `/verao-seguro/` e `/el-nino/`. Publicar é outro passo (`scripts/publicar_hostinger.sh`).
 
+## CBFI sem data depois da turma de 28/11 (publicado em 01/12/2026)
+
+A turma do CBFI de 28/11/2026 passou e `/cbfi/`, `/voluntariado/` e `/cursos-gratuitos/` ainda levavam, no HTML, o
+texto dela ("Próxima turma do CBFI, na sede. Ela está aberta a quem se cadastrar no voluntariado agora…"). Conferido no
+ar em 01/12: com JavaScript, o visitante já via o texto de janeiro de 2027 (o script de `scripts/cbfi.py` troca desde
+29/11); sem JavaScript, e no JSON-LD do FAQ de `/cbfi/` e `/voluntariado/`, continuava a turma.
+
+- **Sem data** (Matheus, 01/12/2026: "não coloque data ainda"): o texto de depois da turma em `site/institucional.json`
+  deixa de citar janeiro de 2027. A próxima turma e as novas entradas "ainda não têm data", e a equipe do voluntariado
+  chama os cadastrados pelo WhatsApp quando elas abrirem. `/cbfi/` e `/voluntariado/` passam a "Atualizado em
+  01/12/2026".
+- **Regeradas** por `gerar_institucional.py` depois de 28/11, as três páginas ficam só com esse texto, sem o script da
+  troca e sem o link para `/cbfi/` que só existia no texto da turma. As outras páginas do gerador saem iguais.
+- **Ainda com janeiro de 2027**: a API (`MCP_VOL_PROXIMAS_ENTRADAS` em `api/lib/voluntarios.php`: e-mail de
+  confirmação, tela de sucesso, ficha repetida, aviso à equipe), `/voluntariado/cadastro/`
+  (`gerar_voluntariado_cadastro.py`), a home e o chat (`faq-home.json`, `chat.js`) e a `/bio/` (`gerar_bio.py`). Para
+  tirar a data de lá também, mudar esses textos e publicar a API e as páginas juntas.
+- **Quando houver data**: citá-la nos textos de depois da turma em `institucional.json` (e nos lugares acima) ou, para
+  uma turma nova com a troca automática, seguir "Outra turma" em "CBFI de 28/11/2026".
+- Publicação: `scripts/publicacao-cbfi-sem-data.txt`, **publicada em 01/12/2026, às 08h53**, com o OK do Matheus.
+  Foi junto o ícone do X no rodapé (f344a5e), que está na `main` e não estava no ar, para o arquivo no ar ficar igual
+  ao do Git: até o resto do site ser publicado, o X aparece no rodapé só dessas três páginas. Cache limpo,
+  `conferir_publicacao.sh` "Tudo certo." e os três sitemaps regerados e publicados (o estado e o que foi conferido
+  estão no cabeçalho da lista).
+
 ## Checkout reformulado para converter mais (publicado em 24/11/2026)
 
 De cerca de 290 pessoas que chegaram ao checkout em 27/10 a 24/11/2026, 50 começaram a preencher, 33 enviaram e 24
