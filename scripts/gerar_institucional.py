@@ -75,6 +75,12 @@ depois do índice ("Doe a partir de R$ 5") e um bloco curto depois da seção "b
 data-evento (apoio_doar e apoio_voluntario, origem = <slug>-topo ou <slug>-meio) e, se a visita chegou com utm_* ou
 gclid no endereço (anúncio), o clique leva esses parâmetros para /doe/ e para o cadastro (APOIO_JS, sem guardar nada).
 
+Página em rascunho (02/12/2026, /guia-do-verao-no-rio/): a entrada do JSON pode ter "noindex": true (robots "noindex,
+nofollow", sem o chat de contato; a página não entra no menu, no sitemap, em GUIAS nem em CONVITE_APOIO, e nenhuma
+outra página aponta para ela) e "barra_emergencia": true (CSS do quadro "Em perigo", dos telefones e a barra fixa
+"Emergência: 199 / 193" no pé da tela). Para abrir ao público: tirar "noindex" do JSON, decidir o menu e o sitemap
+(scripts/gerar_sitemaps.py tem lista manual) e publicar à parte.
+
 Uso:  python3 scripts/gerar_institucional.py [slug ...]
 Depois: publicar as pastas geradas (lista em scripts/publicacao-institucional.txt) e o sitemap.
 """
@@ -98,7 +104,7 @@ IMAGEM_OG = f"{ORIGEM}/assets/otim/og-home.jpg"
 ORDEM = ["quem-somos", "principios-fundamentais", "movimento-internacional", "emblema", "manual-de-identidade",
          "direito-internacional-humanitario", "base-legal", "cursos-gratuitos", "voluntariado", "cbfi", "kit-de-emergencia",
          "mochila-de-emergencia", "kit-de-primeiros-socorros", "plano-familiar-de-emergencia", "quando-ligar-192",
-         "verao-seguro", "el-nino", "acidentes-em-casa", "checklist-dengue", "cuidador-de-idosos",
+         "verao-seguro", "el-nino", "guia-do-verao-no-rio", "acidentes-em-casa", "checklist-dengue", "cuidador-de-idosos",
          "rcp-e-manobra-de-heimlich", "febre-em-crianca", "pressao-alta-e-pressao-baixa", "intoxicacao-alimentar", "queimaduras",
          "guia-do-bombeiro-civil", "guia-dos-cursos", "curso-de-primeiros-socorros", "curso-de-cuidador-de-idosos",
          "profissao-cuidador-de-idosos", "curso-de-bombeiro-civil", "brigada-de-incendio", "como-ser-socorrista",
@@ -118,7 +124,7 @@ NOMES_CURTOS = {"quem-somos": "Quem somos", "principios-fundamentais": "Princíp
                 "kit-de-emergencia": "Kit de emergência", "mochila-de-emergencia": "Mochila de emergência",
                 "kit-de-primeiros-socorros": "Kit de primeiros socorros",
                 "plano-familiar-de-emergencia": "Plano familiar de emergência", "quando-ligar-192": "Quando ligar 192",
-                "verao-seguro": "Verão seguro no Rio", "el-nino": "El Niño: como se preparar",
+                "verao-seguro": "Verão seguro no Rio", "el-nino": "El Niño: como se preparar", "guia-do-verao-no-rio": "Guia do verão no Rio",
                 "acidentes-em-casa": "Acidentes em casa",
                 "checklist-dengue": "Checklist contra a dengue", "cuidador-de-idosos": "Guia do cuidador de idosos",
                 "rcp-e-manobra-de-heimlich": "RCP e manobra de Heimlich", "febre-em-crianca": "Febre em criança",
@@ -925,6 +931,23 @@ def apoio_bloco(slug: str) -> str:
       </aside>"""
 
 
+# Guia de emergência (02/12/2026): o quadro "Em perigo" no topo, os telefones em destaque e a barra fixa no pé da tela.
+EMERGENCIA_CSS = """  <style>
+    #em-perigo { padding: 20px 22px 8px; border: 2px solid var(--red); border-radius: 14px; background: #fff5f5; }
+    #em-perigo h2 { color: var(--red); }
+    #em-perigo li { font-weight: 500; }
+    .inst-secao blockquote { margin: 0 0 16px; padding: 14px 18px; border-left: 4px solid var(--red); background: var(--soft); border-radius: 0 12px 12px 0; }
+    .inst-secao blockquote p { margin: 0; font-weight: 600; }
+    .inst-secao a[href^="tel:"], .inst-secao a[href^="sms:"] { font-weight: 800; white-space: nowrap; }
+    body { padding-bottom: 64px; }
+    .guia-emergencia { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; display: flex; justify-content: center; align-items: center; gap: 14px; padding: 10px 16px; background: var(--red); color: #fff; font-weight: 800; font-size: 1.05rem; box-shadow: 0 -2px 12px rgba(0,0,0,.18); }
+    .guia-emergencia a { color: #fff; text-decoration: underline; text-underline-offset: 3px; min-height: 44px; display: inline-flex; align-items: center; padding: 0 6px; }
+  </style>"""
+EMERGENCIA_BARRA = """  <aside class="guia-emergencia" aria-label="Telefones de emergência">
+    <span>Emergência:</span> <a href="tel:199">199</a> <span aria-hidden="true">/</span> <a href="tel:193">193</a>
+  </aside>"""
+
+
 def relacionadas(p: dict, paginas: dict) -> str:
     cartoes = []
     for slug in p.get("relacionadas", []):
@@ -1072,6 +1095,13 @@ def gerar(p: dict, paginas: dict, partes: dict) -> str:
         </ul>
       </aside>""" if p["fontes"] else ""
     titulo = p["titulo_seo"]
+    # Rascunho (campo "noindex"): fora dos buscadores e sem o chat de contato (em emergência, 199 e 193).
+    noindex = bool(p.get("noindex"))
+    robots = "noindex, nofollow" if noindex else "index, follow, max-image-preview:large"
+    chat = "" if noindex else chat_widget.tags()
+    emergencia = bool(p.get("barra_emergencia"))
+    emergencia_css = "\n" + EMERGENCIA_CSS if emergencia else ""
+    barra_emergencia = "\n" + EMERGENCIA_BARRA if emergencia else ""
     return f"""<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -1082,7 +1112,7 @@ def gerar(p: dict, paginas: dict, partes: dict) -> str:
   <title>{esc(titulo)}</title>
   <meta name="description" content="{esc(p['descricao_seo'])}">
   <link rel="canonical" href="{url}">{hreflang(p)}
-  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="robots" content="{robots}">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Cruz Vermelha Brasileira Rio de Janeiro">
@@ -1102,7 +1132,7 @@ def gerar(p: dict, paginas: dict, partes: dict) -> str:
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"></noscript>
   <!-- Estilos copiados da home (site/index.html): mesmo padrão visual da filial. -->
 {partes["estilo"]}
-{CSS}{video_css}{material_css}{apoio_css}
+{CSS}{video_css}{material_css}{apoio_css}{emergencia_css}
 {ga4}
 {partes["pixel"]}
 {json_ld(p, paginas)}
@@ -1140,7 +1170,7 @@ def gerar(p: dict, paginas: dict, partes: dict) -> str:
 {partes["footer"]}
 
 {partes["menu_js"]}
-{chat_widget.tags()}{video_js}{evento_js}{material_js}{apoio_js}
+{chat}{video_js}{evento_js}{material_js}{apoio_js}{barra_emergencia}
 </body>
 </html>
 """

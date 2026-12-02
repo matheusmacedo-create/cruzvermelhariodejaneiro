@@ -6129,6 +6129,290 @@
    ],
    "notas_internas": "RASCUNHO de 27/11/2026 (Claude, a pedido do coordenador dos 7 guias novos). Guia gratuito no padrão de docs/padrao-guias-gratuitos.md, para as buscas 'curso de babá' (1.600/mês), 'curso de cuidador infantil' (1.000) e 'curso de primeiros socorros infantil' (170). Material curso-de-baba, eventos baba_pedir e baba_baixar, chave curso-de-baba-liberado, PDF /curso-de-baba/curso-de-baba-cruz-vermelha-rj.pdf, capa capa-curso-de-baba.webp, ficha em guias/curso-de-baba.json. NÃO PUBLICADA. Falta: entrar em site/institucional.json, registro em lib/newsletter/materiais.ts (Redação), eventos em docs/rastreamento.md, gerar PDF e capa. A ESCOLA NÃO VENDE CURSO DE BABÁ: a seção 'aprenda' convida para o Primeiros Socorros Lei Lucas – Ambientes com Crianças (8 horas, Ensino Fundamental, dados de site/matricula-cursos-presenciais/cursos.json) e diz que ele não é curso de babá completo. A página não cita preço de curso. FONTES, todas abertas em 27/11/2026 com curl -L e User-Agent de navegador (PDFs por pdftotext; CSV lido direto), HTTP 200, e cada afirmação conferida no texto baixado: (1) CBO Livro 1 (PDF, 828 págs., 3ª ed. 2010): família 5162 nas págs. impressas 780-781: títulos '5162-05 Babá - Baby-sitter; Pajem', descrição sumária (citada entre aspas), formação e experiência (2 anos de experiência supervisionada ou cursos e treinamentos básicos; da 4ª série do fundamental ao ensino médio; alto grau de dependência pede formação em saúde), condições de exercício (domicílios ou instituições; autônomo ou assalariado) e recursos de trabalho (inclui 'Primeiros socorros'). (2) CBO downloads: cbo2002-ocupacao.csv (516205 Babá; 331110 Auxiliar de desenvolvimento infantil), cbo2002-sinonimo.csv e cbo2002-perfilocupacional.csv (atividades da 516205 nas áreas A, B, C, D, E, F, G e Z; a tabela da seção 'lista' resume essas atividades, com as palavras da CBO). O site de busca cbo.mte.gov.br pede reCAPTCHA e não foi usado. (3) CBO informações gerais: nota '(1) Reconhecimento para fins classificatórios, sem função de regulamentação profissional'. (4) LC 150/2015 no Planalto (abriu desta vez): arts. 1º e parágrafo único, 2º, 9º, 10, 11, 12, 13, 14, 15, 16, 17, 20 e 21 conferidos. O texto do Planalto já traz alteração de 2026 (Lei 15.455/2026, em outro artigo). (5) Lei 13.722/2018 no Planalto (abriu): arts. 1º a 4º conferidos; a lei não menciona babá nem residência. (6) eSocial, Direitos do Trabalhador Doméstico: salário mínimo e piso estadual, 13º, vale-transporte, licença-maternidade de 120 dias, aviso prévio, seguro-desemprego, FGTS de 8% no DAE. (7) eSocial, Empregador Doméstico: página de orientações (manual, DAE). (8) MS 'Acidentes na infância': principal causa de morte de 1 a 14 anos e 90% evitáveis (o MS atribui à SBP), e as listas de prevenção (sufocamento, queda, intoxicação, queimadura, afogamento, transporte, 37 °C no banho, 6 cm entre as grades do berço, banco da frente só depois dos 10 anos). (9) MS engasgo: mais de 50% antes dos 4 anos e mais de 94% antes dos 7 (dado da SBP), alimentos de risco, sinais, e a frase 'Pais e cuidadores devem ter conhecimento para executá-la corretamente'. (10) SBP, Manual de Orientação nº 4/2020: faixas de idade e medidas (andador, piscina cercada, antes dos 12 anos não andar desacompanhada, remédio fora de bolsa, tela nas janelas). (11) MDH 18/11/2022: cinco causas e 1.616 óbitos em 2020-2021 (DataSUS; 2021 preliminar; maioria de 0 a 4 anos). (12) SAMU 192: lista de quando chamar e quando não chamar. (13) Anvisa, Disque-Intoxicação 0800 722 6001, gratuito, 24 horas. (14) Carta de Serviços do CBMERJ: NÃO reaberta hoje; é a mesma fonte do 193 já usada em guia-do-bombeiro-civil e rcp-e-manobra-de-heimlich. NÃO CONFIRMADO / A DECIDIR: (a) 'Não encontramos lei federal que exija curso ou registro para trabalhar como babá' é afirmação negativa, dita como resultado da nossa busca, não como fato de fonte; se preferir, cortar a frase e ficar só com o que a CBO diz. (b) Caderneta da Criança (MS): bvsms.saude.gov.br devolveu 403 ao acesso automático; não foi usada nem citada. (c) O MS diz 6 cm entre as grades do berço e a SBP diz 7 cm; a página usa o número do MS e diz de quem é. A SBP indica 36 °C para a água do banho e o MS, 37 °C; a página cita o MS. (d) Os números da SBP de mortes e internações por ano (3,6 mil e 111 mil) vêm de referência antiga e ficaram de fora. (e) Salário: sem valor, por regra; a página explica mínimo nacional e piso estadual pelo eSocial. Piso do RJ não foi apurado. (f) Nenhuma manobra de primeiros socorros foi descrita: a página só aponta para /rcp-e-manobra-de-heimlich/, /febre-em-crianca/, /queimaduras/, /acidentes-em-casa/ e /quando-ligar-192/ (âncoras #engasgo, #crianca-e-bebe e #prevenir-cozinha conferidas nos ids das seções em institucional.json). (g) O link /noticias/curso-de-primeiros-socorros-infantil/ respondeu 200 em 27/11/2026. (h) 'Prática em boneco' aparece como pergunta a fazer à escola e recomendação geral, não como descrição do curso da escola: cursos.json fala em 'conhecimentos teóricos e práticos', sem citar manequim. (i) Guia de saúde: avaliar se entra em CONVITE_APOIO no gerador. (j) PDF testado em 27/11/2026 com scripts/gerar_guia_pdf.py numa cópia fora do repositório (só esta página no institucional.json de teste): saíram 3 folhas, sem aviso de texto de tela, fontes TrueType. A folha 2 está quase cheia: se a tabela da seção lista crescer, o PDF passa de 3 folhas.",
    "atualizado": "2026-11-27"
+  },
+  {
+   "slug": "guia-do-verao-no-rio",
+   "titulo_seo": "Guia do verão no Rio: chuva, calor e mar – Cruz Vermelha RJ",
+   "descricao_seo": "Como receber os alertas e o que fazer com chuva forte, calor extremo e ressaca no Rio: telefones de emergência e orientações oficiais para o verão.",
+   "eyebrow": "Chuva, calor e mar no Rio",
+   "h1": "Guia de orientação para o verão na cidade do Rio",
+   "lead": "Chuva forte, calor extremo e mar de ressaca: como receber os alertas e o que fazer. Verão 2026/2027. Base: Plano de Contingência 2025-2026 da Defesa Civil do Rio e orientações oficiais da Prefeitura, do governo federal e do Ministério da Saúde.",
+   "atualizado": "2026-12-02",
+   "noindex": true,
+   "barra_emergencia": true,
+   "relacionadas": [],
+   "secoes": [
+    {
+     "id": "em-perigo",
+     "h2": "Em perigo, faça isto",
+     "html": "<ol><li><strong>Viu sinal de deslizamento ou rachadura nova na casa? Saia na hora</strong> e avise os vizinhos no caminho. Já em lugar seguro, ligue <a href=\"tel:199\">199</a> (Defesa Civil) e <a href=\"tel:193\">193</a> (Bombeiros). <strong>Sirene tocou? Vá para o ponto de apoio.</strong></li><li><strong>Rua alagada? Não atravesse a água</strong>, nem a pé, de carro, moto ou bicicleta: a força da água arrasta. Vá para um lugar alto e espere a água baixar.</li><li><strong>No mar, preso numa corrente? Não lute contra ela. Flutue, erga um braço e peça socorro.</strong> Viu alguém se afogando? Não entre na água: jogue algo que flutue e ligue <a href=\"tel:193\">193</a>.</li><li><strong>Confusão, desmaio ou convulsão no calor é emergência: peça socorro imediatamente: <a href=\"tel:192\">192</a> (SAMU).</strong> Enquanto espera, leve a pessoa para um lugar fresco.</li><li><strong>Pessoa presa, soterrada, ilhada ou se afogando: <a href=\"tel:193\">193</a> (Bombeiros). Risco na casa ou na encosta: <a href=\"tel:199\">199</a> (Defesa Civil).</strong> Todos os telefones estão na <a href=\"#telefones-e-onde-se-informar\">seção 17</a>.</li></ol>"
+    },
+    {
+     "id": "por-que-se-preparar-no-rio",
+     "h2": "1. Por que se preparar no Rio",
+     "html": "<p>No verão, o risco na cidade vem de vários lados ao mesmo tempo:</p><ul><li><strong>morros e encostas</strong>, com áreas de alto risco de deslizamento mapeadas pela Prefeitura (Geo-Rio);</li><li><strong>ruas, baixadas, rios e canais</strong> que alagam e transbordam com a chuva forte;</li><li><strong>o mar</strong>, com ressaca e correntes de retorno;</li><li><strong>o calor</strong>, que a cidade mede em cinco níveis.</li></ul><p>O verão passado foi um dos mais chuvosos já medidos pelo sistema Alerta Rio, da Prefeitura, e teve 35 dias com índice de calor entre 36 °C e 40 °C.</p><p>O Instituto Nacional de Meteorologia (INMET) indica um El Niño muito forte, com pico entre novembro e janeiro. Para esse período, o INMET e instituições parceiras apontam maior chance de chuva acima do normal em partes do Sudeste e de temperatura acima da média em quase todo o país. O prognóstico do verão ainda não saiu, e no Sudeste o efeito do El Niño varia muito: <strong>isso não é uma previsão certa para a cidade.</strong> É motivo para se preparar, não para ter pânico.</p><p><strong>Preparar-se é simples e funciona.</strong> Este guia reúne o que a Defesa Civil, o Centro de Operações e Resiliência (COR), a Secretaria Municipal de Saúde, o Corpo de Bombeiros, a Sociedade Brasileira de Salvamento Aquático e o governo federal orientam. Leia com calma e compartilhe com sua família e seus vizinhos.</p>"
+    },
+    {
+     "id": "como-receber-os-alertas",
+     "h2": "2. Como receber os alertas",
+     "html": "<p>Use mais de um canal. Nenhum deles substitui o olhar para o que acontece ao seu redor.</p><ul><li><strong>SMS <a href=\"sms:40199\">40199</a>.</strong> Envie o <strong>CEP</strong> de casa, do trabalho ou da escola (um por mensagem, quantos quiser). É gratuito. Para cancelar, envie <strong>sair</strong> e o CEP. Para ver os CEPs cadastrados, envie <strong>consultar</strong>.</li><li><strong>Alerta no celular (Defesa Civil Alerta).</strong> Aparece como uma janela na tela, <strong>sem cadastro</strong>, em celulares 4G ou 5G que estão <strong>dentro da área de risco</strong>. Funciona em aparelhos mais novos (Android 11 ou mais recente, iOS 17 ou mais recente). Nem todo celular recebe: por isso, cadastre também o SMS.</li><li><strong>Alerta \"extremo\"</strong> toca alto, como uma sirene, <strong>mesmo com o celular no silencioso</strong>, e pede ação imediata. O alerta \"severo\" chega com o som de mensagem comum e <strong>não toca se o celular estiver no silencioso</strong>. <strong>Leia o texto do alerta e siga o que ele manda.</strong></li><li><strong>WhatsApp de alertas da Defesa Civil (canal nacional).</strong> Mande <strong>\"oi\"</strong> para <strong>(61) 2034-4611</strong> e siga as instruções.</li><li><strong>Aplicativo COR.Rio</strong> (Android e iOS): estágio da cidade, nível de calor e avisos.</li><li><strong>Redes oficiais:</strong> COR (<strong>@OperacoesRio</strong>), Defesa Civil do Rio (<strong>@defesacivil_rio</strong> no Instagram, <strong>@DefesaCivil_Rio</strong> no X) e o sistema Alerta Rio (<strong>@AlertaRio</strong> no X, <strong>sistemaalertario</strong> no Instagram).</li></ul><p><strong>Se o alerta manda sair, ou se você vê sinais no terreno ou a água subindo, saia primeiro.</strong> Conferir nos canais oficiais fica para depois.</p>"
+    },
+    {
+     "id": "os-estagios-da-cidade",
+     "h2": "3. Os estágios da cidade",
+     "html": "<p>O Centro de Operações e Resiliência (COR), da Prefeitura, mostra como está a cidade numa escala de <strong>1 a 5</strong>. O estágio vale para qualquer risco da cidade, não só para a chuva.</p><table class=\"inst-tabela\"><thead><tr><th>Estágio</th><th>Cor</th><th>O que significa</th></tr></thead><tbody><tr><td><strong>1</strong></td><td>Verde</td><td>Rotina normal, sem fator de risco identificado</td></tr><tr><td><strong>2</strong></td><td>Amarelo</td><td>Previsão de mudança na rotina nas próximas horas, ou impactos que já exigem resposta</td></tr><tr><td><strong>3</strong></td><td>Laranja</td><td>Impactos na rotina de parte da cidade</td></tr><tr><td><strong>4</strong></td><td>Vermelho</td><td>Impactos na rotina de grande parte da cidade</td></tr><tr><td><strong>5</strong></td><td>Roxo</td><td>Impactos que superam a capacidade de resposta da cidade</td></tr></tbody></table><p>O estágio fala da cidade inteira. <strong>Estágio baixo não garante que a sua rua ou a sua encosta estejam seguras:</strong> os sinais à sua volta valem mais (<a href=\"#quando-nao-esperar-a-sirene\">seção 5</a>).</p><p>O estágio pode subir de uma vez, sem passar por todos os níveis. Quando as sirenes tocam para a saída dos moradores, a cidade vai no mínimo para o Estágio 3.</p><p><strong>Quando o estágio sobe</strong>, o COR publica as recomendações daquele momento. Em geral:</p><ul><li><strong>acompanhe o COR</strong> (aplicativo COR.Rio e @OperacoesRio) e siga as recomendações;</li><li><strong>evite as regiões afetadas</strong>;</li><li>se você mora em <strong>área de risco</strong>, saiba onde fica o seu ponto de apoio e fique atento às sirenes, <strong>sem esperar por elas</strong> (<a href=\"#quando-nao-esperar-a-sirene\">seção 5</a>);</li><li><strong>rachaduras na casa: saia e ligue <a href=\"tel:199\">199</a>.</strong></li></ul><p><strong>Aulas e escolas.</strong> Acompanhe os canais oficiais da Prefeitura para saber se há aula. Combine com a família <strong>quem busca a criança</strong>, sempre sem atravessar rua alagada.</p><blockquote><p>Não confunda: os <strong>estágios da cidade (1 a 5)</strong>, os <strong>níveis de calor (Calor 1 a 5, <a href=\"#calor-extremo\">seção 12</a>)</strong> e os <strong>avisos do INMET (amarelo, laranja e vermelho)</strong> são escalas diferentes.</p></blockquote>"
+    },
+    {
+     "id": "as-sirenes-das-comunidades",
+     "h2": "4. As sirenes das comunidades",
+     "html": "<p>A cidade tem <strong>mais de 160 sirenes em mais de 100 comunidades</strong>, instaladas desde 2011 em áreas de alto risco de deslizamento mapeadas pela Geo-Rio. Elas tocam quando a chuva chega ao nível de perigo definido para a área.</p><p><strong>Tocou a sirene? Vá para o ponto de apoio da sua comunidade.</strong> A sirene indica perigo de deslizamento.</p><ul><li>Pegue só o que já está separado: <strong>documentos, remédios e animais de estimação</strong> (<a href=\"#ponto-de-apoio-como-saber-o-seu-e-o-que-levar\">seção 9</a>).</li><li>Se der tempo, sem atrasar a saída, <strong>feche o registro do gás e desligue a energia</strong>.</li><li>Ajude quem tem dificuldade para andar.</li><li>Só volte para casa quando a Defesa Civil liberar.</li></ul><p><strong>Quer saber se a sua rua está numa área de sirene?</strong> O site da Defesa Civil do Rio tem a página \"Mapas do Sistema de Alerta e Alarme\": escolha a comunidade e veja o mapa da área de risco. Na dúvida sobre o risco da sua casa, peça uma vistoria da Defesa Civil pelo <strong><a href=\"tel:199\">199</a></strong> ou pela <strong><a href=\"tel:1746\">1746</a></strong>.</p><p><strong>Treino.</strong> A Defesa Civil faz simulados de saída com os moradores das comunidades com sirene. Quando houver um na sua, participe: é a hora de aprender o caminho até o ponto de apoio.</p><p><strong>Onde não há sirene.</strong> O aviso vem pelo celular, pelo SMS <a href=\"sms:40199\">40199</a>, pelo aplicativo COR.Rio e pelos canais oficiais (<a href=\"#como-receber-os-alertas\">seção 2</a>). E os sinais no terreno valem tanto quanto qualquer alerta (<a href=\"#quando-nao-esperar-a-sirene\">seção 5</a>).</p>"
+    },
+    {
+     "id": "quando-nao-esperar-a-sirene",
+     "h2": "5. Quando não esperar a sirene",
+     "html": "<blockquote><p>Os sinais no terreno e o alerta no celular podem chegar antes da sirene. Não espere por ela.</p></blockquote><p><strong>Saia mesmo sem sirene, sem alerta e sem ordem de ninguém se:</strong></p><ul><li>você vê <strong>sinais de deslizamento</strong> (<a href=\"#deslizamento-sinais-e-o-que-fazer\">seção 6</a>);</li><li>aparecem <strong>rachaduras novas</strong> nas paredes ou no chão da casa;</li><li>a <strong>água começa a subir</strong> perto de casa e o caminho ainda está livre (<a href=\"#rios-canais-e-corregos-que-transbordam\">seção 8</a>);</li><li>um <strong>alerta no celular manda sair</strong>;</li><li>a Defesa Civil, os Bombeiros, os agentes ou as lideranças da comunidade mandam sair.</li></ul><p><strong>Saia primeiro. Avise depois.</strong></p><p><strong>Para onde ir:</strong> o lugar seguro que a família combinou (<a href=\"#o-plano-da-familia\">seção 13</a>), como a casa de parentes ou amigos fora da área de risco. Para saber do ponto de apoio, ligue <strong><a href=\"tel:199\">199</a></strong> ou veja o aplicativo <strong>COR.Rio</strong>.</p>"
+    },
+    {
+     "id": "deslizamento-sinais-e-o-que-fazer",
+     "h2": "6. Deslizamento: sinais e o que fazer",
+     "html": "<p><strong>Sinais de que o terreno está se movendo:</strong></p><ul><li>rachaduras, fendas ou desníveis no chão, no piso ou nas paredes;</li><li>árvores, postes ou cercas inclinados;</li><li>muros \"embarrigados\", estufando para fora;</li><li>o piso da casa levantando;</li><li>barulhos vindos do chão, como pequenos tremores.</li></ul><p><strong>O deslizamento pode acontecer depois que a chuva para.</strong></p><p><strong>Se perceber qualquer sinal:</strong></p><ol><li><strong>Saia imediatamente de casa</strong>, levando crianças, idosos e quem tem dificuldade de locomoção.</li><li><strong>No caminho, avise os vizinhos.</strong></li><li><strong>Já em lugar seguro</strong>, ligue para a Defesa Civil (<a href=\"tel:199\">199</a>) e os Bombeiros (<a href=\"tel:193\">193</a>).</li><li>Siga as orientações da Defesa Civil.</li></ol><p><strong>Antes das chuvas, peça uma vistoria.</strong> Se tem dúvida sobre o risco da sua casa ou da encosta, peça uma vistoria preventiva da Defesa Civil pelo <strong><a href=\"tel:199\">199</a></strong> ou pela <strong><a href=\"tel:1746\">1746</a></strong>.</p><p><strong>Na sua casa e no seu terreno:</strong></p><ul><li>não jogue lixo, entulho ou esgoto na encosta;</li><li>não desmate, não plante bananeiras na encosta e não construa sem acompanhamento técnico;</li><li>limpe as calhas e os ralos.</li></ul><p><strong>Depois de um deslizamento:</strong> não entre no local sem autorização e não volte para casa até a Defesa Civil liberar.</p>"
+    },
+    {
+     "id": "rua-alagada-carro-moto-e-tunel",
+     "h2": "7. Rua alagada, carro, moto e túnel",
+     "html": "<ul><li><strong>Nunca atravesse rua, avenida ou ponte alagada</strong>, nem a pé, de carro, moto ou bicicleta. A força da água pode arrastar você. O mesmo vale para túneis e passagens subterrâneas.</li><li><strong>No trânsito, procure um lugar alto e espere a água baixar.</strong> Não pare perto de árvores e postes.</li><li><strong>Evite o contato com a água do alagamento.</strong> Ela pode estar contaminada e causar doenças.</li><li><strong>Ajude</strong> crianças, idosos e quem tem dificuldade de locomoção.</li></ul><p><strong>Vias fechadas.</strong> Em chuva forte ou ressaca, a Prefeitura pode fechar vias por segurança, como a Avenida Niemeyer e a Ciclovia Tim Maia. <strong>Respeite os bloqueios</strong> e acompanhe o COR antes de sair.</p><p><strong>Bueiros.</strong> Viu bueiro entupido ou sem tampa? Avise a Prefeitura pela <strong><a href=\"tel:1746\">1746</a></strong> (telefone, site, aplicativo ou WhatsApp), com o bairro, a rua e o número em frente.</p>"
+    },
+    {
+     "id": "rios-canais-e-corregos-que-transbordam",
+     "h2": "8. Rios, canais e córregos que transbordam",
+     "html": "<p><strong>Se você mora perto de rio, canal ou córrego:</strong></p><ul><li><strong>Saiba se a sua casa fica em área de risco:</strong> procure a Prefeitura e peça uma vistoria da Defesa Civil (<a href=\"tel:199\">199</a> ou <a href=\"tel:1746\">1746</a>).</li><li>Na chuva forte, <strong>mantenha alguém da casa atento ao nível da água, mesmo à noite.</strong></li><li><strong>Antes de a água entrar</strong>, desligue os aparelhos e o quadro geral de energia, e feche o registro de água.</li><li>Deixe documentos e objetos de valor em <strong>saco plástico bem fechado</strong>, num lugar alto e fácil de pegar.</li><li>Se a água começa a subir, <strong>saia cedo</strong>, enquanto o caminho ainda está seco, para o lugar seguro combinado com a família.</li><li><strong>Se a rua já alagou, não atravesse a água:</strong> fique no ponto mais alto que você alcança com segurança e ligue <strong><a href=\"tel:193\">193</a></strong>.</li></ul><p><strong>Não atravesse ponte alagada.</strong> E não deixe as crianças brincarem ou nadarem na água da enchente.</p><p><strong>Lixo entope.</strong> Não jogue lixo nem entulho em rios, canais e bueiros. Para pedir a limpeza de rio ou canal, use a <strong><a href=\"tel:1746\">1746</a></strong>.</p>"
+    },
+    {
+     "id": "ponto-de-apoio-como-saber-o-seu-e-o-que-levar",
+     "h2": "9. Ponto de apoio: como saber o seu e o que levar",
+     "html": "<p><strong>Ponto de apoio</strong> é um local seguro, dentro ou perto da comunidade, preparado pela Defesa Civil para receber os moradores quando a sirene toca. A cidade tem mais de 200.</p><p><strong>Como saber qual é o seu:</strong></p><ul><li>ligue <strong><a href=\"tel:199\">199</a></strong> ou consulte o aplicativo <strong>COR.Rio</strong>.</li></ul><p><strong>Descubra o seu ponto de apoio antes da chuva</strong> e combine com a família o caminho e um ponto de encontro.</p><p><strong>Deixe pronto antes da chuva</strong>, numa sacola fácil de pegar:</p><ul><li><strong>documentos</strong>, em saco plástico bem fechado;</li><li><strong>remédios</strong>, sobretudo os de uso contínuo;</li><li><strong>água potável</strong> e <strong>roupas</strong>;</li><li><strong>lanterna e pilhas</strong>.</li></ul><p><strong>Na hora de sair</strong>, pegue só essa sacola e os animais de estimação. Se der tempo, feche o registro do gás e desligue a energia. <strong>Se há sinais de deslizamento (<a href=\"#deslizamento-sinais-e-o-que-fazer\">seção 6</a>) ou a casa está rachando, saia sem pegar nada.</strong></p>"
+    },
+    {
+     "id": "ressaca-e-mar",
+     "h2": "10. Ressaca e mar",
+     "html": "<p><strong>Ressaca.</strong> Quem avisa é a Marinha do Brasil; o COR repete o aviso com o período de validade. <strong>Durante a ressaca:</strong></p><ul><li>não entre no mar e não pratique esportes na água;</li><li><strong>não fique em mirantes e pedras na orla ou perto do mar</strong>: uma onda mais forte pode derrubar quem está olhando;</li><li>se as ondas alcançam a ciclovia, não pedale na orla;</li><li>quem pesca deve evitar sair de barco;</li><li>siga as orientações do Corpo de Bombeiros.</li></ul><p><strong>Na praia, todos os dias:</strong></p><ul><li><strong>Entre no mar perto de um posto de guarda-vidas</strong> e pergunte onde é mais seguro.</li><li><strong>Respeite as bandeiras e as placas.</strong> Bandeira vermelha marca perigo, muitas vezes corrente de retorno: não entre.</li><li>Nade acompanhado e não beba álcool antes de entrar no mar.</li><li><strong>Identifique as crianças</strong> com nome e telefone do responsável.</li></ul><p><strong>Corrente de retorno.</strong> Em praia de mar aberto, a maior parte dos afogamentos acontece nas correntes de retorno. E saber nadar não basta: muita gente que se afoga achava que sabia.</p><p><strong>Se for puxado por uma corrente:</strong></p><ol><li><strong>Fique calmo. Não lute contra a corrente.</strong></li><li><strong>Flutue.</strong></li><li><strong>Erga um braço e peça socorro.</strong></li></ol><p><strong>Viu alguém se afogando? Nunca entre na água para salvar.</strong> Chame o guarda-vidas ou ligue <strong><a href=\"tel:193\">193</a></strong>, jogue algo que flutue e espere o socorro.</p>"
+    },
+    {
+     "id": "raios-e-ventania",
+     "h2": "11. Raios e ventania",
+     "html": "<p><strong>Raios, na rua:</strong></p><ul><li><strong>Evite lugares abertos e esportes ao ar livre, sobretudo no mar.</strong></li><li><strong>Não se abrigue debaixo de árvores</strong> nem de coberturas metálicas.</li><li>Fique longe de campos de futebol, quadras, estacionamentos, torres e postes.</li><li>Não fique no alto de morros nem no topo de prédios.</li><li>Afaste-se de cercas de arame, varais de metal e trilhos.</li></ul><p><strong>Raios, dentro de casa:</strong></p><ul><li>fique longe de tomadas, canos, janelas e portas de metal;</li><li>não mexa em aparelhos ligados na tomada;</li><li>não use telefone com fio.</li></ul><p><strong>Ventania, em casa:</strong></p><ul><li>feche janelas, basculantes e portas, inclusive as de armários;</li><li>mantenha cortinas e persianas fechadas (seguram estilhaços de vidro);</li><li>desligue os aparelhos elétricos e feche o registro do gás;</li><li>tire de lugares altos os objetos que podem cair;</li><li>fique em um local seguro até o vento diminuir.</li></ul><p><strong>Ventania, na rua:</strong></p><ul><li>não se abrigue debaixo de árvores nem de coberturas metálicas;</li><li>não passe sob fios elétricos, placas de propaganda, andaimes e escadas;</li><li>não estacione perto de árvores, torres e placas;</li><li>proteja a cabeça.</li></ul><p><strong>Árvore ou fio caído. Mantenha distância: o fio pode continuar com energia.</strong> Não toque e não deixe ninguém se aproximar. Avise os Bombeiros (<strong><a href=\"tel:193\">193</a></strong>) ou a Defesa Civil (<strong><a href=\"tel:199\">199</a></strong>). A Light atende emergências pelo <strong>0800 021 0196</strong>.</p><p><strong>Árvore com risco de cair</strong>, sem emergência: peça a avaliação pela <strong><a href=\"tel:1746\">1746</a></strong>.</p>"
+    },
+    {
+     "id": "calor-extremo",
+     "h2": "12. Calor extremo",
+     "html": "<p>A Prefeitura mede o calor em <strong>cinco níveis, de Calor 1 a Calor 5</strong>. A conta usa o <strong>índice de calor</strong>, a sensação térmica que junta temperatura e umidade do ar, e quantos dias ele dura.</p><table class=\"inst-tabela\"><thead><tr><th>Nível</th><th>Índice de calor</th><th>O que muda</th></tr></thead><tbody><tr><td><strong>Calor 1</strong></td><td>Até 36 °C</td><td>Rotina normal</td></tr><tr><td><strong>Calor 2</strong></td><td>Acima de 36 °C, por 4 horas ou mais no dia, até 2 dias</td><td>A Prefeitura divulga sintomas e cuidados</td></tr><tr><td><strong>Calor 3</strong></td><td>De 36 °C a 40 °C por 4 horas ou mais no dia, numa sequência de 3 dias ou mais acima de 36 °C</td><td>Mais orientação à população</td></tr><tr><td><strong>Calor 4</strong></td><td>De 40 °C a 44 °C por 4 horas ou mais no dia, numa sequência de 3 dias ou mais acima de 36 °C</td><td><strong>Pontos de resfriamento</strong> abertos; atividades ao ar livre nas escolas suspensas; eventos ao ar livre podem ser cancelados</td></tr><tr><td><strong>Calor 5</strong></td><td>Acima de 44 °C por 2 horas ou mais no dia, numa sequência de 3 dias ou mais acima de 36 °C</td><td>Tudo o que vale no Calor 4, e atividades de risco não adaptadas podem ser interrompidas</td></tr></tbody></table><p><strong>Onde ver o nível:</strong> aplicativo COR.Rio, site cor.rio e as redes do COR (@OperacoesRio) e da Secretaria Municipal de Saúde.</p><p><strong>Pontos de resfriamento.</strong> A partir do Calor 4, a Prefeitura abre locais com ar-condicionado para quem precisa se refrescar, e pode montar pontos de distribuição de água. <strong>A lista muda a cada vez: confira a que o COR divulgar.</strong></p><p><strong>Cuidados no calor:</strong></p><ul><li><strong>Beba água mesmo sem sede.</strong> Prefira água e sucos naturais sem açúcar.</li><li><strong>Evite álcool</strong> e bebidas muito açucaradas.</li><li>Prefira comidas leves e roupas leves.</li><li><strong>Evite o sol direto das 10h às 16h.</strong> Use protetor solar; nas crianças, chapéu de abas.</li><li>Faça atividade física nos horários mais frescos.</li></ul><p><strong>Quem corre mais risco:</strong> pessoas com mais de 65 anos, bebês e crianças pequenas, gestantes e mulheres que amamentam, pessoas com doenças crônicas (do coração, dos rins, respiratórias, diabetes, obesidade, transtornos mentais), pessoas com deficiência ou acamadas, quem trabalha ao ar livre, atletas e pessoas em situação de rua.</p><ul><li><strong>Idosos</strong> podem não sentir sede: ofereça água, sucos naturais e frutas com frequência, em pequenas porções.</li><li><strong>Bebês:</strong> ofereça o peito mais vezes. <strong>Crianças maiores</strong> podem não mostrar que têm sede. Fique atento a sede forte, menos fraldas molhadas, irritação, moleza e boca seca. Com esses sinais, procure uma unidade de saúde.</li><li><strong>Quem trabalha ao ar livre:</strong> faça pausas para beber água e prefira os horários menos quentes. Uniforme e equipamento de proteção aumentam o calor.</li><li><strong>Quem toma remédio todo dia:</strong> pergunte ao seu médico se precisa de algum cuidado no calor.</li><li><strong>Quem tem doença do coração ou dos rins, ou foi orientado a limitar líquidos:</strong> pergunte ao seu médico quanto beber no calor.</li><li><strong>Carro parado:</strong> nunca deixe crianças dentro do carro estacionado, nem por pouco tempo. Em carro sem ar-condicionado, deixe as janelas abertas.</li></ul><p><strong>Exaustão pelo calor.</strong> Cansaço forte, muita sede, tontura, enjoo, dor de cabeça, cãibras e suor intenso.<br><strong>O que fazer:</strong> saia do calor, descanse num lugar fresco e beba água. Com mal-estar, tontura ou outros sintomas, <strong>procure uma unidade de saúde.</strong> Sem cuidado, a exaustão pode virar golpe de calor. <strong>Se aparecer confusão, desmaio ou convulsão, é golpe de calor: ligue <a href=\"tel:192\">192</a> (SAMU).</strong></p><p><strong>Golpe de calor (insolação).</strong> A pessoa fica <strong>confusa, agitada, desmaia ou tem convulsão</strong>, com a pele muito quente.</p><blockquote><p>Confusão, desmaio ou convulsão no calor é emergência: peça socorro imediatamente, ligue <strong><a href=\"tel:192\">192</a> (SAMU)</strong>.</p></blockquote><p>Os demais telefones de emergência estão na <a href=\"#telefones-e-onde-se-informar\">seção 17</a>. Enquanto o socorro não chega, <strong>esfrie a pessoa o mais rápido possível</strong>:</p><ul><li>leve-a para a sombra ou um lugar fresco;</li><li>tire o excesso de roupa;</li><li>molhe o corpo com água fresca e abane;</li><li>ponha compressas frias no pescoço, nas axilas e na virilha;</li><li><strong>não dê nada para beber a quem está confuso ou desmaiado.</strong></li></ul><p>O golpe de calor pode acontecer mesmo no Calor 2 e no Calor 3.</p>"
+    },
+    {
+     "id": "o-plano-da-familia",
+     "h2": "13. O plano da família",
+     "html": "<p>Monte o plano <strong>hoje</strong>, com todos da casa:</p><ul><li><strong>Onde vamos?</strong> Casa de parentes ou amigos em lugar seguro, ou o ponto de apoio mais próximo.</li><li><strong>Por onde vamos?</strong> Combine o caminho e um ponto de encontro.</li><li><strong>Quem leva o quê?</strong> Deixe documentos e remédios juntos, em saco plástico, num lugar fácil de pegar.</li><li><strong>Quem ajuda quem?</strong> Combine com vizinhos e familiares quem ajuda cada pessoa que precisa de apoio.</li><li><strong>Como avisamos?</strong> Cadastre o CEP de casa, do trabalho e da escola no SMS <a href=\"sms:40199\">40199</a>.</li></ul><p><strong>Crianças.</strong> Combine <strong>quem busca a criança na escola</strong> em dia de chuva forte, sempre sem atravessar rua alagada. Na praia, identifique a criança com nome e telefone do responsável.</p><p><strong>Idosos e pessoas com dificuldade de locomoção.</strong> Combine antes quem ajuda cada pessoa a sair. Deixe os remédios de uso contínuo junto com os documentos. No calor, ofereça água com frequência (<a href=\"#calor-extremo\">seção 12</a>).</p><p><strong>Pessoas acamadas, gestantes e pessoas com deficiência.</strong> Combine <strong>antes</strong> quem ajuda cada pessoa a sair e por onde. Em perigo e sem conseguir sair, ligue <strong><a href=\"tel:193\">193</a></strong>.</p><p><strong>Animais.</strong> Leve-os com você ao ponto de apoio. Garanta a segurança deles.</p><p><strong>Ajude quem está na rua.</strong> Viu alguém em perigo na chuva? Ligue <strong><a href=\"tel:193\">193</a></strong>. Para pedir a abordagem social da Prefeitura, que funciona 24 horas, ligue <strong><a href=\"tel:1746\">1746</a></strong>.</p>"
+    },
+    {
+     "id": "em-casa-durante-o-temporal",
+     "h2": "14. Em casa durante o temporal",
+     "html": "<p><strong>Esta seção vale para quem está numa casa segura.</strong> Se a sirene tocou, o alerta manda sair ou há sinais de deslizamento, saia (seções 4 a 6).</p><ul><li><strong>Energia.</strong> Se a água pode entrar, desligue os aparelhos e o <strong>quadro geral</strong> (a chave geral da luz) <strong>antes</strong> de ela chegar. Se a água já chegou ao quadro, não toque nele.</li><li><strong>Gás e água.</strong> Feche os registros quando precisar sair ou quando o risco estiver alto.</li><li><strong>Falta de luz.</strong> Use lanterna e pilhas. <strong>Não use vela nem lamparina.</strong></li><li><strong>Gerador, braseiro e churrasqueira</strong> nunca dentro de casa nem em lugar fechado: a fumaça não tem cheiro, e o monóxido de carbono pode matar.</li></ul><ul><li><strong>Raios.</strong> Fique longe de tomadas e janelas e não use telefone com fio (<a href=\"#raios-e-ventania\">seção 11</a>).</li><li><strong>Atenção ao nível da água, mesmo à noite.</strong></li><li><strong>Antes do verão</strong>, limpe calhas e ralos, pode as árvores do quintal e tire de lugares altos o que pode cair com o vento.</li></ul><p><strong>Emergência de energia ou de gás:</strong></p><ul><li><strong>Light</strong> (energia): <strong>0800 021 0196</strong>.</li><li><strong>Naturgy</strong> (gás canalizado): <strong>0800 024 0197</strong>.</li></ul>"
+    },
+    {
+     "id": "depois-da-chuva",
+     "h2": "15. Depois da chuva",
+     "html": "<p><strong>Voltar para casa</strong></p><ul><li><strong>Só volte com a liberação da Defesa Civil</strong>, e <strong>de dia</strong>.</li><li>Procure trincas, rachaduras e paredes estufadas. Achou? Ligue <strong><a href=\"tel:199\">199</a></strong> e peça uma vistoria. A casa pode ser interditada se houver risco.</li><li><strong>Não use aparelho elétrico que molhou.</strong> Peça a um técnico que confira antes de religar.</li><li>Se a caixa-d'água ou a cisterna foi atingida pela enchente, <strong>não use essa água.</strong></li><li><strong>Cuidado com entulho e lixo:</strong> podem esconder escorpiões, cobras e outros animais peçonhentos.</li></ul><p><strong>Limpeza</strong></p><ul><li><strong>Evite o contato com a água e a lama.</strong> Use luvas e botas de borracha. Sem elas, use sacos plásticos duplos amarrados nas mãos e nos pés.</li><li>Raspe a lama e retire o lixo.</li><li>Para lavar e desinfetar a casa, misture <strong>400 ml de água sanitária (2% a 2,5% de cloro ativo, sem outros produtos) em 20 litros de água</strong> e deixe agir por 15 minutos. Use luvas, botas e óculos. <strong>Essa mistura é só para limpeza: nunca para beber.</strong> <strong>Nunca misture a água sanitária com outro produto de limpeza</strong>, porque a mistura pode liberar gás tóxico, e trabalhe em lugar ventilado.</li></ul><p><strong>Comida e água</strong></p><ul><li><strong>Jogue fora todo alimento que teve contato com a água ou a lama</strong>, e também os de embalagem que não é lacrada ou à prova d'água (potes, garrafas, vidros, caixas), <strong>mesmo que pareçam secos</strong>. Na dúvida, jogue fora. Nunca prove para testar.</li><li><strong>Água para beber:</strong> não use água de poço ou de fonte natural depois da enchente. Se a água da torneira estiver em dúvida, <strong>filtre ou coe</strong> e <strong>ferva por 5 minutos</strong>, contados do início da fervura. Deixe esfriar e guarde em recipiente limpo e tampado.</li></ul><p><strong>Saúde</strong></p><ul><li><strong>Leptospirose.</strong> É transmitida pela água e pela lama contaminadas com urina de rato. Se, até 30 dias depois do contato, aparecerem <strong>febre, dor de cabeça, dor no corpo (principalmente na batata da perna), falta de apetite, enjoo ou vômito</strong>, procure um serviço de saúde <strong>logo que os sintomas aparecerem</strong>, porque o tratamento precisa começar cedo, e <strong>conte que teve contato com a água ou a lama da enchente</strong>. Não tome remédio por conta própria.</li><li><strong>Tétano.</strong> Mantenha a vacina em dia. Se você se ferir na limpeza, lave o ferimento na hora e procure um serviço de saúde.</li><li><strong>Diarreia.</strong> Três ou mais episódios em 24 horas: procure atendimento médico.</li><li><strong>Cuidado emocional.</strong> Depois de uma enchente é comum sentir medo, tristeza e cansaço. Fale com a família e os amigos. Se esses sentimentos continuarem, procure ajuda profissional.</li></ul><p><strong>Se a sua família perdeu a casa ou os bens</strong>, procure o <strong>Centro de Referência de Assistência Social (CRAS)</strong> mais próximo, com documento de identidade, CPF, comprovante de residência e, se houver, o auto de interdição da Defesa Civil.</p>"
+    },
+    {
+     "id": "golpes-e-informacao-falsa",
+     "h2": "16. Golpes e informação falsa",
+     "html": "<ul><li><strong>Desconfie de mensagens que não são oficiais</strong> nas redes e no WhatsApp. Elas podem ser falsas e causar pânico. <strong>Não repasse.</strong></li><li><strong>Confira nos canais oficiais:</strong> aplicativo COR.Rio, @OperacoesRio e as redes da Defesa Civil do Rio (<a href=\"#como-receber-os-alertas\">seção 2</a>).</li><li><strong>Os alertas oficiais são gratuitos.</strong> O alerta no celular não exige cadastro e o SMS <a href=\"sms:40199\">40199</a> não cobra nada. Cobrança em nome de operadora ou de órgão público pode ser golpe.</li><li><strong>Se houver sinais de perigo à sua volta, saia primeiro.</strong> Conferir fica para depois.</li></ul>"
+    },
+    {
+     "id": "telefones-e-onde-se-informar",
+     "h2": "17. Telefones e onde se informar",
+     "html": "<table class=\"inst-tabela\"><thead><tr><th>Número</th><th>Serviço</th></tr></thead><tbody><tr><td><strong><a href=\"tel:199\">199</a></strong></td><td>Defesa Civil: risco na casa ou na encosta, vistoria</td></tr><tr><td><strong><a href=\"tel:193\">193</a></strong></td><td>Corpo de Bombeiros: pessoa presa, soterrada, ilhada ou se afogando</td></tr><tr><td><strong><a href=\"tel:192\">192</a></strong></td><td>SAMU: pessoa ferida ou passando mal</td></tr><tr><td><strong><a href=\"tel:190\">190</a></strong></td><td>Polícia Militar</td></tr><tr><td><strong><a href=\"tel:1746\">1746</a></strong></td><td>Prefeitura: vistoria, árvore, bueiro, abordagem social</td></tr></tbody></table><p><strong>Mais contatos:</strong></p><ul><li><strong><a href=\"tel:1746\">1746</a> de fora do DDD 21 ou por WhatsApp:</strong> (21) 3460-1746.</li><li><strong>Alertas por SMS:</strong> envie o CEP para <strong><a href=\"sms:40199\">40199</a></strong>.</li><li><strong>WhatsApp de alertas da Defesa Civil (canal nacional):</strong> \"oi\" para <strong>(61) 2034-4611</strong>.</li><li><strong>Light</strong> (energia): <strong>0800 021 0196</strong> · <strong>Naturgy</strong> (gás): <strong>0800 024 0197</strong>.</li></ul><p><strong>Onde se informar:</strong> aplicativo <strong>COR.Rio</strong> e site <strong>cor.rio</strong>; <strong>@OperacoesRio</strong>; Defesa Civil do Rio (<strong>defesacivil.prefeitura.rio</strong> e <strong>@defesacivil_rio</strong>); sistema <strong>Alerta Rio</strong> (<strong>alertario.rio.rj.gov.br</strong>, <strong>@AlertaRio</strong> no X e <strong>sistemaalertario</strong> no Instagram); avisos do <strong>INMET</strong> (portal.inmet.gov.br).</p>"
+    },
+    {
+     "id": "sobre-as-fontes",
+     "h2": "Sobre as fontes e este guia",
+     "html": "<p>Light e Naturgy: canais de atendimento nos sites das empresas.</p><p><em>Guia organizado pela Cruz Vermelha Brasileira Rio de Janeiro com orientações de órgãos oficiais. Não substitui as instruções da Defesa Civil em uma emergência. Confira sempre os canais oficiais.</em></p>"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Prefeitura do Rio, Subsecretaria de Proteção e Defesa Civil: Plano de Contingência 2025-2026",
+     "url": "https://defesacivil.prefeitura.rio/plano-de-contingencia/"
+    },
+    {
+     "rotulo": "Prefeitura do Rio, Subsecretaria de Proteção e Defesa Civil: Sistema de alertas",
+     "url": "https://defesacivil.prefeitura.rio/sistema-de-alertas-da-defesa-civil-rio/"
+    },
+    {
+     "rotulo": "Prefeitura do Rio, Subsecretaria de Proteção e Defesa Civil: Mapas do Sistema de Alerta e Alarme",
+     "url": "https://defesacivil.prefeitura.rio/mapas-do-sistema-de-alerta-e-alarme/"
+    },
+    {
+     "rotulo": "Prefeitura do Rio, Subsecretaria de Proteção e Defesa Civil: Cartilha PREPARE (2025)",
+     "url": "https://defesacivil.prefeitura.rio/wp-content/uploads/sites/35/2025/04/PREPARE_Defesa-Civil-2025_final.pdf"
+    },
+    {
+     "rotulo": "Centro de Operações e Resiliência (COR): Estágios operacionais da cidade",
+     "url": "https://cor.rio/estagios-operacionais-da-cidade/"
+    },
+    {
+     "rotulo": "Centro de Operações e Resiliência (COR): Níveis de calor",
+     "url": "https://cor.rio/niveis-de-calor/"
+    },
+    {
+     "rotulo": "Centro de Operações e Resiliência (COR): Recomendações para chuva e vento",
+     "url": "https://cor.rio/recomendacoes-chuva-vento/"
+    },
+    {
+     "rotulo": "Centro de Operações e Resiliência (COR): Estágio 3, 07/08/2026",
+     "url": "https://cor.rio/municipio-do-rio-entrou-em-estagio-3-as-13h-desta-sexta-feira-dia-07-de-agosto-de-2026/"
+    },
+    {
+     "rotulo": "Centro de Operações e Resiliência (COR): Aviso de ressaca, 21/05/2026",
+     "url": "https://cor.rio/aviso-de-ressaca-ondas-de-ate-3-metros-de-altura-podem-atingir-a-orla-do-rio-entre-quinta-feira-e-sabado-21-a-23-05/"
+    },
+    {
+     "rotulo": "Centro de Operações e Resiliência (COR): Calor 4 e pontos de resfriamento, 19/02/2025",
+     "url": "https://cor.rio/municipio-do-rio-segue-em-calor-4-desde-segunda-17-2-confira-a-lista-atualizada-de-pontos-de-resfriamento/"
+    },
+    {
+     "rotulo": "Centro de Operações e Resiliência (COR): Balanço do verão 2025/2026",
+     "url": "https://cor.rio/verao-no-rio-termina-apos-recorde-de-estresse-termico-chuva-acima-da-media-e-mais-de-7-mil-raios-na-cidade/"
+    },
+    {
+     "rotulo": "Centro de Operações e Resiliência (COR): Pontos de apoio (2024)",
+     "url": "https://cor.rio/conheca-as-comunidades-do-municipio-do-rio-que-fazem-parte-do-sistema-de-alerta-e-alarme-para-fortes-chuvas/"
+    },
+    {
+     "rotulo": "Prefeitura do Rio: Simulado e sirenes, 25/10/2024",
+     "url": "https://prefeitura.rio/defesa-civil/defesa-civil-faz-simulacao-de-desocupacao-em-caso-de-chuva-forte-antes-do-verao/"
+    },
+    {
+     "rotulo": "Prefeitura do Rio: Ações para o El Niño, 20/07/2026",
+     "url": "https://prefeitura.rio/comlurb/prefeitura-do-rio-apresenta-acoes-para-possivel-intensificacao-do-el-nino/"
+    },
+    {
+     "rotulo": "Prefeitura do Rio: Decreto nº 53.525/2023 (estágios operacionais)",
+     "url": "https://doweb.rio.rj.gov.br/apifront/portal/edicoes/imprimir_materia/1005199/6070"
+    },
+    {
+     "rotulo": "Prefeitura do Rio: Decreto nº 54.740/2024 (níveis de calor)",
+     "url": "https://doweb.rio.rj.gov.br/apifront/portal/edicoes/imprimir_materia/1070470/6662"
+    },
+    {
+     "rotulo": "Prefeitura do Rio: Carioca Digital: mensagens de alerta",
+     "url": "https://carioca.rio/servicos/informacoes-sobre-as-mensagens-de-alerta-da-defesa-civil/"
+    },
+    {
+     "rotulo": "Prefeitura do Rio: ralos e bueiros",
+     "url": "https://carioca.rio/?p=98306"
+    },
+    {
+     "rotulo": "Prefeitura do Rio: avaliação de árvore",
+     "url": "https://carioca.rio/servicos/avaliacao-de-retirada-de-arvore/"
+    },
+    {
+     "rotulo": "Prefeitura do Rio: abordagem social",
+     "url": "https://carioca.rio/servicos/servico-especializado-em-abordagem-social/"
+    },
+    {
+     "rotulo": "Prefeitura do Rio: proteção social nas emergências",
+     "url": "https://carioca.rio/servicos/programa-protecao-social-nas-emergencias/"
+    },
+    {
+     "rotulo": "Secretaria Municipal de Saúde do Rio: Protocolo de Enfrentamento ao Calor Extremo (2024)",
+     "url": "https://saude.prefeitura.rio/wp-content/uploads/sites/47/2024/10/Livro_PlanoContingenciaEnfrentamentoCalorExtremo_PDFDigital_20241024.pdf"
+    },
+    {
+     "rotulo": "Ministério do Desenvolvimento Regional (MDR), cartões \"Como agir?\" (2021): Deslizamento",
+     "url": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/deslizamento.pdf"
+    },
+    {
+     "rotulo": "Ministério do Desenvolvimento Regional (MDR), cartões \"Como agir?\" (2021): Alagamentos",
+     "url": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/copy2_of_ComoagirAlagamentosMDR.pdf"
+    },
+    {
+     "rotulo": "Ministério do Desenvolvimento Regional (MDR), cartões \"Como agir?\" (2021): Chuvas intensas",
+     "url": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/chuvas_intensas.pdf"
+    },
+    {
+     "rotulo": "Ministério do Desenvolvimento Regional (MDR), cartões \"Como agir?\" (2021): Vendaval",
+     "url": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/vendaval.pdf"
+    },
+    {
+     "rotulo": "Ministério do Desenvolvimento Regional (MDR), cartões \"Como agir?\" (2021): Defesa Civil Alerta",
+     "url": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/defesa-civil-alerta"
+    },
+    {
+     "rotulo": "Ministério da Saúde: Calor",
+     "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/c/calor"
+    },
+    {
+     "rotulo": "Ministério da Saúde: Leptospirose",
+     "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/l/leptospirose"
+    },
+    {
+     "rotulo": "Ministério da Saúde: Enchentes",
+     "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/e/enchentes"
+    },
+    {
+     "rotulo": "Ministério da Saúde: Cuidados com a água",
+     "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/e/enchentes/cuidados-com-a-agua"
+    },
+    {
+     "rotulo": "Ministério da Saúde: Cuidados com os alimentos",
+     "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/e/enchentes/cuidados-com-os-alimentos"
+    },
+    {
+     "rotulo": "Ministério da Saúde: Tétano",
+     "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/e/enchentes/cuidados-com-risco-de-tetano"
+    },
+    {
+     "rotulo": "Defesa Civil do Estado do Rio de Janeiro: Raios e tempestades",
+     "url": "https://defesacivil.rj.gov.br/index.php/para-o-cidadao/como-agir-em-desastres/raios-e-tempestades"
+    },
+    {
+     "rotulo": "Corpo de Bombeiros Militar do Estado do Rio de Janeiro: Perigos do mar de ressaca",
+     "url": "https://www.cbmerj.rj.gov.br/bombeiros-orientam-sobre-os-perigos-de-mergulhar-em-mar-de-ressaca/"
+    },
+    {
+     "rotulo": "Corpo de Bombeiros Militar do Estado do Rio de Janeiro: Operação Verão",
+     "url": "https://www.cbmerj.rj.gov.br/corpo-de-bombeiros-rj-inicia-operacao-verao-2020-neste-domingo-22-12/"
+    },
+    {
+     "rotulo": "Ministério dos Direitos Humanos e da Cidadania: Orientação para a Pessoa Idosa em situação de riscos e desastres",
+     "url": "https://www.gov.br/mdh/pt-br/navegue-por-temas/pessoa-idosa/publicacoes/guia-de-orientacao-para-pessoa-idosa-em-situacao-de-riscos-e-desastres-1/GUIA.pdf"
+    },
+    {
+     "rotulo": "Sociedade Brasileira de Salvamento Aquático (Sobrasa): Medidas de prevenção em afogamentos",
+     "url": "https://www.sobrasa.org/new_sobrasa/arquivos/medidas_de_prevencao/MEDIDAS_DE_PREVENCAO_EM_AFOGAMENTOS_SOBRASA_2015_mini.pdf"
+    },
+    {
+     "rotulo": "Sociedade Brasileira de Salvamento Aquático (Sobrasa): Boletim Brasil 2023",
+     "url": "https://www.sobrasa.org/new_sobrasa/arquivos/baixar/AFOGAMENTOS_Boletim_Brasil_2023.pdf"
+    },
+    {
+     "rotulo": "INMET: El Niño: intensidade máxima em novembro-janeiro (13/11/2026)",
+     "url": "https://portal.inmet.gov.br/noticias/el-ni%C3%B1o-deve-atingir-sua-intensidade-m%C3%A1xima-no-trimestre-novembro-dezembro-janeiro-e-deve-persistir-at%C3%A9-o-outono-de-2027"
+    },
+    {
+     "rotulo": "INMET: Painel El Niño, boletim de outubro",
+     "url": "https://portal.inmet.gov.br/noticias/painel-el-nino-boletim-de-outubro-e-divulgado"
+    },
+    {
+     "rotulo": "INMET: Aviso ou alerta?",
+     "url": "https://portal.inmet.gov.br/noticias/aviso-meteorol%C3%B3gico-e-alerta-entenda-a-diferen%C3%A7a"
+    },
+    {
+     "rotulo": "Conselho Regional de Medicina Veterinária de São Paulo (CRMV-SP): Cuidados com os animais na onda de calor",
+     "url": "https://crmvsp.gov.br/saiba-os-cuidados-necessarios-com-a-saude-dos-pets-na-onda-de-calor/"
+    }
+   ],
+   "notas_internas": "CRIADA 02/12/2026 (Claude, pedido do Daniel). Derivada, sem reescrever, do guia.md do pacote '2026-11-24 Chuvas de verão RJ' da Consciência (Redes Sociais/Pacotes). noindex e FORA DO MENU, do sitemap (gerar_sitemaps.py usa lista manual, esta página não está nela), de GUIAS e de CONVITE_APOIO, e sem chat: só sai do noindex quando o Plano Verão 2026/2027 da Defesa Civil for publicado e o texto for reconferido (sirenes 'mais de 160' e pontos de apoio 'mais de 200', canais, estágios; telefones da Light 0800 021 0196 e da Naturgy 0800 024 0197 no site das empresas; prognóstico de verão do INMET, perto de 21/12). Campos 'noindex' e 'barra_emergencia' lidos por gerar_institucional.py. ATENÇÃO À CANIBALIZAÇÃO: /verao-seguro/ já é o guia do dia de calor (checklist, níveis de calor, praia) e /el-nino/ trata do fenômeno; antes de abrir ao público, decidir como esta página se diferencia (foco: alertas, sirenes, deslizamento, alagamento) ou se a seção 12 (calor) e a 10 (mar) viram link para /verao-seguro/. A seção final 'Sobre as fontes e este guia' reúne a linha 'Light e Naturgy' (sem URL) e o aviso em itálico que fecham a seção 18 do guia.md."
   }
  ]
 }
