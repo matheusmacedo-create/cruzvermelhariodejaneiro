@@ -8,7 +8,13 @@
    - lê ?protocolo= e ?erro= da URL (o caminho sem JavaScript, quando a página volta da API);
    - aplica máscaras simples de telefone e CPF;
    - selfie obrigatória (27/10/2026): mostra a prévia e reduz a foto no navegador (até 800 px, JPG, sem os metadados da câmera) antes
-     de mandar junto do JSON, no campo "selfie" (data URL). O servidor confere e regrava de novo.
+     de mandar junto do JSON, no campo "selfie" (data URL). O servidor confere e regrava de novo;
+   - newsletter (02/12/2026): mostra a caixa opcional "Quero receber as novidades da filial no WhatsApp e no e-mail"
+     quando o convite (site/newsletter/popup.js, window.cvrjNewsletter) carregou; marcada, pede também a autorização do
+     WhatsApp para o telefone da ficha, que precisa ser celular (o WhatsApp vai sempre junto, pedido do Matheus). As
+     caixas NÃO vão para a API do site: com a ficha aceita, marcadas, o pedido vai ao Palácio pelo popup.js (origem
+     "voluntariado"); desmarcadas, abre o convite em janela com o e-mail e o telefone da ficha já preenchidos. A ficha
+     nunca espera a newsletter.
    O CPF nunca vai para o GA4 nem para o Pixel: os eventos de medição levam só o id do formulário.
    Fonte: site/voluntariado/cadastro/cadastro.js; a página referencia cadastro.js?v=<hash> (scripts/gerar_voluntariado_cadastro.py). */
 (function () {
@@ -62,6 +68,7 @@
   function rotulo(campo) {
     var w = caixa(campo);
     if (!w) return campo;
+    if (w.getAttribute('data-rotulo')) return w.getAttribute('data-rotulo');
     var l = w.tagName === 'FIELDSET' ? $('legend', w) : $('label', w);
     return l ? l.textContent.replace(/\*/g, '').replace(/\(opcional\)/i, '').replace(/\s+/g, ' ').trim() : campo;
   }
@@ -183,6 +190,13 @@
     if (selfieCampo && !selfieDados && !(selfieCampo.files && selfieCampo.files.length)) erro('selfie', 'Envie uma selfie: uma foto do seu rosto, em JPG ou PNG.');
     if (!marcado('consentimento')) erro('consentimento', 'Para seguir, você precisa ler e aceitar a Política de Privacidade.');
     if (!marcado('veracidade')) erro('veracidade', 'Confirme que as informações são verdadeiras.');
+    // Newsletter (opcional): marcada, o WhatsApp vai junto, com a autorização própria, e o telefone precisa ser celular.
+    if (marcado('newsletter') && newsCaixa && !newsCaixa.hidden) {
+      if (!marcado('newsletter_whatsapp')) erro('newsletter_whatsapp', 'Para receber as novidades, marque também a autorização do WhatsApp, ou desmarque a caixa de cima.');
+      else if (tel.length >= 10 && tel.length <= 11 && window.cvrjNewsletter && !window.cvrjNewsletter.whatsappValido(tel)) {
+        erro('telefone', 'Para receber as novidades no WhatsApp, o telefone precisa ser um celular com DDD. Troque o número ou desmarque a caixa das novidades.');
+      }
+    }
     return erros;
   }
 
@@ -330,6 +344,64 @@
     // sign_up, não generate_lead: o generate_lead é o envio do checkout, e os dois são eventos-chave separados (24/10/2026).
     ga('sign_up', { method: 'voluntariado', form_id: FORM_ID, lead_source: 'site' });
     pixel('CompleteRegistration', { content_name: 'voluntariado', content_category: 'voluntariado' }, corpo.evento_id);
+    newsletterDepoisDaFicha(corpo);
+  }
+
+  // ------------------------------------------------------------------ newsletter (02/12/2026)
+  var newsCaixa = caixa('newsletter'), newsZap = caixa('newsletter_whatsapp');
+  function verZap() {
+    if (!newsCaixa || !newsZap) return;
+    var quer = !newsCaixa.hidden && marcado('newsletter');
+    newsZap.hidden = !quer;
+    controle('newsletter_whatsapp').required = quer;
+    if (!quer) controle('newsletter_whatsapp').checked = false;
+  }
+  function ligarNewsletter() {
+    if (!newsCaixa || !window.cvrjNewsletter || !window.fetch) return;
+    newsCaixa.hidden = false;
+    controle('newsletter').addEventListener('change', verZap);
+    verZap();
+  }
+  // O popup.js vem depois deste arquivo (tags do chat): os dois são adiados, e o DOMContentLoaded só chega depois de todos.
+  if (document.readyState === 'complete') ligarNewsletter(); else document.addEventListener('DOMContentLoaded', ligarNewsletter);
+
+  function avisoNewsletter(html, erro) {
+    var el = sucesso && $('[data-vc="news"]', sucesso);
+    if (!el) return null;
+    el.innerHTML = html;
+    if (erro) el.setAttribute('data-erro', '1'); else el.removeAttribute('data-erro');
+    el.hidden = false;
+    return el;
+  }
+  function conviteNewsletter(corpo, atraso) {
+    var n = window.cvrjNewsletter;
+    if (!n) return;
+    setTimeout(function () {
+      n.abrir({ origem: 'voluntariado', nome: corpo.nome, email: corpo.email, whatsapp: corpo.telefone, aoInscrever: function () {
+        avisoNewsletter('<p><b>Pronto:</b> você também passa a receber as novidades da filial no WhatsApp e no e-mail.</p>', false);
+      } });
+    }, atraso);
+  }
+  function newsletterDepoisDaFicha(corpo) {
+    var n = window.cvrjNewsletter;
+    if (!n || !newsCaixa || newsCaixa.hidden) return;
+    if (!marcado('newsletter')) {
+      // Um instante para a pessoa ver o protocolo antes da janela.
+      if (!n.jaInscrito()) conviteNewsletter(corpo, 1500);
+      return;
+    }
+    avisoNewsletter('<p>Inscrevendo você na newsletter…</p>', false);
+    n.inscrever({ nome: corpo.nome, email: corpo.email, consentimento: true, origem: 'voluntariado',
+      whatsapp: corpo.telefone, consentimentoWhatsapp: marcado('newsletter_whatsapp') }).then(function (r) {
+      if (r.ok) {
+        avisoNewsletter('<p><b>Novidades:</b> você também passa a receber as novidades da filial no WhatsApp e em <b>' + esc(corpo.email) + '</b>. Para parar, é só responder à mensagem no WhatsApp ou usar o link no fim de cada e-mail.</p>', false);
+        return;
+      }
+      var el = avisoNewsletter('<p><b>A sua ficha foi recebida</b>, mas a inscrição na newsletter não foi concluída: ' + esc(r.erro || 'tente de novo.') + '</p>' +
+        '<button type="button" class="btn btn-outline">Tentar de novo</button>', true);
+      var b = el && el.querySelector('button');
+      if (b) b.addEventListener('click', function () { conviteNewsletter(corpo, 0); });
+    });
   }
 
   // ------------------------------------------------------------------ tela de sucesso

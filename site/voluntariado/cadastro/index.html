@@ -122,6 +122,13 @@
     .vc-aprovacao { margin: 14px 0 0; padding: 12px 14px; border-radius: 12px; background: #fff7f7; border: 1px solid #f5c2c7; border-left: 4px solid var(--red); line-height: 1.55; }
     .vc-menor { padding: 12px 14px; border-radius: 12px; background: var(--soft); border: 1px solid var(--line); }
     .vc-sucesso h3 { margin: 22px 0 10px; color: var(--black); font-size: 1.1rem; }
+    .vc-news-titulo { display: block; margin-bottom: 4px; }
+    .vc-newsletter .vc-opcao .vc-news-titulo b, .vc-newsletter .vc-opcao .vc-news-titulo small { display: inline; margin: 0; }
+    .vc-news { margin: 14px 0 0; padding: 12px 14px; border-radius: 12px; background: #f0faf3; border: 1px solid #b7e4c7; line-height: 1.55; }
+    .vc-news[hidden] { display: none; }
+    .vc-news[data-erro] { background: #fff7e6; border-color: #f0c36d; }
+    .vc-news p { margin: 0; }
+    .vc-news .btn { margin-top: 10px; }
     .vc-passos { margin: 0; padding-left: 22px; display: grid; gap: 8px; }
     .vc-passos b { color: var(--black); }
     .vc-sucesso-acoes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
@@ -399,11 +406,11 @@
         <h1 id="vc-titulo">Quero ser voluntário da Cruz Vermelha no Rio</h1>
         <p class="lead">Preencha o cadastro abaixo. Depois dele vêm a ficha de entrevista, o CBFI (Curso Básico de Formação Institucional, oferecido quatro vezes por ano) e o termo de adesão. A formação é gratuita e só para quem entra no voluntariado. A idade mínima é 18 anos.</p>
         <p class="vc-entradas" role="note"><i class="fa-solid fa-location-dot" aria-hidden="true"><svg class="ico ico-location-dot" aria-hidden="true" focusable="false"><use href="#i-location-dot"/></svg></i><span><b>Só para quem mora na cidade do Rio de Janeiro.</b> O voluntariado desta filial é presencial: é preciso ir 24 vezes à sede, na Praça da Cruz Vermelha, 10, no Centro do Rio, em 6 meses. Mora em outro município? Procure a Cruz Vermelha da sua cidade ou da sua região.</span></p>
-        <p class="vc-entradas" role="note"><i class="fa-solid fa-calendar-days" aria-hidden="true"><svg class="ico ico-calendar-days" aria-hidden="true" focusable="false"><use href="#i-calendar-days"/></svg></i><span><span data-cbfi="ate"><b>Próxima turma do CBFI.</b> Ela está aberta a quem se cadastrar agora: a equipe do voluntariado entra em contato pelo WhatsApp com os cadastrados, para a ficha de entrevista e as orientações da turma. <a href="/cbfi/">Saiba mais sobre o CBFI</a>.</span><span data-cbfi="depois" hidden><b>Novas entradas em janeiro de 2027.</b> Você já pode se cadastrar: a ficha fica guardada, e a equipe do voluntariado entra em contato com todos os cadastrados nessa época. Até lá, não é preciso esperar resposta nem enviar a ficha de novo.</span></span></p>
+        <p class="vc-entradas" role="note"><i class="fa-solid fa-calendar-days" aria-hidden="true"><svg class="ico ico-calendar-days" aria-hidden="true" focusable="false"><use href="#i-calendar-days"/></svg></i><span><b>Novas entradas em janeiro de 2027.</b> Você já pode se cadastrar: a ficha fica guardada, e a equipe do voluntariado entra em contato com todos os cadastrados nessa época. Até lá, não é preciso esperar resposta nem enviar a ficha de novo.</span></p>
         <ol class="vc-etapas" aria-label="As quatro etapas para ser voluntário">
           <li><b>Cadastro</b>Este formulário. Leva uns dez minutos.</li>
-          <li><b>Ficha de entrevista</b><span data-cbfi="ate">A equipe do voluntariado entra em contato pelo WhatsApp com os cadastrados, antes da próxima turma do CBFI.</span><span data-cbfi="depois" hidden>A equipe do voluntariado entra em contato pelo WhatsApp em janeiro de 2027, quando abrem as novas entradas.</span></li>
-          <li><b>CBFI</b><span data-cbfi="ate">Curso Básico de Formação Institucional: a próxima turma está aberta a quem se cadastrar agora, na sede. Gratuito e só para quem entra no voluntariado.</span><span data-cbfi="depois" hidden>Curso Básico de Formação Institucional: quatro vezes por ano, na sede, gratuito e só para quem entra no voluntariado.</span></li>
+          <li><b>Ficha de entrevista</b>A equipe do voluntariado entra em contato pelo WhatsApp em janeiro de 2027, quando abrem as novas entradas.</li>
+          <li><b>CBFI</b>Curso Básico de Formação Institucional: quatro vezes por ano, na sede, gratuito e só para quem entra no voluntariado.</li>
           <li><b>Termo de adesão</b>Formaliza o vínculo e você começa a atuar.</li>
         </ol>
       </div>
@@ -449,7 +456,7 @@
       <fieldset class="vc-cartao" id="vc-consentimentos">
         <legend>Consentimentos</legend>
         
-        <div class="vc-grade"><div class="vc-campo vc-campo-largo vc-consentimento" data-campo="consentimento"><label class="vc-opcao" for="vc-consentimento"><input type="checkbox" id="vc-consentimento" name="consentimento" value="1" required aria-required="true"><span>Li e aceito a <a href="/privacidade/#voluntariado" target="_blank" rel="noopener">Política de Privacidade<span class="vc-sr"> (abre em nova aba)</span></a>, que explica como a Cruz Vermelha RJ usa os dados deste cadastro. <span class="vc-obrig" aria-hidden="true">*</span></span></label><p class="vc-erro" id="vc-consentimento-erro" hidden></p></div><div class="vc-campo vc-campo-largo vc-consentimento" data-campo="aceita_contato"><label class="vc-opcao" for="vc-aceita_contato"><input type="checkbox" id="vc-aceita_contato" name="aceita_contato" value="1"><span>Aceito receber contato por e-mail e telefone sobre o meu cadastro.</span></label><p class="vc-erro" id="vc-aceita_contato-erro" hidden></p></div><div class="vc-campo vc-campo-largo vc-consentimento" data-campo="veracidade"><label class="vc-opcao" for="vc-veracidade"><input type="checkbox" id="vc-veracidade" name="veracidade" value="1" required aria-required="true"><span>Declaro que as informações são verdadeiras. <span class="vc-obrig" aria-hidden="true">*</span></span></label><p class="vc-erro" id="vc-veracidade-erro" hidden></p></div></div>
+        <div class="vc-grade"><div class="vc-campo vc-campo-largo vc-consentimento" data-campo="consentimento"><label class="vc-opcao" for="vc-consentimento"><input type="checkbox" id="vc-consentimento" name="consentimento" value="1" required aria-required="true"><span>Li e aceito a <a href="/privacidade/#voluntariado" target="_blank" rel="noopener">Política de Privacidade<span class="vc-sr"> (abre em nova aba)</span></a>, que explica como a Cruz Vermelha RJ usa os dados deste cadastro. <span class="vc-obrig" aria-hidden="true">*</span></span></label><p class="vc-erro" id="vc-consentimento-erro" hidden></p></div><div class="vc-campo vc-campo-largo vc-consentimento" data-campo="aceita_contato"><label class="vc-opcao" for="vc-aceita_contato"><input type="checkbox" id="vc-aceita_contato" name="aceita_contato" value="1"><span>Aceito receber contato por e-mail e telefone sobre o meu cadastro.</span></label><p class="vc-erro" id="vc-aceita_contato-erro" hidden></p></div><div class="vc-campo vc-campo-largo vc-consentimento" data-campo="veracidade"><label class="vc-opcao" for="vc-veracidade"><input type="checkbox" id="vc-veracidade" name="veracidade" value="1" required aria-required="true"><span>Declaro que as informações são verdadeiras. <span class="vc-obrig" aria-hidden="true">*</span></span></label><p class="vc-erro" id="vc-veracidade-erro" hidden></p></div><div class="vc-campo vc-campo-largo vc-consentimento vc-newsletter" data-campo="newsletter" hidden><label class="vc-opcao" for="vc-newsletter"><input type="checkbox" id="vc-newsletter" name="newsletter" value="1"><span><span class="vc-news-titulo"><b>Quero receber as novidades da filial no WhatsApp e no e-mail</b> <small>(opcional)</small></span>Autorizo a Cruz Vermelha Brasileira — Filial Rio de Janeiro a enviar para o meu e-mail notícias, campanhas e informações sobre cursos. Sei que posso sair da lista a qualquer momento pelo link presente em todas as mensagens.</span></label></div><div class="vc-campo vc-campo-largo vc-consentimento vc-newsletter" data-campo="newsletter_whatsapp" data-rotulo="Autorização do WhatsApp" hidden><label class="vc-opcao" for="vc-newsletter_whatsapp"><input type="checkbox" id="vc-newsletter_whatsapp" name="newsletter_whatsapp" value="1"><span><span class="vc-news-titulo"><b>No WhatsApp do celular que você informou acima</b></span>Autorizo a Cruz Vermelha Brasileira — Filial Rio de Janeiro a enviar mensagens para este número pelo WhatsApp, com avisos de cursos, campanhas e orientações. Sei que posso pedir para parar a qualquer momento, respondendo à mensagem. <span class="vc-obrig" aria-hidden="true">*</span></span></label><p class="vc-erro" id="vc-newsletter_whatsapp-erro" hidden></p></div></div>
       </fieldset>
       <div class="vc-armadilha" aria-hidden="true"><label for="vc-site">Não preencha este campo</label><input type="text" id="vc-site" name="site" tabindex="-1" autocomplete="off"></div>
       <div class="vc-envio"><button type="submit" class="btn btn-red"><i class="fa-solid fa-paper-plane" aria-hidden="true"><svg class="ico ico-paper-plane" aria-hidden="true" focusable="false"><use href="#i-paper-plane"/></svg></i>Enviar meu cadastro</button><p>Depois de enviar, você recebe a confirmação com o protocolo por e-mail.</p></div>
@@ -465,11 +472,12 @@
           <p><span data-vc="email-frase">Enviamos a confirmação para o e-mail que você informou.</span> Guarde o protocolo: ele identifica a sua ficha nas conversas com a equipe. <span data-vc="prazo-frase"></span></p>
           <p class="vc-aprovacao" role="note"><b>Seu cadastro ainda não é a aprovação.</b> Para ser aprovado(a), você passa pela coordenação do voluntariado. Se for aprovado(a), você recebe um <b>código de aprovação</b>; sem ele, a sua entrada no voluntariado ainda não está confirmada.</p>
           <p class="vc-menor" data-vc="menor" hidden><b>Você tem menos de 18 anos:</b> um responsável assina o termo de adesão com você. A equipe explica como fazer isso na entrevista.</p>
+          <div class="vc-news" data-vc="news" role="status" aria-live="polite" hidden></div>
           <h3>Próximos passos</h3>
           <ol class="vc-passos">
-            <li><b>Contato da coordenação.</b> <span data-cbfi="ate">Antes da próxima turma do CBFI, a coordenadora do voluntariado chama você pelo WhatsApp para explicar como será a entrevista.</span><span data-cbfi="depois" hidden>Em janeiro de 2027, quando abrem as novas entradas, a coordenadora do voluntariado chama você pelo WhatsApp para explicar como será a entrevista.</span></li>
+            <li><b>Contato da coordenação.</b> Em janeiro de 2027, quando abrem as novas entradas, a coordenadora do voluntariado chama você pelo WhatsApp para explicar como será a entrevista.</li>
             <li><b>Entrevista e aprovação.</b> Na entrevista, a coordenação conhece você, a sua disponibilidade e as frentes de interesse. Se você for aprovado(a), recebe o código de aprovação.</li>
-            <li><b>CBFI, o Curso Básico de Formação Institucional.</b> Só para quem foi aprovado(a). <span data-cbfi="ate">A próxima turma está aberta a quem se cadastra agora, na sede, no Centro do Rio. É gratuito e só para quem entra no voluntariado. <a href="/cbfi/">Saiba mais sobre o CBFI</a>.</span><span data-cbfi="depois" hidden>Acontece quatro vezes por ano, na sede, no Centro do Rio. É gratuito e só para quem entra no voluntariado.</span></li>
+            <li><b>CBFI, o Curso Básico de Formação Institucional.</b> Só para quem foi aprovado(a). Acontece quatro vezes por ano, na sede, no Centro do Rio. É gratuito e só para quem entra no voluntariado.</li>
             <li><b>Termo de adesão.</b> Depois da formação, você assina o termo que formaliza o vínculo e começa a atuar na sua frente.</li>
           </ol>
           <div class="vc-sucesso-acoes">
@@ -607,10 +615,10 @@
       });
     })();
   </script>
-  <script src="/voluntariado/cadastro/cadastro.js?v=2dcfd22e69" defer></script>
+  <script src="/voluntariado/cadastro/cadastro.js?v=b85c4f34e8" defer></script>
   <!-- Chat de contato por e-mail (site/chat/, scripts/chat_widget.py) -->
   <link rel="stylesheet" href="/chat/chat.min.css?v=c358e9afca">
-  <script src="/chat/chat.js?v=ea411964f1" defer></script>
-  <script>/* CBFI de 28/11 (scripts/cbfi.py): a partir do dia seguinte, o texto de janeiro */(function(){var h=new Date(Date.now()-108e5).toISOString().slice(0,10);if(h<="2026-11-28")return;var l=document.querySelectorAll("[data-cbfi]");for(var i=0;i<l.length;i++){var a=l[i].getAttribute("data-cbfi")==="ate";l[i].hidden=a;if(a)l[i].style.display="none";}})();</script>
+  <script src="/chat/chat.js?v=3912ed0ad9" defer></script>
+  <script src="/newsletter/popup.js?v=e8f4481ddc" defer></script>
 </body>
 </html>

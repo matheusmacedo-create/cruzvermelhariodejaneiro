@@ -293,6 +293,42 @@ uma decisão por tela e sempre uma confirmação antes de aprovar ou recusar. C�
 - **Testes**: `scripts/testar_coordenacao_integracao.php` (mesmo modelo do teste de integração do cadastro).
 - **Publicação**: `scripts/publicacao-coordenacao.txt`.
 
+## Novidades da filial no cadastro e convite do site (02/12/2026)
+
+Pedido do Matheus: "na parte do cadastro dos voluntários precisamos colocar algo pra mandar as newsletters para eles
+também, adicione os leads dos próximos também, crie um pop-up para eles se cadastrarem". Decisões dele no mesmo dia:
+**só os próximos** (quem já se cadastrou não autorizou receber a newsletter, e a ficha só serve ao voluntariado), o
+pop-up **nos dois lugares** (no fim do cadastro e para os visitantes do site) e **o WhatsApp sempre junto** ("já partimos
+do princípio que e-mail nesse nicho não é muito forte").
+
+- **No formulário** (`scripts/gerar_voluntariado_cadastro.py`, `caixa_newsletter`): no cartão "Consentimentos", a caixa
+  opcional e desmarcada "Quero receber as novidades da filial no WhatsApp e no e-mail", com o aceite do e-mail; marcada,
+  aparece a autorização do WhatsApp "No WhatsApp do celular que você informou acima", obrigatória junto. O telefone da
+  ficha precisa ser celular (a mesma regra da rota do Palácio); fixo, o `cadastro.js` pede para trocar o número ou
+  desmarcar. Sem JavaScript as caixas não aparecem: o envio comum vai só para a API do site.
+- **Depois da ficha aceita** (201): as caixas **não** vão para `api/voluntarios.php`. Marcadas, o `cadastro.js` manda o
+  pedido ao Palácio (`POST /api/newsletter/inscrever`, pelo `window.cvrjNewsletter.inscrever` do `popup.js`) com o nome, o
+  e-mail, o telefone como WhatsApp, os dois aceites e `origem = voluntariado`, e a tela de sucesso diz o resultado (se
+  falhar, "Tentar de novo" abre o convite). Desmarcadas, 1,5 s depois do protocolo abre o **convite em janela** com o
+  e-mail e o telefone da ficha já preenchidos ("Quero receber" ou "Agora não"). A ficha nunca espera nem depende disso.
+- **Na lista**: a pessoa entra na hora, como em qualquer caixa do site, com os dois textos aceitos, a data, o IP e o
+  navegador gravados no Palácio. Na tela da Newsletter, a origem aparece como "Voluntariado". A migração
+  `cvrj_newsletter_origem_voluntariado_popup` (Palácio, aplicada em 02/12/2026) acrescentou essa origem e a `popup`; antes
+  dela, toda origem desconhecida virava `home`. Se a pessoa já estava na lista pelo e-mail, o Palácio grava o WhatsApp
+  nela, se ainda não houver número (mudança da rota no mesmo dia).
+- **O convite para os visitantes**: o mesmo `site/newsletter/popup.js`, em toda página com o chat; detalhes em
+  [docs/rastreamento.md](rastreamento.md) ("Convite da newsletter em janela").
+- **Medição**: `material_pedido` (origem = `voluntariado`, tipo = `newsletter`) e `whatsapp_deixado`. **Sem** a conversão
+  "Cadastro no site" do Google Ads: a ficha já conta como `sign_up`, e a mesma pessoa contaria duas vezes.
+- **Política de Privacidade** (PT/EN/ES, seção Voluntariado, item "Novidades da filial, só se você quiser", e a linha
+  "Newsletter"), revisão de 02/12/2026.
+- **Conferido** num Chromium de 390 px, servidor local, com a API do site e a rota do Palácio simuladas (nada gravado):
+  sem JavaScript, caixas escondidas; caixa nasce desmarcada; a do WhatsApp só aparece com a primeira marcada; sem ela, ou
+  com telefone fixo, a ficha não sai e o erro diz por quê; com as duas, a ficha vai sem os campos novos e o pedido ao
+  Palácio leva origem, aceites, e-mail e WhatsApp; desmarcadas, o convite abre com os dados da ficha, não envia sem as
+  duas autorizações e "Agora não" fecha sem enviar; sem rolagem lateral nem erro de JavaScript (32 verificações).
+  **Não testado**: um cadastro de verdade chegando à tela da Newsletter (só depois de publicar).
+
 ## Configuração (nomes, só no servidor)
 
 - `EMAIL_VOLUNTARIADO` (opcional, em `config.php`): destino do aviso de ficha nova e das mensagens do chat com o

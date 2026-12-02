@@ -117,6 +117,32 @@ as três telas do checkout (`noindex`) e a API; e `/verificar/`, escondida de pr
    o sitemap da escola.
 3. Publicar no Instagram/Facebook e na bio o atalho `cruzvermelhariodejaneiro.org/escola`.
 
+## Novidades da filial no cadastro de voluntário e convite da newsletter em janela (publicado em 02/12/2026)
+
+Pedido do Matheus: mandar a newsletter também aos voluntários e criar um pop-up para as pessoas se cadastrarem. Decisões
+dele: **só os próximos voluntários** (quem já se cadastrou não autorizou), o pop-up **no fim do cadastro e para os
+visitantes do site**, e **o WhatsApp sempre junto do e-mail** ("e-mail nesse nicho não é muito forte").
+
+- **Cadastro de voluntário**: caixa opcional e desmarcada "Quero receber as novidades da filial no WhatsApp e no e-mail",
+  com a autorização do WhatsApp para o celular da ficha; quem não marca vê o convite em janela no fim, com os dados da
+  ficha já preenchidos. A inscrição vai do navegador ao Palácio, à parte da ficha (origem `voluntariado`).
+- **Convite em janela** (`site/newsletter/popup.js`, feito à mão, carregado junto do chat por `scripts/chat_widget.py`):
+  uma vez por pessoa, depois da resposta ao aviso de cookies e de metade da página lida (ou 25 s), fora de matrícula,
+  checkout, doação, cadastro, políticas, outras línguas e páginas com caixa de e-mail própria. Pede nome (opcional),
+  WhatsApp e e-mail, com as duas autorizações (origem `popup`). Manda a conversão "Cadastro no site" do Google Ads.
+- **Palácio** (branch `claude/busy-dijkstra-9mlmos`): migração `cvrj_newsletter_origem_voluntariado_popup` **aplicada em
+  produção em 02/12/2026**, com a autorização do responsável; a rota grava as duas origens novas e o WhatsApp de quem já
+  estava na lista pelo e-mail. PR matheusmacedo-create/redacao-cruzvermelhariodejaneiro#433, no ar em 02/12/2026.
+- **Política de Privacidade e de Cookies** (PT/EN/ES, revisão 02/12/2026): item "Novidades da filial" na seção
+  Voluntariado, a linha "Newsletter" e o armazenamento local `cvrj_newsletter`.
+- Detalhes, medição e o que foi conferido: [docs/voluntariado.md](docs/voluntariado.md) ("Novidades da filial no cadastro
+  e convite do site") e [docs/rastreamento.md](docs/rastreamento.md) ("Convite da newsletter em janela"). Lista de
+  publicação: `scripts/publicacao-newsletter-convite.txt` (Palácio no ar primeiro).
+- **Publicado em 02/12/2026, por volta das 11h55**, com o OK do Matheus: 59 arquivos, cache limpo, `conferir_publicacao.sh`
+  "Tudo certo." e os três sitemaps regerados e publicados. Foram junto o ícone do X no rodapé (f344a5e), que faltava no
+  resto do site, e, antes, o branch recebeu o "CBFI sem data" (PR 203, já no ar), para não voltar a "janeiro de 2027".
+  O que foi conferido no ar e o que não foi está no cabeçalho da lista.
+
 ## Guia do verão no Rio: `/guia-do-verao-no-rio/` (02/12/2026, rascunho, NÃO publicado)
 
 Guia de orientação para chuva forte, calor extremo e ressaca na cidade do Rio (alertas, sirenes, deslizamento,
@@ -131,6 +157,31 @@ alagamento, calor, mar, depois da chuva, telefones), no molde do guia das chuvas
 - Antes de abrir ao público: reconferir o Plano Verão 2026/2027 da Defesa Civil (sirenes, pontos de apoio, canais,
   estágios), os telefones da Light e da Naturgy e o prognóstico do INMET; decidir menu e sitemap, tirar o `noindex` e
   rever a sobreposição com `/verao-seguro/` e `/el-nino/`. Publicar é outro passo (`scripts/publicar_hostinger.sh`).
+
+## CBFI sem data depois da turma de 28/11 (publicado em 01/12/2026)
+
+A turma do CBFI de 28/11/2026 passou e `/cbfi/`, `/voluntariado/` e `/cursos-gratuitos/` ainda levavam, no HTML, o
+texto dela ("Próxima turma do CBFI, na sede. Ela está aberta a quem se cadastrar no voluntariado agora…"). Conferido no
+ar em 01/12: com JavaScript, o visitante já via o texto de janeiro de 2027 (o script de `scripts/cbfi.py` troca desde
+29/11); sem JavaScript, e no JSON-LD do FAQ de `/cbfi/` e `/voluntariado/`, continuava a turma.
+
+- **Sem data** (Matheus, 01/12/2026: "não coloque data ainda"): o texto de depois da turma em `site/institucional.json`
+  deixa de citar janeiro de 2027. A próxima turma e as novas entradas "ainda não têm data", e a equipe do voluntariado
+  chama os cadastrados pelo WhatsApp quando elas abrirem. `/cbfi/` e `/voluntariado/` passam a "Atualizado em
+  01/12/2026".
+- **Regeradas** por `gerar_institucional.py` depois de 28/11, as três páginas ficam só com esse texto, sem o script da
+  troca e sem o link para `/cbfi/` que só existia no texto da turma. As outras páginas do gerador saem iguais.
+- **Ainda com janeiro de 2027**: a API (`MCP_VOL_PROXIMAS_ENTRADAS` em `api/lib/voluntarios.php`: e-mail de
+  confirmação, tela de sucesso, ficha repetida, aviso à equipe), `/voluntariado/cadastro/`
+  (`gerar_voluntariado_cadastro.py`), a home e o chat (`faq-home.json`, `chat.js`) e a `/bio/` (`gerar_bio.py`). Para
+  tirar a data de lá também, mudar esses textos e publicar a API e as páginas juntas.
+- **Quando houver data**: citá-la nos textos de depois da turma em `institucional.json` (e nos lugares acima) ou, para
+  uma turma nova com a troca automática, seguir "Outra turma" em "CBFI de 28/11/2026".
+- Publicação: `scripts/publicacao-cbfi-sem-data.txt`, **publicada em 01/12/2026, às 08h53**, com o OK do Matheus.
+  Foi junto o ícone do X no rodapé (f344a5e), que está na `main` e não estava no ar, para o arquivo no ar ficar igual
+  ao do Git: até o resto do site ser publicado, o X aparece no rodapé só dessas três páginas. Cache limpo,
+  `conferir_publicacao.sh` "Tudo certo." e os três sitemaps regerados e publicados (o estado e o que foi conferido
+  estão no cabeçalho da lista).
 
 ## Checkout reformulado para converter mais (publicado em 24/11/2026)
 

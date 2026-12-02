@@ -37,7 +37,8 @@ JavaScript, sem CI. `site/` é o espelho do `public_html`.
    README (`chat_widget.py` por último).
 5. **A home (`site/index.html`) é a matriz**: CSS, cabeçalho, rodapé e bloco de
    medição são copiados dela pelos geradores. Feitos à mão, além dela: os
-   `.htaccess`, `site/chat/chat.js` e todo o PHP. Um `.htaccess` errado derruba
+   `.htaccess`, `site/chat/chat.js`, `site/newsletter/popup.js` (o convite da
+   newsletter em janela, que vai junto das tags do chat) e todo o PHP. Um `.htaccess` errado derruba
    o site, e o script de publicação nunca apaga `.htaccess`.
 6. **Pastas que não são deste repositório:** `/noticias/`, `/acoes/`,
    `/acervo/`, `/transparencia/`, `/canais-oficiais/`, os arquivos da trilha em
@@ -73,7 +74,7 @@ pode quebrar:
 
 | O quê | Contrato |
 | --- | --- |
-| Newsletter e pedido de material dos guias | Os formulários mandam para `/api/newsletter/inscrever` do Palácio. O texto do aceite tem de ser idêntico ao que o Palácio confere. A origem da visita (`medicao`, `visita`) sai da função `origemDaVisita`, cópia da `FUNCAO_ORIGEM_DA_VISITA` de lá (`docs/rastreamento.md`) |
+| Newsletter e pedido de material dos guias | Os formulários mandam para `/api/newsletter/inscrever` do Palácio. O texto do aceite tem de ser idêntico ao que o Palácio confere. A origem da visita (`medicao`, `visita`) sai da função `origemDaVisita`, cópia da `FUNCAO_ORIGEM_DA_VISITA` de lá (`docs/rastreamento.md`). O convite em janela (`site/newsletter/popup.js`) e o cadastro de voluntário mandam `origem` = `popup` e `voluntariado`, com o WhatsApp obrigatório junto do e-mail (02/12/2026) |
 | `/verificar/` | Só a tela é daqui; consulta `POST /api/publico/verificar` do Palácio |
 | Fichas de voluntariado | O Palácio lê e decide por `api/redacao-voluntarios.php`, com Bearer `REDACAO_TOKEN` (em `api/config-redacao.php`, só no servidor). O site avisa ficha nova em `REDACAO_AVISO_URL` |
 | Bloco de medição e `traducoes/en/mapa-hreflang.json` | O Palácio guarda cópia dos dois. Mudou aqui, avise para mudar lá |

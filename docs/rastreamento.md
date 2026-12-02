@@ -469,6 +469,8 @@ o mandavam. Agora **toda** caixa que grava um contato manda o mesmo evento, com 
 | Caixa de material das matérias | Redação, `lib/site/caixa-de-material.ts` | **novo**: origem = `materia`, tipo = o material |
 | "Receba as notícias" das matérias (`newsletter_inscrever`) | Redação, mesmo script | **novo**: origem = `materia`, tipo = `newsletter` |
 | Bloco da newsletter na home | `site/index.html` (modelo na Redação, `lib/site/formulario-newsletter.ts`) | **novo**: origem = `home`, tipo = `newsletter`; com número, também `whatsapp_deixado` (origem = `home`) |
+| Convite em janela das páginas (02/12/2026) | `site/newsletter/popup.js` | origem = `popup`, tipo = `newsletter`, e `whatsapp_deixado` (origem = `popup`); manda também a conversão "Cadastro no site" |
+| Novidades no cadastro de voluntário (02/12/2026) | `site/voluntariado/cadastro/cadastro.js` e `popup.js` | origem = `voluntariado`, tipo = `newsletter`, e `whatsapp_deixado`; **sem** a conversão (a ficha já conta como `sign_up`) |
 
 O WhatsApp é opcional e vai na mesma inscrição do e-mail: conta uma vez só, pelo `material_pedido`. O
 `whatsapp_deixado` serve para ver no GA4 quantos deixaram o número; não é conversão.
@@ -563,7 +565,8 @@ estatística** no aviso de cookies (`window.cvrjMedicao.ler()`).
 
 O identificador do clique não sai do navegador: vai só "google" ou "meta". A função é uma só, `FUNCAO_ORIGEM_DA_VISITA`
 (Redação, `lib/newsletter/origem-da-visita.ts`), e o site tem cópias dela, texto por texto, na caixa dos guias
-(`scripts/gerar_institucional.py`) e na home (`site/index.html`): mudou lá, muda aqui. Ela não grava nada no navegador.
+(`scripts/gerar_institucional.py`), na home (`site/index.html`) e no convite em janela (`site/newsletter/popup.js`, desde
+02/12/2026): mudou lá, muda aqui. Ela não grava nada no navegador.
 
 No Palácio, a rota confere de novo (origem sem `medicao: true` é descartada, e o banco também a recusa) e grava em
 `newsletter_inscritos` `medicao_aceita` e `visita_fonte`, `_meio`, `_campanha`, `_conteudo` e `_anuncio`. Na aba
@@ -655,6 +658,41 @@ para marketing.
 - Conferido no Chromium em 02/11/2026 (home e checkout, Google e Meta interceptados): sem escolha e com
   "Rejeitar", gtag.js uma vez, nenhum `_ga`, nenhum fbevents.js; com "Aceitar todos", gtag.js uma vez, `_ga`
   gravado e fbevents.js baixado.
+
+## Convite da newsletter em janela: `site/newsletter/popup.js` (publicado em 02/12/2026)
+
+Pedido do Matheus: um pop-up para as pessoas se cadastrarem na newsletter, nas páginas do site e no fim do cadastro de
+voluntário (esse, em [docs/voluntariado.md](voluntariado.md)), com o WhatsApp sempre junto do e-mail.
+
+- **Onde**: arquivo feito à mão, carregado em toda página que tem o chat (`scripts/chat_widget.py`, `tags()`, logo
+  depois do `chat.js`), com o hash do conteúdo na URL e cache de um ano (`site/newsletter/.htaccess`). Não abre sozinho
+  em matrícula, checkout, escola, doação, cadastro de voluntário, conferência, verificação, bio e links, políticas,
+  gestão, financeiro, pedido de documentos, bazar, nas páginas em inglês e espanhol, nem onde já há caixa de e-mail
+  própria (`.inst-material`, os guias: a caixa deles também inscreve). Uma página pode se excluir com `data-sem-convite`.
+- **Quando**: depois de a pessoa responder ao aviso de cookies (com o aviso na tela, espera; sem resposta, não abre),
+  com 8 s na página e metade dela lida, ou 25 s; nunca com o chat, o menu, o painel de cookies ou outra janela abertos,
+  com a pessoa digitando, ou com o "Receba novidades" da home na tela. Uma vez por pessoa: visto ou fechado, só volta
+  30 dias depois; inscrito (por ele, pela home ou por um guia), nunca mais. O estado fica no armazenamento local
+  `cvrj_newsletter`, listado na política de cookies como necessário.
+- **O que pede**: nome (opcional), WhatsApp com DDD e e-mail, os dois obrigatórios, e as duas autorizações, cada uma com
+  o texto letra por letra do Palácio (`TEXTO_DO_CONSENTIMENTO_WHATSAPP` e `TEXTO_DO_CONSENTIMENTO`). O número é conferido
+  no navegador com a mesma regra da rota (celular com DDD). A janela é um `<dialog>` modal: o foco vai para o título (o
+  teclado do celular não sobe sozinho), fecha no ×, em "Agora não", no Esc e no toque no fundo escuro; alvos de 44 px ou
+  mais; a página não rola atrás dela.
+- **Pedido**: `POST /api/newsletter/inscrever` do Palácio, com `origem = popup` e a origem da visita (só com "sim" para
+  estatística). Quem já está na lista pelo e-mail recebe o WhatsApp na linha dela, se ainda não houver número.
+- **Medição**: `newsletter_convite` (acao = `aberto` ou `fechado`, origem = `popup` ou `voluntariado`; evento novo, não
+  marcar como principal), e, com a inscrição aceita, `material_pedido`, `whatsapp_deixado` e a conversão "Cadastro no
+  site" do Google Ads (`AW-18530820790/iEQbCL-JhMIdELbFl4RF`), como a caixa dos guias. Comparar `newsletter_convite`
+  aberto com `material_pedido` (origem = `popup`) dá a taxa do convite.
+- **Conferido** em 02/12/2026 num Chromium de 390 px, servidor local, relógio controlado e a rota do Palácio simulada
+  (nada gravado), em `/quem-somos/`, `/historia/`, `/`, `/queimaduras/`, `/privacidade/` e `/voluntariado/cadastro/`: não
+  abre com o aviso de cookies sem resposta; abre depois dele; não abre antes de 8 s; abre com metade lida aos 8 s; não
+  envia com telefone fixo, sem WhatsApp ou sem as duas autorizações; o pedido leva origem, aceites, WhatsApp e a origem
+  da visita; saem `material_pedido`, `whatsapp_deixado` e a conversão; Esc e toque fora fecham; visto, não volta antes de
+  30 dias e volta depois; inscrito, nunca mais; não abre nas páginas excluídas, com o chat aberto nem com o formulário da
+  home na tela; inscrição pela home conta como inscrito; sem rolagem lateral nem erro de JavaScript (30 verificações).
+  **Não testado**: iPhone real, a conversão chegando ao Google Ads e uma inscrição de verdade na tela da Newsletter.
 
 ## Eventos de medição carregados pelo aviso de cookies: `medicao-eventos.js` (no ar desde 02/11/2026, no Git desde 30/11/2026)
 

@@ -6,6 +6,10 @@ conteúdo na query string (muda o arquivo, muda a URL, o cache não segura vers�
 (gerar_matricula_presencial.py, gerar_checkout.py) importam tags() e atualizar_cursos(); as páginas
 mantidas à mão (home, equipe, doação, agasalho, 404) são atualizadas por este script.
 
+Desde 02/12/2026 o bloco leva também o convite da newsletter (site/newsletter/popup.js, feito à mão): toda página
+com o chat carrega o arquivo, que decide sozinho se abre a janela (fora de matrícula, checkout, doação, cadastro,
+políticas e outras línguas, não abre). Mudou o popup.js, rode este script e os geradores que usam tags().
+
 Uso:  python3 scripts/chat_widget.py
 Ordem completa quando o chat.js muda: gerar_matricula_presencial.py (reescreve a lista de cursos do
 chat.js e gera a matrícula) → gerar_checkout.py → chat_widget.py (páginas manuais).
@@ -35,7 +39,10 @@ PADRAO_TAGS = re.compile(
     r'  <!-- Chat de contato por e-mail[^\n]*\n'
     r'  <link rel="stylesheet" href="/chat/chat(?:\.min)?\.css\?v=[0-9a-f]+">\n'
     r'  <script src="/chat/chat\.js\?v=[0-9a-f]+" defer></script>'
+    r'(?:\n  <script src="/newsletter/popup\.js\?v=[0-9a-f]+" defer></script>)?'
 )
+# O convite da newsletter em janela (02/12/2026): vai junto do chat em toda página que o tem.
+POPUP = RAIZ / "site" / "newsletter" / "popup.js"
 
 
 def url(nome: str) -> str:
@@ -46,11 +53,18 @@ def url(nome: str) -> str:
     return f"{URL}{arquivo.name}?v={hashlib.sha256(arquivo.read_bytes()).hexdigest()[:10]}"
 
 
+def url_popup() -> str:
+    """URL do convite da newsletter, com hash do conteúdo (site/newsletter/.htaccess deixa em cache por um ano)."""
+    return f"/newsletter/popup.js?v={hashlib.sha256(POPUP.read_bytes()).hexdigest()[:10]}"
+
+
 def tags() -> str:
-    """As duas tags que toda página leva antes de </body> (CSS não bloqueia a primeira dobra; JS adiado)."""
+    """As tags que toda página leva antes de </body> (CSS não bloqueia a primeira dobra; JS adiado): o chat e o
+    convite da newsletter, que vem depois do chat para saber se ele está aberto."""
     return ('  <!-- Chat de contato por e-mail (site/chat/, scripts/chat_widget.py) -->\n'
             f'  <link rel="stylesheet" href="{url("chat.css")}">\n'
-            f'  <script src="{url("chat.js")}" defer></script>')
+            f'  <script src="{url("chat.js")}" defer></script>\n'
+            f'  <script src="{url_popup()}" defer></script>')
 
 
 def aplicar(html: str) -> str:
