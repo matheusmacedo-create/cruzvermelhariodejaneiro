@@ -1,0 +1,67 @@
+# Convite da newsletter em janela: aparência nova e uma caixa de aceite só (02/12/2026, pedido do Matheus: "deixe mais
+# bonito e dinâmico e apenas uma caixa de aceite"). Motivo e conferência: docs/rastreamento.md ("Convite da newsletter
+# em janela", item "Aceite único e aparência nova").
+# ESTADO: NÃO PUBLICADO.
+# ORDEM: primeiro o Palácio, com o aceite único na rota /api/newsletter/inscrever (TEXTO_DO_CONSENTIMENTO_UNICO). Com o
+# site publicado antes, a inscrição entra, mas o Palácio grava os dois textos antigos, que a pessoa não leu na janela.
+# O que vai: o popup.js e as 52 páginas que o carregam (em cada uma, só o hash do arquivo na tag muda). A doacao.html
+# também tem a tag, mas responde 301 e está fora do ar: fica de fora, como na publicação anterior.
+# Antes de enviar: conferir que cada página no ar é igual à do commit anterior a este (a regra de ouro) e tirar a cópia:
+#   scripts/publicar_hostinger.sh --copiar-do-ar /tmp/no-ar-aceite-unico $(grep -vE '^(#|$)' scripts/publicacao-newsletter-aceite-unico.txt)
+# Publicar: scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-newsletter-aceite-unico.txt)
+# Depois: limpar o cache, scripts/conferir_publicacao.sh scripts/publicacao-newsletter-aceite-unico.txt, abrir uma página
+#   num celular, aceitar os cookies, esperar o convite e fazer uma inscrição de verdade: em Newsletter › Inscritos, no
+#   Palácio, o CSV exportado mostra o texto único nas duas colunas de consentimento.
+# Desfazer: scripts/desfazer_publicacao.sh <commit anterior> scripts/publicacao-newsletter-aceite-unico.txt e limpar o cache.
+site/newsletter/popup.js
+site/404.html
+site/acidentes-em-casa/index.html
+site/base-legal/index.html
+site/bazar/index.html
+site/brigada-de-incendio/index.html
+site/campanha-agasalho.html
+site/cartaz-da-cruz-vermelha/index.html
+site/cbfi/index.html
+site/checklist-dengue/index.html
+site/como-produzimos-nosso-conteudo/index.html
+site/como-ser-socorrista/index.html
+site/cookies/index.html
+site/cuidador-de-idosos/index.html
+site/curso-de-baba/index.html
+site/curso-de-bombeiro-civil/index.html
+site/curso-de-cuidador-de-idosos/index.html
+site/curso-de-primeiros-socorros/index.html
+site/cursos-gratuitos/index.html
+site/direito-internacional-humanitario/index.html
+site/el-nino/index.html
+site/emblema/index.html
+site/empresas-e-orgaos-publicos/index.html
+site/equipe.html
+site/febre-em-crianca/index.html
+site/guia-do-bombeiro-civil/index.html
+site/guia-dos-cursos/index.html
+site/historia/index.html
+site/index.html
+site/intoxicacao-alimentar/index.html
+site/kit-de-emergencia/index.html
+site/kit-de-primeiros-socorros/index.html
+site/lei-lucas-para-escolas/index.html
+site/manual-de-identidade/index.html
+site/mochila-de-emergencia/index.html
+site/movimento-internacional/index.html
+site/onde-buscar-ajuda/index.html
+site/plano-de-contingencia/index.html
+site/plano-familiar-de-emergencia/index.html
+site/pressao-alta-e-pressao-baixa/index.html
+site/principios-fundamentais/index.html
+site/privacidade/index.html
+site/profissao-cuidador-de-idosos/index.html
+site/quando-ligar-192/index.html
+site/queimaduras/index.html
+site/quem-somos/index.html
+site/rcp-e-manobra-de-heimlich/index.html
+site/reembolso/index.html
+site/termos/index.html
+site/verao-seguro/index.html
+site/voluntariado/cadastro/index.html
+site/voluntariado/index.html

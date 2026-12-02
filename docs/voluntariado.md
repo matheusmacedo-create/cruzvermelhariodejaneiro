@@ -316,6 +316,9 @@ do princípio que e-mail nesse nicho não é muito forte").
   `cvrj_newsletter_origem_voluntariado_popup` (Palácio, aplicada em 02/12/2026) acrescentou essa origem e a `popup`; antes
   dela, toda origem desconhecida virava `home`. Se a pessoa já estava na lista pelo e-mail, o Palácio grava o WhatsApp
   nela, se ainda não houver número (mudança da rota no mesmo dia).
+- **Aceite único no convite em janela (02/12/2026, à tarde; NÃO publicado)**: a janela (a de depois da ficha e a dos
+  visitantes) passou a ter uma caixa só, com o texto único do Palácio, gravado nos dois canais; as duas caixas do
+  formulário acima não mudaram. Detalhes em [docs/rastreamento.md](rastreamento.md).
 - **O convite para os visitantes**: o mesmo `site/newsletter/popup.js`, em toda página com o chat; detalhes em
   [docs/rastreamento.md](rastreamento.md) ("Convite da newsletter em janela").
 - **Medição**: `material_pedido` (origem = `voluntariado`, tipo = `newsletter`) e `whatsapp_deixado`. **Sem** a conversão

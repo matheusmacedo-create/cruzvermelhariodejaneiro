@@ -681,6 +681,18 @@ voluntário (esse, em [docs/voluntariado.md](voluntariado.md)), com o WhatsApp s
   mais; a página não rola atrás dela.
 - **Pedido**: `POST /api/newsletter/inscrever` do Palácio, com `origem = popup` e a origem da visita (só com "sim" para
   estatística). Quem já está na lista pelo e-mail recebe o WhatsApp na linha dela, se ainda não houver número.
+- **Aceite único e aparência nova (02/12/2026, à tarde; NÃO publicado)**: pedido do Matheus, "deixe mais bonito e
+  dinâmico e apenas uma caixa de aceite". A janela passou a ter **uma** caixa, com o `TEXTO_DO_CONSENTIMENTO_UNICO` do
+  Palácio (nomeia WhatsApp e e-mail e diz como parar em cada um), e o pedido leva `aceite = "unico"`, além das duas
+  marcas antigas: o Palácio grava esse texto nas duas colunas de consentimento. **Ordem: o Palácio primeiro**; sem o
+  campo novo lá, a inscrição entra, mas com os dois textos antigos gravados, que a pessoa não leu. O cadastro de
+  voluntário continua com as duas caixas dele. Aparência: faixa vermelha com o título, assuntos em etiquetas, campos com
+  ícone e visto verde quando o valor serve, WhatsApp formatado ao digitar, botão "Quero receber" sempre à vista (acompanha
+  a rolagem da janela), visto desenhado no fim; sem animação para quem pede menos movimento. Lista de publicação:
+  `scripts/publicacao-newsletter-aceite-unico.txt`. Conferido num Chromium de 390 px e de 1280 px, arquivos locais e a
+  rota simulada (21 verificações: uma caixa só, máscara, fixo e e-mail ruim recusados, sem aceite não envia, pedido com
+  `aceite`, sucesso, erro do servidor, Esc, voluntariado com os dados da ficha, texto igual ao do Palácio).
+  **Não testado**: iPhone real, leitor de tela e uma inscrição de verdade.
 - **Medição**: `newsletter_convite` (acao = `aberto` ou `fechado`, origem = `popup` ou `voluntariado`; evento novo, não
   marcar como principal), e, com a inscrição aceita, `material_pedido`, `whatsapp_deixado` e a conversão "Cadastro no
   site" do Google Ads (`AW-18530820790/iEQbCL-JhMIdELbFl4RF`), como a caixa dos guias. Comparar `newsletter_convite`

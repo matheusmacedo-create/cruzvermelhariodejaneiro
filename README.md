@@ -143,6 +143,19 @@ visitantes do site**, e **o WhatsApp sempre junto do e-mail** ("e-mail nesse nic
   resto do site, e, antes, o branch recebeu o "CBFI sem data" (PR 203, já no ar), para não voltar a "janeiro de 2027".
   O que foi conferido no ar e o que não foi está no cabeçalho da lista.
 
+## Convite da newsletter: aparência nova e uma caixa de aceite só (02/12/2026, NÃO publicado)
+
+Pedido do Matheus, com a captura da janela no ar: "melhore esse pop-up de captura de lead, deixe mais bonito e dinâmico
+e coloque também apenas uma caixa de aceite".
+
+- **Uma caixa**: o texto único mora no Palácio (`TEXTO_DO_CONSENTIMENTO_UNICO`, `lib/newsletter/inscricao.ts`) e é
+  gravado como prova nos dois canais quando o pedido leva `aceite = "unico"`. **O Palácio é publicado antes do site.**
+  O cadastro de voluntário mantém as duas caixas. A Política de Privacidade não mudou: os dados coletados e o registro
+  do consentimento (texto aceito, data, IP, navegador) são os mesmos.
+- **Aparência**: só `site/newsletter/popup.js` (feito à mão). As 52 páginas da lista mudam uma linha, o hash do arquivo.
+- Detalhes, conferência e o que não foi testado: [docs/rastreamento.md](docs/rastreamento.md) ("Convite da newsletter
+  em janela"). Publicação: `scripts/publicacao-newsletter-aceite-unico.txt`.
+
 ## Guia do verão no Rio: `/guia-do-verao-no-rio/` (02/12/2026, rascunho, NÃO publicado)
 
 Guia de orientação para chuva forte, calor extremo e ressaca na cidade do Rio (alertas, sirenes, deslizamento,
