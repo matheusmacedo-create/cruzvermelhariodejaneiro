@@ -117,6 +117,21 @@ as três telas do checkout (`noindex`) e a API; e `/verificar/`, escondida de pr
    o sitemap da escola.
 3. Publicar no Instagram/Facebook e na bio o atalho `cruzvermelhariodejaneiro.org/escola`.
 
+## Guia do verão no Rio: `/guia-do-verao-no-rio/` (02/12/2026, rascunho, NÃO publicado)
+
+Guia de orientação para chuva forte, calor extremo e ressaca na cidade do Rio (alertas, sirenes, deslizamento,
+alagamento, calor, mar, depois da chuva, telefones), no molde do guia das chuvas do site de Petrópolis. O texto vem do
+`guia.md` do pacote "2026-11-24 Chuvas de verão RJ" da Consciência, sem reescrita.
+
+- Entrada nova em `site/institucional.json`, gerada por `scripts/gerar_institucional.py guia-do-verao-no-rio`.
+- **Rascunho de verdade:** a entrada tem `"noindex": true` (robots `noindex, nofollow`, sem o chat de contato) e fica
+  fora do menu, do sitemap (`gerar_sitemaps.py` usa lista manual), de `GUIAS` e de `CONVITE_APOIO`; nenhuma página aponta
+  para ela. `"barra_emergencia": true` liga o quadro "Em perigo" em destaque, os telefones clicáveis e a barra fixa
+  "Emergência: 199 / 193".
+- Antes de abrir ao público: reconferir o Plano Verão 2026/2027 da Defesa Civil (sirenes, pontos de apoio, canais,
+  estágios), os telefones da Light e da Naturgy e o prognóstico do INMET; decidir menu e sitemap, tirar o `noindex` e
+  rever a sobreposição com `/verao-seguro/` e `/el-nino/`. Publicar é outro passo (`scripts/publicar_hostinger.sh`).
+
 ## Checkout reformulado para converter mais (publicado em 24/11/2026)
 
 De cerca de 290 pessoas que chegaram ao checkout em 27/10 a 24/11/2026, 50 começaram a preencher, 33 enviaram e 24
