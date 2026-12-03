@@ -136,6 +136,16 @@
     .inst-video-capa:hover .inst-video-tocar, .inst-video-capa:focus-visible .inst-video-tocar { background: var(--red-dark); }
     .inst-video-capa:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
     .inst-video figcaption b { display: block; color: var(--black); font-size: .98rem; margin: 0 0 2px; }
+    /* Capa sem miniatura (data-capa="sem", 03/12/2026): título e canal no lugar da imagem; nada vem do YouTube antes do toque. */
+    .inst-video a.inst-video-sem-capa { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 18px 16px; background: #1d1d1f; color: #fff; text-align: center; text-decoration: none; }
+    .inst-video-sem-capa .inst-video-tocar { position: relative; left: auto; top: auto; margin: 0; flex: none; }
+    .inst-video-nome { font-size: .86rem; line-height: 1.35; color: #d8d8dc; max-width: 34em; }
+    .inst-video-nome b { display: block; color: #fff; font-size: 1.02rem; line-height: 1.3; margin: 0 0 4px; }
+    @media (max-width: 520px) {
+      .inst-video-sem-capa .inst-video-tocar { width: 60px; height: 60px; }
+      .inst-video-sem-capa .inst-video-tocar::after { left: 24px; top: 17px; border-width: 13px 0 13px 21px; }
+      .inst-video-nome b { font-size: .96rem; }
+    }
   </style>
   <style>
     /* Material com e-mail (11/11/2026): capa ao lado do formulário no computador; um sob o outro no celular. */
@@ -767,6 +777,12 @@
             <li><a href="/plano-de-contingencia/">Plano de contingência</a></li>
             <li><a href="/cartaz-da-cruz-vermelha/">A Cruz Vermelha em uma página</a></li>
             <li><a href="/manual-de-identidade/">Manual de identidade</a></li>
+            <li><a href="/lei-15556/">Lei 15.556/2026</a></li>
+            <li><a href="/lei-do-engasgo-bares-e-restaurantes/">Lei do engasgo: bares e restaurantes</a></li>
+            <li><a href="/cartaz-de-desengasgo/">Cartaz de desengasgo</a></li>
+            <li><a href="/treinamento-de-desengasgo/">Treinamento de desengasgo</a></li>
+            <li><a href="/recrutando-anjos/">Campanha Recrutando Anjos</a></li>
+            <li><a href="/primeiros-socorros-para-gestantes/">Primeiros socorros para gestantes</a></li>
           </ul>
         </div>
       </div>

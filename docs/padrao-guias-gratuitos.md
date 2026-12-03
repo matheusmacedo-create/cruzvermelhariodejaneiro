@@ -112,6 +112,12 @@ a página que aponta para ele, depois o PR da Redação, por fim os sitemaps.
 | Brigada de incêndio | `/brigada-de-incendio/`, no ar desde 27/11/2026 | no padrão, gerado e não publicado: o checklist de quem precisa montar a brigada e a ficha dos brigadistas | sim: formulário na página; caixa nas matérias: nenhuma (busca no Brasil: "curso de brigadista", 3,6 mil/mês) (não publicado) |
 | Como ser socorrista | `/como-ser-socorrista/`, no ar desde 27/11/2026 | no padrão, gerado e não publicado: o quadro dos quatro caminhos e as perguntas antes de pagar um curso de APH | sim: formulário na página; caixa nas matérias: nenhuma (busca no Brasil: "curso de aph", 3,6 mil/mês, e "curso de socorrista", 2,9 mil) (não publicado) |
 | Babá e cuidador infantil | `/curso-de-baba/`, no ar desde 27/11/2026 | no padrão, gerado e não publicado: a ficha da criança, a casa segura por idade e o que o curso deve ensinar | sim: formulário na página; caixa nas matérias: nenhuma (busca no Brasil: "curso de babá", 1,6 mil/mês, e "curso de cuidador infantil", mil) (não publicado) |
+| Cartaz de desengasgo | `/cartaz-de-desengasgo/`, gerada e não publicada (03/12/2026) | no padrão, gerado e não publicado: cartaz do desengasgo em adulto, criança e bebê, com lugar para o endereço. Só texto (o gerador não desenha), e não é o modelo oficial da Lei nº 15.556/2026 | sim: formulário na página; caixa nas matérias: nenhuma. O registro na Redação (`CARTAZ_DE_DESENGASGO`) está escrito e não foi commitado nem publicado |
+| Lei 15.556/2026 (a lei do engasgo) | `/lei-15556/`, gerada e não publicada (03/12/2026) | sem PDF | não tem caixa; aponta para a do cartaz de desengasgo |
+| Lei do engasgo: bares e restaurantes | `/lei-do-engasgo-bares-e-restaurantes/`, gerada e não publicada (03/12/2026) | sem PDF | não tem caixa; aponta para a do cartaz de desengasgo |
+| Treinamento de desengasgo | `/treinamento-de-desengasgo/`, gerada e não publicada (03/12/2026) | sem PDF | não tem caixa; o contato é o pedido de turma fechada e o chat |
+| Campanha Recrutando Anjos | `/recrutando-anjos/`, gerada e não publicada (03/12/2026) | sem PDF | não tem caixa; aponta para a do cartaz de desengasgo |
+| Primeiros socorros para gestantes | `/primeiros-socorros-para-gestantes/`, gerada e não publicada (03/12/2026) | sem PDF | não tem caixa |
 
 Os quatro últimos e a entrega da mochila saíram juntos em 11/11/2026 (pedido do Matheus: mais guias, mais matérias com
 caixa de e-mail). A lista de publicação é `scripts/publicacao-guias-novembro.txt`. O conteúdo de saúde do cartaz
@@ -138,3 +144,16 @@ que valem para eles: a escola só é convidada para o curso que de fato vende (n
 babá nem curso online); o curso de Bombeiro Civil da escola não é convidado em nenhum deles, pelo motivo registrado
 em `guia-do-bombeiro-civil` em 12/11/2026 (a escola não foi achada na relação de formadoras do CBMERJ); e valor de
 salário só entra com lei ou decreto e a data. Não entram em `CONVITE_APOIO`.
+
+A série da Lei nº 15.556/2026 (03/12/2026, pedido do Matheus: páginas para receber o tráfego do Ad Grants sobre o
+cartaz de desengasgo em restaurantes, bares e lanchonetes, a campanha Recrutando Anjos e o art. 10-A do ECA) tem a
+lista em `scripts/publicacao-lei-15556.txt`. São seis páginas e um só PDF, o do cartaz de desengasgo. O que vale
+para elas: a lei foi lida no Planalto (sanção em 27/11/2026; a data de 29/05/2027 para a entrada em vigor é conta da
+filial, pela Lei Complementar nº 95/1998, e as páginas dizem isso); a lei federal obriga o cartaz, não o
+treinamento, e não traz multa; o cartaz da filial é provisório e nunca é chamado de modelo oficial, porque a forma
+depende de regulamento que não foi localizado até 03/12/2026 (frase a rever toda semana até a vigência); a página
+da campanha diz que a filial não tem vínculo com ela; a do treinamento só promete o que a escola cumpre (turma
+fechada de 15 a 30 pessoas, na sede). Em `CONVITE_APOIO` entram só o cartaz e a das gestantes. Os vídeos destas
+páginas usam `data-capa="sem"`: a capa não traz a miniatura, e nada do YouTube é pedido antes do toque. As manobras
+repetem as de `/rcp-e-manobra-de-heimlich/` e pedem o mesmo visto de um instrutor da escola; ninguém assistiu aos
+vídeos. As pendências de cada página estão em `notas_internas`, em `site/institucional.json`.

@@ -312,7 +312,8 @@ GA4 e Pixel da home (com o aviso de cookies), grupo de conteúdo `institucional`
 | Terceira leva, 12/11/2026 (não publicada): oito guias | O mesmo par `_pedir` e `_baixar`, um por guia, com os prefixos `bombeirocivil`, `guiacursos`, `ajuda`, `rcp`, `intoxicacao`, `febre`, `pressao`, `queimaduras`. O `_pedir` chega com origem = `pagina`; nos três primeiros também com origem = `materia` (tipo = `bombeiro-civil`, `cursos` ou `ajuda`). O `_baixar`, só com origem = `pagina` |
 | Guia do El Niño (no ar desde 24/11/2026) | O mesmo par: `elnino_pedir` (origem = `pagina`) e `elnino_baixar` (origem = `pagina`), na página `/el-nino/`. Junto com o `elnino_pedir` sai o evento comum `material_pedido` |
 | Sete guias de profissão e curso, 27/11/2026 (não publicados) | O mesmo par `_pedir` e `_baixar`, um por guia, com os prefixos `cursosocorros` (`/curso-de-primeiros-socorros/`), `cursocuidador` (`/curso-de-cuidador-de-idosos/`), `profcuidador` (`/profissao-cuidador-de-idosos/`), `cursobombeiro` (`/curso-de-bombeiro-civil/`), `brigada` (`/brigada-de-incendio/`), `socorrista` (`/como-ser-socorrista/`) e `baba` (`/curso-de-baba/`). Os dois chegam com origem = `pagina`. Junto com o `_pedir` sai o evento comum `material_pedido`, que é o que o Google Ads conta |
-| Toque na capa de um vídeo (o player do YouTube só carrega aí) | `video_start` (video_provider = `youtube`, video_title) |
+| Cartaz de desengasgo, 03/12/2026 (não publicado; série da Lei 15.556/2026) | O mesmo par: `desengasgo_pedir` (origem = `pagina`) e `desengasgo_baixar` (origem = `pagina`), na página `/cartaz-de-desengasgo/`. Junto com o `desengasgo_pedir` saem `material_pedido` (tipo = `cartaz-de-desengasgo`) e a conversão do Google Ads “Cadastro no site”. As outras cinco páginas da série não têm caixa de material; a `/treinamento-de-desengasgo/` mede os botões com `b2b_turma` e `b2b_contato` (tabela abaixo) |
+| Toque na capa de um vídeo (o player do YouTube só carrega aí; nas páginas da Lei 15.556/2026 a capa não tem miniatura, e nada do YouTube é pedido antes do toque) | `video_start` (video_provider = `youtube`, video_title) |
 | Pedido da lista por e-mail aceito, na caixa das matérias (ver abaixo) | `kit_pedir` (origem = `materia`; tipo = `emergencia` ou `primeiros-socorros`, a variante da caixa) |
 
 **Manual de Identidade (11/11/2026).** A página `/manual-de-identidade/` pede o e-mail antes de mostrar o botão do PDF
@@ -333,8 +334,8 @@ material. Os botões que levam a escola, a empresa ou o órgão para a turma fec
 | Toque em “Baixar o kit em PDF” | `leilucas_baixar` (origem = `pagina`) |
 | Pedido do roteiro do plano de contingência aceito | `contingencia_pedir` (origem = `pagina`) |
 | Toque em “Baixar o roteiro em PDF” | `contingencia_baixar` (origem = `pagina`) |
-| Toque em “Pedir uma turma…” (vai para o formulário de turma fechada) | `b2b_turma` (origem = `lei-lucas` ou `empresas`) |
-| Toque em “Propor uma parceria” (abre o chat no assunto de parcerias) | `b2b_contato` (origem = `plano-de-contingencia` ou `empresas`) |
+| Toque em “Pedir uma turma…” (vai para o formulário de turma fechada) | `b2b_turma` (origem = `lei-lucas`, `empresas` ou `treinamento-de-desengasgo`) |
+| Toque em “Propor uma parceria” (abre o chat no assunto de parcerias) | `b2b_contato` (origem = `plano-de-contingencia`, `empresas` ou `treinamento-de-desengasgo`: nesta, o botão abre o chat para falar com a escola) |
 
 O pedido de turma em si continua sendo o `turma_pedido` da página de matrícula, e a mensagem do chat, o `contato_enviado`.
 Para o Google Ads, as conversões que importam são `leilucas_pedir` e `contingencia_pedir` (lead de instituição) e o

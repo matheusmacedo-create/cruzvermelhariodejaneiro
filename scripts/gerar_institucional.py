@@ -38,7 +38,9 @@ Vídeos (09/11/2026, guia do kit): <div class="inst-video" data-yt="ID" data-tit
 capa (miniatura do YouTube + botão de tocar) que é um link comum para o vídeo. Com JavaScript, o toque troca a capa
 pelo player em youtube-nocookie.com, dentro da página; antes do toque nada do YouTube carrega além da miniatura
 (sem cookie). Só entram vídeos de canais conferidos pelo oEmbed do YouTube (autor e título). O toque manda ao GA4 o
-evento video_start (video_title, video_provider).
+evento video_start (video_title, video_provider). Desde 03/12/2026 (páginas da Lei 15.556/2026), o bloco aceita um quarto
+atributo, data-capa="sem": a capa sai sem a miniatura (título e canal escritos sobre fundo escuro), e aí NADA do YouTube
+é pedido antes do toque, nem a imagem de i.ytimg.com. As páginas do kit continuam com a miniatura.
 
 Cliques medidos (09/11/2026): um <a data-evento="nome" data-origem="…"> manda ao GA4 o evento "nome" com o
 parâmetro origem (dimensão já registrada). Usado no botão do PDF do kit: kit_baixar (docs/rastreamento.md).
@@ -109,7 +111,11 @@ ORDEM = ["quem-somos", "principios-fundamentais", "movimento-internacional", "em
          "guia-do-bombeiro-civil", "guia-dos-cursos", "curso-de-primeiros-socorros", "curso-de-cuidador-de-idosos",
          "profissao-cuidador-de-idosos", "curso-de-bombeiro-civil", "brigada-de-incendio", "como-ser-socorrista",
          "curso-de-baba", "onde-buscar-ajuda", "bazar", "lei-lucas-para-escolas",
-         "plano-de-contingencia", "empresas-e-orgaos-publicos", "cartaz-da-cruz-vermelha"]
+         "plano-de-contingencia", "empresas-e-orgaos-publicos", "cartaz-da-cruz-vermelha",
+         # A série da Lei 15.556/2026 (03/12/2026): a lei, o que muda para bares e restaurantes, o cartaz (com PDF),
+         # o treinamento, a campanha e a parte das gestantes (art. 10-A do ECA).
+         "lei-15556", "lei-do-engasgo-bares-e-restaurantes", "cartaz-de-desengasgo", "treinamento-de-desengasgo",
+         "recrutando-anjos", "primeiros-socorros-para-gestantes"]
 # Páginas de "Quem somos" (trilha Início › Quem somos › Página), do voluntariado (Início › Voluntariado › Página), as que
 # complementam o guia do kit (Início › Kit de emergência › Página) e as de "Atuação" (Início › Página).
 QUEM_SOMOS = {"principios-fundamentais", "movimento-internacional", "emblema", "manual-de-identidade", "cartaz-da-cruz-vermelha",
@@ -139,7 +145,11 @@ NOMES_CURTOS = {"quem-somos": "Quem somos", "principios-fundamentais": "Princíp
                 "profissao-cuidador-de-idosos": "Cuidador de idosos: a profissão",
                 "curso-de-bombeiro-civil": "Bombeiro civil: profissão e curso",
                 "brigada-de-incendio": "Brigada de incêndio", "como-ser-socorrista": "Como ser socorrista",
-                "curso-de-baba": "Babá e cuidador infantil"}
+                "curso-de-baba": "Babá e cuidador infantil",
+                "lei-15556": "Lei 15.556/2026", "lei-do-engasgo-bares-e-restaurantes": "Lei do engasgo: bares e restaurantes",
+                "cartaz-de-desengasgo": "Cartaz de desengasgo", "treinamento-de-desengasgo": "Treinamento de desengasgo",
+                "recrutando-anjos": "Campanha Recrutando Anjos",
+                "primeiros-socorros-para-gestantes": "Primeiros socorros para gestantes"}
 # Os guias gratuitos. Cada guia lista os outros no fim da página ("Mais guias gratuitos"): na revisão de SEO de
 # 16/11/2026, dez deles não recebiam nenhum link de outra página do site (só o sitemap os citava), e página sem
 # link interno o Google rastreia pouco e classifica mal. Guia novo = uma linha aqui.
@@ -149,15 +159,22 @@ GUIAS = ["kit-de-emergencia", "mochila-de-emergencia", "kit-de-primeiros-socorro
          "cuidador-de-idosos", "onde-buscar-ajuda", "guia-dos-cursos", "guia-do-bombeiro-civil",
          "curso-de-primeiros-socorros", "curso-de-cuidador-de-idosos", "profissao-cuidador-de-idosos",
          "curso-de-bombeiro-civil", "brigada-de-incendio", "como-ser-socorrista", "curso-de-baba",
-         "lei-lucas-para-escolas", "plano-de-contingencia", "cartaz-da-cruz-vermelha", "manual-de-identidade"]
+         "lei-lucas-para-escolas", "plano-de-contingencia", "cartaz-da-cruz-vermelha", "manual-de-identidade",
+         "lei-15556", "lei-do-engasgo-bares-e-restaurantes", "cartaz-de-desengasgo", "treinamento-de-desengasgo",
+         "recrutando-anjos", "primeiros-socorros-para-gestantes"]
 # Os guias que levam o convite para apoiar (19/11/2026): os de saúde e de emergência. Ficam de fora, de propósito:
 # onde-buscar-ajuda (trata de suicídio e violência: não é lugar para pedir doação), os guias da escola
 # (guia-dos-cursos, guia-do-bombeiro-civil e os sete de profissão e curso de 27/11/2026) e os institucionais (cartaz-da-cruz-vermelha, manual-de-identidade).
 # As páginas fora de GUIAS (quem somos, voluntariado, formação, base legal, empresas...) nunca entram.
+# Da série da Lei 15.556/2026 (03/12/2026) entram só as duas de saúde: o cartaz de desengasgo e a das gestantes. Ficam
+# de fora a página da lei, a dos bares e restaurantes e a do treinamento (falam com empresas ou vendem curso da
+# escola) e a da campanha Recrutando Anjos (ela diz que a filial não tem vínculo com a campanha: pedir doação logo
+# abaixo confundiria).
 CONVITE_APOIO = ["kit-de-emergencia", "mochila-de-emergencia", "kit-de-primeiros-socorros", "plano-familiar-de-emergencia",
                  "quando-ligar-192", "rcp-e-manobra-de-heimlich", "acidentes-em-casa", "queimaduras", "febre-em-crianca",
                  "pressao-alta-e-pressao-baixa", "intoxicacao-alimentar", "verao-seguro", "el-nino", "checklist-dengue",
-                 "cuidador-de-idosos", "lei-lucas-para-escolas", "plano-de-contingencia"]
+                 "cuidador-de-idosos", "lei-lucas-para-escolas", "plano-de-contingencia",
+                 "cartaz-de-desengasgo", "primeiros-socorros-para-gestantes"]
 assert set(CONVITE_APOIO) <= set(GUIAS) and "onde-buscar-ajuda" not in CONVITE_APOIO
 # A mesma página em outra língua (scripts/gerar_ingles.py e gerar_idiomas.py declaram o par do lado de lá).
 # hreflang só de um lado o Google ignora: a página em português precisa citar as traduções de volta.
@@ -319,6 +336,12 @@ def video(m: re.Match) -> str:
     yt, nome, canal = dados["yt"], dados["titulo"], dados["canal"]
     if not re.fullmatch(r"[A-Za-z0-9_-]{11}", yt):
         raise SystemExit(f"inst-video com identificador inválido: {yt}")
+    if dados.get("capa") == "sem":  # sem miniatura: nenhum pedido ao YouTube antes do toque (03/12/2026)
+        return (f'<figure class="inst-figura inst-video"><a class="inst-video-capa inst-video-sem-capa" '
+                f'href="https://www.youtube.com/watch?v={yt}" data-yt="{yt}" data-titulo="{nome}" target="_blank" '
+                f'rel="noopener" aria-label="Assistir ao vídeo: {nome}"><span class="inst-video-tocar" aria-hidden="true"></span>'
+                f'<span class="inst-video-nome"><b>{nome}</b>{canal} · YouTube</span></a>'
+                '<figcaption>Toque para assistir aqui mesmo. O vídeo é do YouTube e só é carregado depois do toque.</figcaption></figure>')
     return (f'<figure class="inst-figura inst-video"><a class="inst-video-capa" href="https://www.youtube.com/watch?v={yt}" '
             f'data-yt="{yt}" data-titulo="{nome}" target="_blank" rel="noopener" aria-label="Assistir ao vídeo: {nome}">'
             f'<img src="https://i.ytimg.com/vi/{yt}/hqdefault.jpg" width="480" height="360" alt="">'
@@ -347,6 +370,16 @@ VIDEO_CSS = """  <style>
     .inst-video-capa:hover .inst-video-tocar, .inst-video-capa:focus-visible .inst-video-tocar { background: var(--red-dark); }
     .inst-video-capa:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
     .inst-video figcaption b { display: block; color: var(--black); font-size: .98rem; margin: 0 0 2px; }
+    /* Capa sem miniatura (data-capa="sem", 03/12/2026): título e canal no lugar da imagem; nada vem do YouTube antes do toque. */
+    .inst-video a.inst-video-sem-capa { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 18px 16px; background: #1d1d1f; color: #fff; text-align: center; text-decoration: none; }
+    .inst-video-sem-capa .inst-video-tocar { position: relative; left: auto; top: auto; margin: 0; flex: none; }
+    .inst-video-nome { font-size: .86rem; line-height: 1.35; color: #d8d8dc; max-width: 34em; }
+    .inst-video-nome b { display: block; color: #fff; font-size: 1.02rem; line-height: 1.3; margin: 0 0 4px; }
+    @media (max-width: 520px) {
+      .inst-video-sem-capa .inst-video-tocar { width: 60px; height: 60px; }
+      .inst-video-sem-capa .inst-video-tocar::after { left: 24px; top: 17px; border-width: 13px 0 13px 21px; }
+      .inst-video-nome b { font-size: .96rem; }
+    }
   </style>"""
 
 VIDEO_JS = """<script>

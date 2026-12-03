@@ -117,6 +117,46 @@ as três telas do checkout (`noindex`) e a API; e `/verificar/`, escondida de pr
    o sitemap da escola.
 3. Publicar no Instagram/Facebook e na bio o atalho `cruzvermelhariodejaneiro.org/escola`.
 
+## Série da Lei 15.556/2026, a "lei do engasgo": seis páginas e o cartaz de desengasgo (03/12/2026, NÃO publicado)
+
+Pedido do Matheus: páginas prontas para SEO, com vídeos, imagens e links internos, para receber o tráfego do Google Ad
+Grants sobre a Lei nº 15.556/2026 (cartaz com as manobras de desengasgo em restaurantes, bares e lanchonetes; campanha
+Recrutando Anjos; art. 10-A do ECA). "Matérias" em `/noticias/` não saem deste repositório (são do Palácio): aqui
+entraram páginas de guia.
+
+| Página | O que responde | PDF e e-mail |
+| --- | --- | --- |
+| `/lei-15556/` | a lei artigo por artigo, o prazo, o que ela não diz, leis locais (página-mãe) | não |
+| `/lei-do-engasgo-bares-e-restaurantes/` | o que o dono do estabelecimento faz, com checklist | não |
+| `/cartaz-de-desengasgo/` | o cartaz: passos, onde afixar, o que falta do modelo oficial | **sim**: `guias/cartaz-de-desengasgo.json`, material `cartaz-de-desengasgo`, eventos `desengasgo_pedir` e `desengasgo_baixar` |
+| `/treinamento-de-desengasgo/` | treinar a equipe (a lei não obriga); cursos da escola e turma fechada | não; botões `b2b_turma` e `b2b_contato` |
+| `/recrutando-anjos/` | a campanha que a lei autoriza criar; a filial não tem vínculo com ela | não |
+| `/primeiros-socorros-para-gestantes/` | o art. 10-A do ECA, prevenção e engasgo do bebê | não |
+
+- **Fatos da lei**: lidos no Planalto em 03/12/2026 (sanção em 27/11/2026, DOU de 30/11/2026, 180 dias de prazo). A
+  data de 29/05/2027 é conta da filial pela Lei Complementar nº 95/1998, e as páginas dizem isso. A lei federal obriga
+  só o cartaz: não obriga treinamento e não traz multa. A forma do cartaz depende de regulamento, **não localizado** até
+  03/12/2026: o PDF da filial é chamado de cartaz provisório, nunca de modelo oficial. O que ficou só em imprensa (leis
+  estaduais) e o que não foi confirmado está em `notas_internas` de cada página, em `site/institucional.json`.
+- **Gerador** (`scripts/gerar_institucional.py`): os seis slugs em `ORDEM`, `NOMES_CURTOS` e `GUIAS`; em `CONVITE_APOIO`
+  só o cartaz e a das gestantes. O bloco de vídeo ganhou `data-capa="sem"`: a capa sai sem miniatura (título e canal
+  sobre fundo escuro) e **nada do YouTube é pedido antes do toque**; o toque abre o player de `youtube-nocookie.com`.
+  As páginas do kit continuam com a miniatura de `i.ytimg.com`. `scripts/gerar_sitemaps.py` já tem as seis em `PAGINAS`.
+- **Imagens**: três desenhos do Wikimedia Commons (dois em domínio público, do Exército dos EUA; um CC BY-SA 4.0, de
+  Trakotako), redimensionados para 480 e 960 px em WebP, na pasta da página, com crédito e licença na legenda. As fotos
+  são as próprias que já estão no ar em `/assets/otim/`.
+- **Links internos**: as seis se ligam entre si; nove páginas antigas ganharam links no texto (RCP e Heimlich, Quando
+  ligar 192, Lei Lucas, Empresas, Curso de primeiros socorros, o cartaz institucional, Babá, Kit de primeiros socorros
+  e Febre em criança), sempre pelo JSON; em RCP e Heimlich, "Acidentes em casa" deu lugar ao cartaz de desengasgo em
+  "Veja também". A home não foi mexida.
+- **Palácio**: o registro `CARTAZ_DE_DESENGASGO` está escrito em `lib/newsletter/materiais.ts` (e em
+  `scripts/conferir-caixa-de-material.ts`), sem commit e sem PR. **Sem ele no ar, a caixa de `/cartaz-de-desengasgo/`
+  responde "Este formulário está desatualizado".**
+- **Antes de publicar**: visto de um instrutor nas manobras; alguém assistir aos sete vídeos (ninguém assistiu; os do
+  Ministério da Saúde e do Einstein podem não mostrar os tapas nas costas); decisões do responsável sobre anúncio do Ad
+  Grants em página com convite de curso pago. Lista, ordem e o que foi testado: `scripts/publicacao-lei-15556.txt`.
+  Estado dos guias: [docs/padrao-guias-gratuitos.md](docs/padrao-guias-gratuitos.md).
+
 ## Novidades da filial no cadastro de voluntário e convite da newsletter em janela (publicado em 02/12/2026)
 
 Pedido do Matheus: mandar a newsletter também aos voluntários e criar um pop-up para as pessoas se cadastrarem. Decisões

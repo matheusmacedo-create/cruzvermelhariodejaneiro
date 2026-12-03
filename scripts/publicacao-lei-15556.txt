@@ -1,0 +1,100 @@
+# Série da Lei nº 15.556/2026, a "lei do engasgo" (03/12/2026, pedido do Matheus): seis páginas novas no padrão dos
+# guias (docs/padrao-guias-gratuitos.md), para receber o tráfego do Google Ad Grants sobre o cartaz de desengasgo em
+# restaurantes, bares e lanchonetes, a campanha Recrutando Anjos e o art. 10-A do ECA (gestantes):
+#   /lei-15556/  /lei-do-engasgo-bares-e-restaurantes/  /cartaz-de-desengasgo/ (a única com PDF e pedido de e-mail)
+#   /treinamento-de-desengasgo/  /recrutando-anjos/  /primeiros-socorros-para-gestantes/
+# Nove páginas antigas ganham links no texto para as novas, e os outros guias ganham seis linhas em "Mais guias gratuitos".
+#
+# ESTADO: NÃO PUBLICADO. Nada foi ao ar, nada foi commitado. Gerado e conferido só no computador, em 03/12/2026, sobre
+# a main em 045807d. Passaram: validar_jsonld.py (0 erro), conferir_ad_grants.py (0 falha), pdffonts (só TrueType,
+# 3 folhas A4), as seis páginas abertas no Chromium em 390 px e 1280 px (sem estouro de largura; tabelas rolam na
+# própria caixa; o toque no vídeo abre o player de youtube-nocookie.com e, antes dele, nenhum pedido ao YouTube).
+# conferir_links.py --local: nas seis páginas novas só acusou o que vive fora do repositório (/noticias/, /assets/,
+# /transparencia/, /canais-oficiais/), e todos esses endereços responderam 200 no ar. auditar_seo.py só lê o ar:
+# contra o servidor local, título e descrição dentro do tamanho, 1 H1, toda imagem com alt e medidas.
+#
+# NÃO FEITO, e precisa ser feito ANTES de publicar:
+#   a. O visto de um instrutor da escola nas manobras (as mesmas de /rcp-e-manobra-de-heimlich/, pendentes desde 12/11).
+#   b. Alguém ASSISTIR aos sete vídeos (CBMERJ: hyLG33DgsGs, P0IPytvlXQQ, 0c2Nzs0shJ4; Ministério da Saúde:
+#      NRBK74-P6JU, gwAgRYYw1n8; Einstein: ha70RU06pHc). Só o autor e o título foram conferidos (oEmbed). Os do
+#      Ministério e do Einstein têm cerca de 2 anos e podem ensinar só a compressão na barriga, sem os tapas nas
+#      costas que as páginas ensinam. Contradiz o texto? Trocar ou tirar no JSON.
+#   c. Reconferir a frase "não localizamos o regulamento até 3 de dezembro de 2026" (cartaz, lei, bares) e as leis
+#      locais citadas (municipal do Rio nº 7.300/2022 e as estaduais): o que foi lido e o que ficou só em imprensa
+#      está em notas_internas de cada página, em site/institucional.json.
+#   d. Decisões do responsável registradas nas notas: destino de anúncio do Ad Grants com convite para curso pago da
+#      escola (treinamento e bares); os dois guias em CONVITE_APOIO (cartaz e gestantes); os títulos sem o sufixo
+#      "– Cruz Vermelha RJ".
+#   e. O pedido do cartaz com um e-mail de teste (o envio de verdade não foi testado); a indexação; os anúncios.
+#   f. Testar no ar, em 390 px, os botões "Pedir uma turma para a equipe" e os do chat em /treinamento-de-desengasgo/.
+#
+# Gerar antes: python3 scripts/gerar_institucional.py
+#              python3 scripts/gerar_guia_pdf.py cartaz-de-desengasgo
+#
+# ORDEM, e ela importa:
+#   0. Conferir que o ar é igual à base (scripts/publicar_hostinger.sh --copiar-do-ar). Se alguém publicou por fora,
+#      parar e avisar. As páginas antigas desta lista saem inteiras do gerador: publicar por cima apaga o que só
+#      existir no ar.
+#   1. O PDF, a capa e os desenhos (as oito primeiras linhas abaixo). Arquivo solto no ar não aparece para ninguém.
+#   2. As seis páginas novas, depois as nove antigas que apontam para elas, depois as dos outros guias.
+#   3. A Redação: mesclar o PR que cadastra o material cartaz-de-desengasgo (lib/newsletter/materiais.ts,
+#      CARTAZ_DE_DESENGASGO, e scripts/conferir-caixa-de-material.ts). Em 03/12/2026 o registro está escrito no
+#      repositório da Redação, SEM commit e SEM PR; lá, o merge publica na hora.
+#      ATENÇÃO: A CAIXA DE /cartaz-de-desengasgo/ NÃO FUNCIONA SEM ESSE REGISTRO NO AR. Entre o passo 2 e o passo 3 a
+#      rota responde "Este formulário está desatualizado. Recarregue a página e tente de novo." e ninguém libera o
+#      botão (o PDF continua público pelo endereço direto). Para não haver essa janela, o passo 3 pode ser adiantado
+#      para logo depois do passo 1, como nos guias de 24/11 e de 27/11: com o PDF já no ar, a Redação aceita o pedido
+#      e a página chega funcionando. Não ligar anúncio nenhum antes de o passo 3 estar conferido.
+#      O aceite da página e o `consentimento` do registro foram comparados letra por letra em 03/12/2026: iguais.
+#   4. Limpar o cache, rodar scripts/conferir_publicacao.sh e scripts/conferir_ad_grants.py --url
+#      https://cruzvermelhariodejaneiro.org; pedir o cartaz com um e-mail de teste.
+#   5. Os sitemaps: python3 scripts/gerar_sitemaps.py (as seis páginas já estão na lista PAGINAS; enquanto derem 404
+#      ficam de fora sozinhas), publicar os três arquivos e pedir a indexação das seis.
+#   6. Só então os anúncios: destino fora do ar é anúncio reprovado.
+#   Fora deste repositório: pedir ao Palácio os links das matérias de engasgo para as páginas novas
+#   (engasgo-em-adulto-o-que-fazer, o-que-fazer-quando-o-bebe-engasga e as outras de pesquisa de links).
+#   Para desfazer: scripts/desfazer_publicacao.sh <commit> scripts/publicacao-lei-15556.txt
+site/cartaz-de-desengasgo/cartaz-de-desengasgo-cruz-vermelha-rj.pdf
+site/cartaz-de-desengasgo/capa-cartaz-de-desengasgo.webp
+site/cartaz-de-desengasgo/desengasgo-tapas-nas-costas-480.webp
+site/cartaz-de-desengasgo/desengasgo-tapas-nas-costas-960.webp
+site/cartaz-de-desengasgo/desengasgo-compressao-na-barriga-480.webp
+site/cartaz-de-desengasgo/desengasgo-compressao-na-barriga-960.webp
+site/primeiros-socorros-para-gestantes/desengasgo-compressao-no-peito-480.webp
+site/primeiros-socorros-para-gestantes/desengasgo-compressao-no-peito-960.webp
+site/lei-15556/index.html
+site/lei-do-engasgo-bares-e-restaurantes/index.html
+site/cartaz-de-desengasgo/index.html
+site/treinamento-de-desengasgo/index.html
+site/recrutando-anjos/index.html
+site/primeiros-socorros-para-gestantes/index.html
+site/rcp-e-manobra-de-heimlich/index.html
+site/quando-ligar-192/index.html
+site/lei-lucas-para-escolas/index.html
+site/empresas-e-orgaos-publicos/index.html
+site/curso-de-primeiros-socorros/index.html
+site/cartaz-da-cruz-vermelha/index.html
+site/curso-de-baba/index.html
+site/kit-de-primeiros-socorros/index.html
+site/febre-em-crianca/index.html
+site/acidentes-em-casa/index.html
+site/brigada-de-incendio/index.html
+site/checklist-dengue/index.html
+site/como-ser-socorrista/index.html
+site/cuidador-de-idosos/index.html
+site/curso-de-bombeiro-civil/index.html
+site/curso-de-cuidador-de-idosos/index.html
+site/el-nino/index.html
+site/guia-do-bombeiro-civil/index.html
+site/guia-dos-cursos/index.html
+site/intoxicacao-alimentar/index.html
+site/kit-de-emergencia/index.html
+site/manual-de-identidade/index.html
+site/mochila-de-emergencia/index.html
+site/onde-buscar-ajuda/index.html
+site/plano-de-contingencia/index.html
+site/plano-familiar-de-emergencia/index.html
+site/pressao-alta-e-pressao-baixa/index.html
+site/profissao-cuidador-de-idosos/index.html
+site/queimaduras/index.html
+site/verao-seguro/index.html

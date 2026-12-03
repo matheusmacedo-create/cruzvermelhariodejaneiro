@@ -1,0 +1,124 @@
+{
+  "slug": "cartaz-de-desengasgo",
+  "arquivo": "cartaz-de-desengasgo-cruz-vermelha-rj.pdf",
+  "capa": "capa-cartaz-de-desengasgo.webp",
+  "titulo": "Desengasgo: como ajudar quem engasgou",
+  "sub": "Deixe à vista. Serve para lembrar os passos: não substitui um curso prático, com manequim.",
+  "credito": "Resumo da filial, que não substitui o atendimento do SAMU nem um curso de primeiros socorros. Não é modelo oficial da Lei nº 15.556/2026",
+  "folhas": [
+    {
+      "blocos": [
+        {
+          "tipo": "aviso",
+          "rotulo": "A pessoa tosse e fala?",
+          "texto": "Incentive a tossir e fique ao lado, sem interferir. Os passos deste cartaz são para quem não consegue tossir, falar nem respirar."
+        },
+        {
+          "tipo": "emergencia",
+          "titulo": "Engasgo grave: adulto ou criança com mais de 1 ano",
+          "passos": [
+            "Peça para alguém ligar 192. Sozinho, ligue no viva-voz.",
+            "Incline a pessoa para a frente e dê até 5 tapas firmes nas costas, entre os ombros, com a base da mão.",
+            "Não saiu? Por trás dela, feche uma mão entre o umbigo e as costelas, cubra com a outra e puxe com força para dentro e para cima, até 5 vezes. É a manobra de Heimlich.",
+            "Alterne 5 tapas e 5 compressões até o objeto sair ou o socorro chegar."
+          ],
+          "telefones": [
+            [
+              "192",
+              "SAMU"
+            ],
+            [
+              "193",
+              "Bombeiros"
+            ]
+          ],
+          "dica": {
+            "rotulo": "Sinais de engasgo grave:",
+            "texto": "mãos no pescoço, sem tosse, sem voz, sem ar, lábios arroxeados."
+          },
+          "campo": "Nosso endereço e ponto de referência:"
+        },
+        {
+          "tipo": "aviso",
+          "rotulo": "Gestante no fim da gravidez ou pessoa obesa:",
+          "texto": "as compressões são no meio do peito, e não na barriga. Com criança pequena, ajoelhe-se atrás dela."
+        },
+        {
+          "tipo": "aviso",
+          "rotulo": "Se a pessoa desmaiar:",
+          "texto": "deite-a no chão, avise o 192 e comece as compressões no peito, como na massagem cardíaca. Só tire da boca o que você estiver vendo."
+        },
+        {
+          "tipo": "aviso",
+          "rotulo": "O que não fazer:",
+          "texto": "não enfie o dedo na boca sem ver o objeto; não deixe a pessoa sozinha; não treine as manobras em outra pessoa."
+        },
+        {
+          "tipo": "aviso",
+          "rotulo": "Depois de um engasgo grave:",
+          "texto": "procure um serviço de saúde, mesmo que o objeto tenha saído."
+        }
+      ]
+    },
+    {
+      "blocos": [
+        {
+          "tipo": "passos",
+          "titulo": "Engasgo grave: bebê com menos de 1 ano",
+          "itens": [
+            "Peça para alguém ligar 192. Sozinho, ligue no viva-voz.",
+            "Sente-se. Deite o bebê de bruços no seu antebraço, apoiado na coxa, com a cabeça mais baixa que o corpo. Segure o queixo dele, sem apertar o pescoço.",
+            "Dê até 5 tapas firmes nas costas, entre os ombros. A força é menor que num adulto.",
+            "Não saiu? Vire o bebê de barriga para cima, com a cabeça mais baixa, e faça até 5 compressões no meio do peito.",
+            "Alterne até o objeto sair, o bebê chorar ou o socorro chegar."
+          ]
+        },
+        {
+          "tipo": "aviso",
+          "rotulo": "Nunca no bebê:",
+          "texto": "compressão na barriga. No bebê, as compressões são no meio do peito."
+        },
+        {
+          "tipo": "aviso",
+          "rotulo": "Bebê que engasga com leite ou outro líquido:",
+          "texto": "sente ou recoste o bebê, limpe o excesso de líquido da boca com um pano e observe. Se ele tosse e respira, não faça as manobras. Com falta de ar ou chiado, procure a emergência. Parou de respirar: esfregue as costas dele com delicadeza e ligue 192."
+        },
+        {
+          "tipo": "checklist",
+          "titulo": "Para o cartaz funcionar",
+          "itens": [
+            [
+              "Afixado em lugar visível",
+              "No salão e na área da equipe, na altura dos olhos, sem nada na frente."
+            ],
+            [
+              "Endereço escrito no cartaz",
+              "O atendente do 192 vai pedir o endereço e um ponto de referência."
+            ],
+            [
+              "A equipe leu os passos",
+              "E combinou quem liga para o 192 e quem recebe a ambulância na porta."
+            ],
+            [
+              "Alguém da equipe treinou em manequim",
+              "A lei exige o cartaz, e não o treino. É treinando que se aprende a fazer."
+            ]
+          ]
+        },
+        {
+          "tipo": "aviso",
+          "rotulo": "192 ou 193?",
+          "texto": "192, SAMU: engasgo e outros problemas de saúde que ameaçam a vida. 193, Bombeiros: salvamento e socorro. Se um número não atender, ligue para o outro."
+        },
+        {
+          "tipo": "aviso",
+          "rotulo": "Cartaz provisório:",
+          "texto": "a forma do cartaz da Lei nº 15.556/2026 depende de regulamento. Estados e cidades podem ter modelo próprio: confirme na vigilância sanitária da sua cidade."
+        },
+        {
+          "tipo": "curso"
+        }
+      ]
+    }
+  ]
+}

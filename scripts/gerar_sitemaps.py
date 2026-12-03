@@ -98,6 +98,13 @@ PAGINAS = [
     ("/queimaduras/", "queimaduras/index.html", "monthly", "0.7", "Guia: queimaduras (cartaz em PDF)"),
     ("/lei-lucas-para-escolas/", "lei-lucas-para-escolas/index.html", "monthly", "0.7", "Lei Lucas para escolas (kit em PDF)"),
     ("/plano-de-contingencia/", "plano-de-contingencia/index.html", "monthly", "0.6", "Plano de contingência (roteiro em PDF)"),
+    # A série da Lei 15.556/2026 (03/12/2026). Enquanto não forem publicadas, respondem 404 e ficam de fora sozinhas.
+    ("/lei-15556/", "lei-15556/index.html", "weekly", "0.7", "Lei 15.556/2026: a lei do engasgo, artigo por artigo"),
+    ("/lei-do-engasgo-bares-e-restaurantes/", "lei-do-engasgo-bares-e-restaurantes/index.html", "weekly", "0.7", "Lei do engasgo: o que muda para bares e restaurantes"),
+    ("/cartaz-de-desengasgo/", "cartaz-de-desengasgo/index.html", "weekly", "0.7", "Cartaz de desengasgo (PDF)"),
+    ("/treinamento-de-desengasgo/", "treinamento-de-desengasgo/index.html", "monthly", "0.6", "Treinamento de desengasgo para equipes"),
+    ("/recrutando-anjos/", "recrutando-anjos/index.html", "monthly", "0.6", "Campanha Recrutando Anjos"),
+    ("/primeiros-socorros-para-gestantes/", "primeiros-socorros-para-gestantes/index.html", "monthly", "0.6", "Primeiros socorros para gestantes e pais (art. 10-A do ECA)"),
     ("/empresas-e-orgaos-publicos/", "empresas-e-orgaos-publicos/index.html", "monthly", "0.6", "Para empresas, escolas e órgãos públicos"),
     ("/gestao/", "gestao/index.html", "monthly", "0.6", "Como funciona a nossa gestão"),
     ("/pedido-de-documentos/", "pedido-de-documentos/index.html", "yearly", "0.4", "Pedido de documentos"),
