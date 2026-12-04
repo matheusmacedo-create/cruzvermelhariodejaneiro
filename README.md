@@ -117,7 +117,7 @@ as três telas do checkout (`noindex`) e a API; e `/verificar/`, escondida de pr
    o sitemap da escola.
 3. Publicar no Instagram/Facebook e na bio o atalho `cruzvermelhariodejaneiro.org/escola`.
 
-## Campanha do Desengasgo: o centro da campanha em `/desengasgo/` (04/12/2026, NÃO publicado)
+## Campanha do Desengasgo: o centro da campanha em `/desengasgo/` (04/12/2026; política publicada, página ainda não)
 
 Pedido do Matheus: o centro da Campanha do Desengasgo, com a captação de empresas parceiras e a prestação de contas
 (quem apoia, quantas pessoas foram alcançadas, os próximos meses, até o fechamento). A campanha acompanha a Lei
@@ -133,6 +133,9 @@ regulamento ainda não saiu: nenhum cartaz é chamado de "oficial".
   contrato. O formulário manda para `/api/publico/campanha/proposta` do Palácio.
 - **Daqui, nesta entrega:** só a Política de Privacidade (PT/EN/ES, revisão 04/12/2026), que passou a descrever o pedido
   de proposta. Lista: `scripts/publicacao-desengasgo-privacidade.txt` (antes ou junto da primeira publicação da página).
+- **Publicado em 04/12/2026**, com o OK do Matheus: as três páginas da política (cache limpo, `conferir_publicacao.sh`
+  "Tudo certo."). No Palácio, a migração entrou em produção e o PR 434 foi mesclado no mesmo dia. A página `/desengasgo/`
+  só vai ao ar quando a administração apertar "Publicar a página no site" na tela da campanha.
 - **Fica para depois de a página estar no ar:** os links para ela em `/rcp-e-manobra-de-heimlich/`, em
   `/empresas-e-orgaos-publicos/` e nas campanhas da home (antes disso dariam 404).
 - Palácio: branch `claude/elegant-wozniak-cfvejq`, migração `20261204120000_cvrj_captacao_campanha.sql` (seis tabelas
