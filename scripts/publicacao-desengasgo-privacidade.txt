@@ -1,0 +1,22 @@
+# Campanha do Desengasgo: o pedido de proposta de empresa na Política de Privacidade (04/12/2026, pedido do Matheus:
+# o centro da campanha, com captação de empresas e prestação de contas).
+# ESTADO: NÃO publicado. Preparado a partir de 045807d.
+# A página /desengasgo/ NÃO é deste repositório: é gerada e gravada pelo Palácio Virtual (tela "Campanha do Desengasgo",
+# lib/captacao/ de lá) e só existe no ar depois que a equipe aperta "Publicar a página no site". O formulário dela manda
+# o pedido para /api/publico/campanha/proposta do Palácio.
+# ORDEM: estas três páginas vão ao ar ANTES ou JUNTO da primeira publicação da /desengasgo/ pelo Palácio, para a
+# política já descrever o formulário quando ele abrir. Publicadas antes, não quebram nada (o texto não tem link para a
+# página). Com o OK do responsável.
+# O que vai: a Política de Privacidade em PT/EN/ES (revisão 04/12/2026): item "Pedido de proposta de empresa" em "Que
+# dados tratamos", o pedido na linha "Segurança dos formulários", na linha do Palácio (Vercel e Supabase) e em "Por
+# quanto tempo guardamos". Fora da lista: site/politicas.json (fonte, não é servida).
+# Antes, a cópia do ar:
+#   scripts/publicar_hostinger.sh --copiar-do-ar /tmp/no-ar-desengasgo $(grep -vE '^(#|$)' scripts/publicacao-desengasgo-privacidade.txt)
+# Publicar: scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-desengasgo-privacidade.txt)
+# Depois: limpar o cache e conferir com scripts/conferir_publicacao.sh scripts/publicacao-desengasgo-privacidade.txt.
+# Desfazer: scripts/desfazer_publicacao.sh 045807d scripts/publicacao-desengasgo-privacidade.txt e limpar o cache.
+# DEPOIS que a /desengasgo/ estiver no ar (fica para outro PR): link para ela em /rcp-e-manobra-de-heimlich/, em
+# /empresas-e-orgaos-publicos/ e nas campanhas da home. Antes disso o link daria 404.
+site/privacidade/index.html
+site/en/privacy/index.html
+site/es/privacidad/index.html

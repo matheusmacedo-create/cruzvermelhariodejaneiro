@@ -41,7 +41,8 @@ JavaScript, sem CI. `site/` é o espelho do `public_html`.
    newsletter em janela, que vai junto das tags do chat) e todo o PHP. Um `.htaccess` errado derruba
    o site, e o script de publicação nunca apaga `.htaccess`.
 6. **Pastas que não são deste repositório:** `/noticias/`, `/acoes/`,
-   `/acervo/`, `/transparencia/`, `/canais-oficiais/`, os arquivos da trilha em
+   `/acervo/`, `/transparencia/`, `/canais-oficiais/`, `/desengasgo/` (o centro da
+   Campanha do Desengasgo, desde 04/12/2026), os arquivos da trilha em
    `/verificar/` e o `sitemap.xml` no ar são gravados pelo Palácio Virtual por
    FTP. Não escreva neles daqui. O Palácio também regrava o `robots.txt`:
    o `site/robots.txt` daqui tem de ser igual ao que `lib/site/sitemap.ts` de
@@ -75,6 +76,7 @@ pode quebrar:
 | O quê | Contrato |
 | --- | --- |
 | Newsletter e pedido de material dos guias | Os formulários mandam para `/api/newsletter/inscrever` do Palácio. O texto do aceite tem de ser idêntico ao que o Palácio confere. A origem da visita (`medicao`, `visita`) sai da função `origemDaVisita`, cópia da `FUNCAO_ORIGEM_DA_VISITA` de lá (`docs/rastreamento.md`). O convite em janela (`site/newsletter/popup.js`) e o cadastro de voluntário mandam `origem` = `popup` e `voluntariado`, com o WhatsApp obrigatório junto do e-mail (02/12/2026) |
+| `/desengasgo/` | A página inteira é do Palácio (tela "Campanha do Desengasgo"). O formulário de pedido de proposta de empresa manda para `/api/publico/campanha/proposta` de lá. Daqui, só a Política de Privacidade descreve o que ele coleta: mudou o formulário lá, muda a política aqui |
 | `/verificar/` | Só a tela é daqui; consulta `POST /api/publico/verificar` do Palácio |
 | Fichas de voluntariado | O Palácio lê e decide por `api/redacao-voluntarios.php`, com Bearer `REDACAO_TOKEN` (em `api/config-redacao.php`, só no servidor). O site avisa ficha nova em `REDACAO_AVISO_URL` |
 | Bloco de medição e `traducoes/en/mapa-hreflang.json` | O Palácio guarda cópia dos dois. Mudou aqui, avise para mudar lá |
