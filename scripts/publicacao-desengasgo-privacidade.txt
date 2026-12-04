@@ -1,6 +1,11 @@
 # Campanha do Desengasgo: o pedido de proposta de empresa na Política de Privacidade (04/12/2026, pedido do Matheus:
 # o centro da campanha, com captação de empresas e prestação de contas).
-# ESTADO: NÃO publicado. Preparado a partir de 045807d.
+# ESTADO: PUBLICADO em 04/12/2026, com o OK do Matheus ("faça os 3 passos q falta"), a partir de 022e1a4. Credencial e
+#   cache pela API da Hostinger. Cópia do ar tirada antes: as três páginas estavam iguais ao Git anterior (revisão
+#   02/12/2026). Cache limpo; conferir_publicacao.sh "Tudo certo." (as três iguais ao repositório, byte a byte).
+#   No mesmo dia: migração cvrj_captacao_campanha aplicada em produção e PR 434 do Palácio mesclado (a tela da campanha).
+#   A página /desengasgo/ ainda NÃO está no ar: depende de a administração preencher cotas e metas e apertar
+#   "Publicar a página no site" no Palácio.
 # A página /desengasgo/ NÃO é deste repositório: é gerada e gravada pelo Palácio Virtual (tela "Campanha do Desengasgo",
 # lib/captacao/ de lá) e só existe no ar depois que a equipe aperta "Publicar a página no site". O formulário dela manda
 # o pedido para /api/publico/campanha/proposta do Palácio.
