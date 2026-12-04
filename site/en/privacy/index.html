@@ -377,6 +377,14 @@
             </dl>
           </article>
           <article class="pol-atividade">
+            <h3>Venue registration and map (Campanha do Desengasgo, the choking first aid campaign)</h3>
+            <dl>
+              <dt>Data</dt><dd>The venue&#x27;s name, its CNPJ, the address (street, number, neighbourhood, city and postcode), the name of the person registering, the e-mail and the mobile number (optional), with the text of the authorisations accepted, the date and the IP address of the submission. The form is at the site&#x27;s /desengasgo/ address, in Portuguese. The address is turned into the venue&#x27;s point on the map. Each venue receives its own code, printed in the QR code of its poster. From each scan of that QR code only the daily count is kept: nothing about who scanned it is stored, not even the IP address.</dd>
+              <dt>Purpose</dt><dd>To record the venue&#x27;s participation in the campaign, generate the poster with its code, issue the proof of participation and contact the person in charge about the campaign. The proof, opened with the code, shows the venue&#x27;s name, CNPJ and address, the registration date and the number of QR scans. Only with a separate, optional and unticked authorisation do the name, the address and the number of scans appear on the campaign&#x27;s public map. The name, e-mail and mobile number of the person in charge never appear on the map or on the proof. Those who tick the news boxes join the newsletter list, like any other subscription (see “Newsletter”).</dd>
+              <dt>Legal basis</dt><dd>Preliminary steps and performance of what the venue itself requested (Art. 7, V), consent for the public map and for the news (Art. 7, I), which can be withdrawn at any time, and legitimate interest in the security of the form (Art. 7, IX).</dd>
+            </dl>
+          </article>
+          <article class="pol-atividade">
             <h3>Visit statistics with cookies (Google Analytics), only with your permission</h3>
             <dl>
               <dt>Data</dt><dd>Pages viewed, where the visit came from, technical data about the browser and device, approximate city and the cookie identifier.</dd>
@@ -411,7 +419,7 @@
           <article class="pol-atividade">
             <h3>Form security</h3>
             <dl>
-              <dt>Data</dt><dd>IP address, date and time of each enrolment, message, volunteer form or company proposal request sent.</dd>
+              <dt>Data</dt><dd>IP address, date and time of each enrolment, message, volunteer form, company proposal request or venue registration sent.</dd>
               <dt>Purpose</dt><dd>To limit repeated attempts and protect the forms against bots and fraud.</dd>
               <dt>Legal basis</dt><dd>Legitimate interest (Art. 7, IX) and fraud prevention.</dd>
             </dl>
@@ -484,7 +492,8 @@
           <li><strong>Hostinger</strong>, which hosts the site, the forms and their database.</li>
           <li><strong>Resend</strong>, which sends the e-mails (receipts, chat reference numbers, the volunteer form confirmation, the newsletter and the time clock reminders and announcements). If it is unavailable, enrolment, chat and volunteering e-mails go out through the hosting server; the time clock reminders and announcements wait for Resend to come back.</li>
           <li><strong>Meta, through WhatsApp</strong>, only for people who agreed to receive messages there: the number and the text of each reminder or announcement. If the institution uses an intermediary to send WhatsApp messages (Make, or the server of the Palácio Virtual WhatsApp, run by the branch), it receives the same, only for sending. Students only receive WhatsApp messages if their authorisation is recorded on the school platform.</li>
-          <li><strong>Vercel and Supabase</strong>, which host the branch&#x27;s internal system (Palácio Virtual), which publishes the news, keeps the newsletter list, receives the volunteer registration forms and keeps the company proposal requests of the Campanha do Desengasgo.</li>
+          <li><strong>Vercel and Supabase</strong>, which host the branch&#x27;s internal system (Palácio Virtual), which publishes the news, keeps the newsletter list, receives the volunteer registration forms and keeps the company proposal requests and the venue registrations of the Campanha do Desengasgo.</li>
+          <li><strong>OpenStreetMap</strong>, only in the Campanha do Desengasgo: the address of the registered venue (without its name or any data about the person in charge) is looked up in the OpenStreetMap location service, to find the point on the map. Anyone who taps “Abrir o mapa” on the campaign page fetches the map images from the OpenStreetMap servers and the map program from unpkg.com, which receive the browser&#x27;s IP address, like any website visited. Without the tap, none of this is loaded.</li>
           <li><strong>Google and Meta</strong>, through the statistics and marketing tools: their cookies and the Meta Pixel only with your permission; Google Analytics without cookies, on every visit, as described above. Meta also receives from our server a copy of the marketing events, with the data described above (Conversions API). Google also serves the site&#x27;s fonts (Google Fonts) and, for that, receives the IP address of whoever opens the page, without cookies.</li>
           <li><strong>Google</strong>, through the branch&#x27;s Google Workspace, as a processor: Drive and Sheets hold the PDF copies of the volunteer forms, the office&#x27;s daily exports (without CPF) and the database backups; the branch&#x27;s e-mail receives the messages you send us and the internal notices from the forms.</li>
           <li><strong>Public authorities</strong>, when the law or a court order requires it.</li>
@@ -493,7 +502,7 @@
       </section>
       <section id="transfers" aria-labelledby="t-transfers">
         <h2 id="t-transfers">Transfers outside Brazil</h2>
-        <p>Some of these providers store or process data outside Brazil, such as in the United States, Canada and the European Union (Google, including the branch&#x27;s Google Workspace, Meta, including WhatsApp, Resend, Vercel, Supabase and, if used for WhatsApp, Make). These transfers follow Article 33 of the LGPD and the ANPD&#x27;s regulations: they rely on the contractual safeguards offered by the providers (for Google Workspace, Google&#x27;s standard contractual clauses and the service&#x27;s security measures) and, for the statistics and marketing tools, also on your consent, given in the cookie notice.</p>
+        <p>Some of these providers store or process data outside Brazil, such as in the United States, Canada and the European Union (Google, including the branch&#x27;s Google Workspace, Meta, including WhatsApp, Resend, Vercel, Supabase, OpenStreetMap for the Campanha do Desengasgo map and, if used for WhatsApp, Make). These transfers follow Article 33 of the LGPD and the ANPD&#x27;s regulations: they rely on the contractual safeguards offered by the providers (for Google Workspace, Google&#x27;s standard contractual clauses and the service&#x27;s security measures) and, for the statistics and marketing tools, also on your consent, given in the cookie notice.</p>
       </section>
       <section id="cookies" aria-labelledby="t-cookies">
         <h2 id="t-cookies">Cookies</h2>
@@ -510,6 +519,7 @@
           <li><strong>Document requests:</strong> the record of the request, for the same period as the chat; the proof you attach, only for as long as needed to review the request and record the reply. You can ask for deletion at any time.</li>
           <li><strong>Newsletter:</strong> until you unsubscribe. After that, only a record that you left is kept, so you are not subscribed again by mistake, and it is also deleted if you ask.</li>
           <li><strong>Company proposal request:</strong> while the conversation with the company and the campaign last, until the final accountability report. A request that did not become a sponsorship is deleted when the company asks; one that became a contract follows the retention period the law requires for contracts and accounting documents.</li>
+          <li><strong>Venue registration (Campanha do Desengasgo):</strong> while the venue takes part in the campaign and until the final accountability report. It leaves the map, or is deleted together with the scan count, when the person in charge asks.</li>
           <li><strong>Security records (IP):</strong> together with the submission they relate to; the attempt limits of the time clock, the personal pages and the relay of page views to Meta keep the IP (and, for the time clock&#x27;s code of the day, a code derived from the CPF that does not reveal it) for 2 days, and the record of robots blocked on the forms, for 30 days.</li>
           <li><strong>Headquarters time clock, for volunteers and board members:</strong> while the volunteering lasts and for up to 5 years after it ends, to prove the hours donated and the voluntary nature of the service.</li>
           <li><strong>Volunteer registration:</strong> a form not accepted or unanswered, 12 months after submission; an accepted form, for as long as the volunteering lasts and for up to 5 years after it ends, like the time clock records (<a href="#volunteering">Volunteering</a> section).</li>

@@ -348,6 +348,14 @@
             </dl>
           </article>
           <article class="pol-atividade">
+            <h3>Cadastro de estabelecimento e mapa (Campanha do Desengasgo)</h3>
+            <dl>
+              <dt>Dados</dt><dd>O nome do estabelecimento, o CNPJ, o endereço (rua, número, bairro, cidade e CEP), o nome de quem faz o cadastro, o e-mail e o celular (opcional), com o texto das autorizações aceitas, a data e o endereço IP do envio. O formulário fica no endereço /desengasgo/ do site. Do endereço sai o ponto do estabelecimento no mapa. Cada estabelecimento recebe um código próprio, impresso no QR do cartaz dele. Da leitura desse QR fica só a contagem por dia: nada de quem leu é guardado, nem o endereço IP.</dd>
+              <dt>Para quê</dt><dd>Registrar a participação do estabelecimento na campanha, gerar o cartaz com o código dele, emitir o comprovante de participação e falar com o responsável sobre a campanha. O comprovante, aberto pelo código, mostra o nome, o CNPJ e o endereço do estabelecimento, a data do cadastro e o número de leituras do QR. Só com a autorização própria, opcional e desmarcada, o nome, o endereço e o número de leituras aparecem no mapa público da campanha. O nome, o e-mail e o celular do responsável nunca aparecem no mapa nem no comprovante. Quem marca as caixas de novidades entra na lista da newsletter, como em qualquer outra inscrição (veja “Newsletter”).</dd>
+              <dt>Base legal</dt><dd>Procedimentos preliminares e execução do que foi pedido pelo próprio estabelecimento (art. 7º, V), consentimento para o mapa público e para as novidades (art. 7º, I), que pode ser retirado a qualquer momento, e legítimo interesse na segurança do formulário (art. 7º, IX).</dd>
+            </dl>
+          </article>
+          <article class="pol-atividade">
             <h3>Estatística de visitas com cookies (Google Analytics), só com a sua permissão</h3>
             <dl>
               <dt>Dados</dt><dd>Páginas vistas, origem da visita, dados técnicos do navegador e do aparelho, cidade aproximada e o identificador do cookie.</dd>
@@ -382,7 +390,7 @@
           <article class="pol-atividade">
             <h3>Segurança dos formulários</h3>
             <dl>
-              <dt>Dados</dt><dd>Endereço IP, data e hora de cada envio de matrícula, de mensagem, de ficha de voluntário ou de pedido de proposta de empresa.</dd>
+              <dt>Dados</dt><dd>Endereço IP, data e hora de cada envio de matrícula, de mensagem, de ficha de voluntário, de pedido de proposta de empresa ou de cadastro de estabelecimento.</dd>
               <dt>Para quê</dt><dd>Limitar tentativas repetidas e proteger os formulários contra robôs e fraudes.</dd>
               <dt>Base legal</dt><dd>Legítimo interesse (art. 7º, IX) e prevenção à fraude.</dd>
             </dl>
@@ -455,7 +463,8 @@
           <li><strong>Hostinger</strong>, que hospeda o site, os formulários e o banco de dados deles.</li>
           <li><strong>Resend</strong>, que envia os e-mails (comprovantes, protocolos do chat, a confirmação da ficha de voluntário, newsletter e os lembretes e comunicados do ponto). Na falta dele, os e-mails da matrícula, do chat e do voluntariado saem pelo servidor da hospedagem; os lembretes e comunicados do ponto esperam o Resend voltar.</li>
           <li><strong>Meta, pelo WhatsApp</strong>, só para quem autorizou receber mensagens por ali: o número e o texto de cada lembrete ou comunicado. Se a instituição usar um intermediário para mandar o WhatsApp (o Make ou o servidor do WhatsApp do Palácio Virtual, mantido pela filial), ele recebe o mesmo, só para o envio. Alunos só recebem WhatsApp com a autorização registrada na plataforma da escola.</li>
-          <li><strong>Vercel e Supabase</strong>, que hospedam o sistema interno da filial (o Palácio Virtual), que publica as notícias, guarda a lista da newsletter, recebe as fichas do cadastro de voluntários e guarda os pedidos de proposta de empresas da Campanha do Desengasgo.</li>
+          <li><strong>Vercel e Supabase</strong>, que hospedam o sistema interno da filial (o Palácio Virtual), que publica as notícias, guarda a lista da newsletter, recebe as fichas do cadastro de voluntários e guarda os pedidos de proposta de empresas e os cadastros de estabelecimentos da Campanha do Desengasgo.</li>
+          <li><strong>OpenStreetMap</strong>, só na Campanha do Desengasgo: o endereço do estabelecimento cadastrado (sem o nome dele nem dado do responsável) é consultado no serviço de localização do OpenStreetMap, para achar o ponto no mapa. Quem toca em “Abrir o mapa” na página da campanha busca as imagens do mapa nos servidores do OpenStreetMap e o programa do mapa em unpkg.com, que recebem o endereço IP do navegador, como qualquer site visitado. Sem o toque, nada disso é carregado.</li>
           <li><strong>Google e Meta</strong>, pelas ferramentas de estatística e de marketing: os cookies delas e o Pixel da Meta, só com a sua permissão; o Google Analytics sem cookies, em toda visita, como descrito acima. A Meta recebe também, do nosso servidor, uma cópia dos eventos de marketing, com os dados descritos acima (API de Conversões). O Google também entrega as fontes do site (Google Fonts) e, para isso, recebe o endereço IP de quem abre a página, sem cookies.</li>
           <li><strong>Google</strong>, pelo Google Workspace da filial, como operador: o Drive e as Planilhas guardam a cópia em PDF das fichas de voluntário, as exportações diárias da secretaria (sem CPF) e as cópias de segurança do banco de dados; o e-mail da filial recebe as mensagens que você nos envia e os avisos internos dos formulários.</li>
           <li><strong>Autoridades públicas</strong>, quando a lei ou uma ordem judicial exigir.</li>
@@ -464,7 +473,7 @@
       </section>
       <section id="internacional" aria-labelledby="t-internacional">
         <h2 id="t-internacional">Transferência para fora do Brasil</h2>
-        <p>Alguns desses fornecedores guardam ou processam dados fora do Brasil, como nos Estados Unidos, no Canadá e na União Europeia (Google, inclusive o Google Workspace da filial, Meta, inclusive no WhatsApp, Resend, Vercel, Supabase e, se for usado para o WhatsApp, o Make). Essas transferências seguem o art. 33 da LGPD e a regulamentação da ANPD: apoiam-se nas garantias contratuais oferecidas pelos fornecedores (no Google Workspace, as cláusulas contratuais padrão do Google e as medidas de segurança do serviço) e, no caso das ferramentas de estatística e de marketing, também no seu consentimento, dado no aviso de cookies.</p>
+        <p>Alguns desses fornecedores guardam ou processam dados fora do Brasil, como nos Estados Unidos, no Canadá e na União Europeia (Google, inclusive o Google Workspace da filial, Meta, inclusive no WhatsApp, Resend, Vercel, Supabase, o OpenStreetMap no mapa da Campanha do Desengasgo e, se for usado para o WhatsApp, o Make). Essas transferências seguem o art. 33 da LGPD e a regulamentação da ANPD: apoiam-se nas garantias contratuais oferecidas pelos fornecedores (no Google Workspace, as cláusulas contratuais padrão do Google e as medidas de segurança do serviço) e, no caso das ferramentas de estatística e de marketing, também no seu consentimento, dado no aviso de cookies.</p>
       </section>
       <section id="cookies" aria-labelledby="t-cookies">
         <h2 id="t-cookies">Cookies</h2>
@@ -481,6 +490,7 @@
           <li><strong>Pedido de documentos:</strong> o registro do pedido, pelo mesmo prazo do chat; os comprovantes, só pelo tempo necessário para analisar o pedido e registrar a resposta. Você pode pedir a exclusão a qualquer momento.</li>
           <li><strong>Newsletter:</strong> até você sair da lista. Depois, fica só o registro de que saiu, para não ser inscrito de novo por engano, que também é apagado se você pedir a exclusão.</li>
           <li><strong>Pedido de proposta de empresa:</strong> enquanto durarem a conversa com a empresa e a campanha, até a prestação de contas final. O pedido que não virou apoio é apagado quando a empresa pedir; o que virou contrato segue o prazo de guarda que a lei exige para contratos e documentos contábeis.</li>
+          <li><strong>Cadastro de estabelecimento (Campanha do Desengasgo):</strong> enquanto o estabelecimento participar da campanha e até a prestação de contas final. Sai do mapa, ou é apagado com a contagem de leituras, quando o responsável pedir.</li>
           <li><strong>Registros de segurança (IP):</strong> junto com o envio a que se referem; os limites de tentativas do ponto, das páginas pessoais e do repasse das páginas à Meta guardam o IP (e, no código do dia do ponto, um código gerado a partir do CPF, que não permite ler o CPF) por 2 dias, e o registro de robôs barrados nos formulários, por 30 dias.</li>
           <li><strong>Ponto da sede, de voluntários e diretoria:</strong> enquanto durar o voluntariado e por até 5 anos depois do fim, para comprovar as horas doadas e a natureza voluntária do serviço.</li>
           <li><strong>Cadastro de voluntários:</strong> ficha não aceita ou sem resposta, 12 meses depois do envio; ficha aceita, enquanto durar o voluntariado e por até 5 anos depois do fim, como os registros do ponto (seção <a href="#voluntariado">Voluntariado</a>).</li>

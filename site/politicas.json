@@ -170,6 +170,12 @@
                     "base": "Procedimentos preliminares a um contrato, a pedido da própria empresa (art. 7º, V), com a autorização registrada no envio, e legítimo interesse na segurança do formulário (art. 7º, IX)."
                   },
                   {
+                    "titulo": "Cadastro de estabelecimento e mapa (Campanha do Desengasgo)",
+                    "dados": "O nome do estabelecimento, o CNPJ, o endereço (rua, número, bairro, cidade e CEP), o nome de quem faz o cadastro, o e-mail e o celular (opcional), com o texto das autorizações aceitas, a data e o endereço IP do envio. O formulário fica no endereço /desengasgo/ do site. Do endereço sai o ponto do estabelecimento no mapa. Cada estabelecimento recebe um código próprio, impresso no QR do cartaz dele. Da leitura desse QR fica só a contagem por dia: nada de quem leu é guardado, nem o endereço IP.",
+                    "finalidade": "Registrar a participação do estabelecimento na campanha, gerar o cartaz com o código dele, emitir o comprovante de participação e falar com o responsável sobre a campanha. O comprovante, aberto pelo código, mostra o nome, o CNPJ e o endereço do estabelecimento, a data do cadastro e o número de leituras do QR. Só com a autorização própria, opcional e desmarcada, o nome, o endereço e o número de leituras aparecem no mapa público da campanha. O nome, o e-mail e o celular do responsável nunca aparecem no mapa nem no comprovante. Quem marca as caixas de novidades entra na lista da newsletter, como em qualquer outra inscrição (veja “Newsletter”).",
+                    "base": "Procedimentos preliminares e execução do que foi pedido pelo próprio estabelecimento (art. 7º, V), consentimento para o mapa público e para as novidades (art. 7º, I), que pode ser retirado a qualquer momento, e legítimo interesse na segurança do formulário (art. 7º, IX)."
+                  },
+                  {
                     "titulo": "Estatística de visitas com cookies (Google Analytics), só com a sua permissão",
                     "dados": "Páginas vistas, origem da visita, dados técnicos do navegador e do aparelho, cidade aproximada e o identificador do cookie.",
                     "finalidade": "Contar as visitas e entender quais páginas são lidas, para melhorar o site.",
@@ -195,7 +201,7 @@
                   },
                   {
                     "titulo": "Segurança dos formulários",
-                    "dados": "Endereço IP, data e hora de cada envio de matrícula, de mensagem, de ficha de voluntário ou de pedido de proposta de empresa.",
+                    "dados": "Endereço IP, data e hora de cada envio de matrícula, de mensagem, de ficha de voluntário, de pedido de proposta de empresa ou de cadastro de estabelecimento.",
                     "finalidade": "Limitar tentativas repetidas e proteger os formulários contra robôs e fraudes.",
                     "base": "Legítimo interesse (art. 7º, IX) e prevenção à fraude."
                   },
@@ -275,7 +281,8 @@
                   "**Hostinger**, que hospeda o site, os formulários e o banco de dados deles.",
                   "**Resend**, que envia os e-mails (comprovantes, protocolos do chat, a confirmação da ficha de voluntário, newsletter e os lembretes e comunicados do ponto). Na falta dele, os e-mails da matrícula, do chat e do voluntariado saem pelo servidor da hospedagem; os lembretes e comunicados do ponto esperam o Resend voltar.",
                   "**Meta, pelo WhatsApp**, só para quem autorizou receber mensagens por ali: o número e o texto de cada lembrete ou comunicado. Se a instituição usar um intermediário para mandar o WhatsApp (o Make ou o servidor do WhatsApp do Palácio Virtual, mantido pela filial), ele recebe o mesmo, só para o envio. Alunos só recebem WhatsApp com a autorização registrada na plataforma da escola.",
-                  "**Vercel e Supabase**, que hospedam o sistema interno da filial (o Palácio Virtual), que publica as notícias, guarda a lista da newsletter, recebe as fichas do cadastro de voluntários e guarda os pedidos de proposta de empresas da Campanha do Desengasgo.",
+                  "**Vercel e Supabase**, que hospedam o sistema interno da filial (o Palácio Virtual), que publica as notícias, guarda a lista da newsletter, recebe as fichas do cadastro de voluntários e guarda os pedidos de proposta de empresas e os cadastros de estabelecimentos da Campanha do Desengasgo.",
+                  "**OpenStreetMap**, só na Campanha do Desengasgo: o endereço do estabelecimento cadastrado (sem o nome dele nem dado do responsável) é consultado no serviço de localização do OpenStreetMap, para achar o ponto no mapa. Quem toca em “Abrir o mapa” na página da campanha busca as imagens do mapa nos servidores do OpenStreetMap e o programa do mapa em unpkg.com, que recebem o endereço IP do navegador, como qualquer site visitado. Sem o toque, nada disso é carregado.",
                   "**Google e Meta**, pelas ferramentas de estatística e de marketing: os cookies delas e o Pixel da Meta, só com a sua permissão; o Google Analytics sem cookies, em toda visita, como descrito acima. A Meta recebe também, do nosso servidor, uma cópia dos eventos de marketing, com os dados descritos acima (API de Conversões). O Google também entrega as fontes do site (Google Fonts) e, para isso, recebe o endereço IP de quem abre a página, sem cookies.",
                   "**Google**, pelo Google Workspace da filial, como operador: o Drive e as Planilhas guardam a cópia em PDF das fichas de voluntário, as exportações diárias da secretaria (sem CPF) e as cópias de segurança do banco de dados; o e-mail da filial recebe as mensagens que você nos envia e os avisos internos dos formulários.",
                   "**Autoridades públicas**, quando a lei ou uma ordem judicial exigir."
@@ -291,7 +298,7 @@
             "titulo": "Transferência para fora do Brasil",
             "blocos": [
               {
-                "p": "Alguns desses fornecedores guardam ou processam dados fora do Brasil, como nos Estados Unidos, no Canadá e na União Europeia (Google, inclusive o Google Workspace da filial, Meta, inclusive no WhatsApp, Resend, Vercel, Supabase e, se for usado para o WhatsApp, o Make). Essas transferências seguem o art. 33 da LGPD e a regulamentação da ANPD: apoiam-se nas garantias contratuais oferecidas pelos fornecedores (no Google Workspace, as cláusulas contratuais padrão do Google e as medidas de segurança do serviço) e, no caso das ferramentas de estatística e de marketing, também no seu consentimento, dado no aviso de cookies."
+                "p": "Alguns desses fornecedores guardam ou processam dados fora do Brasil, como nos Estados Unidos, no Canadá e na União Europeia (Google, inclusive o Google Workspace da filial, Meta, inclusive no WhatsApp, Resend, Vercel, Supabase, o OpenStreetMap no mapa da Campanha do Desengasgo e, se for usado para o WhatsApp, o Make). Essas transferências seguem o art. 33 da LGPD e a regulamentação da ANPD: apoiam-se nas garantias contratuais oferecidas pelos fornecedores (no Google Workspace, as cláusulas contratuais padrão do Google e as medidas de segurança do serviço) e, no caso das ferramentas de estatística e de marketing, também no seu consentimento, dado no aviso de cookies."
               }
             ]
           },
@@ -319,6 +326,7 @@
                   "**Pedido de documentos:** o registro do pedido, pelo mesmo prazo do chat; os comprovantes, só pelo tempo necessário para analisar o pedido e registrar a resposta. Você pode pedir a exclusão a qualquer momento.",
                   "**Newsletter:** até você sair da lista. Depois, fica só o registro de que saiu, para não ser inscrito de novo por engano, que também é apagado se você pedir a exclusão.",
                   "**Pedido de proposta de empresa:** enquanto durarem a conversa com a empresa e a campanha, até a prestação de contas final. O pedido que não virou apoio é apagado quando a empresa pedir; o que virou contrato segue o prazo de guarda que a lei exige para contratos e documentos contábeis.",
+                  "**Cadastro de estabelecimento (Campanha do Desengasgo):** enquanto o estabelecimento participar da campanha e até a prestação de contas final. Sai do mapa, ou é apagado com a contagem de leituras, quando o responsável pedir.",
                   "**Registros de segurança (IP):** junto com o envio a que se referem; os limites de tentativas do ponto, das páginas pessoais e do repasse das páginas à Meta guardam o IP (e, no código do dia do ponto, um código gerado a partir do CPF, que não permite ler o CPF) por 2 dias, e o registro de robôs barrados nos formulários, por 30 dias.",
                   "**Ponto da sede, de voluntários e diretoria:** enquanto durar o voluntariado e por até 5 anos depois do fim, para comprovar as horas doadas e a natureza voluntária do serviço.",
                   "**Cadastro de voluntários:** ficha não aceita ou sem resposta, 12 meses depois do envio; ficha aceita, enquanto durar o voluntariado e por até 5 anos depois do fim, como os registros do ponto (seção [Voluntariado](#voluntariado)).",
@@ -448,6 +456,12 @@
                     "base": "Preliminary steps to a contract, at the company's own request (Art. 7, V), with the authorisation recorded on submission, and legitimate interest in the security of the form (Art. 7, IX)."
                   },
                   {
+                    "titulo": "Venue registration and map (Campanha do Desengasgo, the choking first aid campaign)",
+                    "dados": "The venue's name, its CNPJ, the address (street, number, neighbourhood, city and postcode), the name of the person registering, the e-mail and the mobile number (optional), with the text of the authorisations accepted, the date and the IP address of the submission. The form is at the site's /desengasgo/ address, in Portuguese. The address is turned into the venue's point on the map. Each venue receives its own code, printed in the QR code of its poster. From each scan of that QR code only the daily count is kept: nothing about who scanned it is stored, not even the IP address.",
+                    "finalidade": "To record the venue's participation in the campaign, generate the poster with its code, issue the proof of participation and contact the person in charge about the campaign. The proof, opened with the code, shows the venue's name, CNPJ and address, the registration date and the number of QR scans. Only with a separate, optional and unticked authorisation do the name, the address and the number of scans appear on the campaign's public map. The name, e-mail and mobile number of the person in charge never appear on the map or on the proof. Those who tick the news boxes join the newsletter list, like any other subscription (see “Newsletter”).",
+                    "base": "Preliminary steps and performance of what the venue itself requested (Art. 7, V), consent for the public map and for the news (Art. 7, I), which can be withdrawn at any time, and legitimate interest in the security of the form (Art. 7, IX)."
+                  },
+                  {
                     "titulo": "Visit statistics with cookies (Google Analytics), only with your permission",
                     "dados": "Pages viewed, where the visit came from, technical data about the browser and device, approximate city and the cookie identifier.",
                     "finalidade": "To count visits and understand which pages are read, so we can improve the site.",
@@ -473,7 +487,7 @@
                   },
                   {
                     "titulo": "Form security",
-                    "dados": "IP address, date and time of each enrolment, message, volunteer form or company proposal request sent.",
+                    "dados": "IP address, date and time of each enrolment, message, volunteer form, company proposal request or venue registration sent.",
                     "finalidade": "To limit repeated attempts and protect the forms against bots and fraud.",
                     "base": "Legitimate interest (Art. 7, IX) and fraud prevention."
                   },
@@ -553,7 +567,8 @@
                   "**Hostinger**, which hosts the site, the forms and their database.",
                   "**Resend**, which sends the e-mails (receipts, chat reference numbers, the volunteer form confirmation, the newsletter and the time clock reminders and announcements). If it is unavailable, enrolment, chat and volunteering e-mails go out through the hosting server; the time clock reminders and announcements wait for Resend to come back.",
                   "**Meta, through WhatsApp**, only for people who agreed to receive messages there: the number and the text of each reminder or announcement. If the institution uses an intermediary to send WhatsApp messages (Make, or the server of the Palácio Virtual WhatsApp, run by the branch), it receives the same, only for sending. Students only receive WhatsApp messages if their authorisation is recorded on the school platform.",
-                  "**Vercel and Supabase**, which host the branch's internal system (Palácio Virtual), which publishes the news, keeps the newsletter list, receives the volunteer registration forms and keeps the company proposal requests of the Campanha do Desengasgo.",
+                  "**Vercel and Supabase**, which host the branch's internal system (Palácio Virtual), which publishes the news, keeps the newsletter list, receives the volunteer registration forms and keeps the company proposal requests and the venue registrations of the Campanha do Desengasgo.",
+                  "**OpenStreetMap**, only in the Campanha do Desengasgo: the address of the registered venue (without its name or any data about the person in charge) is looked up in the OpenStreetMap location service, to find the point on the map. Anyone who taps “Abrir o mapa” on the campaign page fetches the map images from the OpenStreetMap servers and the map program from unpkg.com, which receive the browser's IP address, like any website visited. Without the tap, none of this is loaded.",
                   "**Google and Meta**, through the statistics and marketing tools: their cookies and the Meta Pixel only with your permission; Google Analytics without cookies, on every visit, as described above. Meta also receives from our server a copy of the marketing events, with the data described above (Conversions API). Google also serves the site's fonts (Google Fonts) and, for that, receives the IP address of whoever opens the page, without cookies.",
                   "**Google**, through the branch's Google Workspace, as a processor: Drive and Sheets hold the PDF copies of the volunteer forms, the office's daily exports (without CPF) and the database backups; the branch's e-mail receives the messages you send us and the internal notices from the forms.",
                   "**Public authorities**, when the law or a court order requires it."
@@ -569,7 +584,7 @@
             "titulo": "Transfers outside Brazil",
             "blocos": [
               {
-                "p": "Some of these providers store or process data outside Brazil, such as in the United States, Canada and the European Union (Google, including the branch's Google Workspace, Meta, including WhatsApp, Resend, Vercel, Supabase and, if used for WhatsApp, Make). These transfers follow Article 33 of the LGPD and the ANPD's regulations: they rely on the contractual safeguards offered by the providers (for Google Workspace, Google's standard contractual clauses and the service's security measures) and, for the statistics and marketing tools, also on your consent, given in the cookie notice."
+                "p": "Some of these providers store or process data outside Brazil, such as in the United States, Canada and the European Union (Google, including the branch's Google Workspace, Meta, including WhatsApp, Resend, Vercel, Supabase, OpenStreetMap for the Campanha do Desengasgo map and, if used for WhatsApp, Make). These transfers follow Article 33 of the LGPD and the ANPD's regulations: they rely on the contractual safeguards offered by the providers (for Google Workspace, Google's standard contractual clauses and the service's security measures) and, for the statistics and marketing tools, also on your consent, given in the cookie notice."
               }
             ]
           },
@@ -597,6 +612,7 @@
                   "**Document requests:** the record of the request, for the same period as the chat; the proof you attach, only for as long as needed to review the request and record the reply. You can ask for deletion at any time.",
                   "**Newsletter:** until you unsubscribe. After that, only a record that you left is kept, so you are not subscribed again by mistake, and it is also deleted if you ask.",
                   "**Company proposal request:** while the conversation with the company and the campaign last, until the final accountability report. A request that did not become a sponsorship is deleted when the company asks; one that became a contract follows the retention period the law requires for contracts and accounting documents.",
+                  "**Venue registration (Campanha do Desengasgo):** while the venue takes part in the campaign and until the final accountability report. It leaves the map, or is deleted together with the scan count, when the person in charge asks.",
                   "**Security records (IP):** together with the submission they relate to; the attempt limits of the time clock, the personal pages and the relay of page views to Meta keep the IP (and, for the time clock's code of the day, a code derived from the CPF that does not reveal it) for 2 days, and the record of robots blocked on the forms, for 30 days.",
                   "**Headquarters time clock, for volunteers and board members:** while the volunteering lasts and for up to 5 years after it ends, to prove the hours donated and the voluntary nature of the service.",
                   "**Volunteer registration:** a form not accepted or unanswered, 12 months after submission; an accepted form, for as long as the volunteering lasts and for up to 5 years after it ends, like the time clock records ([Volunteering](#volunteering) section).",
@@ -726,6 +742,12 @@
                     "base": "Procedimientos preliminares a un contrato, a pedido de la propia empresa (art. 7, V), con la autorización registrada en el envío, e interés legítimo en la seguridad del formulario (art. 7, IX)."
                   },
                   {
+                    "titulo": "Registro de establecimiento y mapa (Campanha do Desengasgo, la campaña de primeros auxilios ante el atragantamiento)",
+                    "dados": "El nombre del establecimiento, el CNPJ, la dirección (calle, número, barrio, ciudad y código postal), el nombre de quien hace el registro, el correo y el celular (opcional), con el texto de las autorizaciones aceptadas, la fecha y la dirección IP del envío. El formulario está en la dirección /desengasgo/ del sitio, en portugués. De la dirección sale el punto del establecimiento en el mapa. Cada establecimiento recibe un código propio, impreso en el QR de su cartel. De la lectura de ese QR solo queda el conteo por día: no se guarda nada de quien lo leyó, ni la dirección IP.",
+                    "finalidade": "Registrar la participación del establecimiento en la campaña, generar el cartel con su código, emitir el comprobante de participación y hablar con el responsable sobre la campaña. El comprobante, abierto con el código, muestra el nombre, el CNPJ y la dirección del establecimiento, la fecha del registro y el número de lecturas del QR. Solo con la autorización propia, opcional y desmarcada, el nombre, la dirección y el número de lecturas aparecen en el mapa público de la campaña. El nombre, el correo y el celular del responsable nunca aparecen en el mapa ni en el comprobante. Quien marca las casillas de novedades entra en la lista del boletín, como en cualquier otra inscripción (vea “Boletín”).",
+                    "base": "Procedimientos preliminares y ejecución de lo pedido por el propio establecimiento (art. 7, V), consentimiento para el mapa público y para las novedades (art. 7, I), que puede retirarse en cualquier momento, e interés legítimo en la seguridad del formulario (art. 7, IX)."
+                  },
+                  {
                     "titulo": "Estadística de visitas con cookies (Google Analytics), solo con su permiso",
                     "dados": "Páginas vistas, origen de la visita, datos técnicos del navegador y del dispositivo, ciudad aproximada y el identificador de la cookie.",
                     "finalidade": "Contar las visitas y entender qué páginas se leen, para mejorar el sitio.",
@@ -751,7 +773,7 @@
                   },
                   {
                     "titulo": "Seguridad de los formularios",
-                    "dados": "Dirección IP, fecha y hora de cada envío de matrícula, de mensaje, de ficha de voluntario o de solicitud de propuesta de empresa.",
+                    "dados": "Dirección IP, fecha y hora de cada envío de matrícula, de mensaje, de ficha de voluntario, de solicitud de propuesta de empresa o de registro de establecimiento.",
                     "finalidade": "Limitar los intentos repetidos y proteger los formularios contra robots y fraudes.",
                     "base": "Interés legítimo (art. 7, IX) y prevención del fraude."
                   },
@@ -831,7 +853,8 @@
                   "**Hostinger**, que aloja el sitio, los formularios y su base de datos.",
                   "**Resend**, que envía los correos (comprobantes, protocolos del chat, la confirmación de la ficha de voluntario, el boletín y los recordatorios y comunicados del control de asistencia). Si no está disponible, los correos de la matrícula, del chat y del voluntariado salen por el servidor del alojamiento; los recordatorios y comunicados del control de asistencia esperan a que Resend vuelva.",
                   "**Meta, por WhatsApp**, solo para quien autorizó recibir mensajes por ahí: el número y el texto de cada recordatorio o comunicado. Si la institución usa un intermediario para enviar el WhatsApp (Make o el servidor del WhatsApp del Palácio Virtual, mantenido por la filial), este recibe lo mismo, solo para el envío. Los alumnos solo reciben WhatsApp si su autorización está registrada en la plataforma de la escuela.",
-                  "**Vercel y Supabase**, que alojan el sistema interno de la filial (el Palácio Virtual), que publica las noticias, guarda la lista del boletín, recibe las fichas del registro de voluntarios y guarda las solicitudes de propuesta de empresas de la Campanha do Desengasgo.",
+                  "**Vercel y Supabase**, que alojan el sistema interno de la filial (el Palácio Virtual), que publica las noticias, guarda la lista del boletín, recibe las fichas del registro de voluntarios y guarda las solicitudes de propuesta de empresas y los registros de establecimientos de la Campanha do Desengasgo.",
+                  "**OpenStreetMap**, solo en la Campanha do Desengasgo: la dirección del establecimiento registrado (sin su nombre ni datos del responsable) se consulta en el servicio de localización de OpenStreetMap, para hallar el punto en el mapa. Quien toca “Abrir o mapa” en la página de la campaña obtiene las imágenes del mapa de los servidores de OpenStreetMap y el programa del mapa de unpkg.com, que reciben la dirección IP del navegador, como cualquier sitio visitado. Sin el toque, nada de esto se carga.",
                   "**Google y Meta**, por las herramientas de estadística y de marketing: sus cookies y el Píxel de Meta, solo con su permiso; Google Analytics sin cookies, en cada visita, como se describe arriba. Meta también recibe de nuestro servidor una copia de los eventos de marketing, con los datos descritos arriba (API de Conversiones). Google también entrega las fuentes del sitio (Google Fonts) y, para ello, recibe la dirección IP de quien abre la página, sin cookies.",
                   "**Google**, por el Google Workspace de la filial, como encargado: Drive y Hojas de cálculo guardan la copia en PDF de las fichas de voluntarios, las exportaciones diarias de la secretaría (sin CPF) y las copias de seguridad de la base de datos; el correo de la filial recibe los mensajes que usted nos envía y los avisos internos de los formularios.",
                   "**Autoridades públicas**, cuando la ley o una orden judicial lo exija."
@@ -847,7 +870,7 @@
             "titulo": "Transferencia fuera de Brasil",
             "blocos": [
               {
-                "p": "Algunos de estos proveedores guardan o procesan datos fuera de Brasil, como en Estados Unidos, Canadá y la Unión Europea (Google, incluido el Google Workspace de la filial, Meta, también en WhatsApp, Resend, Vercel, Supabase y, si se usa para WhatsApp, Make). Estas transferencias siguen el art. 33 de la LGPD y la reglamentación de la ANPD: se apoyan en las garantías contractuales que ofrecen los proveedores (en Google Workspace, las cláusulas contractuales tipo de Google y las medidas de seguridad del servicio) y, en el caso de las herramientas de estadística y de marketing, también en su consentimiento, dado en el aviso de cookies."
+                "p": "Algunos de estos proveedores guardan o procesan datos fuera de Brasil, como en Estados Unidos, Canadá y la Unión Europea (Google, incluido el Google Workspace de la filial, Meta, también en WhatsApp, Resend, Vercel, Supabase, OpenStreetMap en el mapa de la Campanha do Desengasgo y, si se usa para WhatsApp, Make). Estas transferencias siguen el art. 33 de la LGPD y la reglamentación de la ANPD: se apoyan en las garantías contractuales que ofrecen los proveedores (en Google Workspace, las cláusulas contractuales tipo de Google y las medidas de seguridad del servicio) y, en el caso de las herramientas de estadística y de marketing, también en su consentimiento, dado en el aviso de cookies."
               }
             ]
           },
@@ -875,6 +898,7 @@
                   "**Solicitud de documentos:** el registro de la solicitud, por el mismo plazo que el chat; los comprobantes, solo el tiempo necesario para analizar la solicitud y registrar la respuesta. Puede pedir la eliminación en cualquier momento.",
                   "**Boletín:** hasta que se dé de baja. Después, queda solo el registro de la baja, para no volver a suscribirle por error, que también se elimina si lo pide.",
                   "**Solicitud de propuesta de empresa:** mientras duren la conversación con la empresa y la campaña, hasta la rendición de cuentas final. La solicitud que no se convirtió en apoyo se elimina cuando la empresa lo pida; la que se convirtió en contrato sigue el plazo de conservación que la ley exige para contratos y documentos contables.",
+                  "**Registro de establecimiento (Campanha do Desengasgo):** mientras el establecimiento participe en la campaña y hasta la rendición de cuentas final. Sale del mapa, o se elimina junto con el conteo de lecturas, cuando el responsable lo pida.",
                   "**Registros de seguridad (IP):** junto con el envío al que se refieren; los límites de intentos del control de asistencia, de las páginas personales y del reenvío de las páginas a Meta guardan la IP (y, en el código del día del control de asistencia, un código generado a partir del CPF, que no permite leerlo) durante 2 días, y el registro de robots bloqueados en los formularios, durante 30 días.",
                   "**Control de asistencia de la sede, de voluntarios y directiva:** mientras dure el voluntariado y hasta 5 años después de su fin, para comprobar las horas donadas y la naturaleza voluntaria del servicio.",
                   "**Registro de voluntarios:** la ficha no aceptada o sin respuesta, 12 meses después del envío; la ficha aceptada, mientras dure el voluntariado y hasta 5 años después de su fin, como los registros del control de asistencia (sección [Voluntariado](#voluntariado)).",

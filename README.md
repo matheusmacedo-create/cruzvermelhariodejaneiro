@@ -138,6 +138,13 @@ regulamento ainda não saiu: nenhum cartaz é chamado de "oficial".
   só vai ao ar quando a administração apertar "Publicar a página no site" na tela da campanha.
 - **Fica para depois de a página estar no ar:** os links para ela em `/rcp-e-manobra-de-heimlich/`, em
   `/empresas-e-orgaos-publicos/` e nas campanhas da home (antes disso dariam 404).
+- **Cadastro de estabelecimentos, QR e mapa (04/12/2026, segunda rodada, NÃO publicada):** o dono do bar, restaurante
+  ou lanchonete se cadastra na própria `/desengasgo/`, recebe o comprovante de participação e o QR do cartaz dele, e
+  cada leitura do QR conta um acesso. Os endereços `/desengasgo/c/<código>` (QR) e `/desengasgo/p/<código>`
+  (comprovante) são redirecionados ao Palácio pelo `.htaccess` que ele grava na pasta: **estão impressos nos cartazes
+  e não mudam**. O mapa (OpenStreetMap) só carrega no toque. Quem marca as novidades entra na newsletter com a origem
+  `desengasgo`. Daqui, de novo, só a Política de Privacidade (mesma lista de publicação). O comprovante não atesta
+  cumprimento da lei, e o cartaz em PDF com o QR entra quando a arte existir.
 - Palácio: branch `claude/elegant-wozniak-cfvejq`, migração `20261204120000_cvrj_captacao_campanha.sql` (seis tabelas
   `captacao_*`). Detalhes em `ARQUITETURA.md` §7.41 e `docs/ECOSSISTEMA.md` de lá.
 
