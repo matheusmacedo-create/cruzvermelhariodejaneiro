@@ -117,6 +117,27 @@ as três telas do checkout (`noindex`) e a API; e `/verificar/`, escondida de pr
    o sitemap da escola.
 3. Publicar no Instagram/Facebook e na bio o atalho `cruzvermelhariodejaneiro.org/escola`.
 
+## Campanha do Desengasgo: o centro da campanha em `/desengasgo/` (04/12/2026, NÃO publicado)
+
+Pedido do Matheus: o centro da Campanha do Desengasgo, com a captação de empresas parceiras e a prestação de contas
+(quem apoia, quantas pessoas foram alcançadas, os próximos meses, até o fechamento). A campanha acompanha a Lei
+nº 15.556, de 27/11/2026, que obriga bares, restaurantes e lanchonetes a manter cartaz com as manobras de desobstrução
+das vias aéreas ([texto no Planalto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15556.htm)). O
+regulamento ainda não saiu: nenhum cartaz é chamado de "oficial".
+
+- **A página `/desengasgo/` não é deste repositório.** É gerada e gravada pelo Palácio Virtual (tela "Campanha do
+  Desengasgo", só para a administração), a partir do que a equipe lança lá: apoiadores, entregas, cronograma, uso do
+  dinheiro, metas e fechamento. Não escreva nessa pasta daqui. Ela só existe no ar depois da primeira publicação pela
+  tela; daí em diante, cada lançamento regera a página. O Palácio também a põe no `sitemap.xml`.
+- **Sem pagamento na página.** A empresa deixa o contato num formulário (pedido de proposta) e a equipe fecha por
+  contrato. O formulário manda para `/api/publico/campanha/proposta` do Palácio.
+- **Daqui, nesta entrega:** só a Política de Privacidade (PT/EN/ES, revisão 04/12/2026), que passou a descrever o pedido
+  de proposta. Lista: `scripts/publicacao-desengasgo-privacidade.txt` (antes ou junto da primeira publicação da página).
+- **Fica para depois de a página estar no ar:** os links para ela em `/rcp-e-manobra-de-heimlich/`, em
+  `/empresas-e-orgaos-publicos/` e nas campanhas da home (antes disso dariam 404).
+- Palácio: branch `claude/elegant-wozniak-cfvejq`, migração `20261204120000_cvrj_captacao_campanha.sql` (seis tabelas
+  `captacao_*`). Detalhes em `ARQUITETURA.md` §7.41 e `docs/ECOSSISTEMA.md` de lá.
+
 ## Novidades da filial no cadastro de voluntário e convite da newsletter em janela (publicado em 02/12/2026)
 
 Pedido do Matheus: mandar a newsletter também aos voluntários e criar um pop-up para as pessoas se cadastrarem. Decisões
