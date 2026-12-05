@@ -58,6 +58,7 @@ from pathlib import Path
 import chat_widget
 import minificar_css
 from sincronizar_catalogo import FORA_DO_DOMINIO
+from sincronizar_turmas import aulas_texto
 
 RAIZ = Path(__file__).resolve().parent.parent
 HOME = RAIZ / "site" / "index.html"
@@ -121,7 +122,7 @@ GARANTIA_7_DIAS = ("Você pode desistir em até 7 dias corridos, contados do pag
 # Ordem dos cards depois dos cursos com turma aberta (3.0). Curso novo fora da lista entra no fim, com aviso.
 ORDEM_EXIBICAO = ["primeiros-socorros-basico", "suporte-basico-de-vida", "primeiros-socorros-lei-lucas",
                   "puncao-venosa", "curativos-e-tratamento-de-feridas", "bombeiro-civil", "cuidador-de-idosos"]
-NOME_CURTO = {"primeiros-socorros-lei-lucas": "Primeiros Socorros Lei Lucas", "cuidador-de-idosos": "Cuidador de Idosos"}
+NOME_CURTO = {"primeiros-socorros-lei-lucas": "Primeiros Socorros Lei Lucas", "cuidador-de-idosos": "Complementação Cuidador de Idosos"}
 # Descrição curta de cada curso, literal da escola (spec 1.5): linha sob o título do card e linha de apoio da ficha.
 BENEFICIO = {
     "primeiros-socorros-basico": "(+Lei Lucas)",
@@ -131,7 +132,8 @@ BENEFICIO = {
     # Sem o "(MATRÍCULA GRÁTIS EM NOVEMBRO)" da escola: aqui a promoção é o cupom CURATIVOS (api/lib/cupons.php).
     "curativos-e-tratamento-de-feridas": "Capacitação teórico-prática em avaliação, limpeza e curativos para o cuidado seguro de feridas.",
     "bombeiro-civil": "Formação para atuação em prevenção e combate a incêndios. (VALOR DE HOMOLOGAÇÃO A PARTE)",
-    "cuidador-de-idosos": "Cuidados, segurança e bem-estar no atendimento ao idoso.",
+    # 05/12/2026: a escola trocou o curso de 160 horas pela Complementação, de 100 horas, só para quem já tem certificado.
+    "cuidador-de-idosos": "Exclusivo para cuidadores com certificado de carga horária inferior a 160 horas.",
 }
 # Cursos com homologação paga à parte. Decisão 12 do dono: o total sai com "(sem a homologação)" e a observação literal
 # da escola, "Homologação somente no final do curso, valor a consultar, a cargo do aluno.", vai no Investimento e no fim
@@ -211,13 +213,18 @@ COPY_CURSO = {
         "objecao": None,
     },
     "cuidador-de-idosos": {
-        "titulo": "Cuidador de Idosos: aprenda a cuidar com segurança, na Cruz Vermelha",
-        "promessa": "Em 160 horas presenciais, você aprende higiene, alimentação, mobilização, prevenção de acidentes e noções de primeiros socorros no cuidado da pessoa idosa.",
-        "objecao": ("Que certificado eu recebo? Ele é reconhecido pelo MEC?",
-                    "Quem conclui recebe o certificado de curso livre emitido pela escola, a O-CVB Filial Rio de Janeiro Ensino Ltda, com o nome do "
-                    "curso e a carga horária de 160 horas. Ele não é reconhecido pelo MEC, e nenhum curso livre é: o MEC regula a "
-                    "educação formal, como ensino técnico, graduação e pós. É um diferencial valorizado no currículo, mas não substitui "
-                    "habilitação profissional regulamentada."),
+        # 05/12/2026: a escola trocou o curso de 160 horas pela Complementação (100 horas, só para quem já tem certificado
+        # de cuidador com menos de 160 horas). Frases tiradas da página do curso na escola.
+        "titulo": "Complementação Cuidador de Idosos: 100 horas para quem já tem certificado",
+        "promessa": ("Para o cuidador de idosos que já tem certificado com menos de 160 horas: em 100 horas presenciais, você "
+                     "complementa a carga horária e atualiza o currículo, com higiene, alimentação, mobilização, prevenção de "
+                     "acidentes e noções de primeiros socorros no cuidado da pessoa idosa."),
+        "objecao": ("Posso me matricular sem certificado de cuidador?",
+                    "Não. O curso é exclusivo para cuidadores de idosos que já têm certificado com carga horária inferior a 160 "
+                    "horas: as 100 horas da complementação, somadas às do seu certificado, precisam chegar a 160. Quem conclui "
+                    "recebe o certificado de curso livre emitido pela escola, a O-CVB Filial Rio de Janeiro Ensino Ltda, com o nome "
+                    "do curso e a carga horária de 100 horas. Ele não é reconhecido pelo MEC, e nenhum curso livre é: o MEC regula "
+                    "a educação formal, como ensino técnico, graduação e pós."),
     },
 }
 # Depoimentos (3.2.9): só entram com 2 ou mais, cada um com nome abreviado, curso, texto e autorização registrada (D8).
@@ -1861,6 +1868,12 @@ class Turma:
     fim: datetime
     inscricoes_ate: datetime
     lotada: bool
+    encontros: list | None = None
+
+    @property
+    def aulas(self) -> str:
+        """"13 encontros, às sextas-feiras, de 15/01 a 09/04/2027" na turma com mais de um encontro; senão, vazio."""
+        return aulas_texto(self.encontros) or ""
 
     @property
     def dia_semana(self) -> str:
@@ -1900,7 +1913,7 @@ def ler_oferta() -> dict:
     for t in dados.get("turmas") or []:
         try:
             turma = Turma(str(t["id_escola"]), datetime.fromisoformat(t["inicio"]), datetime.fromisoformat(t["fim"]),
-                          datetime.fromisoformat(t["inscricoes_ate"]), t.get("lotada") is True)
+                          datetime.fromisoformat(t["inscricoes_ate"]), t.get("lotada") is True, t.get("encontros"))
             curso = str(t["curso"])
         except (KeyError, ValueError, TypeError) as erro:
             raise SystemExit(f"turma inválida no oferta.json: {t!r} ({erro})")
@@ -2349,6 +2362,10 @@ def main() -> int:
         return (f'<a class="{classe}" href="#chat" data-abrir-chat data-assunto="matricula" data-curso="{s}" data-local="sem_turma">'
                 'Saber a próxima turma</a>')
 
+    def aulas_linha(t: Turma) -> str:
+        """Linha a mais na turma com mais de um encontro: quantos são, em que dia da semana e até quando."""
+        return f'\n                <p class="v-cartao-local">{esc(t.aulas[0].upper() + t.aulas[1:])}</p>' if t.aulas else ""
+
     def cartao_aberta(s: str) -> str:
         t = turmas[s][0]
         return f'''
@@ -2357,7 +2374,7 @@ def main() -> int:
               {t.bloco_data()}
               <div>
                 <p class="v-cartao-dia">Início em {esc(t.data_longa)}</p>
-                <p class="v-cartao-hora"><span>{esc(t.horario)}</span><span class="v-dias" data-turma-de="{s}"></span></p>
+                <p class="v-cartao-hora"><span>{esc(t.horario)}</span><span class="v-dias" data-turma-de="{s}"></span></p>{aulas_linha(t)}
               </div>
             </div>
             <hr class="v-destaque-linha">
@@ -2449,7 +2466,7 @@ def main() -> int:
                 {t.bloco_data()}
                 <div>
                   <p class="v-cartao-dia">Início em {esc(t.data_longa)}</p>
-                  <p class="v-cartao-hora">{esc(t.horario)} · {local_junto(LOCAL_TURMA)}</p>
+                  <p class="v-cartao-hora">{esc(t.horario)} · {local_junto(LOCAL_TURMA)}</p>{aulas_linha(t)}
                 </div>
                 {inscrever(s, "detalhes_fim", "v-btn v-btn-vermelho")}
               </div>''' for t in turmas[s][:1])

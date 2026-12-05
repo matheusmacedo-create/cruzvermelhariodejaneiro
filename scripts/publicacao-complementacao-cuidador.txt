@@ -1,0 +1,148 @@
+# Complementação Cuidador de Idosos no catálogo, com turma em 15/01/2027 (05/12/2026, pedido do Matheus).
+# A escola trocou "Cuidador de Idosos (Curso Livre)", de 160 horas, por "Complementação Cuidador de Idosos (Curso Livre)":
+# 100 horas, R$ 900 + R$ 99, só para quem já tem certificado de cuidador com menos de 160 horas, 13 encontros às sextas,
+# de 15/01 a 09/04/2027. O slug continua cuidador-de-idosos (decisão do Matheus). O que muda no ar:
+#  - cursos.json e oferta.json: o curso novo e a turma (com "encontros"); o servidor passa a cobrar R$ 900 + R$ 99;
+#  - compra.php e email.php: o requisito do certificado no texto do aceite e "13 encontros, às sextas-feiras, de 15/01 a
+#    09/04/2027" nos rótulos da turma e nas condições da compra;
+#  - checkout.js, matrícula e checkout: o mesmo no navegador; chat.js com o curso novo;
+#  - home: o banner de 15/01 leva ao checkout (antes, à página da Escola);
+#  - cursos em inglês e espanhol: nome, carga e preço novos;
+#  - as outras páginas só mudam a versão do chat.js (e, as que não eram regeradas desde 02/12, levam o que já está na
+#    main: a tag do convite da newsletter, o texto do CBFI já resolvido e o rodapé atual).
+# Os guias, o FAQ da home e as páginas institucionais NÃO mudaram (decisão do Matheus: a troca pode não ser definitiva).
+# NÃO PUBLICADO: falta o OK do Matheus. Antes de publicar: --copiar-do-ar e conferir que o ar está igual ao commit
+# anterior (dc1ef9d, a publicação dos banners de janeiro).
+# Publicar: scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-complementacao-cuidador.txt)
+# 1) o catálogo, a oferta e o servidor, antes das páginas que vendem a turma
+site/matricula-cursos-presenciais/cursos.json
+site/matricula-cursos-presenciais/oferta.json
+site/idiomas.json
+site/matricula-cursos-presenciais/api/lib/compra.php
+site/matricula-cursos-presenciais/api/lib/email.php
+# 2) os scripts das páginas
+site/matricula-cursos-presenciais/static/checkout.js
+site/chat/chat.js
+# 3) a matrícula e o checkout
+site/matricula-cursos-presenciais/checkout/index.html
+site/matricula-cursos-presenciais/comparecimento/index.html
+site/matricula-cursos-presenciais/conferir/index.html
+site/matricula-cursos-presenciais/horarios/index.html
+site/matricula-cursos-presenciais/index.html
+site/matricula-cursos-presenciais/pagar-matricula/index.html
+site/matricula-cursos-presenciais/parabens/index.html
+site/matricula-cursos-presenciais/pendente/index.html
+# 4) a home (o banner) e as outras páginas
+site/index.html
+site/404.html
+site/acidentes-em-casa/index.html
+site/base-legal/index.html
+site/bazar/index.html
+site/bio/index.html
+site/brigada-de-incendio/index.html
+site/campanha-agasalho.html
+site/cartaz-da-cruz-vermelha/index.html
+site/cbfi/index.html
+site/checklist-dengue/index.html
+site/como-produzimos-nosso-conteudo/index.html
+site/como-ser-socorrista/index.html
+site/cookies/index.html
+site/cuidador-de-idosos/index.html
+site/curso-de-baba/index.html
+site/curso-de-bombeiro-civil/index.html
+site/curso-de-cuidador-de-idosos/index.html
+site/curso-de-primeiros-socorros/index.html
+site/cursos-gratuitos/index.html
+site/dia-das-criancas/index.html
+site/direito-internacional-humanitario/index.html
+site/doacao-indisponivel.html
+site/doacao.html
+site/doe/index.html
+site/doe/obrigado/index.html
+site/el-nino/index.html
+site/emblema/index.html
+site/empresas-e-orgaos-publicos/index.html
+site/en/404.html
+site/en/archive/index.html
+site/en/cookies/index.html
+site/en/courses/index.html
+site/en/donate/index.html
+site/en/faq/index.html
+site/en/history/index.html
+site/en/how-we-produce-our-content/index.html
+site/en/index.html
+site/en/international-humanitarian-law/index.html
+site/en/news/7-september-parade-registration-of-branch-volunteers/index.html
+site/en/news/alcoholics-anonymous-sign-language-meeting-in-leblon-marks-79-years/index.html
+site/en/news/basic-first-aid-course-what-to-do-in-the-first-minutes/index.html
+site/en/news/basic-life-support-bls-course-what-it-is-and-who-it-is-for/index.html
+site/en/news/branch-welcomes-the-rio-de-janeiro-state-civil-firefighters-association/index.html
+site/en/news/caps-and-capsi-public-mental-health-services-in-mare-alemao-and-penha/index.html
+site/en/news/carer-for-older-people-course-what-carers-do-and-how-to-train/index.html
+site/en/news/choco-ifrc-emergency-appeal-supports-the-colombian-red-cross/index.html
+site/en/news/civil-firefighter-course-what-the-job-involves-and-how-to-qualify-in-rio/index.html
+site/en/news/deam-digital-rj-how-to-report-domestic-violence-online/index.html
+site/en/news/fire-brigade-helicopter-on-the-beach-what-to-do-and-what-to-avoid/index.html
+site/en/news/geneva-conventions-what-they-are-and-what-they-protect/index.html
+site/en/news/health-in-schools-quiz-on-vaping-hpv-and-condoms-in-rio/index.html
+site/en/news/henry-dunant-who-was-the-founder-of-the-red-cross/index.html
+site/en/news/icrc-what-is-the-international-committee-of-the-red-cross/index.html
+site/en/news/index.html
+site/en/news/knowledge-saves-lives-too-the-branch-takes-its-courses-to-the-public/index.html
+site/en/news/lucas-law-what-it-requires-of-brazilian-schools-and-how-to-train-staff/index.html
+site/en/news/peripheral-iv-cannulation-course-who-it-is-for-and-what-you-learn/index.html
+site/en/news/tim-maia-cycle-path-closed-on-2-september-due-to-heavy-surf/index.html
+site/en/news/yellow-september-and-suicide-prevention/index.html
+site/en/our-team/index.html
+site/en/privacy/index.html
+site/en/refunds/index.html
+site/en/terms/index.html
+site/en/who-founded-the-red-cross/index.html
+site/en/winter-clothing-drive/index.html
+site/equipe.html
+site/es/404.html
+site/es/acervo/index.html
+site/es/como-producimos-nuestro-contenido/index.html
+site/es/cookies/index.html
+site/es/cursos/index.html
+site/es/derecho-internacional-humanitario/index.html
+site/es/donar/index.html
+site/es/index.html
+site/es/nuestro-equipo/index.html
+site/es/preguntas-frecuentes/index.html
+site/es/privacidad/index.html
+site/es/reembolsos/index.html
+site/es/terminos/index.html
+site/escola-presencial/lei-lucas/index.html
+site/febre-em-crianca/index.html
+site/gestao/index.html
+site/guia-do-bombeiro-civil/index.html
+site/guia-do-verao-no-rio/index.html
+site/guia-dos-cursos/index.html
+site/historia/index.html
+site/intoxicacao-alimentar/index.html
+site/kit-de-emergencia/index.html
+site/kit-de-primeiros-socorros/index.html
+site/lei-lucas-para-escolas/index.html
+site/manual-de-identidade/index.html
+site/mochila-de-emergencia/index.html
+site/movimento-internacional/index.html
+site/onde-buscar-ajuda/index.html
+site/plano-de-contingencia/index.html
+site/plano-familiar-de-emergencia/index.html
+site/pressao-alta-e-pressao-baixa/index.html
+site/principios-fundamentais/index.html
+site/privacidade/index.html
+site/profissao-cuidador-de-idosos/index.html
+site/projetocores/index.html
+site/quando-ligar-192/index.html
+site/queimaduras/index.html
+site/quem-somos/index.html
+site/rcp-e-manobra-de-heimlich/index.html
+site/reembolso/index.html
+site/termos/index.html
+site/verao-seguro/index.html
+site/verificar/index.html
+site/voluntariado/cadastro/index.html
+site/voluntariado/index.html
+# 5) depois de publicar: python3 scripts/gerar_sitemaps.py e publicar os sitemaps que mudarem

@@ -77,24 +77,24 @@
     {
       "slug": "cuidador-de-idosos",
       "uuid": "2bf8d91d-ad41-4232-903f-ca4895b611f3",
-      "nome": "Cuidador de Idosos (Curso Livre)",
-      "url_escola": "https://escola.cursoscruzvermelha.org/cursos/cuidador-de-idosos-curso-livre",
-      "descricao": "Cuidados, segurança e bem-estar no atendimento ao idoso.",
+      "nome": "Complementação Cuidador de Idosos (Curso Livre)",
+      "url_escola": "https://escola.cursoscruzvermelha.org/cursos/complementacao-cuidador-de-idosos-curso-livre",
+      "descricao": "Exclusivo para Cuidadores com certificado de carga horária inferior a 160h. Cuidados, segurança e bem-estar no atendimento ao idoso.",
       "sobre": [
-        "O Curso de Cuidador de Idosos da Cruz Vermelha forma profissionais capacitados para prestar assistência à pessoa idosa com segurança, responsabilidade, empatia e respeito, promovendo qualidade de vida e bem-estar em diferentes contextos de cuidado.",
+        "O Curso Complementação para Cuidador de Idosos 100h da Cruz Vermelha forma profissionais capacitados para prestar assistência à pessoa idosa com segurança, responsabilidade, empatia e respeito, promovendo qualidade de vida e bem-estar em diferentes contextos de cuidado.",
         "Durante a formação, o aluno desenvolve conhecimentos teóricos e práticos sobre higiene, alimentação, administração da rotina de cuidados, prevenção de acidentes, técnicas de mobilização, noções de primeiros socorros, além de compreender os aspectos físicos, emocionais e sociais do processo de envelhecimento, proporcionando um atendimento mais humanizado.",
         "Após a conclusão, o profissional poderá atuar em residências, instituições de longa permanência para idosos (ILPIs), clínicas, hospitais, centros de convivência, serviços de atendimento domiciliar e demais ambientes voltados ao cuidado e à assistência da pessoa idosa."
       ],
       "observacoes": [],
-      "carga_horaria": "160 horas",
+      "carga_horaria": "100 horas",
       "escolaridade": "Ensino Fundamental",
-      "valor_curso_centavos": 95000,
+      "valor_curso_centavos": 90000,
       "valor_matricula_escola_centavos": 9900,
-      "total_escola_centavos": 104900,
+      "total_escola_centavos": 99900,
       "faq": [
         {
           "pergunta": "Quem pode fazer esse curso?",
-          "resposta": "Qualquer pessoa interessada em atuar no cuidado de pessoas idosas, seja profissionalmente ou para cuidar de familiares."
+          "resposta": "Cuidadores de idosos com certificado de carga horária inferior a 160h que necessitam atualizar curriculo e complementar carga horária exigida."
         },
         {
           "pergunta": "O cuidador de idosos pode trabalhar no exterior?",
@@ -111,10 +111,15 @@
         {
           "pergunta": "Existe mercado para cuidadores de idosos?",
           "resposta": "Sim. Com o aumento da população idosa, a demanda por profissionais qualificados cresce continuamente, tornando essa uma área com excelentes oportunidades."
+        },
+        {
+          "pergunta": "Posso me matricular sem Certificado de Cuidador?",
+          "resposta": "Não, pessoas sem comprovação de carga horária que somada as 100h de complementação não atinja 160h, não podem se matricular, o ideal é fazerem o curso completo de 160h."
         }
       ],
       "imagem": "cuidador-de-idosos",
-      "imagem_url": "https://wrckokgdtiwvxapqzkki.supabase.co/storage/v1/object/public/cursos/curso-1784787106167-5e8e5cf0d864.webp"
+      "imagem_url": "https://wrckokgdtiwvxapqzkki.supabase.co/storage/v1/object/public/cursos/curso-1784787106167-5e8e5cf0d864.webp",
+      "requisito_aceite": ", e já tenho certificado de cuidador de idosos com carga horária inferior a 160 horas"
     },
     {
       "slug": "curativos-e-tratamento-de-feridas",
@@ -131,8 +136,8 @@
       "carga_horaria": "8 horas",
       "escolaridade": "Ensino Médio",
       "valor_curso_centavos": 15000,
-      "valor_matricula_escola_centavos": 0,
-      "total_escola_centavos": 15000,
+      "valor_matricula_escola_centavos": 9900,
+      "total_escola_centavos": 24900,
       "faq": [
         {
           "pergunta": "Para quem é indicado o curso?",
@@ -195,8 +200,8 @@
       "carga_horaria": "8 horas",
       "escolaridade": "Ensino Fundamental",
       "valor_curso_centavos": 15000,
-      "valor_matricula_escola_centavos": 0,
-      "total_escola_centavos": 15000,
+      "valor_matricula_escola_centavos": 9900,
+      "total_escola_centavos": 24900,
       "faq": [
         {
           "pergunta": "Preciso ser da área da saúde?",

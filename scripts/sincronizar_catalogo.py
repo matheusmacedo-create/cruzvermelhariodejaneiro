@@ -21,6 +21,9 @@ Regra do projeto: só existem aqui os cursos que a escola publica. Curso que sai
 da escola sai daqui na próxima sincronização. E nem todo curso da escola entra: os de FORA_DO_DOMINIO
 ficam só na plataforma da escola, e a sincronização não os traz de volta.
 
+Curso que a escola renomeia continua aqui com o slug de sempre (SLUGS_FIXOS, pelo id do curso na escola), e o requisito
+que o aluno confirma no aceite do checkout sai de REQUISITOS_ACEITE (05/12/2026, Complementação Cuidador de Idosos).
+
 Uso:  python3 scripts/sincronizar_catalogo.py
 Sem dependências além da biblioteca padrão.
 """
@@ -43,6 +46,22 @@ SAIDA = RAIZ / "site" / "matricula-cursos-presenciais" / "cursos.json"
 FORA_DO_DOMINIO = {
     "micropigmentacao-labial": ("procedimento estético, sem relação com a missão humanitária da filial; decisão do "
                                 "Matheus de 19/10/2026, na segunda recusa do Google Ad Grants"),
+}
+
+# Curso que a escola renomeou e que aqui continua com o slug de sempre. Id do curso na escola (uuid) -> slug do site.
+# O slug está nos links ?curso= dos guias e das campanhas, nas fotos em img/, no oferta.json e nas inscrições já gravadas
+# no banco: trocar de slug quebraria tudo isso. Em 05/12/2026 a escola trocou "Cuidador de Idosos (Curso Livre)", de 160
+# horas, por "Complementação Cuidador de Idosos (Curso Livre)", de 100 horas, com o mesmo id; decisão do Matheus: manter
+# o slug cuidador-de-idosos (a troca pode não ser definitiva).
+SLUGS_FIXOS = {
+    "2bf8d91d-ad41-4232-903f-ca4895b611f3": "cuidador-de-idosos",
+}
+
+# Requisito que o aluno confirma no aceite do checkout, além da escolaridade (campo requisito_aceite do cursos.json, que
+# o checkout.js e o mcp_aceite_texto juntam a "Tenho a escolaridade mínima do curso (...)"). Só vale enquanto o nome do
+# curso na escola tiver a palavra da segunda posição: se a escola voltar ao curso completo, o requisito sai sozinho.
+REQUISITOS_ACEITE = {
+    "cuidador-de-idosos": ("Complementação", ", e já tenho certificado de cuidador de idosos com carga horária inferior a 160 horas"),
 }
 
 GRUPOS = [
@@ -162,6 +181,8 @@ def extrair_curso(caminho: str, nome_catalogo: str) -> dict:
     descricao = " ".join(f for f in frases if not re.match(r"inclui\b", f, re.I))
     if len(descricao) < 30:
         descricao = ""
+    # Frases que a escola cola sem espaço ("... inferior a 160h.Cuidados, segurança ...").
+    descricao = re.sub(r"(?<=[a-zà-ú0-9])([.!?])(?=[A-ZÀ-Ú])", r"\1 ", descricao)
 
     sobre = bloco_entre(linhas, "Sobre o curso", ["Turmas abertas", "Dúvidas frequentes", "Investimento"])
     # Subtítulo da seção (11/2026) e a condição promocional da escola não são texto do curso.
@@ -196,7 +217,7 @@ def extrair_curso(caminho: str, nome_catalogo: str) -> dict:
                 return centavos(l) if "R$" in l else (centavos(investimento[i + 1]) if i + 1 < len(investimento) else None)
         return None
 
-    slug = slugificar(nome)
+    slug = SLUGS_FIXOS.get(uuid) or slugificar(nome)
     return {
         "slug": slug,
         "uuid": uuid,
@@ -257,6 +278,10 @@ def main() -> int:
         if c["slug"] in FORA_DO_DOMINIO:
             print(f"  fora do domínio da filial: {c['nome']} [{c['slug']}] ({FORA_DO_DOMINIO[c['slug']]})")
     cursos = [c for c in cursos if c["slug"] not in FORA_DO_DOMINIO]
+    for c in cursos:
+        palavra, requisito = REQUISITOS_ACEITE.get(c["slug"], ("", ""))
+        if requisito and palavra in c["nome"]:
+            c["requisito_aceite"] = requisito
     cursos.sort(key=lambda c: c["nome"].lower())
 
     # Grupos: os slugs listados primeiro; o resto cai em "Outros cursos".

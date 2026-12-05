@@ -12,12 +12,16 @@ A página pública de cada curso na escola (`url_escola` no `cursos.json`), seç
 - **id da turma**: o link `/inscrever/<id>`. É o `turma_id` que a matrícula manda à escola depois do pagamento
   (`matricula_rapida_v2`), então a turma vendida aqui é a mesma da escola.
 - **início e fim**: "Início em 12 de novembro de 2026" e "09:00 - 17:00", no horário de Brasília.
+- **encontros** (05/12/2026): a turma com mais de um dia de aula traz a lista "Aulas: 15/01 09:00 – 17:00, 22/01 …".
+  Os dias vão em `"encontros"` (AAAA-MM-DD, o ano vira quando o mês volta), e a página, o checkout e as condições da
+  compra dizem "13 encontros, às sextas-feiras, de 15/01 a 09/04/2027" (`aulas_texto` no script e `mcp_turma_aulas` em
+  `api/lib/compra.php`, o mesmo texto). `inicio` e `fim` continuam sendo o primeiro dia. Turma de um dia não tem o campo.
 - **prazo de inscrição** (`inscricoes_ate`): a escola não publica. Vale a regra das turmas cadastradas à mão até
   aqui, a véspera do início às 23:59:59.
 
 Regras do script:
 - turma nova entra aberta;
-- turma que mudou de data ou horário é atualizada;
+- turma que mudou de data, de horário ou de dias de aula é atualizada;
 - turma futura que sumiu da escola ganha `"lotada": true` (a venda dela fecha), mas não é apagada, porque pode ter
   aluno pago;
 - turma que já começou fica como está;

@@ -87,6 +87,7 @@ function mcp_oferta(): array
             'curso' => $t['curso'], 'id_escola' => $t['id_escola'], 'inicio' => (string) $t['inicio'],
             'fim' => mcp_iso_ts($t['fim'] ?? null) !== null ? (string) $t['fim'] : null,
             'inscricoes_ate' => (string) $t['inscricoes_ate'], 'lotada' => ($t['lotada'] ?? false) === true,
+            'encontros' => mcp_turma_encontros($t['encontros'] ?? null),
         ];
     }
     $semTurma = [];
@@ -101,6 +102,42 @@ function mcp_oferta(): array
         $semTurma[$slug] = ['max_fila' => max(0, $max)];
     }
     return $cache[$marca] = ['parcelado_no_ar' => ($dados['parcelado_no_ar'] ?? false) === true, 'turmas' => $turmas, 'sem_turma' => $semTurma];
+}
+
+/**
+ * Os dias de aula de uma turma com mais de um encontro (oferta.json: "encontros", que o sincronizar_turmas.py lê da
+ * escola), em AAAA-MM-DD. Turma de um dia só, campo ausente ou com algo que não é data: lista vazia.
+ */
+function mcp_turma_encontros(mixed $valor): array
+{
+    if (!is_array($valor) || count($valor) < 2 || count($valor) > 120) {
+        return [];
+    }
+    foreach ($valor as $dia) {
+        if (!is_string($dia) || !preg_match('/^(\d{4})-(\d{2})-(\d{2})$/', $dia, $m) || !checkdate((int) $m[2], (int) $m[3], (int) $m[1])) {
+            return [];
+        }
+    }
+    return array_values($valor);
+}
+
+/**
+ * "13 encontros, às sextas-feiras, de 15/01 a 09/04/2027" de uma turma com mais de um encontro (05/12/2026, a
+ * Complementação Cuidador de Idosos); sem o dia da semana quando as aulas caem em dias diferentes. Turma de um dia: null.
+ * O mesmo texto de aulas_texto (scripts/gerar_checkout.py).
+ */
+function mcp_turma_aulas(mixed $encontros): ?string
+{
+    $dias = mcp_turma_encontros($encontros);
+    if ($dias === []) {
+        return null;
+    }
+    $datas = array_map(static fn (string $d): DateTimeImmutable => new DateTimeImmutable($d), $dias);
+    $semana = array_values(array_unique(array_map(static fn (DateTimeImmutable $d): int => (int) $d->format('w'), $datas)));
+    $nomes = ['aos domingos', 'às segundas-feiras', 'às terças-feiras', 'às quartas-feiras', 'às quintas-feiras', 'às sextas-feiras', 'aos sábados'];
+    $ultimo = $datas[count($datas) - 1];
+    return count($datas) . ' encontros, ' . (count($semana) === 1 ? $nomes[$semana[0]] . ', ' : '')
+        . 'de ' . $datas[0]->format('d/m') . ' a ' . $ultimo->format('d/m/Y');
 }
 
 /** "terça, 20/10" de um instante, em Brasília. */
@@ -128,7 +165,7 @@ function mcp_turma_rotulos(array $turma, ?int $agora = null): array
     return [
         'id_escola' => $turma['id_escola'], 'inicio' => $turma['inicio'], 'fim' => $turma['fim'] ?? null,
         'inscricoes_ate' => $turma['inscricoes_ate'], 'lotada' => (bool) ($turma['lotada'] ?? false),
-        'horario' => $horario,
+        'horario' => $horario, 'aulas' => mcp_turma_aulas($turma['encontros'] ?? null),
         'data_longa' => (int) $ini->format('j') . ' de ' . MCP_COMPRA_MESES[(int) $ini->format('n')] . ' de ' . $ini->format('Y'),
         'data' => $ini->format('d/m/Y'), 'dia' => $ini->format('d/m'),
         'bloco_dia' => $ini->format('d'), 'bloco_mes' => MCP_COMPRA_MESES[(int) $ini->format('n')],
@@ -487,6 +524,8 @@ function mcp_aceite_texto(array $curso, string $plano, bool $semTurma): string
         $requisito = is_string($curso['requisito_aceite'] ?? null) ? trim($curso['requisito_aceite']) : '';
         return $base . $requisito . '. Sei que o curso ainda não tem turma: entro na primeira que tiver vaga, por ordem de pagamento, e recebo a data por e-mail.';
     }
+    // Requisito do curso (05/12/2026): vale em todo plano, e não só na compra sem turma. Curso sem requisito: texto igual.
+    $base .= is_string($curso['requisito_aceite'] ?? null) ? trim($curso['requisito_aceite']) : '';
     if ($plano === 'taxa_e_matricula') {
         return $base . '.';
     }

@@ -464,7 +464,7 @@
     function fichaDoCurso(c, turma) {
       texto('#ck-r-curso', c ? c.nome : 'Escolha o curso');
       // Spec 1.12: "{carga} · {escolaridade} · Início em 21 de outubro de 2026 · 09:00 - 17:00" ou "… · Turmas em breve".
-      texto('#ck-r-meta', c ? [c.carga_horaria, c.escolaridade, turma ? 'Início em ' + turma.data_longa + (turma.horario ? ' · ' + turma.horario : '') : 'Turmas em breve'].filter(Boolean).join(' · ')
+      texto('#ck-r-meta', c ? [c.carga_horaria, c.escolaridade, turma ? 'Início em ' + turma.data_longa + (turma.horario ? ' · ' + turma.horario : '') + (turma.aulas ? ' · ' + turma.aulas : '') : 'Turmas em breve'].filter(Boolean).join(' · ')
         : '7 cursos presenciais no Centro do Rio');
       var meta = mostrar('#ck-curso-meta', !!c);
       if (meta && c) { texto('#ck-m-carga', c.carga_horaria || ''); texto('#ck-m-escolaridade', c.escolaridade ? 'Escolaridade mínima: ' + c.escolaridade.replace(/^Ensino /, '') : ''); }
@@ -501,7 +501,7 @@
           + ' "Tudo" é a taxa de inscrição, a matrícula, os juros do parcelamento e os opcionais.'
           + ' No PIX, a devolução feita mais de 90 dias depois do pagamento é uma transferência para uma conta no seu nome. ' + desistencia;
       }
-      var naTurma = turma ? 'na turma de ' + turma.data + (turma.horario ? ', das ' + turma.horario.replace(' - ', ' às ') : '') : 'na turma escolhida';
+      var naTurma = turma ? 'na turma de ' + turma.data + (turma.horario ? ', das ' + turma.horario.replace(' - ', ' às ') : '') + (turma.aulas ? ' (' + turma.aulas + ')' : '') : 'na turma escolhida';
       return 'Inclui: aulas presenciais' + carga + ' ' + naTurma + ', na Praça da Cruz Vermelha, 10, e o certificado para quem cumprir os requisitos do curso.' + homologacao
         + ' A turma precisa de um número mínimo de alunos; se não for formada ou for adiada, você escolhe outra data ou recebe tudo de volta. ' + desistencia;
     }
@@ -522,6 +522,8 @@
     function aceiteTexto(c, completo, semTurma) {
       var base = 'Tenho a escolaridade mínima do curso' + (c && c.escolaridade ? ' (' + c.escolaridade + ')' : '');
       if (completo && semTurma) return base + (c && c.requisito_aceite ? c.requisito_aceite : '') + '. Sei que o curso ainda não tem turma: entro na primeira que tiver vaga, por ordem de pagamento, e recebo a data por e-mail.';
+      // Requisito do curso (05/12/2026): vale em todo plano, igual ao mcp_aceite_texto do servidor.
+      base += c && c.requisito_aceite ? c.requisito_aceite : '';
       if (completo) return base + '.';
       return base + '. Sei que a participação nas aulas é liberada só com a matrícula paga, além da taxa de inscrição.';
     }

@@ -1222,15 +1222,25 @@ verificar('checkout: trava de vocabulário da spec 6.1 e sem WhatsApp (checkout.
 verificar('checkout e gerador sem COM_TURMA (E5)', [str_contains($checkoutJs, 'COM_TURMA'), str_contains($gerador, 'COM_TURMA'),
     str_contains((string) file_get_contents($raiz . '/scripts/gerar_checkout.py'), 'COM_TURMA')], [false, false, false]);
 // oferta.json (spec 2.5 e 6.1): JSON válido, cada turma com os 6 campos, datas ISO com fuso e inscricoes_ate antes do início.
+// A turma com mais de um encontro leva também "encontros" (05/12/2026): os dias de aula, em ordem, a começar pelo do início.
 $ofertaArquivo = json_decode((string) file_get_contents("$pastaMatricula/oferta.json"), true);
 $turmasOk = is_array($ofertaArquivo) && is_array($ofertaArquivo['turmas'] ?? null) && is_bool($ofertaArquivo['parcelado_no_ar'] ?? null);
 foreach (is_array($ofertaArquivo['turmas'] ?? null) ? $ofertaArquivo['turmas'] : [] as $t) {
     $iso = '/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}[+-]\d{2}:\d{2}$/';
-    $turmasOk = $turmasOk && array_keys($t) === ['curso', 'id_escola', 'inicio', 'fim', 'inscricoes_ate', 'lotada'] && mcp_curso((string) $t['curso']) !== null
+    $encontrosOk = !array_key_exists('encontros', $t) || (mcp_turma_encontros($t['encontros']) === $t['encontros']
+        && $t['encontros'][0] === substr((string) $t['inicio'], 0, 10) && $t['encontros'] === array_values(array_unique($t['encontros'])));
+    $ordenados = $t['encontros'] ?? [];
+    sort($ordenados);
+    $encontrosOk = $encontrosOk && $ordenados === ($t['encontros'] ?? []);
+    unset($t['encontros']);
+    $turmasOk = $turmasOk && $encontrosOk && array_keys($t) === ['curso', 'id_escola', 'inicio', 'fim', 'inscricoes_ate', 'lotada'] && mcp_curso((string) $t['curso']) !== null
         && preg_match($iso, (string) $t['inicio']) && preg_match($iso, (string) $t['fim']) && preg_match($iso, (string) $t['inscricoes_ate'])
         && strtotime($t['inscricoes_ate']) < strtotime($t['inicio']) && strtotime($t['inicio']) < strtotime($t['fim']) && is_bool($t['lotada']);
 }
 verificar('oferta.json: válido, turmas com os 6 campos e datas coerentes', $turmasOk, true);
+verificar('turma com mais de um encontro: o texto das aulas', mcp_turma_aulas(['2027-01-15', '2027-01-22', '2027-04-09']), '3 encontros, às sextas-feiras, de 15/01 a 09/04/2027');
+verificar('turma com encontros em dias diferentes: sem o dia da semana', mcp_turma_aulas(['2027-01-15', '2027-01-16']), '2 encontros, de 15/01 a 16/01/2027');
+verificar('turma de um dia, ou encontros inválidos: sem texto', [mcp_turma_aulas(null), mcp_turma_aulas(['2027-01-15']), mcp_turma_aulas(['2027-01-15', 'amanhã'])], [null, null, null]);
 verificar('oferta.json: a lista "sem_turma" só com cursos do catálogo', array_values(array_filter(array_keys((array) ($ofertaArquivo['sem_turma'] ?? [])),
     static fn(string $s): bool => mcp_curso($s) === null)), []);
 // Feed da escola (E13, spec 3.2): taxa + matrícula sem matricula_paga = true não vai à escola (nem respondeu, nem falta responder).

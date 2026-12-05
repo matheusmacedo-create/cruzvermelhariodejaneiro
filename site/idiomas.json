@@ -190,7 +190,7 @@
           "suporte-basico-de-vida": "Basic Life Support (BLS)",
           "puncao-venosa": "Peripheral IV Cannulation",
           "bombeiro-civil": "Civil Firefighter",
-          "cuidador-de-idosos": "Carer for Older People (non-accredited course)"
+          "cuidador-de-idosos": "Top-up Course for Carers for Older People (non-accredited course)"
         },
         "escolaridade": {
           "Ensino Fundamental": "Lower secondary (ensino fundamental)",
@@ -205,7 +205,7 @@
           "suporte-basico-de-vida": "The short, protocol-led version: assessing the casualty, CPR, the automated external defibrillator, bleeding control and the first response to trauma, choking and fainting, following current international guidelines. Four hours, the quickest route to being useful in a cardiac arrest.",
           "puncao-venosa": "Peripheral venous access done safely: anatomy of the venous system, puncture technique, choosing and handling the materials, preparing the patient, preventing complications, infection control and biosafety. Aimed at health students and professionals, for work in hospitals, clinics, laboratories and collection services.",
           "bombeiro-civil": "Eighty hours of fire prevention and response, basic pre-hospital care, evacuation, safety equipment and risk management, theory and practice. It leads to work in companies, industry, hospitals, residential buildings, shopping centres, airports, hotels, schools and events. Professional accreditation is arranged separately at the end.",
-          "cuidador-de-idosos": "Hygiene, feeding, running a care routine, accident prevention, moving and handling, basic first aid, and the physical, emotional and social sides of ageing. It leads to work in homes, long-stay institutions, clinics, hospitals, day centres and home care — and it serves just as well someone caring for a relative."
+          "cuidador-de-idosos": "Only for carers who already hold a carer certificate of fewer than 160 hours: a 100-hour top-up that brings the training up to that total. It covers hygiene, feeding, running a care routine, accident prevention, moving and handling, basic first aid, and the physical, emotional and social sides of ageing."
         },
         "como_titulo": "How enrolment works",
         "como": [
@@ -598,7 +598,7 @@
           "suporte-basico-de-vida": "Soporte Vital Básico (BLS)",
           "puncao-venosa": "Punción Venosa",
           "bombeiro-civil": "Bombero Civil",
-          "cuidador-de-idosos": "Cuidador de Personas Mayores (curso libre)"
+          "cuidador-de-idosos": "Complementación para Cuidador de Personas Mayores (curso libre)"
         },
         "escolaridade": {
           "Ensino Fundamental": "Enseñanza básica (ensino fundamental)",
@@ -613,7 +613,7 @@
           "suporte-basico-de-vida": "La versión corta y guiada por protocolo: evaluación de la víctima, RCP, desfibrilador externo automático, control de hemorragias y primera respuesta ante traumatismos, atragantamientos y desmayos, según las directrices internacionales vigentes. Cuatro horas, el camino más rápido para ser útil en un paro cardíaco.",
           "puncao-venosa": "Acceso venoso periférico con seguridad: anatomía del sistema venoso, técnica de punción, elección y manejo de los materiales, preparación del paciente, prevención de complicaciones, control de infecciones y bioseguridad. Dirigido a estudiantes y profesionales de la salud, para trabajar en hospitales, clínicas, laboratorios y servicios de extracción.",
           "bombeiro-civil": "Ochenta horas de prevención y combate de incendios, atención prehospitalaria básica, evacuación, equipos de seguridad y gestión de riesgos, en teoría y en práctica. Habilita para trabajar en empresas, industrias, hospitales, edificios, centros comerciales, aeropuertos, hoteles, escuelas y eventos. La homologación profesional se gestiona aparte, al final.",
-          "cuidador-de-idosos": "Higiene, alimentación, administración de la rutina de cuidados, prevención de accidentes, técnicas de movilización, nociones de primeros auxilios y los aspectos físicos, emocionales y sociales del envejecimiento. Habilita para trabajar en domicilios, residencias de larga estadía, clínicas, hospitales, centros de día y atención domiciliaria — y sirve igual a quien cuida de un familiar."
+          "cuidador-de-idosos": "Exclusivo para cuidadores que ya tienen un certificado con menos de 160 horas: una complementación de 100 horas para alcanzar ese total. Repasa higiene, alimentación, administración de la rutina de cuidados, prevención de accidentes, técnicas de movilización, nociones de primeros auxilios y los aspectos físicos, emocionales y sociales del envejecimiento."
         },
         "como_titulo": "Cómo funciona la matrícula",
         "como": [

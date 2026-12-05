@@ -33,6 +33,7 @@ from pathlib import Path
 
 import chat_widget
 import icones
+from sincronizar_turmas import aulas_texto
 from gerar_matricula_presencial import (DADOS, HOME, RAIZ, SUSTENTA_CURTO, SUSTENTA_TITULO, SUSTENTA_URL, esc,
                                         partes_da_home)
 
@@ -613,7 +614,8 @@ def ler_oferta() -> dict:
             continue
         turmas.append({"curso": t["curso"], "id_escola": t["id_escola"], "inicio": t["inicio"],
                        "fim": t["fim"] if _data_iso(t.get("fim")) else None,
-                       "inscricoes_ate": t["inscricoes_ate"], "lotada": t.get("lotada") is True})
+                       "inscricoes_ate": t["inscricoes_ate"], "lotada": t.get("lotada") is True,
+                       "encontros": t.get("encontros")})
     sem_turma = dados.get("sem_turma") or {}
     return {"parcelado_no_ar": dados.get("parcelado_no_ar") is True, "turmas": turmas,
             "sem_turma": sem_turma if isinstance(sem_turma, (dict, list)) else {}}
@@ -628,7 +630,7 @@ def rotulos_turma(t: dict, agora: datetime) -> dict:
     dias = (ini.date() - agora.astimezone(BRT).date()).days
     return {
         "id_escola": t["id_escola"], "inicio": t["inicio"], "fim": t.get("fim"), "inscricoes_ate": t["inscricoes_ate"],
-        "lotada": bool(t.get("lotada")), "horario": horario,
+        "lotada": bool(t.get("lotada")), "horario": horario, "aulas": aulas_texto(t.get("encontros")),
         "data_longa": f"{ini.day} de {MESES[ini.month - 1]} de {ini.year}",
         "data": ini.strftime("%d/%m/%Y"), "dia": ini.strftime("%d/%m"),
         "bloco_dia": ini.strftime("%d"), "bloco_mes": MESES[ini.month - 1],

@@ -117,6 +117,54 @@ as três telas do checkout (`noindex`) e a API; e `/verificar/`, escondida de pr
    o sitemap da escola.
 3. Publicar no Instagram/Facebook e na bio o atalho `cruzvermelhariodejaneiro.org/escola`.
 
+## Complementação Cuidador de Idosos no catálogo e turma de 15/01/2027 (05/12/2026, NÃO publicado)
+
+A pendência da seção abaixo. A escola trocou "Cuidador de Idosos (Curso Livre)", de 160 horas, por "Complementação
+Cuidador de Idosos (Curso Livre)": 100 horas, R$ 900 + R$ 99 de inscrição, só para cuidadores com certificado de carga
+horária inferior a 160 horas, com o mesmo id do curso. Turma em 15/01/2027: 13 encontros, às sextas, até 09/04.
+
+- **Decisões do Matheus (05/12/2026):** o slug continua `cuidador-de-idosos` ("menos quebra"), e os textos dos guias, do
+  FAQ da home e das páginas institucionais **ficam como estão**, porque não se sabe se a troca da coordenação é
+  definitiva. Ou seja: `guias/cuidador-de-idosos.json`, `guias/curso-de-cuidador-de-idosos.json`,
+  `guias/profissao-cuidador-de-idosos.json`, `guias/guia-dos-cursos.json`, `site/institucional.json`,
+  `site/faq-home.json` (e, por ele, as respostas "Quanto custa?", "Quanto tempo dura?" e as de cuidador no chat) e a
+  notícia do curso em inglês ainda falam do curso de 160 horas, a R$ 950, para qualquer pessoa, e os links
+  `?curso=cuidador-de-idosos` deles caem na Complementação. Se a troca se confirmar, é o próximo passo.
+- **`scripts/sincronizar_catalogo.py`**: `SLUGS_FIXOS` prende o slug ao id do curso na escola (o nome pode mudar à
+  vontade); `REQUISITOS_ACEITE` grava no `cursos.json` o `requisito_aceite` do curso enquanto o nome tiver
+  "Complementação" (sai sozinho se a escola voltar ao curso completo); e a descrição que a escola cola sem espaço
+  ("…160h.Cuidados…") ganha o espaço. A escolaridade, que a escola não mostra mais nesse curso, ficou a do arquivo
+  (Ensino Fundamental), com aviso. O script grava direto: conferir o `git diff` do `cursos.json` depois de rodar.
+- **Requisito no aceite**: o `requisito_aceite` já existia, mas só entrava no texto da compra sem turma. Agora entra
+  nos três textos (`mcp_aceite_texto` em `api/lib/compra.php` e `aceiteTexto` no `checkout.js`, iguais): "Tenho a
+  escolaridade mínima do curso (Ensino Fundamental), e já tenho certificado de cuidador de idosos com carga horária
+  inferior a 160 horas." Curso sem requisito: texto igual ao de antes.
+- **Turma de vários encontros**: era a primeira, e o site só sabia dizer "Início em 15 de janeiro, 09:00 - 17:00", que
+  se lê como um dia. `sincronizar_turmas.py` passou a gravar `"encontros"` no `oferta.json`, e a matrícula, o checkout
+  e as condições da compra (página e e-mail) dizem "13 encontros, às sextas-feiras, de 15/01 a 09/04/2027". Detalhes
+  em [docs/turmas.md](docs/turmas.md). Os outros e-mails e avisos (lembrete, WhatsApp, declaração) continuam citando
+  só o primeiro dia e o horário.
+- **`sincronizar_turmas.py` voltou a rodar inteiro**: a turma de 15/01 entrou, e a rotina diária deixa de parar no 404.
+- **Texto de venda** (`gerar_matricula_presencial.py`: `NOME_CURTO`, `BENEFICIO`, `COPY_CURSO`): nome, 100 horas e a
+  exclusividade, com as frases da página da escola. Cursos em inglês e espanhol (`site/idiomas.json`): nome e descrição.
+- **Home**: o banner de 15/01 leva a `/matricula-cursos-presenciais/checkout/?curso=cuidador-de-idosos&via=banner_home`.
+- **A sincronização do catálogo também mostrou** a escola de volta com a taxa de inscrição de R$ 99 em Curativos e
+  Tratamento de Feridas e em Primeiros Socorros Básico (`valor_matricula_escola_centavos` de 0 para 9900; o campo só
+  serve ao aviso da sincronização, o preço do site não muda). O cupom `CURATIVOS` já venceu em 30/11. O `NOV15`
+  (Primeiros Socorros Básico a R$ 150 com tudo incluso, sem prazo) foi criado por ser "o preço da escola": com a escola
+  a R$ 249, ele agora é um desconto do site. **Decisão pendente do Matheus**: manter ou encerrar o `NOV15`.
+- **Regerado tudo**, na ordem da seção "Ordem de geração". Por isso a lista tem 127 arquivos: a maioria só troca a versão
+  do `chat.js`; as páginas que não eram regeradas desde 02/12 levam junto o que já está na `main` (tag do convite da
+  newsletter, CBFI resolvido para o texto de janeiro, rodapé atual, notícias da home, contadores de `/gestao/`).
+- Conferido: `testar_checkout.php` (911, 0 falhas), `testar_pagar_tudo.php` (321, 0 falhas),
+  `testar_pagar_tudo_emails.php` (186, 0 falhas), `testar_atendimento.php` (87 ok), `sincronizar_turmas.py --teste`
+  (0 falhas), `validar_jsonld.py` (0 erros em 128 arquivos), `conferir_ad_grants.py` (0 falhas), e, num Chromium a
+  390 px com servidor local, a ficha do curso na matrícula, o checkout (resumo e aceite) e os seis banners da home.
+  **Não testado**: o checkout com o `info.php` de verdade (sem banco aqui, a página usou os dados embutidos), um
+  pagamento de ponta a ponta, os testes de integração e `conferir_links.py --local` (sem `.htaccess` no servidor local,
+  o resultado não serve).
+- Publicação: `scripts/publicacao-complementacao-cuidador.txt`. **Não publicado: falta o OK do Matheus.**
+
 ## Banners das turmas de janeiro de 2027 na home (publicado em 05/12/2026)
 
 Pedido do Matheus, com a lista de próximas turmas do painel do Palácio: "atualize todos os banners do site".
@@ -128,7 +176,7 @@ Pedido do Matheus, com a lista de próximas turmas do painel do Palácio: "atual
   a escola passou a escrever "Escolha a sua turma" em algumas páginas (corrigido em `scripts/sincronizar_turmas.py`,
   com teste) e trocou o endereço do curso de Cuidador de Idosos (abaixo). Sincronizado à mão, sem esse curso: entraram
   08/01, 14/01 e 30/01, e a turma de Punção Venosa de 05/12 foi adiada pela escola para 16/01 (o mesmo id).
-- **Pendente, não feito aqui**: a escola trocou "Cuidador de Idosos (Curso Livre)", de 160 horas, por "Complementação
+- **Pendente, não feito aqui** (feito depois, na seção acima): a escola trocou "Cuidador de Idosos (Curso Livre)", de 160 horas, por "Complementação
   Cuidador de Idosos (Curso Livre)", de 100 horas e R$ 900, só para quem já tem certificado com menos de 160 horas. O
   `scripts/sincronizar_catalogo.py` traria o curso com outro slug (`complementacao-cuidador-de-idosos`), o que mexe em
   links, guias e pedidos já feitos, e pede decisão. Enquanto isso o `sincronizar_turmas.py` continua parando nesse curso

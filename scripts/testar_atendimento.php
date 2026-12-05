@@ -98,7 +98,7 @@ $casos = [
     'os cursos sao online?' => 'Os cursos da Cruz Vermelha Brasileira Rio de Janeiro são online ou presenciais?',
     'como faço a matricula' => 'Como me matricular em um curso da Cruz Vermelha Brasileira Rio de Janeiro?',
     'quero marcar uma consulta' => 'A Cruz Vermelha no Rio de Janeiro atende emergências ou marca consultas?',
-    'quanto custa o curso de cuidador de idosos' => 'Como é o curso de Cuidador de Idosos',
+    'quanto custa o curso de cuidador de idosos' => 'Como é o curso de Complementação Cuidador de Idosos',
     'qual a duração do curso de bombeiro civil?' => 'Como é o curso de Bombeiro Civil',
 ];
 foreach ($casos as $pergunta => $fonte) {

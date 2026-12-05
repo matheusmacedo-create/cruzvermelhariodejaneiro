@@ -392,12 +392,18 @@ v('422 condicoes', mcp_plano_mensagem('condicoes'), 'As condições deste curso 
 v('422 prazo: o texto de antes (sem venda sem turma)', str_starts_with(mcp_plano_mensagem('prazo'), 'As inscrições desta turma fecharam. Você ainda pode pagar só a taxa'), true);
 // Aceite canônico (F12): o mesmo texto do checkout.js, por plano.
 $psb = mcp_curso('primeiros-socorros-basico');
-$cui = mcp_curso('cuidador-de-idosos');
+$cui = mcp_curso('bombeiro-civil');
 v('aceite canônico: opção 1 com turma', mcp_aceite_texto($psb, 'taxa_e_matricula', false), 'Tenho a escolaridade mínima do curso (' . $psb['escolaridade'] . ').');
 v('aceite canônico: opção 1 sem turma', mcp_aceite_texto($cui, 'taxa_e_matricula', true),
     'Tenho a escolaridade mínima do curso (' . $cui['escolaridade'] . '). Sei que o curso ainda não tem turma: entro na primeira que tiver vaga, por ordem de pagamento, e recebo a data por e-mail.');
 v('aceite canônico: só a taxa', mcp_aceite_texto($psb, 'so_taxa', false),
     'Tenho a escolaridade mínima do curso (' . $psb['escolaridade'] . '). Sei que a participação nas aulas é liberada só com a matrícula paga, além da taxa de inscrição.');
+// Requisito do curso no aceite (05/12/2026, Complementação Cuidador de Idosos): entra nos três textos, depois da escolaridade.
+$req = ['escolaridade' => 'Ensino Fundamental', 'requisito_aceite' => ', e já tenho o certificado'];
+v('aceite canônico: requisito do curso nos três planos', [mcp_aceite_texto($req, 'taxa_e_matricula', false), mcp_aceite_texto($req, 'taxa_e_matricula', true), mcp_aceite_texto($req, 'so_taxa', false)],
+    ['Tenho a escolaridade mínima do curso (Ensino Fundamental), e já tenho o certificado.',
+     'Tenho a escolaridade mínima do curso (Ensino Fundamental), e já tenho o certificado. Sei que o curso ainda não tem turma: entro na primeira que tiver vaga, por ordem de pagamento, e recebo a data por e-mail.',
+     'Tenho a escolaridade mínima do curso (Ensino Fundamental), e já tenho o certificado. Sei que a participação nas aulas é liberada só com a matrícula paga, além da taxa de inscrição.']);
 $js = (string) file_get_contents($raiz . '/site/matricula-cursos-presenciais/static/checkout.js');
 v('aceite canônico: as frases são as do checkout.js', [str_contains($js, "'. Sei que o curso ainda não tem turma: entro na primeira que tiver vaga, por ordem de pagamento, e recebo a data por e-mail.'"),
     str_contains($js, "'. Sei que a participação nas aulas é liberada só com a matrícula paga, além da taxa de inscrição.'"), str_contains($js, "'Tenho a escolaridade mínima do curso'")], [true, true, true]);

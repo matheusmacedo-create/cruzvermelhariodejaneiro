@@ -616,7 +616,7 @@ function mcp_email_oferta_turma_do_curso(string $slug, ?int $agora = null): ?arr
 function mcp_email_turma_da_inscricao(array $i, bool $daEscola = true, ?int $agora = null): array
 {
     $agora ??= time();
-    $r = ['data' => '', 'longa' => '', 'dia' => '', 'ymd' => '', 'horario' => '', 'prazo' => '', 'aberta' => false];
+    $r = ['data' => '', 'longa' => '', 'dia' => '', 'ymd' => '', 'horario' => '', 'aulas' => '', 'prazo' => '', 'aberta' => false];
     $oferta = mcp_email_oferta_turma(isset($i['turma_id']) ? (string) $i['turma_id'] : null);
     if ($oferta === null && empty($i['turma_id']) && !mcp_email_completo($i) && !empty($i['curso_slug'])) {
         $oferta = mcp_email_oferta_turma_do_curso((string) $i['curso_slug'], $agora);
@@ -643,6 +643,11 @@ function mcp_email_turma_da_inscricao(array $i, bool $daEscola = true, ?int $ago
         $r = array_merge($r, ['data' => $dia->format('d/m/Y'), 'longa' => mcp_email_data_longa($dia), 'dia' => $dia->format('d/m'), 'ymd' => $dia->format('Y-m-d')]);
     }
     $r['horario'] = $horario;
+    // Turma com mais de um encontro (05/12/2026): "13 encontros, às sextas-feiras, de 15/01 a 09/04/2027", enquanto o
+    // primeiro dia é o do oferta.json (se a escola mudou a data, os dias gravados já não valem).
+    if ($oferta && $dia !== null && $inicioOferta && $inicioOferta->format('Y-m-d') === $dia->format('Y-m-d') && function_exists('mcp_turma_aulas')) {
+        $r['aulas'] = (string) mcp_turma_aulas($oferta['encontros'] ?? null);
+    }
     if ($oferta) {
         $ate = mcp_email_quando($oferta['inscricoes_ate'] ?? null);
         if ($ate) {
@@ -786,7 +791,8 @@ function mcp_email_resumo_condicoes(array $i): string
             . $desistencia;
     }
     $turma = mcp_email_turma_da_inscricao($i, true);
-    $naTurma = $turma['data'] !== '' ? 'na turma de ' . $turma['data'] . ($turma['horario'] !== '' ? ', ' . mcp_email_das($turma['horario']) : '') : 'na turma escolhida';
+    $naTurma = $turma['data'] !== '' ? 'na turma de ' . $turma['data'] . ($turma['horario'] !== '' ? ', ' . mcp_email_das($turma['horario']) : '')
+        . (($turma['aulas'] ?? '') !== '' ? ' (' . $turma['aulas'] . ')' : '') : 'na turma escolhida';
     return "Inclui: $aulas $naTurma, na Praça da Cruz Vermelha, 10, e o certificado para quem cumprir os requisitos do curso.$homologacao"
         . ' A turma precisa de um número mínimo de alunos; se não for formada ou for adiada, você escolhe outra data ou recebe tudo de volta. '
         . $desistencia;

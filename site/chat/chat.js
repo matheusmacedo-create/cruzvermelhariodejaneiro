@@ -57,11 +57,12 @@
         { p: "O curso possui aulas práticas?", r: "Sim. O aluno desenvolve habilidades por meio de atividades práticas que simulam situações reais de emergência." },
         { p: "Preciso ter experiência na área?", r: "Não. O curso foi desenvolvido para formar novos profissionais, desde que atendam aos requisitos de matrícula." }
       ] },
-    { slug: "cuidador-de-idosos", nome: "Cuidador de Idosos (Curso Livre)", carga: "160 horas", escolaridade: "Ensino Fundamental", valor: "R$ 950,00", descricao: "Cuidados, segurança e bem-estar no atendimento ao idoso.", faq: [
-        { p: "Quem pode fazer esse curso?", r: "Qualquer pessoa interessada em atuar no cuidado de pessoas idosas, seja profissionalmente ou para cuidar de familiares." },
+    { slug: "cuidador-de-idosos", nome: "Complementação Cuidador de Idosos (Curso Livre)", carga: "100 horas", escolaridade: "Ensino Fundamental", valor: "R$ 900,00", descricao: "Exclusivo para Cuidadores com certificado de carga horária inferior a 160h. Cuidados, segurança e bem-estar no atendimento ao idoso.", faq: [
+        { p: "Quem pode fazer esse curso?", r: "Cuidadores de idosos com certificado de carga horária inferior a 160h que necessitam atualizar curriculo e complementar carga horária exigida." },
         { p: "O cuidador de idosos pode trabalhar no exterior?", r: "O curso oferece excelente formação, porém a possibilidade de atuação em outro país depende da legislação e das exigências específicas de cada local, podendo ser necessária complementação ou validação da formação." },
         { p: "Onde posso trabalhar?", r: "O cuidador pode atuar em residências, instituições de longa permanência, clínicas, centros de convivência e serviços de assistência ao idoso." },
-        { p: "O curso ensina cuidados práticos?", r: "Sim. O aluno aprende técnicas de cuidados diários, mobilização, higiene, alimentação, prevenção de acidentes, primeiros socorros, ética e humanização no atendimento." }
+        { p: "O curso ensina cuidados práticos?", r: "Sim. O aluno aprende técnicas de cuidados diários, mobilização, higiene, alimentação, prevenção de acidentes, primeiros socorros, ética e humanização no atendimento." },
+        { p: "Posso me matricular sem Certificado de Cuidador?", r: "Não, pessoas sem comprovação de carga horária que somada as 100h de complementação não atinja 160h, não podem se matricular, o ideal é fazerem o curso completo de 160h." }
       ] },
     { slug: "curativos-e-tratamento-de-feridas", nome: "Curativos e Tratamento de Feridas", carga: "8 horas", escolaridade: "Ensino Médio", valor: "R$ 150,00", descricao: "Capacitação teórico-prática em avaliação, limpeza e curativos para o cuidado seguro de feridas.", faq: [
         { p: "Para quem é indicado o curso?", r: "Para profissionais e estudantes da área da saúde interessados em aprimorar suas habilidades no cuidado com feridas." },

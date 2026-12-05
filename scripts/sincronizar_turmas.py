@@ -13,6 +13,9 @@ Regras:
   - turma futura do oferta.json que sumiu da escola (lotou, cancelou ou fechou): ganha "lotada": true, e a venda dela
     fecha. Não é apagada: pode ter aluno que já pagou por ela;
   - turma que já começou: fica como está (histórico);
+  - turma com mais de um encontro (a lista "Aulas: 15/01 ..., 22/01 ..." da escola): os dias vão em "encontros", e a
+    página, o checkout e o e-mail dizem "13 encontros, às sextas-feiras, de 15/01 a 09/04/2027" (05/12/2026). Turma de
+    um dia só fica sem o campo, como sempre;
   - "parcelado_no_ar" e "sem_turma" não mudam.
 Se uma página da escola não abrir ou não tiver a seção de turmas, nada é gravado: uma falha de rede nunca pode fechar
 turmas.
@@ -75,6 +78,44 @@ def ler_horario(bloco: str) -> tuple[int, int, int, int] | None:
     return h1, m1, h2, m2
 
 
+def aulas_texto(encontros) -> str | None:
+    """"13 encontros, às sextas-feiras, de 15/01 a 09/04/2027" de uma turma com mais de um encontro (oferta.json:
+    "encontros", em AAAA-MM-DD); sem o dia da semana quando as aulas caem em dias diferentes. Turma de um dia: None.
+    O mesmo texto de mcp_turma_aulas (api/lib/compra.php)."""
+    if not isinstance(encontros, list) or len(encontros) < 2:
+        return None
+    try:
+        dias = [datetime.strptime(d, "%Y-%m-%d") for d in encontros]
+    except (TypeError, ValueError):
+        return None
+    nomes = ["às segundas-feiras", "às terças-feiras", "às quartas-feiras", "às quintas-feiras", "às sextas-feiras",
+             "aos sábados", "aos domingos"]
+    semana = {d.weekday() for d in dias}
+    return (f"{len(dias)} encontros, " + (nomes[semana.pop()] + ", " if len(semana) == 1 else "")
+            + f"de {dias[0]:%d/%m} a {dias[-1]:%d/%m/%Y}")
+
+
+def ler_encontros(texto: str, primeiro: datetime) -> list[str]:
+    """Os dias de aula de uma turma com mais de um encontro, da linha "Aulas: 15/01 09:00 – 17:00, 22/01 ..." da escola,
+    em AAAA-MM-DD. A escola não escreve o ano: o primeiro dia é o do início da turma e o ano vira quando o mês volta.
+    Turma de um dia só, linha ausente ou que não começa no início da turma: lista vazia (a turma fica sem o campo)."""
+    linha = re.search(r"Aulas:\s*((?:\d{1,2}/\d{1,2}[^,]*,?\s*)+)", texto)
+    dias = re.findall(r"(?<![\d:])(\d{1,2})/(\d{1,2})(?![\d:])", linha.group(1)) if linha else []
+    if len(dias) < 2 or (int(dias[0][0]), int(dias[0][1])) != (primeiro.day, primeiro.month):
+        return []
+    ano, anterior, saida = primeiro.year, primeiro.month, []
+    for d, m in dias:
+        d, m = int(d), int(m)
+        if m < anterior:
+            ano += 1
+        anterior = m
+        try:
+            saida.append(datetime(ano, m, d).strftime("%Y-%m-%d"))
+        except ValueError:
+            return []
+    return saida if saida == sorted(set(saida)) else []
+
+
 def ler_turmas(pagina: str, hoje: datetime | None = None) -> list[dict]:
     """As turmas da seção "Escolha sua turma". Sem a seção (curso sem turma aberta), lista vazia; com a seção e sem
     conseguir ler uma turma, erro (a página mudou: melhor parar que fechar turmas)."""
@@ -109,8 +150,12 @@ def ler_turmas(pagina: str, hoje: datetime | None = None) -> list[dict]:
         comeca = dia.replace(hour=hora[0], minute=hora[1])
         termina = dia.replace(hour=hora[2], minute=hora[3])
         prazo = (dia - timedelta(days=1)).replace(hour=23, minute=59, second=59)
-        turmas.append({"id_escola": ident.group(1), "inicio": comeca.isoformat(), "fim": termina.isoformat(),
-                       "inscricoes_ate": prazo.isoformat()})
+        turma = {"id_escola": ident.group(1), "inicio": comeca.isoformat(), "fim": termina.isoformat(),
+                 "inscricoes_ate": prazo.isoformat()}
+        encontros = ler_encontros(texto, dia)
+        if encontros:
+            turma["encontros"] = encontros
+        turmas.append(turma)
     return turmas
 
 
@@ -132,6 +177,11 @@ def sincronizar(oferta: dict, da_escola: dict[str, list[dict]], agora: datetime)
                 if atual.get(campo) != nova[campo]:
                     mudancas.append(f"{campo} de {curso}: {atual.get(campo)} -> {nova[campo]}")
                     atual[campo] = nova[campo]
+            if atual.get("encontros") != nova.get("encontros"):
+                mudancas.append(f"encontros de {curso}: {len(atual.get('encontros') or []) or 1} -> {len(nova.get('encontros') or []) or 1}")
+                atual.pop("encontros", None)
+                if nova.get("encontros"):
+                    atual["encontros"] = nova["encontros"]
             if atual.get("lotada") is True:
                 atual["lotada"] = False
                 mudancas.append(f"reaberta: {curso}, {nova['inicio'][:16]}")
@@ -150,7 +200,7 @@ def gravar(oferta: dict) -> None:
     blocos = []
     for t in oferta["turmas"]:
         campos = [f'      "{k}": {json.dumps(t[k], ensure_ascii=False)}' for k in
-                  ("curso", "id_escola", "inicio", "fim", "inscricoes_ate", "lotada")]
+                  ("curso", "id_escola", "inicio", "fim", "inscricoes_ate", "encontros", "lotada") if k in t]
         blocos.append("    {\n" + ",\n".join(campos) + "\n    }")
     linhas.append(",\n".join(blocos))
     linhas.append("  ],")
@@ -193,6 +243,11 @@ def teste() -> int:
         ver(f"horário escrito {escrito!r}",
             ler_horario(f'<div class="v-turma-txt"><strong>Sábado · 1 encontro</strong> <span>{escrito} · Praça da Cruz Vermelha, 10 · Centro</span></div>'), lido)
     ver("título 'Escolha a sua turma' (12/2026)", ler_turmas(EXEMPLO.replace("Escolha sua turma", "Escolha a sua turma")), lidas)
+    varios = sem_ano.replace("</span> </div> <a", "</span> <span>Aulas: 12/11 09:00 – 17:00 , 19/11 09:00 – 17:00 , "
+                             "07/01 09:00 – 17:00</span> </div> <a")
+    ver("turma com mais de um encontro: os dias, com a virada do ano",
+        ler_turmas(varios, datetime(2026, 11, 3, tzinfo=BRT))[0].get("encontros"), ["2026-11-12", "2026-11-19", "2027-01-07"])
+    ver("turma de um dia: sem o campo encontros", "encontros" in lidas[0], False)
     ver("curso sem turma: lista vazia", ler_turmas("<p>Sem turma aberta no momento</p>"), [])
     try:
         ler_turmas("<html>outra coisa</html>")
