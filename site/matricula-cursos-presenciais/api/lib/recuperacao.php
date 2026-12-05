@@ -105,6 +105,7 @@ function mcp_montar_email_pix_lembrete(array $inscricao): array
         mcp_email_b_botao($link, 'Concluir pagamento'),
         mcp_email_b_nota('Pelo botão você vê o QR code e acompanha a confirmação na hora. Ou pague agora com o código:'),
         mcp_email_b_html(mcp_bloco_pix($codigo), "PIX copia e cola:\n$codigo"),
+        mcp_email_b_quem_recebe_pix($total),
         mcp_email_b_p('<strong>O código vale' . ($validade !== '' ? ' até ' . mcp_escapar($validade) : ' por 24 horas') . '.</strong> Passou do prazo? Gere outro pelo mesmo botão, sem custo.'),
         $pagueAte !== '' ? mcp_email_b_p('<strong>' . mcp_escapar($pagueAte) . '</strong>') : [],
         mcp_email_b_subtitulo('Depois do pagamento'),

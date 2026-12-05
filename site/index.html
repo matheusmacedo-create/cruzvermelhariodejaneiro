@@ -798,9 +798,9 @@
     }
 
     /* Banners das turmas abertas (15/11/2026): carrossel com um banner por turma, na ordem das datas. A arte traz o texto e
-       o link inteiro leva ao checkout. O script logo depois dele tira cada banner quando as inscrições da turma fecham
+       o link inteiro leva ao checkout (o da Complementação Cuidador de Idosos leva à página do curso na Escola: ver o LEIAME). O script logo depois dele tira cada banner quando as inscrições da turma fecham
        (meia-noite do dia da aula), troca sozinho a cada 6 s e monta as setas e os pontos; sem script, dá para arrastar.
-       Todas as artes têm a mesma proporção, então a altura não muda na troca. Fonte em docs/criativos/banners-turmas-nov-dez-2026/. */
+       Todas as artes têm a mesma proporção, então a altura não muda na troca. Fonte em docs/criativos/banners-turmas-jan-2027/ (a do banner de 09/12, em banners-turmas-nov-dez-2026/). */
     .hp-banners { background: #151515; }
     .hp-banners-trilho { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
     .hp-banners-trilho::-webkit-scrollbar { display: none; }
@@ -1290,28 +1290,40 @@
   <main id="inicio">
     <div class="hp-banners" id="hp-banners" role="region" aria-label="Cursos presenciais com turma aberta">
       <div class="hp-banners-trilho">
-      <a class="hp-banner-turma" data-ate="2026-11-28T00:00:00-03:00" href="/matricula-cursos-presenciais/checkout/?curso=curativos-e-tratamento-de-feridas&amp;via=banner_home">
-        <picture>
-          <source media="(max-width: 650px)" srcset="/matricula-cursos-presenciais/img/banner-curativos-28-11-celular-540.webp 540w, /matricula-cursos-presenciais/img/banner-curativos-28-11-celular-1080.webp 1080w" sizes="100vw" width="1080" height="1420">
-          <img src="/matricula-cursos-presenciais/img/banner-curativos-28-11-1920.webp" srcset="/matricula-cursos-presenciais/img/banner-curativos-28-11-960.webp 960w, /matricula-cursos-presenciais/img/banner-curativos-28-11-1920.webp 1920w" sizes="100vw" width="1920" height="640" alt="Curso presencial de Curativos e Tratamento de Feridas: avaliação, limpeza e curativos para o cuidado seguro de feridas. 28 de novembro, sábado, das 9h às 17h, no Palácio da Cruz Vermelha, Centro do Rio. Com certificado, 8 horas de aula prática. Inscreva-se." fetchpriority="high" decoding="async">
-        </picture>
-      </a>
-      <a class="hp-banner-turma" data-ate="2026-12-02T00:00:00-03:00" href="/matricula-cursos-presenciais/checkout/?curso=primeiros-socorros-basico&amp;via=banner_home">
-        <picture>
-          <source media="(max-width: 650px)" srcset="/matricula-cursos-presenciais/img/banner-primeiros-socorros-02-12-celular-540.webp 540w, /matricula-cursos-presenciais/img/banner-primeiros-socorros-02-12-celular-1080.webp 1080w" sizes="100vw" width="1080" height="1420">
-          <img src="/matricula-cursos-presenciais/img/banner-primeiros-socorros-02-12-1920.webp" srcset="/matricula-cursos-presenciais/img/banner-primeiros-socorros-02-12-960.webp 960w, /matricula-cursos-presenciais/img/banner-primeiros-socorros-02-12-1920.webp 1920w" sizes="100vw" width="1920" height="640" alt="Curso presencial de Primeiros Socorros: aprenda na prática como agir em emergências. 2 de dezembro, quarta-feira, das 9h às 18h, no Palácio da Cruz Vermelha, Centro do Rio. Com certificado, 8 horas de aula prática. Inscreva-se." loading="lazy" decoding="async">
-        </picture>
-      </a>
-      <a class="hp-banner-turma" data-ate="2026-12-05T00:00:00-03:00" href="/matricula-cursos-presenciais/checkout/?curso=puncao-venosa&amp;via=banner_home">
-        <picture>
-          <source media="(max-width: 650px)" srcset="/matricula-cursos-presenciais/img/banner-puncao-venosa-05-12-celular-540.webp 540w, /matricula-cursos-presenciais/img/banner-puncao-venosa-05-12-celular-1080.webp 1080w" sizes="100vw" width="1080" height="1420">
-          <img src="/matricula-cursos-presenciais/img/banner-puncao-venosa-05-12-1920.webp" srcset="/matricula-cursos-presenciais/img/banner-puncao-venosa-05-12-960.webp 960w, /matricula-cursos-presenciais/img/banner-puncao-venosa-05-12-1920.webp 1920w" sizes="100vw" width="1920" height="640" alt="Curso presencial de Punção Venosa, para estudantes e profissionais da saúde: acesso venoso periférico com segurança. 5 de dezembro, sábado, das 9h às 17h, no Palácio da Cruz Vermelha, Centro do Rio. Com certificado, 8 horas de aula prática. Inscreva-se." loading="lazy" decoding="async">
-        </picture>
-      </a>
       <a class="hp-banner-turma" data-ate="2026-12-09T00:00:00-03:00" href="/matricula-cursos-presenciais/checkout/?curso=primeiros-socorros-lei-lucas&amp;via=banner_home">
         <picture>
           <source media="(max-width: 650px)" srcset="/matricula-cursos-presenciais/img/banner-lei-lucas-09-12-celular-540.webp 540w, /matricula-cursos-presenciais/img/banner-lei-lucas-09-12-celular-1080.webp 1080w" sizes="100vw" width="1080" height="1420">
-          <img src="/matricula-cursos-presenciais/img/banner-lei-lucas-09-12-1920.webp" srcset="/matricula-cursos-presenciais/img/banner-lei-lucas-09-12-960.webp 960w, /matricula-cursos-presenciais/img/banner-lei-lucas-09-12-1920.webp 1920w" sizes="100vw" width="1920" height="640" alt="Curso presencial de Primeiros Socorros Lei Lucas, para ambientes com crianças: saiba agir em engasgos, quedas e outras emergências. 9 de dezembro, quarta-feira, das 9h às 17h, no Palácio da Cruz Vermelha, Centro do Rio. Com certificado, 8 horas de aula prática. Inscreva-se." loading="lazy" decoding="async">
+          <img src="/matricula-cursos-presenciais/img/banner-lei-lucas-09-12-1920.webp" srcset="/matricula-cursos-presenciais/img/banner-lei-lucas-09-12-960.webp 960w, /matricula-cursos-presenciais/img/banner-lei-lucas-09-12-1920.webp 1920w" sizes="100vw" width="1920" height="640" alt="Curso presencial de Primeiros Socorros Lei Lucas, para ambientes com crianças: saiba agir em engasgos, quedas e outras emergências. 9 de dezembro, quarta-feira, das 9h às 17h, no Palácio da Cruz Vermelha, Centro do Rio. Com certificado, 8 horas de aula prática. Inscreva-se." fetchpriority="high" decoding="async">
+        </picture>
+      </a>
+      <a class="hp-banner-turma" data-ate="2027-01-08T00:00:00-03:00" href="/matricula-cursos-presenciais/checkout/?curso=primeiros-socorros-basico&amp;via=banner_home">
+        <picture>
+          <source media="(max-width: 650px)" srcset="/matricula-cursos-presenciais/img/banner-primeiros-socorros-08-01-celular-540.webp 540w, /matricula-cursos-presenciais/img/banner-primeiros-socorros-08-01-celular-1080.webp 1080w" sizes="100vw" width="1080" height="1420">
+          <img src="/matricula-cursos-presenciais/img/banner-primeiros-socorros-08-01-1920.webp" srcset="/matricula-cursos-presenciais/img/banner-primeiros-socorros-08-01-960.webp 960w, /matricula-cursos-presenciais/img/banner-primeiros-socorros-08-01-1920.webp 1920w" sizes="100vw" width="1920" height="640" alt="Curso presencial de Primeiros Socorros: aprenda na prática como agir em emergências. 8 de janeiro, sexta-feira, das 9h às 17h, no Palácio da Cruz Vermelha, Centro do Rio. Com certificado, 8 horas de aula prática. Inscreva-se." loading="lazy" decoding="async">
+        </picture>
+      </a>
+      <a class="hp-banner-turma" data-ate="2027-01-14T00:00:00-03:00" href="/matricula-cursos-presenciais/checkout/?curso=primeiros-socorros-lei-lucas&amp;via=banner_home">
+        <picture>
+          <source media="(max-width: 650px)" srcset="/matricula-cursos-presenciais/img/banner-lei-lucas-14-01-celular-540.webp 540w, /matricula-cursos-presenciais/img/banner-lei-lucas-14-01-celular-1080.webp 1080w" sizes="100vw" width="1080" height="1420">
+          <img src="/matricula-cursos-presenciais/img/banner-lei-lucas-14-01-1920.webp" srcset="/matricula-cursos-presenciais/img/banner-lei-lucas-14-01-960.webp 960w, /matricula-cursos-presenciais/img/banner-lei-lucas-14-01-1920.webp 1920w" sizes="100vw" width="1920" height="640" alt="Curso presencial de Primeiros Socorros Lei Lucas, para ambientes com crianças: saiba agir em engasgos, quedas e outras emergências. 14 de janeiro, quinta-feira, das 9h às 17h, no Palácio da Cruz Vermelha, Centro do Rio. Com certificado, 8 horas de aula prática. Inscreva-se." loading="lazy" decoding="async">
+        </picture>
+      </a>
+      <a class="hp-banner-turma" data-ate="2027-01-15T00:00:00-03:00" href="https://escola.cursoscruzvermelha.org/cursos/complementacao-cuidador-de-idosos-curso-livre">
+        <picture>
+          <source media="(max-width: 650px)" srcset="/matricula-cursos-presenciais/img/banner-complementacao-cuidador-15-01-celular-540.webp 540w, /matricula-cursos-presenciais/img/banner-complementacao-cuidador-15-01-celular-1080.webp 1080w" sizes="100vw" width="1080" height="1420">
+          <img src="/matricula-cursos-presenciais/img/banner-complementacao-cuidador-15-01-1920.webp" srcset="/matricula-cursos-presenciais/img/banner-complementacao-cuidador-15-01-960.webp 960w, /matricula-cursos-presenciais/img/banner-complementacao-cuidador-15-01-1920.webp 1920w" sizes="100vw" width="1920" height="640" alt="Curso presencial de Complementação Cuidador de Idosos, exclusivo para cuidadores com certificado de menos de 160 horas. Início em 15 de janeiro, às sextas-feiras, das 9h às 17h, no Palácio da Cruz Vermelha, Centro do Rio. Com certificado, 100 horas em 13 encontros. Inscreva-se na Escola." loading="lazy" decoding="async">
+        </picture>
+      </a>
+      <a class="hp-banner-turma" data-ate="2027-01-16T00:00:00-03:00" href="/matricula-cursos-presenciais/checkout/?curso=puncao-venosa&amp;via=banner_home">
+        <picture>
+          <source media="(max-width: 650px)" srcset="/matricula-cursos-presenciais/img/banner-puncao-venosa-16-01-celular-540.webp 540w, /matricula-cursos-presenciais/img/banner-puncao-venosa-16-01-celular-1080.webp 1080w" sizes="100vw" width="1080" height="1420">
+          <img src="/matricula-cursos-presenciais/img/banner-puncao-venosa-16-01-1920.webp" srcset="/matricula-cursos-presenciais/img/banner-puncao-venosa-16-01-960.webp 960w, /matricula-cursos-presenciais/img/banner-puncao-venosa-16-01-1920.webp 1920w" sizes="100vw" width="1920" height="640" alt="Curso presencial de Punção Venosa, para estudantes e profissionais da saúde: acesso venoso periférico com segurança. 16 de janeiro, sábado, das 9h às 17h, no Palácio da Cruz Vermelha, Centro do Rio. Com certificado, 8 horas de aula prática. Inscreva-se." loading="lazy" decoding="async">
+        </picture>
+      </a>
+      <a class="hp-banner-turma" data-ate="2027-01-30T00:00:00-03:00" href="/matricula-cursos-presenciais/checkout/?curso=curativos-e-tratamento-de-feridas&amp;via=banner_home">
+        <picture>
+          <source media="(max-width: 650px)" srcset="/matricula-cursos-presenciais/img/banner-curativos-30-01-celular-540.webp 540w, /matricula-cursos-presenciais/img/banner-curativos-30-01-celular-1080.webp 1080w" sizes="100vw" width="1080" height="1420">
+          <img src="/matricula-cursos-presenciais/img/banner-curativos-30-01-1920.webp" srcset="/matricula-cursos-presenciais/img/banner-curativos-30-01-960.webp 960w, /matricula-cursos-presenciais/img/banner-curativos-30-01-1920.webp 1920w" sizes="100vw" width="1920" height="640" alt="Curso presencial de Curativos e Tratamento de Feridas: avaliação, limpeza e curativos para o cuidado seguro de feridas. 30 de janeiro, sábado, das 9h às 17h, no Palácio da Cruz Vermelha, Centro do Rio. Com certificado, 8 horas de aula prática. Inscreva-se." loading="lazy" decoding="async">
         </picture>
       </a>
       </div>

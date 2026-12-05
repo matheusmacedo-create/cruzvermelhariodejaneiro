@@ -1,0 +1,44 @@
+# Banners das turmas de janeiro de 2027 na home (05/12/2026, pedido do Matheus: "atualize todos os banners do site").
+# No carrossel: Lei Lucas 09/12 (o que já estava), Primeiros Socorros 08/01, Lei Lucas 14/01, Complementação Cuidador de
+# Idosos 15/01 (leva à página do curso na Escola), Punção Venosa 16/01 e Curativos 30/01. Saem os de 28/11, 02/12 e 05/12.
+# Junto, as turmas de janeiro no oferta.json (sincronizado com a escola no mesmo dia, sem o Cuidador de Idosos, cujo
+# catálogo mudou na escola e ainda não foi trazido): sem elas o checkout dos banners não teria a data para vender.
+# A matrícula e o checkout regerados também passam a levar o chat.js atual e a tag do convite da newsletter (que não
+# abre nessas páginas), como o resto do site desde 02/12.
+# Artes e fonte em docs/criativos/banners-turmas-jan-2027/.
+# PUBLICADO em 05/12/2026, por volta das 15h28, com o OK do Matheus. Antes, o ar estava igual à main, menos o checkout,
+# que vinha do branch claude/charming-shannon-trxygq (aviso da ÚnicoPag no PIX, publicado em 30/11 e nunca mesclado):
+# o branch foi trazido para cá e o checkout regerado em cima dele. Cache limpo e conferir_publicacao.sh "Tudo certo.";
+# api/info.php passou a responder as turmas de 08/01, 16/01 e 30/01.
+# Republicar: scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-banners-turmas-jan-2027.txt)
+# 1) a oferta, antes das páginas que oferecem as turmas
+site/matricula-cursos-presenciais/oferta.json
+# 2) as imagens, antes da página que as pede
+site/matricula-cursos-presenciais/img/banner-complementacao-cuidador-15-01-1920.webp
+site/matricula-cursos-presenciais/img/banner-complementacao-cuidador-15-01-960.webp
+site/matricula-cursos-presenciais/img/banner-complementacao-cuidador-15-01-celular-1080.webp
+site/matricula-cursos-presenciais/img/banner-complementacao-cuidador-15-01-celular-540.webp
+site/matricula-cursos-presenciais/img/banner-curativos-30-01-1920.webp
+site/matricula-cursos-presenciais/img/banner-curativos-30-01-960.webp
+site/matricula-cursos-presenciais/img/banner-curativos-30-01-celular-1080.webp
+site/matricula-cursos-presenciais/img/banner-curativos-30-01-celular-540.webp
+site/matricula-cursos-presenciais/img/banner-lei-lucas-14-01-1920.webp
+site/matricula-cursos-presenciais/img/banner-lei-lucas-14-01-960.webp
+site/matricula-cursos-presenciais/img/banner-lei-lucas-14-01-celular-1080.webp
+site/matricula-cursos-presenciais/img/banner-lei-lucas-14-01-celular-540.webp
+site/matricula-cursos-presenciais/img/banner-primeiros-socorros-08-01-1920.webp
+site/matricula-cursos-presenciais/img/banner-primeiros-socorros-08-01-960.webp
+site/matricula-cursos-presenciais/img/banner-primeiros-socorros-08-01-celular-1080.webp
+site/matricula-cursos-presenciais/img/banner-primeiros-socorros-08-01-celular-540.webp
+site/matricula-cursos-presenciais/img/banner-puncao-venosa-16-01-1920.webp
+site/matricula-cursos-presenciais/img/banner-puncao-venosa-16-01-960.webp
+site/matricula-cursos-presenciais/img/banner-puncao-venosa-16-01-celular-1080.webp
+site/matricula-cursos-presenciais/img/banner-puncao-venosa-16-01-celular-540.webp
+# 3) as páginas
+site/matricula-cursos-presenciais/index.html
+site/matricula-cursos-presenciais/checkout/index.html
+site/index.html
+# 4) depois de publicar: os sitemaps regerados por scripts/gerar_sitemaps.py (publicados em 05/12/2026)
+site/sitemap-paginas.xml
+site/sitemap-subdominios.xml
+site/sitemap-index.xml
