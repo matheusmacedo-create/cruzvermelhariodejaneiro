@@ -225,6 +225,54 @@ ar em 01/12: com JavaScript, o visitante já via o texto de janeiro de 2027 (o s
   `conferir_publicacao.sh` "Tudo certo." e os três sitemaps regerados e publicados (o estado e o que foi conferido
   estão no cabeçalho da lista).
 
+## Quem recebe o PIX: ÚnicoPag no checkout (publicado em 30/11/2026)
+
+Pedido do Matheus: dizer em todos os checkouts que o PIX é processado pela ÚnicoPag, a intermediária do pagamento, para
+quem paga não estranhar o nome que aparece no app do banco.
+
+- **Painel do QR code** (checkout, "Processando…" e "Pagar a matrícula"): caixa "Quem recebe este PIX", logo abaixo do
+  botão de copiar. Diz que a ÚnicoPag é a instituição de pagamento que intermedeia as inscrições da escola, que o app do
+  banco **pode** mostrar a ÚnicoPag em vez da Cruz Vermelha, que ela repassa o valor ao recebedor (O-CVB Filial Rio de
+  Janeiro Ensino Ltda, CNPJ 67.733.551/0001-35, o mesmo de "Venda e recebimento") e pede para conferir o valor antes de
+  confirmar. `avisoQuemRecebe()` em `static/checkout.js` e `static/matricula.js` (o mesmo texto nos dois).
+- **Formulário**: uma linha embaixo de "Venda e recebimento" no checkout (`PROCESSADOR` em `scripts/gerar_checkout.py`) e
+  no fim do formulário de "Pagar a matrícula".
+- **E-mails com o código PIX**: o "Falta só o PIX" e o lembrete trazem o mesmo parágrafo depois do código
+  (`mcp_email_b_quem_recebe_pix()` em `api/lib/email.php`). O `mcp_bloco_pix()` não mudou, porque o e-mail da doação
+  também o usa.
+- **Fora, de propósito: a doação.** Em `/doe/`, o PIX é da Donaty desde 21/10/2026; só o cartão é da ÚnicoPag, e o FAQ
+  "A doação é segura? Quem processa o pagamento?" já explica isso. Dizer ÚnicoPag no PIX da doação seria falso.
+- **O que o texto não diz**: o nome exato que o banco mostra (varia e não foi conferido num PIX real), "autorizada pelo
+  Banco Central" e o CNPJ da ÚnicoPag, que não estão confirmados no repositório nem em fonte pública. Se a ÚnicoPag
+  confirmar esses dados, dá para acrescentar.
+- **Testes**: `testar_checkout.php` 895/0, `testar_doacao.php` 70/0; telas conferidas em 390 px com a API simulada
+  (sem rolagem lateral, sem erro de JavaScript). A versão do aceite muda sozinha (é o hash do `checkout.js`).
+- **Publicado em 30/11/2026** (20h36 UTC), com o OK do Matheus, na ordem de `scripts/publicacao-quem-recebe-pix.txt`. Cache
+  limpo; `conferir_publicacao.sh` "Tudo certo."; as três telas do ar abertas em 390 px com a caixa e a linha à vista.
+- **Desvio no `email.php`**: o do ar não tinha a mudança do commit `b888a6e` (18/11, "Desliga o questionário de dias e
+  horários"), que **nunca foi publicado inteiro**: `mcp_horarios_ativo()` não existe no `api/lib/horarios.php` do ar, e
+  `api/horarios.php`, `api/lib/secretaria.php` e `api/painel.php` também diferem do Git. Publicar o `email.php` do Git
+  derrubaria o e-mail de pagamento confirmado. Foi publicado o do ar com só esta mudança. **Resolvido no mesmo dia**: o
+  `b888a6e` foi publicado inteiro às 20h46 UTC (seção abaixo) e o `email.php` do ar voltou a ser igual ao Git.
+
+## Questionário de horários desligado no ar (publicado em 30/11/2026)
+
+O commit `b888a6e` (18/11/2026, "Desliga o questionário de dias e horários do aluno") estava só pela metade no ar: o
+`checkout.js` e as telas foram junto com o checkout reformulado de 24/11, mas a parte do servidor não. Publicada em
+30/11/2026, às 20h46 UTC, com o OK do Matheus ("pode publicar o questionário desligado também"), na ordem de
+`scripts/publicacao-horarios-desligado.txt` (`lib/horarios.php` primeiro).
+
+- **Antes**: `api/lib/horarios.php`, `api/lib/secretaria.php`, `api/painel.php` e `api/horarios.php` do ar eram
+  exatamente a versão de `b888a6e^`; o `email.php` era o do Git sem o interruptor. Agora os cinco são iguais ao Git.
+- **O que mudou para o aluno**: o e-mail de pagamento sai sem o convite "Responda em 30 segundos", não há lembrete de
+  horários (rotina nem botão da ficha) e o link antigo `horarios/?t=` mostra "Não é preciso responder mais nada aqui. A
+  secretaria da Escola fala com você por e-mail sobre turma, data e horário." com o botão "Ver minha inscrição".
+- **No portal da secretaria**: o contador "sem horários" some e a ficha diz que o questionário está desligado. As
+  respostas antigas continuam em "Horários dos alunos".
+- **Religar sem deploy**: `'HORARIOS_ATIVO' => true` no `api/config.php` do servidor.
+- **Conferido**: os cinco no servidor iguais ao Git; cache limpo; `conferir_publicacao.sh` "Tudo certo." (que agora
+  espera 410 em `api/horarios.php`); a tela `horarios/` do ar em 390 px com o recado, sem erro de JavaScript.
+
 ## Checkout reformulado para converter mais (publicado em 24/11/2026)
 
 De cerca de 290 pessoas que chegaram ao checkout em 27/10 a 24/11/2026, 50 começaram a preencher, 33 enviaram e 24

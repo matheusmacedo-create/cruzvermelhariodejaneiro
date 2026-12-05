@@ -66,6 +66,7 @@
     .ck-pix-valor span { font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
     .ck-pix-valor strong { font-size: 1.6rem; font-weight: 800; letter-spacing: -.02em; color: var(--black); }
     .ck-prazo { margin: 10px auto 0; max-width: 46ch; font-weight: 700; color: var(--black); }
+    .ck-quem-recebe { text-align: left; margin: 18px auto 0; max-width: 440px; } /* "Quem recebe este PIX" (ÚnicoPag, 30/11/2026) */
     .ck-etapas { list-style: none; margin: 18px auto 0; padding: 0; max-width: 440px; display: grid; gap: 8px; text-align: left; }
     .ck-etapa { display: flex; align-items: center; gap: 12px; border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; background: #fff; }
     .ck-etapa-n { flex: none; width: 28px; height: 28px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: .8rem; font-weight: 800; background: var(--soft); border: 2px solid var(--line); color: var(--muted); }
@@ -114,7 +115,7 @@
       .ck-grid { padding-bottom: 72px; }
     }
   </style>
-  <script src="/matricula-cursos-presenciais/static/checkout.js?v=6cf718e31c" defer></script>
+  <script src="/matricula-cursos-presenciais/static/checkout.js?v=467401a124" defer></script>
   <!-- Google tag (gtag.js) -->
   <script>
     // Consentimento antes de tudo (LGPD; Guia de Cookies da ANPD): estatística e marketing negados até a
@@ -409,7 +410,7 @@
                 </div>
                 <div class="ck-condicoes" id="ck-condicoes" hidden><h3>Resumo das condições</h3><p id="ck-condicoes-texto"></p></div>
                 <p class="ck-rot-secao ck-rot-aceite">Para concluir</p>
-                <label class="ck-check ck-check-aceite" id="ck-aceite-caixa"><input type="checkbox" id="ck-requisitos" name="requisitos" required data-aceite-versao="ck-6cf718e31c"><span class="ck-check-texto" id="ck-requisitos-texto">Tenho a escolaridade mínima do curso. Sei que a participação nas aulas é liberada só com a matrícula paga, além da taxa de inscrição.</span></label>
+                <label class="ck-check ck-check-aceite" id="ck-aceite-caixa"><input type="checkbox" id="ck-requisitos" name="requisitos" required data-aceite-versao="ck-467401a124"><span class="ck-check-texto" id="ck-requisitos-texto">Tenho a escolaridade mínima do curso. Sei que a participação nas aulas é liberada só com a matrícula paga, além da taxa de inscrição.</span></label>
                 <p class="ck-aceite-msg" id="ck-aceite-msg" hidden><i class="fa-solid fa-circle-exclamation" aria-hidden="true"><svg class="ico ico-circle-exclamation" aria-hidden="true" focusable="false"><use href="#i-circle-exclamation"/></svg></i> Marque a caixa acima para continuar.</p>
                 <span id="ck-escolaridade" hidden></span>
                 <p class="ck-nota ck-sustenta" id="ck-sustenta"><b>Como esta escola sustenta a Cruz Vermelha RJ.</b> O resultado da escola é destinado à manutenção do Palácio da Cruz Vermelha e às atividades da filial, associação sem fins lucrativos. <a href="/quem-somos/#como-nos-financiamos">Veja como a filial se financia</a>.</p>
@@ -432,6 +433,7 @@
                   <p class="ck-nota ck-legal" style="margin:14px 0 0">Ao pagar, você concorda com os <a href="/termos/">Termos de Uso</a> e com as regras de <a href="/reembolso/">cancelamento e reembolso</a>: dá para desistir em até 7 dias depois do pagamento e receber de volta tudo o que pagou, inclusive a matrícula e os juros do parcelamento (art. 49 do Código de Defesa do Consumidor). Seus dados são usados para a inscrição, o acesso à área do aluno, a cobrança e os avisos sobre as suas aulas, como explica a <a href="/privacidade/">Política de Privacidade</a>.</p>
                   <p class="ck-nota ck-legal" id="ck-fornecedor" style="margin:8px 0 0">Venda e recebimento: O-CVB Filial Rio de Janeiro Ensino Ltda, CNPJ <span class="ck-nowrap">67.733.551/0001-35</span> · Praça da Cruz Vermelha, 10, Centro, Rio de Janeiro/RJ · contato@cruzvermelhariodejaneiro.org.</p>
                 </div>
+                <p class="ck-nota ck-legal" id="ck-processador" style="margin:8px 0 0">O pagamento (PIX ou cartão) é processado pela ÚnicoPag, a instituição de pagamento que intermedeia as inscrições da escola e repassa o valor para a empresa acima. No app do banco, o PIX pode aparecer em nome da ÚnicoPag.</p>
               </section>
             </form>
             <div id="ck-pix" hidden aria-live="polite"></div>
