@@ -138,8 +138,9 @@ regulamento ainda não saiu: nenhum cartaz é chamado de "oficial".
   só vai ao ar quando a administração apertar "Publicar a página no site" na tela da campanha.
 - **Fica para depois de a página estar no ar:** os links para ela em `/rcp-e-manobra-de-heimlich/`, em
   `/empresas-e-orgaos-publicos/` e nas campanhas da home (antes disso dariam 404).
-- **Cadastro de estabelecimentos, QR e mapa (04/12/2026, segunda rodada, NÃO publicada):** o dono do bar, restaurante
-  ou lanchonete se cadastra na própria `/desengasgo/`, recebe o comprovante de participação e o QR do cartaz dele, e
+- **Cadastro de estabelecimentos, QR e mapa (segunda rodada, política publicada em 05/12/2026):** o dono do bar,
+  restaurante ou lanchonete se cadastra na própria `/desengasgo/` ou pelo WhatsApp da filial, confirma por um toque
+  (e-mail ou WhatsApp), só entra no mapa depois da primeira leitura do QR, recebe o comprovante de participação e o QR do cartaz dele, e
   cada leitura do QR conta um acesso. Os endereços `/desengasgo/c/<código>` (QR) e `/desengasgo/p/<código>`
   (comprovante) são redirecionados ao Palácio pelo `.htaccess` que ele grava na pasta: **estão impressos nos cartazes
   e não mudam**. O mapa (OpenStreetMap) só carrega no toque. Quem marca as novidades entra na newsletter com a origem

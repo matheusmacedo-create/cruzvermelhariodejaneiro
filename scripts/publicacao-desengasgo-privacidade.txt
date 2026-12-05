@@ -6,10 +6,13 @@
 #   No mesmo dia: migração cvrj_captacao_campanha aplicada em produção e PR 434 do Palácio mesclado (a tela da campanha).
 #   A página /desengasgo/ ainda NÃO está no ar: depende de a administração preencher cotas e metas e apertar
 #   "Publicar a página no site" no Palácio.
-# SEGUNDA RODADA (04/12/2026, NÃO publicada): a política passa a descrever também o cadastro de estabelecimento, o QR
-#   por cartaz (só a contagem de leituras é guardada), o mapa público e o OpenStreetMap. Mesmas três páginas. Publicar
-#   ANTES ou JUNTO de o Palácio atualizar a página /desengasgo/ com o cadastro (PR do Palácio com a migração
-#   cvrj_captacao_estabelecimentos). Desfazer esta rodada: scripts/desfazer_publicacao.sh 1a9b012 <esta lista>.
+# SEGUNDA RODADA: PUBLICADA em 05/12/2026, com o OK do Matheus ("siga até o 4, você tem minha autorização"). A política
+#   (revisão 05/12/2026) passa a descrever o cadastro de estabelecimento, pelo site ou pelo WhatsApp da filial, a
+#   confirmação por e-mail ou WhatsApp, a consulta do CNPJ na BrasilAPI, a origem da visita (só com o sim para
+#   estatística), o QR por cartaz (só a contagem de leituras é guardada), o mapa público (só depois da primeira leitura,
+#   sem leituras por casa) e o OpenStreetMap. Mesmas três páginas. Cópia do ar tirada antes: as três estavam iguais à
+#   main. Cache limpo; conferir_publicacao.sh "Tudo certo.". No mesmo dia: migração cvrj_captacao_estabelecimentos
+#   aplicada em produção e PR 435 do Palácio. Desfazer esta rodada: scripts/desfazer_publicacao.sh 1a9b012 <esta lista>.
 # A página /desengasgo/ NÃO é deste repositório: é gerada e gravada pelo Palácio Virtual (tela "Campanha do Desengasgo",
 # lib/captacao/ de lá) e só existe no ar depois que a equipe aperta "Publicar a página no site". O formulário dela manda
 # o pedido para /api/publico/campanha/proposta do Palácio.
