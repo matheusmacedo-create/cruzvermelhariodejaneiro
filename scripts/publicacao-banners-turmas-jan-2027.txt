@@ -38,3 +38,7 @@ site/matricula-cursos-presenciais/img/banner-puncao-venosa-16-01-celular-540.web
 site/matricula-cursos-presenciais/index.html
 site/matricula-cursos-presenciais/checkout/index.html
 site/index.html
+# 4) depois de publicar: os sitemaps regerados por scripts/gerar_sitemaps.py (publicados em 05/12/2026)
+site/sitemap-paginas.xml
+site/sitemap-subdominios.xml
+site/sitemap-index.xml
