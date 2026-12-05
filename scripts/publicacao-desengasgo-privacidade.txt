@@ -13,6 +13,14 @@
 #   sem leituras por casa) e o OpenStreetMap. Mesmas três páginas. Cópia do ar tirada antes: as três estavam iguais à
 #   main. Cache limpo; conferir_publicacao.sh "Tudo certo.". No mesmo dia: migração cvrj_captacao_estabelecimentos
 #   aplicada em produção e PR 435 do Palácio. Desfazer esta rodada: scripts/desfazer_publicacao.sh 1a9b012 <esta lista>.
+# TERCEIRA RODADA: PUBLICADA em 05/12/2026, com o OK do Matheus ("sim, pode aplicar a migração e publicar tudo"), a
+#   partir de c0fc148. A política passa a descrever as mensagens depois do cadastro (lembretes para afixar o cartaz, o
+#   relatório mensal das leituras do QR, a conferência anual que tira do mapa quem não responde em 30 dias), o link
+#   para parar, os pedidos feitos pelos botões das mensagens e o código de quem indicou. Mesmas três páginas. Cópia do
+#   ar tirada antes: as três estavam iguais ao Git anterior (61fdf3a). conferir_publicacao.sh "Tudo certo.". No mesmo
+#   dia: migração cvrj_captacao_contato aplicada em produção e PR 437 do Palácio. As mensagens nascem DESLIGADAS: só
+#   saem depois que a administração ligar na aba "Depois do cartaz". Desfazer esta rodada:
+#   scripts/desfazer_publicacao.sh 61fdf3a <esta lista>.
 # A página /desengasgo/ NÃO é deste repositório: é gerada e gravada pelo Palácio Virtual (tela "Campanha do Desengasgo",
 # lib/captacao/ de lá) e só existe no ar depois que a equipe aperta "Publicar a página no site". O formulário dela manda
 # o pedido para /api/publico/campanha/proposta do Palácio.
