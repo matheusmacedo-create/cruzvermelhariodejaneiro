@@ -117,6 +117,27 @@ as três telas do checkout (`noindex`) e a API; e `/verificar/`, escondida de pr
    o sitemap da escola.
 3. Publicar no Instagram/Facebook e na bio o atalho `cruzvermelhariodejaneiro.org/escola`.
 
+## Banners das turmas de janeiro de 2027 na home (05/12/2026, NÃO publicado)
+
+Pedido do Matheus, com a lista de próximas turmas do painel do Palácio: "atualize todos os banners do site".
+
+- **Home**: o carrossel passa a ter Lei Lucas 09/12 (o que já estava), Primeiros Socorros 08/01, Lei Lucas 14/01,
+  Complementação Cuidador de Idosos 15/01, Punção Venosa 16/01 e Curativos 30/01. Saíram os de 28/11, 02/12 e 05/12.
+  Artes e fonte em `docs/criativos/banners-turmas-jan-2027/` (o LEIAME explica cada uma).
+- **Turmas**: o `oferta.json` não tinha janeiro, porque a sincronização diária estava parando sem gravar. Dois motivos:
+  a escola passou a escrever "Escolha a sua turma" em algumas páginas (corrigido em `scripts/sincronizar_turmas.py`,
+  com teste) e trocou o endereço do curso de Cuidador de Idosos (abaixo). Sincronizado à mão, sem esse curso: entraram
+  08/01, 14/01 e 30/01, e a turma de Punção Venosa de 05/12 foi adiada pela escola para 16/01 (o mesmo id).
+- **Pendente, não feito aqui**: a escola trocou "Cuidador de Idosos (Curso Livre)", de 160 horas, por "Complementação
+  Cuidador de Idosos (Curso Livre)", de 100 horas e R$ 900, só para quem já tem certificado com menos de 160 horas. O
+  `scripts/sincronizar_catalogo.py` traria o curso com outro slug (`complementacao-cuidador-de-idosos`), o que mexe em
+  links, guias e pedidos já feitos, e pede decisão. Enquanto isso o `sincronizar_turmas.py` continua parando nesse curso
+  (404), o site segue oferecendo o curso antigo em fila de espera, e o banner da Complementação leva à página da Escola.
+  A mesma sincronização mostra a taxa de inscrição de volta em Curativos e na Lei Lucas na escola.
+- Conferido: `testar_checkout.php` (907, 0 falhas), `testar_pagar_tudo.php` (320, 0 falhas),
+  `sincronizar_turmas.py --teste`, `validar_jsonld.py` (0 erros) e a home no Chromium a 390 px e 1366 px (seis banners,
+  nenhuma imagem faltando). Publicação: `scripts/publicacao-banners-turmas-jan-2027.txt`.
+
 ## Campanha do Desengasgo: o centro da campanha em `/desengasgo/` (04/12/2026, NÃO publicado)
 
 Pedido do Matheus: o centro da Campanha do Desengasgo, com a captação de empresas parceiras e a prestação de contas
