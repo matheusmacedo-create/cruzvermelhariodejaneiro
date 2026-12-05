@@ -117,7 +117,7 @@ as três telas do checkout (`noindex`) e a API; e `/verificar/`, escondida de pr
    o sitemap da escola.
 3. Publicar no Instagram/Facebook e na bio o atalho `cruzvermelhariodejaneiro.org/escola`.
 
-## Banners das turmas de janeiro de 2027 na home (05/12/2026, NÃO publicado)
+## Banners das turmas de janeiro de 2027 na home (publicado em 05/12/2026)
 
 Pedido do Matheus, com a lista de próximas turmas do painel do Palácio: "atualize todos os banners do site".
 
@@ -137,6 +137,11 @@ Pedido do Matheus, com a lista de próximas turmas do painel do Palácio: "atual
 - Conferido: `testar_checkout.php` (907, 0 falhas), `testar_pagar_tudo.php` (320, 0 falhas),
   `sincronizar_turmas.py --teste`, `validar_jsonld.py` (0 erros) e a home no Chromium a 390 px e 1366 px (seis banners,
   nenhuma imagem faltando). Publicação: `scripts/publicacao-banners-turmas-jan-2027.txt`.
+- **Publicado em 05/12/2026, por volta das 15h28**, com o OK do Matheus: 24 arquivos, cache limpo,
+  `conferir_publicacao.sh` "Tudo certo." e `api/info.php` com as turmas de janeiro. O checkout no ar vinha de um branch
+  publicado em 30/11 e nunca mesclado (`claude/charming-shannon-trxygq`: aviso da ÚnicoPag no PIX e questionário de
+  horários desligado); ele foi trazido para este branch, para a publicação não apagar o aviso. As outras telas da
+  matrícula (parabéns, pendente, pagar a matrícula etc.) não foram regeradas nem publicadas.
 
 ## Campanha do Desengasgo: o centro da campanha em `/desengasgo/` (04/12/2026, NÃO publicado)
 
