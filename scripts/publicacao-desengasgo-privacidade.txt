@@ -21,6 +21,15 @@
 #   dia: migração cvrj_captacao_contato aplicada em produção e PR 437 do Palácio. As mensagens nascem DESLIGADAS: só
 #   saem depois que a administração ligar na aba "Depois do cartaz". Desfazer esta rodada:
 #   scripts/desfazer_publicacao.sh 61fdf3a <esta lista>.
+# QUARTA RODADA: PUBLICADA em 06/12/2026, com o OK do Matheus ("sim, pode aplicar a migração e publicar tudo"), a
+#   partir de bdd0880. A política passa a descrever o rastreio pelo QR: cada peça impressa tem o seu QR, e de cada
+#   leitura ficam a data e a hora, a peça, o tipo de aparelho e os botões tocados (sem IP, sem navegador, sem cookie).
+#   Entrou na lista o site/.htaccess, com uma regra nova: /engasgo (o endereço escrito nas peças) leva ao guia
+#   /rcp-e-manobra-de-heimlich/. Cópia do ar tirada antes: os quatro arquivos estavam iguais ao Git anterior
+#   (03f9357). O .htaccess foi por último; a home, /doe/, a matrícula e /conferir
+#   responderam em seguida. Cache limpo; conferir_publicacao.sh "Tudo certo.". No mesmo dia: migração
+#   cvrj_captacao_qr_rastreio aplicada em produção e PR 438 do Palácio. Desfazer esta rodada:
+#   scripts/desfazer_publicacao.sh 03f9357 <esta lista> (o .htaccess volta pela versão do Git).
 # A página /desengasgo/ NÃO é deste repositório: é gerada e gravada pelo Palácio Virtual (tela "Campanha do Desengasgo",
 # lib/captacao/ de lá) e só existe no ar depois que a equipe aperta "Publicar a página no site". O formulário dela manda
 # o pedido para /api/publico/campanha/proposta do Palácio.
@@ -40,3 +49,4 @@
 site/privacidade/index.html
 site/en/privacy/index.html
 site/es/privacidad/index.html
+site/.htaccess
