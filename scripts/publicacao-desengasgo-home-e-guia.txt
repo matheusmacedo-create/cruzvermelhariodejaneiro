@@ -1,0 +1,88 @@
+# Campanha do Desengasgo na home e no menu, e o guia de RCP e desengasgo com ilustrações (06/12/2026, pedido do Matheus:
+# "precisa aparecer aqui também como campanhas ativas e precisa aparecer na barra superior" e, do guia, "está faltando
+# várias imagens, está com muito texto").
+# Home: cartão da campanha em "Campanhas ativas" e o item "Desengasgo" no menu (também dentro de "Como ajudar").
+# Guia /rcp-e-manobra-de-heimlich/: resumo ilustrado no começo, figuras junto dos passos e trechos que abrem ao toque.
+# As páginas em inglês e espanhol não entram: o menu delas não mudou (a campanha só existe em português).
+# PUBLICADO em 06/12/2026, com o OK do Matheus: 74 arquivos, cache limpo e conferir_publicacao.sh "Tudo certo.".
+# Antes, o ar estava igual à main nas páginas da lista, menos 15 delas (bio, doação, telas da matrícula, verificar,
+# gestão, pedido de documentos), que estavam sem o link do X no rodapé e com a tag antiga do chat: regeradas, ficaram
+# como o resto do site. O rascunho /guia-do-verao-no-rio/ (noindex, ainda fora do ar) NÃO entrou nesta lista.
+# Republicar: scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-desengasgo-home-e-guia.txt)
+# 1) as imagens, antes das páginas que as pedem
+site/assets/otim/desengasgo-campanha-1280.webp
+site/assets/otim/desengasgo-campanha-640.webp
+site/rcp-e-manobra-de-heimlich/engasgo-bebe-compressoes-no-peito.webp
+site/rcp-e-manobra-de-heimlich/engasgo-bebe-tapas-nas-costas.webp
+site/rcp-e-manobra-de-heimlich/engasgo-como-reconhecer.webp
+site/rcp-e-manobra-de-heimlich/engasgo-compressoes-na-barriga.webp
+site/rcp-e-manobra-de-heimlich/engasgo-tapas-nas-costas.webp
+site/rcp-e-manobra-de-heimlich/rcp-compressoes-no-peito.webp
+# 2) o guia e a home
+site/rcp-e-manobra-de-heimlich/index.html
+site/index.html
+# 3) as outras páginas em português, com o menu novo
+site/404.html
+site/acidentes-em-casa/index.html
+site/base-legal/index.html
+site/bazar/index.html
+site/bio/index.html
+site/brigada-de-incendio/index.html
+site/cartaz-da-cruz-vermelha/index.html
+site/cbfi/index.html
+site/checklist-dengue/index.html
+site/como-produzimos-nosso-conteudo/index.html
+site/como-ser-socorrista/index.html
+site/cookies/index.html
+site/cuidador-de-idosos/index.html
+site/curso-de-baba/index.html
+site/curso-de-bombeiro-civil/index.html
+site/curso-de-cuidador-de-idosos/index.html
+site/curso-de-primeiros-socorros/index.html
+site/cursos-gratuitos/index.html
+site/dia-das-criancas/index.html
+site/direito-internacional-humanitario/index.html
+site/doacao-indisponivel.html
+site/doe/index.html
+site/doe/obrigado/index.html
+site/el-nino/index.html
+site/emblema/index.html
+site/empresas-e-orgaos-publicos/index.html
+site/equipe.html
+site/febre-em-crianca/index.html
+site/gestao/index.html
+site/guia-do-bombeiro-civil/index.html
+site/guia-dos-cursos/index.html
+site/historia/index.html
+site/intoxicacao-alimentar/index.html
+site/kit-de-emergencia/index.html
+site/kit-de-primeiros-socorros/index.html
+site/lei-lucas-para-escolas/index.html
+site/manual-de-identidade/index.html
+site/matricula-cursos-presenciais/checkout/index.html
+site/matricula-cursos-presenciais/comparecimento/index.html
+site/matricula-cursos-presenciais/conferir/index.html
+site/matricula-cursos-presenciais/horarios/index.html
+site/matricula-cursos-presenciais/pagar-matricula/index.html
+site/matricula-cursos-presenciais/parabens/index.html
+site/matricula-cursos-presenciais/pendente/index.html
+site/mochila-de-emergencia/index.html
+site/movimento-internacional/index.html
+site/onde-buscar-ajuda/index.html
+site/pedido-de-documentos/index.html
+site/plano-de-contingencia/index.html
+site/plano-familiar-de-emergencia/index.html
+site/pressao-alta-e-pressao-baixa/index.html
+site/principios-fundamentais/index.html
+site/privacidade/index.html
+site/profissao-cuidador-de-idosos/index.html
+site/quando-ligar-192/index.html
+site/queimaduras/index.html
+site/quem-somos/index.html
+site/reembolso/index.html
+site/termos/index.html
+site/verao-seguro/index.html
+site/verificar/404.html
+site/verificar/index.html
+site/voluntariado/cadastro/index.html
+site/voluntariado/index.html
