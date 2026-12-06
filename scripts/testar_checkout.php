@@ -1134,10 +1134,10 @@ verificar('página: um <h1>, modo curso no <head>, ganchos do chat, das turmas, 
     str_contains($paginaMatricula, 'id="mr-mapa-carregar"'), str_contains($paginaMatricula, '"/matricula-cursos-presenciais/api/info.php"'),
     str_contains($paginaMatricula, 'id="aviso-form"'), (bool) preg_match('/matchMedia\([^)]*\)\.addEventListener/', $paginaMatricula)],
     [1, true, true, true, true, true, true, true, false, false]);
-// Revisões de 09/10: o <title> do ar (1.1), sem PreOrder no JSON-LD antes do passo 5b, a ficha sem turma com o bloco de
+// Revisões de 09/10: o <title> da página (o da 1.1 foi trocado em 06/12/2026, pela busca), sem PreOrder no JSON-LD antes do passo 5b, a ficha sem turma com o bloco de
 // turmas da venda (sem "Ver outros cursos" na variante de venda) e o pedido de turma fora do Investimento.
 verificar('página: <title> do ar, sem PreOrder antes do 5b, bloco de turmas da venda, grupo fora do Investimento', [
-    str_contains($paginaMatricula, '<title>Cursos presenciais | Cruz Vermelha Brasileira Rio de Janeiro</title>'),
+    str_contains($paginaMatricula, '<title>Curso de primeiros socorros no Rio | Cruz Vermelha Brasileira Rio de Janeiro</title>'),
     str_contains($paginaMatricula, 'schema.org/PreOrder'),
     str_contains($paginaMatricula, 'Quando a Escola marcar uma turma deste curso, quem já pagou tudo entra na primeira que tiver vaga, por ordem de pagamento, e recebe a data e o horário por e-mail.'),
     str_contains($recorte($paginaMatricula, '<aside class="v-inv" id="inv-primeiros-socorros-basico"', '</aside>'), 'Peça uma turma'),

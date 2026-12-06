@@ -4688,6 +4688,32 @@ doação, no agasalho e na 404, linker do GA4 para o domínio da escola, e a lis
 escola, da Vercel e da Redação. O segundo ID do GA4 (`G-Z5NWV4RBTT`) vem da configuração da Google
 tag, não do código.
 
+## Revisão das palavras-chave do Desengasgo e da busca (06/12/2026) — NÃO publicado
+
+Pedido do Matheus, depois da vitrine de downloads em `/desengasgo/`. Lido no Search Console (30 dias) e no
+planejador de palavras-chave. O que mudou neste repositório:
+
+- **`<title>` da matrícula**: de "Cursos presenciais | …" para "Curso de primeiros socorros no Rio | Cruz Vermelha
+  Brasileira Rio de Janeiro". A página está na posição 6 para "curso de primeiros socorros" e "curso de primeiros
+  socorros rj" e o título antigo não tinha essas palavras. Fica com 75 caracteres, acima dos 60 da convenção: o que a
+  busca corta é o nome da filial. Troca a regra 1.1 da construção de 09/10 ("o `<title>` fica como está no ar");
+  `scripts/testar_checkout.php` acompanha. Os títulos por curso e o `og:title` não mudam.
+- **Guia `/rcp-e-manobra-de-heimlich/`**: a seção do engasgo ganha um parágrafo para quem tem bar, restaurante ou
+  lanchonete, com link para `/desengasgo/#cartaz` (o cartaz de parede em A4 e A3) e para a matéria da Lei 15.556.
+
+Do lado do Palácio (PR 443 de lá): `/desengasgo/` ganha título e descrição com "cartaz de desengasgo", "baixar",
+"imprimir" e "PDF", e uma seção que liga o guia e as matérias do assunto. No Google Ads, os dois anúncios do grupo
+"Cartaz de desengasgo" passaram a apontar para `/desengasgo/#cartaz` (antes, `/engasgo/`, que redireciona para o guia
+e troca a marcação do anúncio pela do cartaz impresso).
+
+Medido e não mexido: o guia de RCP mira "manobra de heimlich" (33 mil buscas por mês) e teve 1 aparição em 30 dias;
+está indexado desde o fim de novembro, e o Google ainda só registra o sitemap como origem. As matérias de DEA, SBV,
+desmaio e choque aparecem entre as posições 8 e 14 e quase não recebem clique.
+
+Para publicar: `site/matricula-cursos-presenciais/index.html` e `site/rcp-e-manobra-de-heimlich/index.html`.
+Conferido: `testar_checkout.php` (907, 0 falhas), `validar_jsonld.py` (0 erros). `conferir_links.py --local` acusa os
+links para `/desengasgo/` e `/noticias/`, que são pastas do Palácio e não existem neste repositório.
+
 ## Pontos de atenção encontrados
 
 - **Checkout, pendências para fechar**: (1) aviso de inscrição paga à secretaria **desligado**
