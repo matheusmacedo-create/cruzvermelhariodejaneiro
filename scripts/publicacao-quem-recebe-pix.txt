@@ -1,0 +1,41 @@
+# Quem recebe o PIX da inscrição (30/11/2026, pedido do Matheus): explicar, no checkout, que o PIX é processado pela
+# ÚnicoPag, a instituição de pagamento que intermedeia as inscrições, e que por isso o app do banco pode mostrar a ÚnicoPag
+# como recebedora, e não a Cruz Vermelha. Registro: README, "Quem recebe o PIX: ÚnicoPag no checkout".
+# ESTADO: PUBLICADO em 30/11/2026, às 20h36 UTC, com o OK do Matheus ("pode publicar"). Antes, cópia do ar: os 11 iguais
+#   ao Git (36baf65), MENOS o email.php: o do ar não tem as 3 linhas `if (!mcp_horarios_ativo())` de
+#   mcp_email_bloco_horarios, porque o commit b888a6e (18/11, desliga o questionário de horários) nunca foi publicado
+#   inteiro, e mcp_horarios_ativo() (api/lib/horarios.php) NÃO existe no ar. Publicar o email.php do Git derrubaria o
+#   e-mail de pagamento confirmado. Foi publicado o email.php DO AR + só esta mudança (patch de 36baf65..c35735e).
+#   Ou seja: no ar, email.php = o do Git sem essas 3 linhas. Os outros 10 são iguais ao Git.
+#   Cache limpo; conferir_publicacao.sh "Tudo certo."; telas do ar abertas em 390 px (caixa e linha à vista, sem
+#   rolagem lateral, sem erro de JS; só a resposta do pagamento simulada, nenhuma cobrança criada).
+# RESOLVIDO às 20h46 UTC do mesmo dia: o b888a6e foi publicado inteiro (scripts/publicacao-horarios-desligado.txt) e o
+#   email.php do ar voltou a ser igual ao Git. O "Desfazer" abaixo vale só para o intervalo entre as duas publicações.
+# Onde aparece:
+#   - painel do QR code: checkout, tela "Processando…" (pendente) e "Pagar a matrícula" (caixa "Quem recebe este PIX");
+#   - rodapé do formulário do checkout e de "Pagar a matrícula" (uma linha);
+#   - e-mails com o código PIX: "Falta só o PIX" (email.php) e o lembrete do PIX (recuperacao.php).
+# Fora: a doação (/doe/). O PIX dela é da Donaty desde 21/10/2026; o cartão, da ÚnicoPag, já explicado no FAQ de /doe/.
+# Gerar antes: python3 scripts/gerar_checkout.py (só ele: o chat_widget.py mexe no chat por causa da data do CBFI).
+# ORDEM: email.php ANTES de recuperacao.php (a função nova mcp_email_b_quem_recebe_pix fica no email.php; o contrário
+#   derruba o lembrete do PIX até o email.php chegar). Os dois estáticos antes das sete telas.
+# Antes: scripts/publicar_hostinger.sh --copiar-do-ar /tmp/no-ar $(grep -vE '^(#|$)' scripts/publicacao-quem-recebe-pix.txt)
+#   e conferir que email.php e recuperacao.php do ar são iguais aos do commit 36baf65 (se não forem, parar e juntar).
+# Publicar: scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-quem-recebe-pix.txt)
+# Depois: limpar o cache, scripts/conferir_publicacao.sh scripts/publicacao-quem-recebe-pix.txt e abrir o checkout no
+#   celular (390 px): a linha embaixo de "Venda e recebimento" e, ao gerar um QR code, a caixa "Quem recebe este PIX".
+# Desfazer: NÃO rode desfazer_publicacao.sh com o email.php na lista (o do 36baf65 chama mcp_horarios_ativo(), que
+#   não existe no ar). Os outros 10: scripts/desfazer_publicacao.sh 36baf65 com uma lista sem o email.php. O email.php:
+#   o do 36baf65 sem as 3 linhas do `if (!mcp_horarios_ativo())`, publicado com RAIZ apontando para a pasta dele.
+#   Depois, limpar o cache.
+site/matricula-cursos-presenciais/api/lib/email.php
+site/matricula-cursos-presenciais/api/lib/recuperacao.php
+site/matricula-cursos-presenciais/static/checkout.js
+site/matricula-cursos-presenciais/static/matricula.js
+site/matricula-cursos-presenciais/checkout/index.html
+site/matricula-cursos-presenciais/pendente/index.html
+site/matricula-cursos-presenciais/pagar-matricula/index.html
+site/matricula-cursos-presenciais/parabens/index.html
+site/matricula-cursos-presenciais/horarios/index.html
+site/matricula-cursos-presenciais/comparecimento/index.html
+site/matricula-cursos-presenciais/conferir/index.html

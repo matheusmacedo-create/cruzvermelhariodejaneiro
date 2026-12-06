@@ -22,6 +22,7 @@
   var CONTATO = 'contato@cruzvermelhariodejaneiro.org';
   // Quem vende (decisão 6 do dono). O info.php manda o do config do servidor; este é só o padrão até ele chegar.
   var RECEBEDOR_PADRAO = { nome: 'O-CVB Filial Rio de Janeiro Ensino Ltda', cnpj: '67.733.551/0001-35' };
+  var ICONE_INFO = '<i class="fa-solid fa-circle-info" aria-hidden="true"><svg class="ico ico-circle-info" aria-hidden="true" focusable="false"><use href="#i-circle-info"/></svg></i>';
   // Etapas do topo (spec 1.12 e 10.4): os rótulos da escola, com "Curso escolhido" no lugar de "Contrato".
   var PASSOS = {
     completo: ['Curso escolhido', 'Pagamento', 'Matrícula confirmada'],
@@ -193,9 +194,22 @@
     setTimeout(depois, itens.length ? 1200 : 0);
   }
 
+  /* Quem recebe o PIX (30/11/2026, pedido do Matheus): o app do banco pode mostrar a ÚnicoPag como recebedora, e não a
+     Cruz Vermelha; a caixa explica isso antes de a pessoa confirmar. Mesmo texto em matricula.js e no e-mail do PIX
+     (api/lib/email.php, mcp_nota_pix_unicopag). Não vale para a doação: o PIX dela é da Donaty. */
+  function avisoQuemRecebe(valor, rec) {
+    rec = rec || RECEBEDOR_PADRAO;
+    return '<div class="ck-aviso ck-quem-recebe">' + ICONE_INFO + '<span><b>Quem recebe este PIX.</b> O pagamento é processado pela '
+      + '<b>ÚnicoPag</b>, a instituição de pagamento que intermedeia as inscrições da escola. Por isso, no app do banco, o nome '
+      + 'de quem recebe pode aparecer como ÚnicoPag, e não com o nome da Cruz Vermelha. É assim mesmo: a ÚnicoPag repassa o '
+      + 'valor para ' + esc(rec.nome) + ', CNPJ <span class="ck-nowrap">' + esc(rec.cnpj) + '</span>, a escola que vende o curso. '
+      + 'Antes de confirmar, confira se o valor é <b class="ck-nowrap">' + brl(valor) + '</b>.</span></div>';
+  }
+
   /* Painel do PIX (checkout e pendente; spec 1.13 e 10.5): valor, prazo da turma, QR code, copia e cola, etapas.
-     turmaReserva: a turma do curso no checkout, para o prazo da opção 2 (a visão pública só traz a turma da opção 1). */
-  function painelPix(d, alvo, turmaReserva) {
+     turmaReserva: a turma do curso no checkout, para o prazo da opção 2 (a visão pública só traz a turma da opção 1).
+     rec: quem vende, do info.php (só o checkout tem); na tela pendente, o padrão. */
+  function painelPix(d, alvo, turmaReserva, rec) {
     var copia = d.pix && d.pix.copia_cola ? d.pix.copia_cola : '';
     var linkPix = urlSegura(d.pix && d.pix.url);
     var completo = d.plano === 'taxa_e_matricula';
@@ -213,6 +227,7 @@
       + '<label class="ck-campo"><span class="sr-only">Código PIX copia e cola</span><textarea class="ck-copia" id="ck-copia" readonly>' + esc(copia) + '</textarea></label>'
       + '<div class="cta-row" style="justify-content:center;margin-top:12px"><button class="btn btn-red" type="button" id="ck-copiar">Copiar código PIX</button>'
       + (linkPix ? '<a class="btn btn-outline" href="' + esc(linkPix) + '" target="_blank" rel="noopener">Abrir página do PIX</a>' : '') + '</div>'
+      + avisoQuemRecebe(valor, rec || d.recebedor)
       + '<div class="ck-status" role="status"><span class="pulso" aria-hidden="true"></span> Verificando automaticamente…</div>'
       + etapasPix(completo ? (semTurma ? 'Pagamento confirmado' : 'Matrícula confirmada') : 'Inscrição confirmada')
       + '<p class="ck-nota" style="margin-top:14px">Enviamos este código para <b>' + esc(d.email) + '</b>. Ele vale por 24 horas. Se fechar esta página, volte pelo link do e-mail.</p>'
@@ -1058,7 +1073,7 @@
         form.hidden = true;
         var painel = q('#ck-pix');
         painel.hidden = false;
-        painelPix(r, painel, turmaVista);
+        painelPix(r, painel, turmaVista, recebedor());
         acompanhar(r.token, function (d) { avancarEtapas(painel, function () { location.href = d.urls.parabens; }); }, function (d) { location.href = d.urls.pendente; });
         window.scrollTo({ top: painel.getBoundingClientRect().top + window.scrollY - 90, behavior: 'smooth' });
       });

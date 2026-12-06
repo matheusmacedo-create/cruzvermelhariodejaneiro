@@ -79,11 +79,12 @@ def ler_turmas(pagina: str, hoje: datetime | None = None) -> list[dict]:
     """As turmas da seção "Escolha sua turma". Sem a seção (curso sem turma aberta), lista vazia; com a seção e sem
     conseguir ler uma turma, erro (a página mudou: melhor parar que fechar turmas)."""
     hoje = hoje or datetime.now(BRT)
-    if "Sem turma aberta no momento" in pagina and "Escolha sua turma" not in pagina:
+    titulo = re.search(r"Escolha (?:a )?sua turma", pagina)  # a escola escreve dos dois jeitos (12/2026)
+    if "Sem turma aberta no momento" in pagina and not titulo:
         return []
-    inicio = pagina.find("Escolha sua turma")
-    if inicio < 0:
+    if not titulo:
         raise ValueError("a página não tem nem a seção de turmas nem o aviso de sem turma")
+    inicio = titulo.start()
     fim = pagina.find('class="v-aviso"', inicio)
     secao = pagina[inicio:fim if fim > 0 else inicio + 20000]
     blocos = re.split(r'<div class="v-turma">', secao)[1:]
@@ -191,6 +192,7 @@ def teste() -> int:
                           ("18h às 9h", None)):
         ver(f"horário escrito {escrito!r}",
             ler_horario(f'<div class="v-turma-txt"><strong>Sábado · 1 encontro</strong> <span>{escrito} · Praça da Cruz Vermelha, 10 · Centro</span></div>'), lido)
+    ver("título 'Escolha a sua turma' (12/2026)", ler_turmas(EXEMPLO.replace("Escolha sua turma", "Escolha a sua turma")), lidas)
     ver("curso sem turma: lista vazia", ler_turmas("<p>Sem turma aberta no momento</p>"), [])
     try:
         ler_turmas("<html>outra coisa</html>")
