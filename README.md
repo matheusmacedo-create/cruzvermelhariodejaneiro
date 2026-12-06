@@ -143,7 +143,7 @@ Pedido do Matheus, com a lista de próximas turmas do painel do Palácio: "atual
   horários desligado); ele foi trazido para este branch, para a publicação não apagar o aviso. As outras telas da
   matrícula (parabéns, pendente, pagar a matrícula etc.) não foram regeradas nem publicadas.
 
-## Campanha do Desengasgo: o centro da campanha em `/desengasgo/` (04/12/2026, NÃO publicado)
+## Campanha do Desengasgo: o centro da campanha em `/desengasgo/` (04/12/2026; política publicada, página ainda não)
 
 Pedido do Matheus: o centro da Campanha do Desengasgo, com a captação de empresas parceiras e a prestação de contas
 (quem apoia, quantas pessoas foram alcançadas, os próximos meses, até o fechamento). A campanha acompanha a Lei
@@ -159,8 +159,19 @@ regulamento ainda não saiu: nenhum cartaz é chamado de "oficial".
   contrato. O formulário manda para `/api/publico/campanha/proposta` do Palácio.
 - **Daqui, nesta entrega:** só a Política de Privacidade (PT/EN/ES, revisão 04/12/2026), que passou a descrever o pedido
   de proposta. Lista: `scripts/publicacao-desengasgo-privacidade.txt` (antes ou junto da primeira publicação da página).
+- **Publicado em 04/12/2026**, com o OK do Matheus: as três páginas da política (cache limpo, `conferir_publicacao.sh`
+  "Tudo certo."). No Palácio, a migração entrou em produção e o PR 434 foi mesclado no mesmo dia. A página `/desengasgo/`
+  só vai ao ar quando a administração apertar "Publicar a página no site" na tela da campanha.
 - **Fica para depois de a página estar no ar:** os links para ela em `/rcp-e-manobra-de-heimlich/`, em
   `/empresas-e-orgaos-publicos/` e nas campanhas da home (antes disso dariam 404).
+- **Cadastro de estabelecimentos, QR e mapa (segunda rodada, política publicada em 05/12/2026):** o dono do bar,
+  restaurante ou lanchonete se cadastra na própria `/desengasgo/` ou pelo WhatsApp da filial, confirma por um toque
+  (e-mail ou WhatsApp), só entra no mapa depois da primeira leitura do QR, recebe o comprovante de participação e o QR do cartaz dele, e
+  cada leitura do QR conta um acesso. Os endereços `/desengasgo/c/<código>` (QR) e `/desengasgo/p/<código>`
+  (comprovante) são redirecionados ao Palácio pelo `.htaccess` que ele grava na pasta: **estão impressos nos cartazes
+  e não mudam**. O mapa (OpenStreetMap) só carrega no toque. Quem marca as novidades entra na newsletter com a origem
+  `desengasgo`. Daqui, de novo, só a Política de Privacidade (mesma lista de publicação). O comprovante não atesta
+  cumprimento da lei, e o cartaz em PDF com o QR entra quando a arte existir.
 - Palácio: branch `claude/elegant-wozniak-cfvejq`, migração `20261204120000_cvrj_captacao_campanha.sql` (seis tabelas
   `captacao_*`). Detalhes em `ARQUITETURA.md` §7.41 e `docs/ECOSSISTEMA.md` de lá.
 

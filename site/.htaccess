@@ -46,6 +46,9 @@
   # 302 e não 301: o endereço de destino pode mudar sem o navegador guardar o antigo.
   RewriteRule ^ponto/?$ /matricula-cursos-presenciais/ponto/ [R=302,L]
   RewriteRule ^conferir/?$ /matricula-cursos-presenciais/conferir/ [R=302,L]
+  # Campanha do Desengasgo: /engasgo é o endereço escrito nas peças impressas (cartaz, banheiro,
+  # mesa), para quem prefere digitar em vez de ler o QR. Leva ao guia com o passo a passo.
+  RewriteRule ^engasgo/?$ /rcp-e-manobra-de-heimlich/?utm_source=cartaz&utm_medium=digitado&utm_campaign=desengasgo [R=302,L]
 </IfModule>
 <IfModule mod_headers.c>
   # HSTS: o navegador passa a só falar HTTPS com o domínio, sem a ida e volta pelo HTTP.

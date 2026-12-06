@@ -1,6 +1,35 @@
 # Campanha do Desengasgo: o pedido de proposta de empresa na Política de Privacidade (04/12/2026, pedido do Matheus:
 # o centro da campanha, com captação de empresas e prestação de contas).
-# ESTADO: NÃO publicado. Preparado a partir de 045807d.
+# ESTADO: PUBLICADO em 04/12/2026, com o OK do Matheus ("faça os 3 passos q falta"), a partir de 022e1a4. Credencial e
+#   cache pela API da Hostinger. Cópia do ar tirada antes: as três páginas estavam iguais ao Git anterior (revisão
+#   02/12/2026). Cache limpo; conferir_publicacao.sh "Tudo certo." (as três iguais ao repositório, byte a byte).
+#   No mesmo dia: migração cvrj_captacao_campanha aplicada em produção e PR 434 do Palácio mesclado (a tela da campanha).
+#   A página /desengasgo/ ainda NÃO está no ar: depende de a administração preencher cotas e metas e apertar
+#   "Publicar a página no site" no Palácio.
+# SEGUNDA RODADA: PUBLICADA em 05/12/2026, com o OK do Matheus ("siga até o 4, você tem minha autorização"). A política
+#   (revisão 05/12/2026) passa a descrever o cadastro de estabelecimento, pelo site ou pelo WhatsApp da filial, a
+#   confirmação por e-mail ou WhatsApp, a consulta do CNPJ na BrasilAPI, a origem da visita (só com o sim para
+#   estatística), o QR por cartaz (só a contagem de leituras é guardada), o mapa público (só depois da primeira leitura,
+#   sem leituras por casa) e o OpenStreetMap. Mesmas três páginas. Cópia do ar tirada antes: as três estavam iguais à
+#   main. Cache limpo; conferir_publicacao.sh "Tudo certo.". No mesmo dia: migração cvrj_captacao_estabelecimentos
+#   aplicada em produção e PR 435 do Palácio. Desfazer esta rodada: scripts/desfazer_publicacao.sh 1a9b012 <esta lista>.
+# TERCEIRA RODADA: PUBLICADA em 05/12/2026, com o OK do Matheus ("sim, pode aplicar a migração e publicar tudo"), a
+#   partir de c0fc148. A política passa a descrever as mensagens depois do cadastro (lembretes para afixar o cartaz, o
+#   relatório mensal das leituras do QR, a conferência anual que tira do mapa quem não responde em 30 dias), o link
+#   para parar, os pedidos feitos pelos botões das mensagens e o código de quem indicou. Mesmas três páginas. Cópia do
+#   ar tirada antes: as três estavam iguais ao Git anterior (61fdf3a). conferir_publicacao.sh "Tudo certo.". No mesmo
+#   dia: migração cvrj_captacao_contato aplicada em produção e PR 437 do Palácio. As mensagens nascem DESLIGADAS: só
+#   saem depois que a administração ligar na aba "Depois do cartaz". Desfazer esta rodada:
+#   scripts/desfazer_publicacao.sh 61fdf3a <esta lista>.
+# QUARTA RODADA: PUBLICADA em 06/12/2026, com o OK do Matheus ("sim, pode aplicar a migração e publicar tudo"), a
+#   partir de bdd0880. A política passa a descrever o rastreio pelo QR: cada peça impressa tem o seu QR, e de cada
+#   leitura ficam a data e a hora, a peça, o tipo de aparelho e os botões tocados (sem IP, sem navegador, sem cookie).
+#   Entrou na lista o site/.htaccess, com uma regra nova: /engasgo (o endereço escrito nas peças) leva ao guia
+#   /rcp-e-manobra-de-heimlich/. Cópia do ar tirada antes: os quatro arquivos estavam iguais ao Git anterior
+#   (03f9357). O .htaccess foi por último; a home, /doe/, a matrícula e /conferir
+#   responderam em seguida. Cache limpo; conferir_publicacao.sh "Tudo certo.". No mesmo dia: migração
+#   cvrj_captacao_qr_rastreio aplicada em produção e PR 438 do Palácio. Desfazer esta rodada:
+#   scripts/desfazer_publicacao.sh 03f9357 <esta lista> (o .htaccess volta pela versão do Git).
 # A página /desengasgo/ NÃO é deste repositório: é gerada e gravada pelo Palácio Virtual (tela "Campanha do Desengasgo",
 # lib/captacao/ de lá) e só existe no ar depois que a equipe aperta "Publicar a página no site". O formulário dela manda
 # o pedido para /api/publico/campanha/proposta do Palácio.
@@ -20,3 +49,4 @@
 site/privacidade/index.html
 site/en/privacy/index.html
 site/es/privacidad/index.html
+site/.htaccess
