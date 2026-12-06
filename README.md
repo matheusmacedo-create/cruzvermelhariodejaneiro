@@ -4688,7 +4688,7 @@ doação, no agasalho e na 404, linker do GA4 para o domínio da escola, e a lis
 escola, da Vercel e da Redação. O segundo ID do GA4 (`G-Z5NWV4RBTT`) vem da configuração da Google
 tag, não do código.
 
-## Revisão das palavras-chave do Desengasgo e da busca (06/12/2026) — NÃO publicado
+## Revisão das palavras-chave do Desengasgo e da busca (06/12/2026) — publicado
 
 Pedido do Matheus, depois da vitrine de downloads em `/desengasgo/`. Lido no Search Console (30 dias) e no
 planejador de palavras-chave. O que mudou neste repositório:
@@ -4710,7 +4710,8 @@ Medido e não mexido: o guia de RCP mira "manobra de heimlich" (33 mil buscas po
 está indexado desde o fim de novembro, e o Google ainda só registra o sitemap como origem. As matérias de DEA, SBV,
 desmaio e choque aparecem entre as posições 8 e 14 e quase não recebem clique.
 
-Para publicar: `site/matricula-cursos-presenciais/index.html` e `site/rcp-e-manobra-de-heimlich/index.html`.
+Publicado em 06/12/2026, com o OK do Matheus: os dois arquivos de `scripts/publicacao-busca-matricula-e-guia.txt`,
+cache limpo e `conferir_publicacao.sh` "Tudo certo.".
 Conferido: `testar_checkout.php` (907, 0 falhas), `validar_jsonld.py` (0 erros). `conferir_links.py --local` acusa os
 links para `/desengasgo/` e `/noticias/`, que são pastas do Palácio e não existem neste repositório.
 

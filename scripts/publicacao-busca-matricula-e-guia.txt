@@ -1,0 +1,10 @@
+# Revisão das palavras-chave (06/12/2026, pedido do Matheus: "publica os dois arquivos na Hostinger").
+# Matrícula: <title> "Curso de primeiros socorros no Rio | Cruz Vermelha Brasileira Rio de Janeiro".
+# Guia /rcp-e-manobra-de-heimlich/: parágrafo com link para o cartaz de parede em /desengasgo/#cartaz.
+# PUBLICADO em 06/12/2026, com o OK do Matheus, a partir de 5fd7f42 (PR 210, ainda aberto na hora): cópia do ar tirada
+# antes (a matrícula no ar era a de 4ca6653, só com a marca antiga do consentimento.js; o guia, igual à main), cache
+# limpo pela API da Hostinger e conferir_publicacao.sh "Tudo certo.".
+# Republicar: scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-busca-matricula-e-guia.txt)
+# Desfazer: scripts/desfazer_publicacao.sh f42254c scripts/publicacao-busca-matricula-e-guia.txt
+site/matricula-cursos-presenciais/index.html
+site/rcp-e-manobra-de-heimlich/index.html
