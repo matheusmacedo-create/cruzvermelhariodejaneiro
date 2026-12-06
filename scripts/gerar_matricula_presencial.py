@@ -100,8 +100,10 @@ CHAT_JS_FIXO = os.environ.get("CHAT_JS_FIXO") == "1"
 RECEBEDOR_NOME = "O-CVB Filial Rio de Janeiro Ensino Ltda"
 RECEBEDOR_CNPJ = "67.733.551/0001-35"
 
-# Spec 1.1: o <title> fica como está no ar (busca). A descrição nova fica (exceção registrada no README).
-TITULO = "Cursos presenciais | Cruz Vermelha Brasileira Rio de Janeiro"
+# 06/12/2026: o <title> passa a abrir com "Curso de primeiros socorros no Rio", a busca que mais traz aluno
+# (posição 6, com o título antigo "Cursos presenciais", que ninguém digita). Fica com 75 caracteres: o que a
+# busca corta é o nome da filial, que ela já mostra como nome do site (README, "Revisão das palavras-chave").
+TITULO = "Curso de primeiros socorros no Rio | Cruz Vermelha Brasileira Rio de Janeiro"
 TITULO_CURSO = "{curso} | Cursos presenciais | Cruz Vermelha Brasileira Rio de Janeiro"
 OG_TITULO = "Cursos presenciais da Cruz Vermelha no Rio de Janeiro"
 # og-matricula-turma.jpg (21/10/2026): faixa da foto da turma de 21/10, com o instrutor, sem preço.
