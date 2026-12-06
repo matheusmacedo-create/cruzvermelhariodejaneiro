@@ -290,21 +290,26 @@ def resposta_html(q: dict) -> str:
     return esc(q["resposta"])
 
 
-ACEITE_WHATSAPP = ("Autorizo a Cruz Vermelha Brasileira — Filial Rio de Janeiro a enviar mensagens para este número pelo WhatsApp, "
-                   "com avisos de cursos, campanhas e orientações. Sei que posso pedir para parar a qualquer momento, respondendo à mensagem.")
-CAMPO_WHATSAPP = ('<label class="inst-material-rotulo" for="inst-material-email-zap">Seu WhatsApp, com DDD <span class="inst-material-opcional">(opcional)</span></label>'
-                  '<input id="inst-material-email-zap" type="tel" name="whatsapp" autocomplete="tel-national" inputmode="tel" placeholder="(21) 99999-9999" maxlength="20">'
-                  '<label class="inst-material-aceite inst-material-aceite-zap"><input type="checkbox" name="consentimento_whatsapp" value="1">'
-                  f'<span>{ACEITE_WHATSAPP}</span></label>')
-BOTAO_DA_CAIXA = '<button type="submit" class="btn btn-red">'
+# Aceite único (06/12/2026, decisão da filial: uma caixa só em todo formulário). O WhatsApp não tem mais autorização
+# própria: o aceite do material (no institucional.json, igual ao `consentimento` do material no Palácio) vale para o
+# e-mail e, se a pessoa deixar o número, para o WhatsApp. O campo oculto `aceite=unico` diz à rota do Palácio que o
+# texto lido foi esse; sem ele, a rota trata o pedido como o de uma página antiga, de duas caixas.
+CAMPO_WHATSAPP = ('<input type="hidden" name="aceite" value="unico">'
+                  '<label class="inst-material-rotulo" for="inst-material-email-zap">Seu WhatsApp, com DDD <span class="inst-material-opcional">(opcional)</span></label>'
+                  '<input id="inst-material-email-zap" type="tel" name="whatsapp" autocomplete="tel-national" inputmode="tel" placeholder="(21) 99999-9999" maxlength="20">')
+ACEITE_DA_CAIXA = '<label class="inst-material-aceite">'
 
 
 def campo_whatsapp(html: str) -> str:
-    """Põe o campo opcional de WhatsApp e a autorização dele em cada caixa de material, antes do botão (29/11/2026)."""
+    """Põe o campo opcional de WhatsApp em cada caixa de material, logo depois do e-mail e antes do aceite único
+    (29/11/2026; até 06/12/2026 ele vinha antes do botão, com uma autorização própria)."""
     partes = html.split('<form class="inst-material-form"')
     for i in range(1, len(partes)):
-        assert partes[i].count(BOTAO_DA_CAIXA) >= 1 and 'name="whatsapp"' not in partes[i], "a caixa do material mudou de formato"
-        partes[i] = partes[i].replace(BOTAO_DA_CAIXA, CAMPO_WHATSAPP + BOTAO_DA_CAIXA, 1)
+        caixa = partes[i].split("</form>", 1)[0]
+        assert caixa.count(ACEITE_DA_CAIXA) == 1 and caixa.count('type="checkbox"') == 1 and 'name="whatsapp"' not in caixa, "a caixa do material mudou de formato"
+        assert "Autorizo a Cruz Vermelha Brasileira Rio de Janeiro a enviar para o meu e-mail " in caixa and "pelo WhatsApp. Posso sair a qualquer momento" in caixa, \
+            "o aceite da caixa do material não é o aceite único (tem de ser igual ao `consentimento` do material no Palácio)"
+        partes[i] = partes[i].replace(ACEITE_DA_CAIXA, CAMPO_WHATSAPP + ACEITE_DA_CAIXA, 1)
     return '<form class="inst-material-form"'.join(partes)
 
 
@@ -599,13 +604,6 @@ MATERIAL_JS = """<script>
     if (!window.fetch) return;
     caixas.forEach(function (caixa) {
     var f = caixa.querySelector('form'), r = caixa.querySelector('.inst-material-recado'), baixar = caixa.querySelector('.inst-material-baixar');
-    // WhatsApp (opcional): a autorização dele só aparece quando há número, e só então é obrigatória.
-    var zap = f.querySelector('input[name=whatsapp]'), zapAceite = f.querySelector('.inst-material-aceite-zap');
-    if (zap && zapAceite) {
-      var zapCaixa = zapAceite.querySelector('input');
-      var verZap = function () { var tem = zap.value.replace(/\\D/g, '').length > 0; zapAceite.hidden = !tem; zapCaixa.required = tem; if (!tem) zapCaixa.checked = false; };
-      zap.addEventListener('input', verZap); verZap();
-    }
     f.addEventListener('submit', function (ev) {
       ev.preventDefault();
       var b = f.querySelector('button[type=submit]'), rotulo = b.textContent, d = new FormData(f);
@@ -613,7 +611,7 @@ MATERIAL_JS = """<script>
       var o = origemDaVisita();
       fetch(f.action, { method: 'POST', headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email: d.get('email'), site: d.get('site'), consentimento: d.get('consentimento') === '1', material: d.get('material'), origem: 'materia',
-          whatsapp: String(d.get('whatsapp') || ''), consentimento_whatsapp: d.get('consentimento_whatsapp') === '1', medicao: o.medicao, visita: o.visita }) })
+          aceite: 'unico', whatsapp: String(d.get('whatsapp') || ''), medicao: o.medicao, visita: o.visita }) })
         .then(function (x) { return x.json().catch(function () { return {}; }); })
         .then(function (resp) {
           if (resp && resp.ok) {

@@ -122,8 +122,6 @@
     .vc-aprovacao { margin: 14px 0 0; padding: 12px 14px; border-radius: 12px; background: #fff7f7; border: 1px solid #f5c2c7; border-left: 4px solid var(--red); line-height: 1.55; }
     .vc-menor { padding: 12px 14px; border-radius: 12px; background: var(--soft); border: 1px solid var(--line); }
     .vc-sucesso h3 { margin: 22px 0 10px; color: var(--black); font-size: 1.1rem; }
-    .vc-news-titulo { display: block; margin-bottom: 4px; }
-    .vc-newsletter .vc-opcao .vc-news-titulo b, .vc-newsletter .vc-opcao .vc-news-titulo small { display: inline; margin: 0; }
     .vc-news { margin: 14px 0 0; padding: 12px 14px; border-radius: 12px; background: #f0faf3; border: 1px solid #b7e4c7; line-height: 1.55; }
     .vc-news[hidden] { display: none; }
     .vc-news[data-erro] { background: #fff7e6; border-color: #f0c36d; }
@@ -456,9 +454,9 @@
         <div class="vc-campo vc-campo-largo" data-campo="selfie"><label for="vc-selfie">Selfie <span class="vc-obrig" aria-hidden="true">*</span></label><input type="file" id="vc-selfie" name="selfie" accept="image/jpeg,image/png" required aria-required="true" aria-describedby="vc-selfie-dica"><p class="vc-dica" id="vc-selfie-dica">Uma foto de frente, em JPG ou PNG, de até 10 MB. Serve só para a equipe reconhecer você na entrevista e no CBFI: fica no portal da equipe, não é publicada e é apagada junto com a ficha.</p><div class="vc-selfie-previa" id="vc-selfie-previa" hidden><img id="vc-selfie-img" alt="Prévia da sua selfie"><button type="button" class="btn btn-outline" id="vc-selfie-remover">Remover a selfie</button></div><p class="vc-erro" id="vc-selfie-erro" hidden></p></div>
       </fieldset>
       <fieldset class="vc-cartao" id="vc-consentimentos">
-        <legend>Consentimentos</legend>
+        <legend>Autorização</legend>
         
-        <div class="vc-grade"><div class="vc-campo vc-campo-largo vc-consentimento" data-campo="consentimento"><label class="vc-opcao" for="vc-consentimento"><input type="checkbox" id="vc-consentimento" name="consentimento" value="1" required aria-required="true"><span>Li e aceito a <a href="/privacidade/#voluntariado" target="_blank" rel="noopener">Política de Privacidade<span class="vc-sr"> (abre em nova aba)</span></a>, que explica como a Cruz Vermelha RJ usa os dados deste cadastro. <span class="vc-obrig" aria-hidden="true">*</span></span></label><p class="vc-erro" id="vc-consentimento-erro" hidden></p></div><div class="vc-campo vc-campo-largo vc-consentimento" data-campo="aceita_contato"><label class="vc-opcao" for="vc-aceita_contato"><input type="checkbox" id="vc-aceita_contato" name="aceita_contato" value="1"><span>Aceito receber contato por e-mail e telefone sobre o meu cadastro.</span></label><p class="vc-erro" id="vc-aceita_contato-erro" hidden></p></div><div class="vc-campo vc-campo-largo vc-consentimento" data-campo="veracidade"><label class="vc-opcao" for="vc-veracidade"><input type="checkbox" id="vc-veracidade" name="veracidade" value="1" required aria-required="true"><span>Declaro que as informações são verdadeiras. <span class="vc-obrig" aria-hidden="true">*</span></span></label><p class="vc-erro" id="vc-veracidade-erro" hidden></p></div><div class="vc-campo vc-campo-largo vc-consentimento vc-newsletter" data-campo="newsletter" hidden><label class="vc-opcao" for="vc-newsletter"><input type="checkbox" id="vc-newsletter" name="newsletter" value="1"><span><span class="vc-news-titulo"><b>Quero receber as novidades da filial no WhatsApp e no e-mail</b> <small>(opcional)</small></span>Autorizo a Cruz Vermelha Brasileira — Filial Rio de Janeiro a enviar para o meu e-mail notícias, campanhas e informações sobre cursos. Sei que posso sair da lista a qualquer momento pelo link presente em todas as mensagens.</span></label></div><div class="vc-campo vc-campo-largo vc-consentimento vc-newsletter" data-campo="newsletter_whatsapp" data-rotulo="Autorização do WhatsApp" hidden><label class="vc-opcao" for="vc-newsletter_whatsapp"><input type="checkbox" id="vc-newsletter_whatsapp" name="newsletter_whatsapp" value="1"><span><span class="vc-news-titulo"><b>No WhatsApp do celular que você informou acima</b></span>Autorizo a Cruz Vermelha Brasileira — Filial Rio de Janeiro a enviar mensagens para este número pelo WhatsApp, com avisos de cursos, campanhas e orientações. Sei que posso pedir para parar a qualquer momento, respondendo à mensagem. <span class="vc-obrig" aria-hidden="true">*</span></span></label><p class="vc-erro" id="vc-newsletter_whatsapp-erro" hidden></p></div></div>
+        <div class="vc-grade"><div class="vc-campo vc-campo-largo vc-consentimento" data-campo="consentimento"><label class="vc-opcao" for="vc-consentimento"><input type="checkbox" id="vc-consentimento" name="consentimento" value="1" required aria-required="true"><span>Li e aceito a <a href="/privacidade/#voluntariado" target="_blank" rel="noopener">Política de Privacidade<span class="vc-sr"> (abre em nova aba)</span></a>, declaro que as informações deste cadastro são verdadeiras e aceito receber contato por e-mail e telefone sobre ele. Autorizo a Cruz Vermelha Brasileira Rio de Janeiro a enviar notícias, campanhas e informações sobre cursos para o meu e-mail e, quando eu informar o celular, pelo WhatsApp. Posso sair a qualquer momento, pelo link presente nos e-mails ou respondendo à mensagem no WhatsApp. <span class="vc-obrig" aria-hidden="true">*</span></span></label><p class="vc-erro" id="vc-consentimento-erro" hidden></p></div><input type="hidden" name="veracidade" value="1"><input type="hidden" name="aceita_contato" value="1"></div>
       </fieldset>
       <div class="vc-armadilha" aria-hidden="true"><label for="vc-site">Não preencha este campo</label><input type="text" id="vc-site" name="site" tabindex="-1" autocomplete="off"></div>
       <div class="vc-envio"><button type="submit" class="btn btn-red"><i class="fa-solid fa-paper-plane" aria-hidden="true"><svg class="ico ico-paper-plane" aria-hidden="true" focusable="false"><use href="#i-paper-plane"/></svg></i>Enviar meu cadastro</button><p>Depois de enviar, você recebe a confirmação com o protocolo por e-mail.</p></div>
@@ -617,10 +615,10 @@
       });
     })();
   </script>
-  <script src="/voluntariado/cadastro/cadastro.js?v=b85c4f34e8" defer></script>
+  <script src="/voluntariado/cadastro/cadastro.js?v=1c7b6f43ec" defer></script>
   <!-- Chat de contato por e-mail (site/chat/, scripts/chat_widget.py) -->
   <link rel="stylesheet" href="/chat/chat.min.css?v=c358e9afca">
   <script src="/chat/chat.js?v=3912ed0ad9" defer></script>
-  <script src="/newsletter/popup.js?v=e8f4481ddc" defer></script>
+  <script src="/newsletter/popup.js?v=12e98e5c73" defer></script>
 </body>
 </html>

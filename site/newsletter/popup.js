@@ -17,9 +17,10 @@
 
    O pedido vai para a rota de inscrição do Palácio Virtual (api/newsletter/inscrever), a mesma da home e dos guias.
    WhatsApp sempre junto do e-mail (02/12/2026, pedido do Matheus: "sempre colete o WhatsApp também", porque e-mail
-   rende pouco com o público da filial): os dois campos são obrigatórios, cada um com a sua autorização. Os textos são,
-   letra por letra, o TEXTO_DO_CONSENTIMENTO e o TEXTO_DO_CONSENTIMENTO_WHATSAPP de lib/newsletter/inscricao.ts, lá: é
-   o que o Palácio grava como prova do consentimento. Mudou lá, muda aqui. O número é conferido aqui com a mesma regra
+   rende pouco com o público da filial): os dois campos são obrigatórios. Desde 06/12/2026 há uma autorização só, para
+   os dois canais (decisão da filial: uma caixa em todo formulário). O texto é, letra por letra, o TEXTO_DO_ACEITE_UNICO
+   de lib/newsletter/materiais.ts, lá: é o que o Palácio grava como prova do consentimento, e o pedido leva
+   aceite=unico para a rota saber que foi esse o texto lido. Mudou lá, muda aqui. O número é conferido aqui com a mesma regra
    da rota (normalizarWhatsapp): celular com DDD; fixo não recebe WhatsApp.
 
    Medição (só existe com o bloco de medição da página): inscrição aceita manda material_pedido (origem, tipo =
@@ -32,8 +33,7 @@
   if (window.cvrjNewsletter) return;
 
   var ROTA = 'https://redacao.cruzvermelhariodejaneiro.org/api/newsletter/inscrever';
-  var ACEITE = 'Autorizo a Cruz Vermelha Brasileira — Filial Rio de Janeiro a enviar para o meu e-mail notícias, campanhas e informações sobre cursos. Sei que posso sair da lista a qualquer momento pelo link presente em todas as mensagens.';
-  var ACEITE_WHATSAPP = 'Autorizo a Cruz Vermelha Brasileira — Filial Rio de Janeiro a enviar mensagens para este número pelo WhatsApp, com avisos de cursos, campanhas e orientações. Sei que posso pedir para parar a qualquer momento, respondendo à mensagem.';
+  var ACEITE = 'Autorizo a Cruz Vermelha Brasileira Rio de Janeiro a enviar notícias, campanhas e informações sobre cursos para o meu e-mail e, quando eu informar o celular, pelo WhatsApp. Posso sair a qualquer momento, pelo link presente nos e-mails ou respondendo à mensagem no WhatsApp.';
   var CHAVE = 'cvrj_newsletter';
   var DIAS_ENTRE_CONVITES = 30;
   var ESPERA_MINIMA_MS = 8000;
@@ -116,7 +116,7 @@
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ nome: String(d.nome || ''), email: String(d.email || ''), site: String(d.site || ''),
         consentimento: d.consentimento === true, origem: d.origem === 'voluntariado' ? 'voluntariado' : 'popup',
-        whatsapp: String(d.whatsapp || ''), consentimento_whatsapp: d.consentimentoWhatsapp === true,
+        aceite: 'unico', whatsapp: String(d.whatsapp || ''),
         medicao: o.medicao, visita: o.visita })
     })
       .then(function (x) { return x.json().catch(function () { return {}; }); })
@@ -211,7 +211,6 @@
             '<input type="tel" name="whatsapp" autocomplete="tel-national" inputmode="tel" maxlength="20" placeholder="(21) 99999-9999" required></label>' +
           '<label class="cvn-campo"><span>Seu e-mail</span>' +
             '<input type="email" name="email" autocomplete="email" inputmode="email" maxlength="254" required></label>' +
-          '<label class="cvn-aceite"><input type="checkbox" name="consentimento_whatsapp" value="1" required><span>' + esc(ACEITE_WHATSAPP) + '</span></label>' +
           '<label class="cvn-aceite"><input type="checkbox" name="consentimento" value="1" required><span>' + esc(ACEITE) + '</span></label>' +
           '<p class="cvn-recado" role="status" aria-live="polite"></p>' +
           '<button type="submit" class="cvn-botao">Quero receber</button>' +
@@ -259,16 +258,16 @@
         form.elements.email.focus();
         return;
       }
-      if (!form.elements.consentimento_whatsapp.checked || !form.elements.consentimento.checked) {
-        recado.textContent = 'Para receber, marque as duas autorizações acima do botão: a do WhatsApp e a do e-mail.';
-        (form.elements.consentimento_whatsapp.checked ? form.elements.consentimento : form.elements.consentimento_whatsapp).focus();
+      if (!form.elements.consentimento.checked) {
+        recado.textContent = 'Para receber, marque a autorização acima do botão.';
+        form.elements.consentimento.focus();
         return;
       }
       var rotulo = botao.textContent;
       botao.disabled = true;
       botao.textContent = 'Enviando…';
       inscrever({ nome: form.elements.nome.value, email: email, site: form.elements.site.value, consentimento: true, origem: origem,
-        whatsapp: form.elements.whatsapp.value, consentimentoWhatsapp: true })
+        whatsapp: form.elements.whatsapp.value })
         .then(function (r) {
           botao.disabled = false;
           botao.textContent = rotulo;
@@ -291,7 +290,7 @@
   }
 
   window.cvrjNewsletter = { abrir: abrir, inscrever: inscrever, jaInscrito: jaInscrito, whatsappValido: whatsappValido,
-    aceite: ACEITE, aceiteWhatsapp: ACEITE_WHATSAPP };
+    aceite: ACEITE };
 
   // ---------------------------------------------------------------- convite automático
   function visivel(el) {
