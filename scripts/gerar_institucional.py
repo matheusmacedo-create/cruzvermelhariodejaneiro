@@ -33,6 +33,7 @@ Figuras (15/10/2026): o html das seções aceita <figure class="inst-figura"> co
 para emblemas centralizados, inst-figura-media (600 px centralizada) e inst-figura-lado (flutua à direita no
 computador, 42%; vira bloco no celular). Toda <img> ganha loading="lazy". A página pode ter imagem_og (1200x630) e atualizado
 (AAAA-MM-DD) próprios; as figuras entram no JSON-LD (WebPage.image).
+Trecho recolhido (06/12/2026): <details class="inst-mais"><summary><h3>Título</h3></summary>…</details> abre ao toque.
 
 Vídeos (09/11/2026, guia do kit): <div class="inst-video" data-yt="ID" data-titulo="…" data-canal="…"></div> vira uma
 capa (miniatura do YouTube + botão de tocar) que é um link comum para o vídeo. Com JavaScript, o toque troca a capa
@@ -251,6 +252,15 @@ CSS = """  <style>
     .inst-secao::after { content: ""; display: table; clear: both; }
     @media (max-width: 720px) { .inst-figura-lado { float: none; width: auto; margin: 18px 0 22px; } }
     .inst-figura-logo img { padding: 18px 22px; box-sizing: border-box; }
+    .inst-figura figcaption b { color: var(--black); }
+    /* Trecho que abre ao toque (06/12/2026): o detalhe continua na página, mas não ocupa a tela de quem só quer o passo a passo. */
+    .inst-mais { border: 1px solid var(--line); border-radius: 12px; padding: 0 16px; margin: 0 0 10px; background: var(--paper); }
+    .inst-mais summary { cursor: pointer; min-height: 52px; display: flex; align-items: center; gap: 10px; list-style: none; }
+    .inst-mais summary::-webkit-details-marker { display: none; }
+    .inst-mais summary::before { content: "+"; flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%; background: var(--red); color: #fff; font-weight: 800; line-height: 26px; text-align: center; }
+    .inst-mais[open] summary::before { content: "−"; }
+    .inst-mais summary h3 { margin: 0; font-size: 1.02rem; }
+    .inst-mais[open] { padding-bottom: 6px; }
     /* Bloco de ação no fim de cada página (19/10/2026): doar, ser voluntário ou falar com a filial. */
     main.inst-pagina .inst-acao { padding: 0 0 44px; }
     .inst-acao-caixa { max-width: 860px; margin: 0 auto; padding: 26px 28px; border: 1px solid var(--line); border-left: 5px solid var(--red); border-radius: 14px; background: var(--paper); }
