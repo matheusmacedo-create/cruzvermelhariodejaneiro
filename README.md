@@ -117,6 +117,32 @@ as três telas do checkout (`noindex`) e a API; e `/verificar/`, escondida de pr
    o sitemap da escola.
 3. Publicar no Instagram/Facebook e na bio o atalho `cruzvermelhariodejaneiro.org/escola`.
 
+## Banners das turmas de janeiro de 2027 na home (publicado em 05/12/2026)
+
+Pedido do Matheus, com a lista de próximas turmas do painel do Palácio: "atualize todos os banners do site".
+
+- **Home**: o carrossel passa a ter Lei Lucas 09/12 (o que já estava), Primeiros Socorros 08/01, Lei Lucas 14/01,
+  Complementação Cuidador de Idosos 15/01, Punção Venosa 16/01 e Curativos 30/01. Saíram os de 28/11, 02/12 e 05/12.
+  Artes e fonte em `docs/criativos/banners-turmas-jan-2027/` (o LEIAME explica cada uma).
+- **Turmas**: o `oferta.json` não tinha janeiro, porque a sincronização diária estava parando sem gravar. Dois motivos:
+  a escola passou a escrever "Escolha a sua turma" em algumas páginas (corrigido em `scripts/sincronizar_turmas.py`,
+  com teste) e trocou o endereço do curso de Cuidador de Idosos (abaixo). Sincronizado à mão, sem esse curso: entraram
+  08/01, 14/01 e 30/01, e a turma de Punção Venosa de 05/12 foi adiada pela escola para 16/01 (o mesmo id).
+- **Pendente, não feito aqui**: a escola trocou "Cuidador de Idosos (Curso Livre)", de 160 horas, por "Complementação
+  Cuidador de Idosos (Curso Livre)", de 100 horas e R$ 900, só para quem já tem certificado com menos de 160 horas. O
+  `scripts/sincronizar_catalogo.py` traria o curso com outro slug (`complementacao-cuidador-de-idosos`), o que mexe em
+  links, guias e pedidos já feitos, e pede decisão. Enquanto isso o `sincronizar_turmas.py` continua parando nesse curso
+  (404), o site segue oferecendo o curso antigo em fila de espera, e o banner da Complementação leva à página da Escola.
+  A mesma sincronização mostra a taxa de inscrição de volta em Curativos e na Lei Lucas na escola.
+- Conferido: `testar_checkout.php` (907, 0 falhas), `testar_pagar_tudo.php` (320, 0 falhas),
+  `sincronizar_turmas.py --teste`, `validar_jsonld.py` (0 erros) e a home no Chromium a 390 px e 1366 px (seis banners,
+  nenhuma imagem faltando). Publicação: `scripts/publicacao-banners-turmas-jan-2027.txt`.
+- **Publicado em 05/12/2026, por volta das 15h28**, com o OK do Matheus: 24 arquivos, cache limpo,
+  `conferir_publicacao.sh` "Tudo certo." e `api/info.php` com as turmas de janeiro. O checkout no ar vinha de um branch
+  publicado em 30/11 e nunca mesclado (`claude/charming-shannon-trxygq`: aviso da ÚnicoPag no PIX e questionário de
+  horários desligado); ele foi trazido para este branch, para a publicação não apagar o aviso. As outras telas da
+  matrícula (parabéns, pendente, pagar a matrícula etc.) não foram regeradas nem publicadas.
+
 ## Campanha do Desengasgo: o centro da campanha em `/desengasgo/` (04/12/2026; política publicada, página ainda não)
 
 Pedido do Matheus: o centro da Campanha do Desengasgo, com a captação de empresas parceiras e a prestação de contas
@@ -214,6 +240,54 @@ ar em 01/12: com JavaScript, o visitante já via o texto de janeiro de 2027 (o s
   ao do Git: até o resto do site ser publicado, o X aparece no rodapé só dessas três páginas. Cache limpo,
   `conferir_publicacao.sh` "Tudo certo." e os três sitemaps regerados e publicados (o estado e o que foi conferido
   estão no cabeçalho da lista).
+
+## Quem recebe o PIX: ÚnicoPag no checkout (publicado em 30/11/2026)
+
+Pedido do Matheus: dizer em todos os checkouts que o PIX é processado pela ÚnicoPag, a intermediária do pagamento, para
+quem paga não estranhar o nome que aparece no app do banco.
+
+- **Painel do QR code** (checkout, "Processando…" e "Pagar a matrícula"): caixa "Quem recebe este PIX", logo abaixo do
+  botão de copiar. Diz que a ÚnicoPag é a instituição de pagamento que intermedeia as inscrições da escola, que o app do
+  banco **pode** mostrar a ÚnicoPag em vez da Cruz Vermelha, que ela repassa o valor ao recebedor (O-CVB Filial Rio de
+  Janeiro Ensino Ltda, CNPJ 67.733.551/0001-35, o mesmo de "Venda e recebimento") e pede para conferir o valor antes de
+  confirmar. `avisoQuemRecebe()` em `static/checkout.js` e `static/matricula.js` (o mesmo texto nos dois).
+- **Formulário**: uma linha embaixo de "Venda e recebimento" no checkout (`PROCESSADOR` em `scripts/gerar_checkout.py`) e
+  no fim do formulário de "Pagar a matrícula".
+- **E-mails com o código PIX**: o "Falta só o PIX" e o lembrete trazem o mesmo parágrafo depois do código
+  (`mcp_email_b_quem_recebe_pix()` em `api/lib/email.php`). O `mcp_bloco_pix()` não mudou, porque o e-mail da doação
+  também o usa.
+- **Fora, de propósito: a doação.** Em `/doe/`, o PIX é da Donaty desde 21/10/2026; só o cartão é da ÚnicoPag, e o FAQ
+  "A doação é segura? Quem processa o pagamento?" já explica isso. Dizer ÚnicoPag no PIX da doação seria falso.
+- **O que o texto não diz**: o nome exato que o banco mostra (varia e não foi conferido num PIX real), "autorizada pelo
+  Banco Central" e o CNPJ da ÚnicoPag, que não estão confirmados no repositório nem em fonte pública. Se a ÚnicoPag
+  confirmar esses dados, dá para acrescentar.
+- **Testes**: `testar_checkout.php` 895/0, `testar_doacao.php` 70/0; telas conferidas em 390 px com a API simulada
+  (sem rolagem lateral, sem erro de JavaScript). A versão do aceite muda sozinha (é o hash do `checkout.js`).
+- **Publicado em 30/11/2026** (20h36 UTC), com o OK do Matheus, na ordem de `scripts/publicacao-quem-recebe-pix.txt`. Cache
+  limpo; `conferir_publicacao.sh` "Tudo certo."; as três telas do ar abertas em 390 px com a caixa e a linha à vista.
+- **Desvio no `email.php`**: o do ar não tinha a mudança do commit `b888a6e` (18/11, "Desliga o questionário de dias e
+  horários"), que **nunca foi publicado inteiro**: `mcp_horarios_ativo()` não existe no `api/lib/horarios.php` do ar, e
+  `api/horarios.php`, `api/lib/secretaria.php` e `api/painel.php` também diferem do Git. Publicar o `email.php` do Git
+  derrubaria o e-mail de pagamento confirmado. Foi publicado o do ar com só esta mudança. **Resolvido no mesmo dia**: o
+  `b888a6e` foi publicado inteiro às 20h46 UTC (seção abaixo) e o `email.php` do ar voltou a ser igual ao Git.
+
+## Questionário de horários desligado no ar (publicado em 30/11/2026)
+
+O commit `b888a6e` (18/11/2026, "Desliga o questionário de dias e horários do aluno") estava só pela metade no ar: o
+`checkout.js` e as telas foram junto com o checkout reformulado de 24/11, mas a parte do servidor não. Publicada em
+30/11/2026, às 20h46 UTC, com o OK do Matheus ("pode publicar o questionário desligado também"), na ordem de
+`scripts/publicacao-horarios-desligado.txt` (`lib/horarios.php` primeiro).
+
+- **Antes**: `api/lib/horarios.php`, `api/lib/secretaria.php`, `api/painel.php` e `api/horarios.php` do ar eram
+  exatamente a versão de `b888a6e^`; o `email.php` era o do Git sem o interruptor. Agora os cinco são iguais ao Git.
+- **O que mudou para o aluno**: o e-mail de pagamento sai sem o convite "Responda em 30 segundos", não há lembrete de
+  horários (rotina nem botão da ficha) e o link antigo `horarios/?t=` mostra "Não é preciso responder mais nada aqui. A
+  secretaria da Escola fala com você por e-mail sobre turma, data e horário." com o botão "Ver minha inscrição".
+- **No portal da secretaria**: o contador "sem horários" some e a ficha diz que o questionário está desligado. As
+  respostas antigas continuam em "Horários dos alunos".
+- **Religar sem deploy**: `'HORARIOS_ATIVO' => true` no `api/config.php` do servidor.
+- **Conferido**: os cinco no servidor iguais ao Git; cache limpo; `conferir_publicacao.sh` "Tudo certo." (que agora
+  espera 410 em `api/horarios.php`); a tela `horarios/` do ar em 390 px com o recado, sem erro de JavaScript.
 
 ## Checkout reformulado para converter mais (publicado em 24/11/2026)
 

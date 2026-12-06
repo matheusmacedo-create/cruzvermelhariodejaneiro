@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Páginas fixas do site institucional da Cruz Vermelha Brasileira, filial Rio de Janeiro.
-     Gerado por scripts/gerar_sitemaps.py em 2026-12-02T15:00:23+00:00. Não editar à mão. -->
+     Gerado por scripts/gerar_sitemaps.py em 2026-12-05T18:30:58+00:00. Não editar à mão. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/</loc>
@@ -8,24 +8,32 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://cruzvermelhariodejaneiro.org/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cruzvermelhariodejaneiro.org/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cruzvermelhariodejaneiro.org/"/>
-    <lastmod>2026-12-02T14:54:32+00:00</lastmod>
+    <lastmod>2026-12-05T18:24:31+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://cruzvermelhariodejaneiro.org/matricula-cursos-presenciais/img/banner-curativos-28-11-1920.webp</image:loc>
-      <image:title>Curso presencial de Curativos e Tratamento de Feridas: avaliação, limpeza e curativos para o cuidado seguro de feridas. 28 de novembro, sábado, das 9h às 17h, no Palácio da Cruz Vermelha, Centro do Rio. Com certificado, 8 horas de aula prática. Inscreva-se.</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://cruzvermelhariodejaneiro.org/matricula-cursos-presenciais/img/banner-primeiros-socorros-02-12-1920.webp</image:loc>
-      <image:title>Curso presencial de Primeiros Socorros: aprenda na prática como agir em emergências. 2 de dezembro, quarta-feira, das 9h às 18h, no Palácio da Cruz Vermelha, Centro do Rio. Com certificado, 8 horas de aula prática. Inscreva-se.</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://cruzvermelhariodejaneiro.org/matricula-cursos-presenciais/img/banner-puncao-venosa-05-12-1920.webp</image:loc>
-      <image:title>Curso presencial de Punção Venosa, para estudantes e profissionais da saúde: acesso venoso periférico com segurança. 5 de dezembro, sábado, das 9h às 17h, no Palácio da Cruz Vermelha, Centro do Rio. Com certificado, 8 horas de aula prática. Inscreva-se.</image:title>
-    </image:image>
-    <image:image>
       <image:loc>https://cruzvermelhariodejaneiro.org/matricula-cursos-presenciais/img/banner-lei-lucas-09-12-1920.webp</image:loc>
       <image:title>Curso presencial de Primeiros Socorros Lei Lucas, para ambientes com crianças: saiba agir em engasgos, quedas e outras emergências. 9 de dezembro, quarta-feira, das 9h às 17h, no Palácio da Cruz Vermelha, Centro do Rio. Com certificado, 8 horas de aula prática. Inscreva-se.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cruzvermelhariodejaneiro.org/matricula-cursos-presenciais/img/banner-primeiros-socorros-08-01-1920.webp</image:loc>
+      <image:title>Curso presencial de Primeiros Socorros: aprenda na prática como agir em emergências. 8 de janeiro, sexta-feira, das 9h às 17h, no Palácio da Cruz Vermelha, Centro do Rio. Com certificado, 8 horas de aula prática. Inscreva-se.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cruzvermelhariodejaneiro.org/matricula-cursos-presenciais/img/banner-lei-lucas-14-01-1920.webp</image:loc>
+      <image:title>Curso presencial de Primeiros Socorros Lei Lucas, para ambientes com crianças: saiba agir em engasgos, quedas e outras emergências. 14 de janeiro, quinta-feira, das 9h às 17h, no Palácio da Cruz Vermelha, Centro do Rio. Com certificado, 8 horas de aula prática. Inscreva-se.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cruzvermelhariodejaneiro.org/matricula-cursos-presenciais/img/banner-complementacao-cuidador-15-01-1920.webp</image:loc>
+      <image:title>Curso presencial de Complementação Cuidador de Idosos, exclusivo para cuidadores com certificado de menos de 160 horas. Início em 15 de janeiro, às sextas-feiras, das 9h às 17h, no Palácio da Cruz Vermelha, Centro do Rio. Com certificado, 100 horas em 13 encontros. Inscreva-se na Escola.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cruzvermelhariodejaneiro.org/matricula-cursos-presenciais/img/banner-puncao-venosa-16-01-1920.webp</image:loc>
+      <image:title>Curso presencial de Punção Venosa, para estudantes e profissionais da saúde: acesso venoso periférico com segurança. 16 de janeiro, sábado, das 9h às 17h, no Palácio da Cruz Vermelha, Centro do Rio. Com certificado, 8 horas de aula prática. Inscreva-se.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cruzvermelhariodejaneiro.org/matricula-cursos-presenciais/img/banner-curativos-30-01-1920.webp</image:loc>
+      <image:title>Curso presencial de Curativos e Tratamento de Feridas: avaliação, limpeza e curativos para o cuidado seguro de feridas. 30 de janeiro, sábado, das 9h às 17h, no Palácio da Cruz Vermelha, Centro do Rio. Com certificado, 8 horas de aula prática. Inscreva-se.</image:title>
     </image:image>
     <image:image>
       <image:loc>https://cruzvermelhariodejaneiro.org/assets/otim/presidente-luiz-carlos-dos-santos-480.webp</image:loc>
@@ -153,7 +161,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/matricula-cursos-presenciais/</loc>
-    <lastmod>2026-11-24T21:08:44+00:00</lastmod>
+    <lastmod>2026-12-05T18:24:29+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image>
@@ -1977,7 +1985,7 @@
   </url>
   <url>
     <loc>https://cruzvermelhariodejaneiro.org/noticias/</loc>
-    <lastmod>2026-12-02T13:05:59+00:00</lastmod>
+    <lastmod>2026-12-04T18:59:36+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2014,7 +2022,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://cruzvermelhariodejaneiro.org/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cruzvermelhariodejaneiro.org/es/privacidad/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cruzvermelhariodejaneiro.org/privacidade/"/>
-    <lastmod>2026-12-02T14:54:50+00:00</lastmod>
+    <lastmod>2026-12-05T16:14:30+00:00</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
     <image:image>
@@ -2147,7 +2155,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://cruzvermelhariodejaneiro.org/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cruzvermelhariodejaneiro.org/es/privacidad/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cruzvermelhariodejaneiro.org/privacidade/"/>
-    <lastmod>2026-12-02T14:54:21+00:00</lastmod>
+    <lastmod>2026-12-05T16:14:31+00:00</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
     <image:image>
@@ -2223,7 +2231,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://cruzvermelhariodejaneiro.org/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cruzvermelhariodejaneiro.org/es/privacidad/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cruzvermelhariodejaneiro.org/privacidade/"/>
-    <lastmod>2026-12-02T14:54:25+00:00</lastmod>
+    <lastmod>2026-12-05T16:14:32+00:00</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
     <image:image>
