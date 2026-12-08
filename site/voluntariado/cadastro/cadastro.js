@@ -9,11 +9,11 @@
    - aplica máscaras simples de telefone e CPF;
    - selfie obrigatória (27/10/2026): mostra a prévia e reduz a foto no navegador (até 800 px, JPG, sem os metadados da câmera) antes
      de mandar junto do JSON, no campo "selfie" (data URL). O servidor confere e regrava de novo;
-   - newsletter (02/12/2026): mostra a caixa opcional "Quero receber as novidades da filial no WhatsApp e no e-mail"
-     quando o convite (site/newsletter/popup.js, window.cvrjNewsletter) carregou; marcada, pede também a autorização do
-     WhatsApp para o telefone da ficha, que precisa ser celular (o WhatsApp vai sempre junto, pedido do Matheus). As
-     caixas NÃO vão para a API do site: com a ficha aceita, marcadas, o pedido vai ao Palácio pelo popup.js (origem
-     "voluntariado"); desmarcadas, abre o convite em janela com o e-mail e o telefone da ficha já preenchidos. A ficha
+   - aceite único (06/12/2026): a ficha tem uma caixa só, obrigatória, que reúne a Política de Privacidade, a
+     veracidade, o contato sobre o cadastro e as novidades por e-mail e WhatsApp. Para a API do site ela vale por
+     consentimento, veracidade e aceita_contato;
+   - newsletter (02/12/2026): com a ficha aceita, o pedido de inscrição vai ao Palácio pelo popup.js
+     (window.cvrjNewsletter, origem "voluntariado"), com o WhatsApp junto quando o telefone da ficha é celular. A ficha
      nunca espera a newsletter.
    O CPF nunca vai para o GA4 nem para o Pixel: os eventos de medição levam só o id do formulário.
    Fonte: site/voluntariado/cadastro/cadastro.js; a página referencia cadastro.js?v=<hash> (scripts/gerar_voluntariado_cadastro.py). */
@@ -188,15 +188,7 @@
     if (!valor('como_conheceu')) erro('como_conheceu', 'Escolha como você conheceu a Cruz Vermelha RJ.');
     // A selfie é obrigatória; a redução ainda em curso conta como enviada (o envio espera por ela).
     if (selfieCampo && !selfieDados && !(selfieCampo.files && selfieCampo.files.length)) erro('selfie', 'Envie uma selfie: uma foto do seu rosto, em JPG ou PNG.');
-    if (!marcado('consentimento')) erro('consentimento', 'Para seguir, você precisa ler e aceitar a Política de Privacidade.');
-    if (!marcado('veracidade')) erro('veracidade', 'Confirme que as informações são verdadeiras.');
-    // Newsletter (opcional): marcada, o WhatsApp vai junto, com a autorização própria, e o telefone precisa ser celular.
-    if (marcado('newsletter') && newsCaixa && !newsCaixa.hidden) {
-      if (!marcado('newsletter_whatsapp')) erro('newsletter_whatsapp', 'Para receber as novidades, marque também a autorização do WhatsApp, ou desmarque a caixa de cima.');
-      else if (tel.length >= 10 && tel.length <= 11 && window.cvrjNewsletter && !window.cvrjNewsletter.whatsappValido(tel)) {
-        erro('telefone', 'Para receber as novidades no WhatsApp, o telefone precisa ser um celular com DDD. Troque o número ou desmarque a caixa das novidades.');
-      }
-    }
+    if (!marcado('consentimento')) erro('consentimento', 'Para seguir, marque a autorização no fim do formulário.');
     return erros;
   }
 
@@ -273,7 +265,8 @@
       saude_qual: saude === 'sim' ? valor('saude_qual') : '', experiencia: valor('experiencia'), habilidades: valor('habilidades'),
       frentes: marcados('frentes[]'), dias: marcados('dias[]'), periodos: marcados('periodos[]'),
       motivacao: valor('motivacao'), como_conheceu: valor('como_conheceu'),
-      aceita_contato: marcado('aceita_contato'), consentimento: marcado('consentimento'), veracidade: marcado('veracidade'),
+      // A caixa única vale pelas três declarações que a API conhece.
+      aceita_contato: marcado('consentimento'), consentimento: marcado('consentimento'), veracidade: marcado('consentimento'),
       // pagina vai sempre, mas só o caminho: os utm_* da query string só seguem em origem, com consentimento.
       site: valor('site'), pagina: location.pathname.slice(0, 255), origem: origem(),
       // O id do CompleteRegistration do Pixel: o servidor pode mandar o mesmo evento à API de Conversões com esse id.
@@ -347,24 +340,7 @@
     newsletterDepoisDaFicha(corpo);
   }
 
-  // ------------------------------------------------------------------ newsletter (02/12/2026)
-  var newsCaixa = caixa('newsletter'), newsZap = caixa('newsletter_whatsapp');
-  function verZap() {
-    if (!newsCaixa || !newsZap) return;
-    var quer = !newsCaixa.hidden && marcado('newsletter');
-    newsZap.hidden = !quer;
-    controle('newsletter_whatsapp').required = quer;
-    if (!quer) controle('newsletter_whatsapp').checked = false;
-  }
-  function ligarNewsletter() {
-    if (!newsCaixa || !window.cvrjNewsletter || !window.fetch) return;
-    newsCaixa.hidden = false;
-    controle('newsletter').addEventListener('change', verZap);
-    verZap();
-  }
-  // O popup.js vem depois deste arquivo (tags do chat): os dois são adiados, e o DOMContentLoaded só chega depois de todos.
-  if (document.readyState === 'complete') ligarNewsletter(); else document.addEventListener('DOMContentLoaded', ligarNewsletter);
-
+  // ------------------------------------------------------------------ newsletter (02/12/2026; aceite único em 06/12/2026)
   function avisoNewsletter(html, erro) {
     var el = sucesso && $('[data-vc="news"]', sucesso);
     if (!el) return null;
@@ -384,20 +360,17 @@
   }
   function newsletterDepoisDaFicha(corpo) {
     var n = window.cvrjNewsletter;
-    if (!n || !newsCaixa || newsCaixa.hidden) return;
-    if (!marcado('newsletter')) {
-      // Um instante para a pessoa ver o protocolo antes da janela.
-      if (!n.jaInscrito()) conviteNewsletter(corpo, 1500);
-      return;
-    }
-    avisoNewsletter('<p>Inscrevendo você na newsletter…</p>', false);
-    n.inscrever({ nome: corpo.nome, email: corpo.email, consentimento: true, origem: 'voluntariado',
-      whatsapp: corpo.telefone, consentimentoWhatsapp: marcado('newsletter_whatsapp') }).then(function (r) {
+    if (!n || !window.fetch) return;
+    // O aceite único da ficha já autorizou as novidades. O WhatsApp só vai junto quando o telefone é celular com DDD.
+    var cel = String(corpo.telefone || '').replace(/\D/g, ''), comZap = n.whatsappValido(cel);
+    avisoNewsletter('<p>Inscrevendo você nas novidades da filial…</p>', false);
+    n.inscrever({ nome: corpo.nome, email: corpo.email, consentimento: true, origem: 'voluntariado', whatsapp: comZap ? corpo.telefone : '' }).then(function (r) {
       if (r.ok) {
-        avisoNewsletter('<p><b>Novidades:</b> você também passa a receber as novidades da filial no WhatsApp e em <b>' + esc(corpo.email) + '</b>. Para parar, é só responder à mensagem no WhatsApp ou usar o link no fim de cada e-mail.</p>', false);
+        avisoNewsletter('<p><b>Novidades:</b> você também passa a receber as novidades da filial ' + (comZap ? 'no WhatsApp e ' : '') + 'em <b>' + esc(corpo.email) + '</b>. Para parar, é só ' +
+          (comZap ? 'responder à mensagem no WhatsApp ou ' : '') + 'usar o link no fim de cada e-mail.</p>', false);
         return;
       }
-      var el = avisoNewsletter('<p><b>A sua ficha foi recebida</b>, mas a inscrição na newsletter não foi concluída: ' + esc(r.erro || 'tente de novo.') + '</p>' +
+      var el = avisoNewsletter('<p><b>A sua ficha foi recebida</b>, mas a inscrição nas novidades não foi concluída: ' + esc(r.erro || 'tente de novo.') + '</p>' +
         '<button type="button" class="btn btn-outline">Tentar de novo</button>', true);
       var b = el && el.querySelector('button');
       if (b) b.addEventListener('click', function () { conviteNewsletter(corpo, 0); });
@@ -527,7 +500,7 @@
       habilidades: 'Conte as habilidades que você quer colocar à disposição.',
       como_conheceu: 'Escolha como você conheceu a Cruz Vermelha RJ.',
       motivacao: 'A motivação precisa ter de 20 a 1500 caracteres.',
-      consentimento: 'Para seguir, você precisa ler e aceitar a Política de Privacidade.',
+      consentimento: 'Para seguir, marque a autorização no fim do formulário.',
       veracidade: 'Confirme que as informações são verdadeiras.',
       selfie: 'Envie uma selfie: uma foto do seu rosto, em JPG ou PNG, de até 10 MB.'
     };

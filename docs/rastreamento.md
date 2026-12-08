@@ -401,6 +401,19 @@ aparece e a caixa fica como nos outros guias.
 Comparar `kit_lista_montada` com `material_pedido` (tipo = `kit-de-emergencia`) diz quantos montam a lista e quantos
 deixam o e-mail. Meta para duas semanas: manter acima de 3% de e-mails por clique de anúncio; rever abaixo de 1,5%.
 
+**Aceite único (06/12/2026).** Decisão da filial: uma caixa só em todo formulário. O que as seções abaixo descrevem
+como "autorização própria" do WhatsApp e "duas autorizações" deixou de valer nas páginas novas: a home, as caixas dos
+guias, o convite em janela e o cadastro de voluntário mostram **uma** caixa, obrigatória, com o texto
+`TEXTO_DO_ACEITE_UNICO` do Palácio (`lib/newsletter/materiais.ts`; nas caixas de material, o `consentimento` do
+material), que vale para o e-mail e, quando a pessoa informa o celular, para o WhatsApp. O pedido leva `aceite=unico`
+(campo oculto nos formulários, para valer sem JavaScript) e não leva mais `consentimento_whatsapp`. Sem `aceite=unico`
+o Palácio entende que a página é antiga: exige a autorização do WhatsApp à parte e grava os textos de antes, de modo
+que site e Palácio podem ser publicados em qualquer ordem. No cadastro de voluntário a caixa única reúne também a
+Política de Privacidade, a veracidade e o contato sobre a ficha (a API do site continua recebendo `consentimento`,
+`veracidade` e `aceita_contato`), e a inscrição na newsletter passou a acontecer sempre depois da ficha aceita, com o
+WhatsApp junto só quando o telefone é celular. Conferido em 390 px: uma caixa em cada formulário, sem rolagem lateral,
+e os pedidos saem com `aceite: "unico"`. A Política de Privacidade (pt, en, es) descreve a mudança.
+
 **WhatsApp na home.** O bloco "Receba novidades" ganha o campo opcional de WhatsApp e a autorização própria, como as
 outras caixas. O bloco é escrito pela Redação (`lib/site/formulario-newsletter.ts`, que não reescreve uma home já
 ligada): o mesmo trecho foi aplicado aqui. A home no ar estava mais nova que a deste repositório: a publicação partiu da cópia do ar

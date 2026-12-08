@@ -295,6 +295,12 @@ uma decisão por tela e sempre uma confirmação antes de aprovar ou recusar. C�
 
 ## Novidades da filial no cadastro e convite do site (02/12/2026)
 
+> **Aceite único (06/12/2026).** A ficha passou a ter uma caixa só, obrigatória, que reúne a Política de Privacidade,
+> a veracidade, o contato sobre o cadastro e as novidades por e-mail e WhatsApp; o convite em janela também tem uma
+> só. O que esta seção descreve como caixa opcional da newsletter e "duas autorizações" vale para o que estava no ar
+> até essa data. Detalhes em `docs/rastreamento.md`, "Aceite único".
+
+
 Pedido do Matheus: "na parte do cadastro dos voluntários precisamos colocar algo pra mandar as newsletters para eles
 também, adicione os leads dos próximos também, crie um pop-up para eles se cadastrarem". Decisões dele no mesmo dia:
 **só os próximos** (quem já se cadastrou não autorizou receber a newsletter, e a ficha só serve ao voluntariado), o

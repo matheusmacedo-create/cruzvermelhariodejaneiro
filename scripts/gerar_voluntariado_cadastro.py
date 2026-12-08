@@ -85,18 +85,17 @@ ORIGEM_CHAVES = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm
 PROXIMAS_ENTRADAS = cbfi.PROXIMAS_ENTRADAS
 CBFI_LINK = f'<a href="{cbfi.URL}">Saiba mais sobre o CBFI</a>'
 
-# Newsletter no cadastro (02/12/2026, pedido do Matheus: "mandar as newsletters para eles também", só para os próximos).
-# Caixa à parte, opcional e desmarcada: a ficha continua servindo só ao voluntariado, e a inscrição na newsletter é um
-# pedido separado, que o navegador manda ao Palácio (site/newsletter/popup.js, window.cvrjNewsletter) depois de a ficha
-# ser aceita. Quem não marcou vê, no fim, o convite em janela com o e-mail e o telefone já preenchidos. Sem JavaScript a
-# caixa não aparece (o envio comum vai só para a API do site). WhatsApp sempre junto (Matheus, no mesmo dia: "sempre
-# colete o WhatsApp também"): marcada a caixa, aparece a autorização do WhatsApp para o telefone da ficha, obrigatória
-# junto, e o telefone precisa ser celular. Os textos são, letra por letra, o TEXTO_DO_CONSENTIMENTO e o
-# TEXTO_DO_CONSENTIMENTO_WHATSAPP de lib/newsletter/inscricao.ts, no Palácio, os mesmos do popup.js: main() confere.
-ACEITE_NEWSLETTER = ("Autorizo a Cruz Vermelha Brasileira — Filial Rio de Janeiro a enviar para o meu e-mail notícias, campanhas "
-                     "e informações sobre cursos. Sei que posso sair da lista a qualquer momento pelo link presente em todas as mensagens.")
-ACEITE_WHATSAPP = ("Autorizo a Cruz Vermelha Brasileira — Filial Rio de Janeiro a enviar mensagens para este número pelo WhatsApp, "
-                   "com avisos de cursos, campanhas e orientações. Sei que posso pedir para parar a qualquer momento, respondendo à mensagem.")
+# Aceite único (06/12/2026, decisão da filial: uma caixa só em todo formulário). Até aqui a ficha tinha cinco caixas: a
+# Política de Privacidade, o contato sobre o cadastro, a veracidade e, opcionais, a newsletter e o WhatsApp dela. Agora
+# há uma, obrigatória, que reúne tudo. A API do site continua recebendo `consentimento`, `veracidade` e
+# `aceita_contato` (campos ocultos, que só seguem com a caixa marcada, porque ela é `required`). A inscrição na
+# newsletter continua sendo um pedido separado, que o navegador manda ao Palácio (site/newsletter/popup.js,
+# window.cvrjNewsletter) depois de a ficha ser aceita; o WhatsApp só vai junto quando o telefone da ficha é celular.
+# A frase final do aceite é, letra por letra, o TEXTO_DO_ACEITE_UNICO de lib/newsletter/materiais.ts, no Palácio, o
+# mesmo do popup.js: é esse trecho que fica gravado na linha da newsletter. main() confere.
+ACEITE_NEWSLETTER = ("Autorizo a Cruz Vermelha Brasileira Rio de Janeiro a enviar notícias, campanhas e informações sobre cursos para o meu e-mail "
+                     "e, quando eu informar o celular, pelo WhatsApp. Posso sair a qualquer momento, pelo link presente nos e-mails ou "
+                     "respondendo à mensagem no WhatsApp.")
 POPUP_JS = RAIZ / "site" / "newsletter" / "popup.js"
 
 # Só para quem mora na capital (coordenação do voluntariado, 09/11/2026): as atividades são presenciais, na sede, no Centro
@@ -195,19 +194,6 @@ def caixa_unica(nome: str, rotulo_html: str, *, obrigatorio: bool) -> str:
     return (f'<div class="vc-campo vc-campo-largo vc-consentimento" data-campo="{nome}">'
             f'<label class="vc-opcao" for="vc-{nome}"><input type="checkbox" id="vc-{nome}" name="{nome}" value="1"{req}>'
             f'<span>{rotulo_html}{marca}</span></label>{_erro(nome)}</div>')
-
-
-def caixa_newsletter() -> str:
-    """As caixas da newsletter: nascem escondidas; o cadastro.js mostra a primeira quando o popup.js carregou, e a do
-    WhatsApp quando a primeira é marcada."""
-    return ('<div class="vc-campo vc-campo-largo vc-consentimento vc-newsletter" data-campo="newsletter" hidden>'
-            '<label class="vc-opcao" for="vc-newsletter"><input type="checkbox" id="vc-newsletter" name="newsletter" value="1">'
-            '<span><span class="vc-news-titulo"><b>Quero receber as novidades da filial no WhatsApp e no e-mail</b> <small>(opcional)</small></span>'
-            f'{esc(ACEITE_NEWSLETTER)}</span></label></div>'
-            '<div class="vc-campo vc-campo-largo vc-consentimento vc-newsletter" data-campo="newsletter_whatsapp" data-rotulo="Autorização do WhatsApp" hidden>'
-            '<label class="vc-opcao" for="vc-newsletter_whatsapp"><input type="checkbox" id="vc-newsletter_whatsapp" name="newsletter_whatsapp" value="1">'
-            '<span><span class="vc-news-titulo"><b>No WhatsApp do celular que você informou acima</b></span>'
-            f'{esc(ACEITE_WHATSAPP)} <span class="vc-obrig" aria-hidden="true">*</span></span></label>{_erro("newsletter_whatsapp")}</div>')
 
 
 def cartao(id_: str, legenda: str, intro: str, conteudo: str) -> str:
@@ -319,8 +305,6 @@ CSS = """
     .vc-aprovacao { margin: 14px 0 0; padding: 12px 14px; border-radius: 12px; background: #fff7f7; border: 1px solid #f5c2c7; border-left: 4px solid var(--red); line-height: 1.55; }
     .vc-menor { padding: 12px 14px; border-radius: 12px; background: var(--soft); border: 1px solid var(--line); }
     .vc-sucesso h3 { margin: 22px 0 10px; color: var(--black); font-size: 1.1rem; }
-    .vc-news-titulo { display: block; margin-bottom: 4px; }
-    .vc-newsletter .vc-opcao .vc-news-titulo b, .vc-newsletter .vc-opcao .vc-news-titulo small { display: inline; margin: 0; }
     .vc-news { margin: 14px 0 0; padding: 12px 14px; border-radius: 12px; background: #f0faf3; border: 1px solid #b7e4c7; line-height: 1.55; }
     .vc-news[hidden] { display: none; }
     .vc-news[data-erro] { background: #fff7e6; border-color: #f0c36d; }
@@ -412,13 +396,13 @@ def formulario() -> str:
                     '<div class="vc-selfie-previa" id="vc-selfie-previa" hidden><img id="vc-selfie-img" alt="Prévia da sua selfie">'
                     '<button type="button" class="btn btn-outline" id="vc-selfie-remover">Remover a selfie</button></div>'
                     + _erro("selfie") + '</div>')
-    consentimentos = cartao("vc-consentimentos", "Consentimentos", "", '<div class="vc-grade">' + "".join([
+    consentimentos = cartao("vc-consentimentos", "Autorização", "", '<div class="vc-grade">' + "".join([
         caixa_unica("consentimento",
                     'Li e aceito a <a href="/privacidade/#voluntariado" target="_blank" rel="noopener">Política de Privacidade<span class="vc-sr"> (abre em nova aba)</span></a>, '
-                    "que explica como a Cruz Vermelha RJ usa os dados deste cadastro.", obrigatorio=True),
-        caixa_unica("aceita_contato", "Aceito receber contato por e-mail e telefone sobre o meu cadastro.", obrigatorio=False),
-        caixa_unica("veracidade", "Declaro que as informações são verdadeiras.", obrigatorio=True),
-        caixa_newsletter(),
+                    "declaro que as informações deste cadastro são verdadeiras e aceito receber contato por e-mail e telefone sobre ele. "
+                    + esc(ACEITE_NEWSLETTER), obrigatorio=True),
+        # O que a caixa única também declara, nos nomes que a API do site já conhece.
+        '<input type="hidden" name="veracidade" value="1"><input type="hidden" name="aceita_contato" value="1">',
     ]) + "</div>")
     armadilha = ('<div class="vc-armadilha" aria-hidden="true"><label for="vc-site">Não preencha este campo</label>'
                  '<input type="text" id="vc-site" name="site" tabindex="-1" autocomplete="off"></div>')
@@ -565,8 +549,9 @@ def main() -> int:
     assert "cruzvermelharj.org.br" not in baixo, "domínio antigo na página de cadastro"
     assert "spotform" not in baixo, "formulário antigo na página de cadastro"
     popup_js = POPUP_JS.read_text(encoding="utf-8")
-    assert f"var ACEITE = '{ACEITE_NEWSLETTER}';" in popup_js and f"var ACEITE_WHATSAPP = '{ACEITE_WHATSAPP}';" in popup_js, \
-        "os aceites da newsletter mudaram: os desta página e os de site/newsletter/popup.js têm de ser iguais (e iguais aos do Palácio)"
+    assert f"var ACEITE = '{ACEITE_NEWSLETTER}';" in popup_js and "ACEITE_WHATSAPP" not in popup_js, \
+        "o aceite único mudou: o desta página e o de site/newsletter/popup.js têm de ser iguais (e iguais ao do Palácio)"
+    assert pagina.count('vc-consentimento" data-campo=') == 1 and 'name="newsletter' not in pagina, "a ficha tem uma caixa de aceite só"
     assert baixo.count("contato@cruzvermelhariodejaneiro.org") == 1, "o e-mail de contato só aparece no rodapé"
     PASTA.mkdir(parents=True, exist_ok=True)
     SAIDA.write_text(pagina, encoding="utf-8")
