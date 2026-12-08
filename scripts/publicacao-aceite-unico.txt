@@ -1,0 +1,108 @@
+# Aceite único: uma caixa só em todos os formulários do site (06/12/2026, pedido do Matheus: "precisamos simplificar
+# esses aceite para um só em todos os formularios"). Uma caixa obrigatória vale para o e-mail e, com o celular informado,
+# para o WhatsApp; o pedido leva aceite=unico. Motivo e contrato: docs/rastreamento.md ("Aceite único") e
+# docs/voluntariado.md. Commit e04be93 (PR 212 do site); o lado do Palácio é o PR 444, já mesclado.
+# ESTADO: NÃO PUBLICADO. Lista montada em 08/12/2026. Publicar só com o OK do Matheus e credencial temporária.
+#   A ordem com o Palácio é livre: sem aceite=unico o Palácio trata o pedido como o de uma página antiga (duas caixas),
+#   então página antiga com Palácio novo e página nova com Palácio novo funcionam as duas.
+# O AR EM 08/12/2026, comparado com o Git anterior à mudança (3da2317): dos 69 arquivos desta lista,
+#   65 estavam iguais, byte a byte. Os outros:
+#   - site/politicas.json: o do ar é antigo (Política de Privacidade com revisão 29/10/2026), porque as listas da
+#     Campanha do Desengasgo o deixaram de fora. O servidor lê dele a revisão gravada em cada ficha de voluntário
+#     (mcp_voluntario_politica_versao, em api/lib/voluntarios.php): as fichas estão saindo com 29/10 enquanto a página
+#     no ar é de 05/12. Entra aqui e passa a 06/12/2026, junto da página.
+#   - site/en/privacy/, site/es/privacidad/ e site/campanha-agasalho.html: no ar com a tag antiga do aviso de cookies
+#     (consentimento.js?v=e48ee91603; o arquivo no ar já é o aa2c7b7e3e do repositório) e, nas duas políticas, sem o
+#     CSS dos cartões de campanha, que veio da home. Publicar só acerta isso.
+# FORA DA LISTA, embora o commit tenha mexido neles (só a tag do popup.js):
+#   - site/escola-presencial/lei-lucas/index.html: o do ar é o de c733e7a (25/11), SEM o convite da newsletter em
+#     janela. Publicar o do repositório ligaria o convite na página de venda pela primeira vez: decisão à parte.
+#   - site/doacao.html: o .htaccess redireciona para /doe/ (301); o arquivo nunca é servido.
+#   - site/institucional.json: tem notas internas e nunca vai ao ar.
+# NÃO É DAQUI: /desengasgo/, o bloco da newsletter das matérias e as caixas de material das notícias são do Palácio.
+#   Só mostram a caixa única depois de republicados por lá (tela "Campanha do Desengasgo" e as matérias).
+# Antes: scripts/publicar_hostinger.sh --copiar-do-ar <pasta> $(grep -vE '^(#|$)' scripts/publicacao-aceite-unico.txt)
+# Publicar: scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-aceite-unico.txt)
+# Depois: limpar o cache do site e conferir em 390 px o convite em janela, um guia com pedido de material, a home e
+#   o cadastro de voluntário (uma caixa só em cada um). Por fim, scripts/gerar_sitemaps.py.
+# Conferir: scripts/conferir_publicacao.sh scripts/publicacao-aceite-unico.txt
+# Desfazer: scripts/desfazer_publicacao.sh 3da2317 scripts/publicacao-aceite-unico.txt
+#   (devolve o politicas.json de 3da2317, não o antigo do ar: esse fica na pasta do --copiar-do-ar)
+
+# 1) os scripts, antes das páginas que os pedem pela tag nova; o cadastro vai logo atrás do seu script, porque o
+#    cadastro.js novo espera a caixa única na página
+site/newsletter/popup.js
+site/voluntariado/cadastro/cadastro.js
+site/voluntariado/cadastro/index.html
+
+# 2) a política (português, inglês e espanhol) e a fonte que o servidor lê, antes dos formulários que a citam
+site/politicas.json
+site/privacidade/index.html
+site/en/privacy/index.html
+site/es/privacidad/index.html
+
+# 3) as páginas com formulário (pedido de material dos guias e a newsletter da home), a home por último
+site/acidentes-em-casa/index.html
+site/brigada-de-incendio/index.html
+site/cartaz-da-cruz-vermelha/index.html
+site/checklist-dengue/index.html
+site/como-ser-socorrista/index.html
+site/cuidador-de-idosos/index.html
+site/curso-de-baba/index.html
+site/curso-de-bombeiro-civil/index.html
+site/curso-de-cuidador-de-idosos/index.html
+site/curso-de-primeiros-socorros/index.html
+site/el-nino/index.html
+site/febre-em-crianca/index.html
+site/guia-do-bombeiro-civil/index.html
+site/guia-dos-cursos/index.html
+site/intoxicacao-alimentar/index.html
+site/kit-de-emergencia/index.html
+site/kit-de-primeiros-socorros/index.html
+site/lei-lucas-para-escolas/index.html
+site/manual-de-identidade/index.html
+site/mochila-de-emergencia/index.html
+site/onde-buscar-ajuda/index.html
+site/plano-de-contingencia/index.html
+site/plano-familiar-de-emergencia/index.html
+site/pressao-alta-e-pressao-baixa/index.html
+site/profissao-cuidador-de-idosos/index.html
+site/quando-ligar-192/index.html
+site/queimaduras/index.html
+site/rcp-e-manobra-de-heimlich/index.html
+site/verao-seguro/index.html
+site/index.html
+
+# 4) as páginas em que só mudou a tag do popup.js (popup.js?v=12e98e5c73)
+site/404.html
+site/base-legal/index.html
+site/bazar/index.html
+site/bio/index.html
+site/campanha-agasalho.html
+site/cbfi/index.html
+site/como-produzimos-nosso-conteudo/index.html
+site/cookies/index.html
+site/cursos-gratuitos/index.html
+site/dia-das-criancas/index.html
+site/direito-internacional-humanitario/index.html
+site/doe/index.html
+site/doe/obrigado/index.html
+site/emblema/index.html
+site/empresas-e-orgaos-publicos/index.html
+site/equipe.html
+site/gestao/index.html
+site/historia/index.html
+site/matricula-cursos-presenciais/checkout/index.html
+site/matricula-cursos-presenciais/comparecimento/index.html
+site/matricula-cursos-presenciais/conferir/index.html
+site/matricula-cursos-presenciais/horarios/index.html
+site/matricula-cursos-presenciais/index.html
+site/matricula-cursos-presenciais/pagar-matricula/index.html
+site/matricula-cursos-presenciais/parabens/index.html
+site/matricula-cursos-presenciais/pendente/index.html
+site/movimento-internacional/index.html
+site/principios-fundamentais/index.html
+site/quem-somos/index.html
+site/reembolso/index.html
+site/termos/index.html
+site/voluntariado/index.html
