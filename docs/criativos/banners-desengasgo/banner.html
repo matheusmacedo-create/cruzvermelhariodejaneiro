@@ -71,7 +71,8 @@ h1 span{display:block;color:var(--red)}
 .d .quadro{left:1350px;top:84px;width:450px;height:450px}
 .d .folha{left:1392px;top:44px;width:386px;height:545px;transform:rotate(4deg);border-radius:6px}
 .d .brilho{left:1230px;top:-40px;width:720px;height:720px}
-.d.com-foto .txt,.d.com-folha .txt{grid-template-columns:640px 420px}
+.d.com-folha .txt{grid-template-columns:640px 420px}
+.d.com-foto .foto::after{background:linear-gradient(90deg,#151515 0%,rgba(21,21,21,.82) 22%,rgba(21,21,21,0) 58%)}
 .m .txt{padding-top:612px}
 .m h1{font-size:120px;margin-top:20px}
 .m .sub{font-size:30px;margin-top:20px}
@@ -100,8 +101,8 @@ h1 span{display:block;color:var(--red)}
   <div class="barra"></div>
 </template>
 <script>
-// Um banner por assunto da campanha. "visual": 'folha' (o cartaz), 'quadro' (ilustração do guia) ou 'foto' (foto de aula,
-// como nos banners das turmas). "det": três linhas, cada uma com ícone, título e legenda. Os textos repetem o que a
+// Um banner por assunto da campanha. "visual": 'folha' (o cartaz), 'quadro' (ilustração) ou 'foto' (foto real de aula
+// na sede, das que já estão no site, com "d" e "m" para a posição no computador e no celular). "det": três linhas, cada uma com ícone, título e legenda. Os textos repetem o que a
 // página /desengasgo/ e o cartaz dizem: mudou lá, muda aqui.
 const IC = {
   baixar:'<path d="M12 3v12M7 10l5 5 5-5M4 20h16"/>',
@@ -120,18 +121,18 @@ const BANNERS = [
    sub:'Baixe de graça e imprima. Serve para o bar, o restaurante, a escola, o condomínio ou <b>a cozinha de casa.</b>',
    cta:'Baixar o cartaz grátis',
    det:[['baixar','Grátis, em PDF','A4 e A3 · em pé ou deitado'],['folha','4 passos ilustrados','Adulto, criança e bebê'],['fone','192 e 193','SAMU · Bombeiros']]},
-  {id:'estabelecimento', visual:'quadro', img:'img/engasgo-compressoes-na-barriga.webp', pos:'center 12%', h1:'Tem bar ou<span>restaurante?</span>',
+  {id:'estabelecimento', visual:'foto', img:'img/aula-engasgo-bebe-instrutor.jpg', d:'50% 58%', m:'50% 55%', h1:'Tem bar ou<span>restaurante?</span>',
    sub:'A Lei nº 15.556/2026 pede o cartaz de desengasgo à vista. Cadastre o estabelecimento e receba o cartaz <b>com um QR só seu.</b>',
    cta:'Cadastrar estabelecimento',
    det:[['data','Maio de 2027','Previsão de início da lei'],['qr','QR só seu','Acompanhe as leituras'],['mapa','Mapa da campanha','Só se você autorizar']]},
-  {id:'apoio', visual:'foto', img:'img/basico.jpg', d:'62% 60%', m:'center 70%', h1:'Sua empresa<span>pode apoiar</span>',
+  {id:'apoio', visual:'foto', img:'img/aula-salao-cruz.jpg', d:'72% 50%', m:'68% 50%', h1:'Sua empresa<span>pode apoiar</span>',
    sub:'O apoio leva o cartaz impresso e o treinamento a bares, restaurantes, escolas e comunidades <b>do estado do Rio.</b>',
    cta:'Pedir uma proposta',
-   det:[['folha','Cartaz impresso','Entregue de graça'],['gente','Treinamento','Aulas práticas de desengasgo'],['contas','Contas abertas','Prestação pública, nome a nome']]},
-  {id:'passo-a-passo', visual:'quadro', img:'img/engasgo-tapas-nas-costas.webp', pos:'center 30%', h1:'Alguém<span>engasgou?</span>',
+   det:[['folha','Cartaz impresso','Entregue de graça'],['gente','Treinamento','Aulas de desengasgo'],['contas','Contas abertas','Prestação pública']]},
+  {id:'passo-a-passo', visual:'foto', img:'img/aula-manobra-heimlich.jpg', d:'50% 22%', m:'50% 21%', h1:'Alguém<span>engasgou?</span>',
    sub:'Se a pessoa não fala, não tosse e não respira, peça ajuda e aja. Veja o passo a passo ilustrado, <b>também para bebês.</b>',
    cta:'Ver o passo a passo',
-   det:[['fone','Ligue 192 ou 193','SAMU · Bombeiros'],['mao','5 tapas nas costas','Com a base da mão'],['aperto','5 apertos na barriga','Acima do umbigo, em adultos']]},
+   det:[['fone','Ligue 192 ou 193','SAMU · Bombeiros'],['mao','5 tapas nas costas','Com a base da mão'],['aperto','5 apertos na barriga','Acima do umbigo']]},
 ];
 for (const b of BANNERS) for (const v of ['d','m']) {
   const el = document.createElement('div'); el.className = 'b ' + v + ' com-' + b.visual; el.id = b.id + '-' + v;

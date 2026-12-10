@@ -21,7 +21,12 @@ do topo da home. Fica **um por semana**, em rodízio, na frente dos banners das 
 - **Os textos repetem a página `/desengasgo/` (do Palácio Virtual) e o cartaz.** Mudou lá, muda aqui: o prazo da lei
   ("maio de 2027" é a conta da própria página, 180 dias depois de 30/11/2026), os tamanhos do cartaz, o QR, o mapa e a
   prestação de contas. Quando o regulamento da Lei nº 15.556/2026 sair, reveja o banner `estabelecimento`.
+- Em 10/12/2026 as primeiras artes (ilustrações do guia e uma foto de banco de imagens) foram trocadas pelas fotos reais,
+  a pedido do Matheus; a home não mudou, só as imagens.
 - Nenhum banner chama o cartaz de "oficial", e os números de pessoas alcançadas ficaram de fora (a página ainda não
   tem entregas lançadas). Os passos do banner `passo-a-passo` são os do cartaz e do guia, que traz as fontes.
-- Imagens: `img/cartaz-em-pe.webp` é o cartaz da campanha (cópia de `public/images/desengasgo/` do Palácio); as duas
-  ilustrações são as do guia `/rcp-e-manobra-de-heimlich/`; `img/basico.jpg` é a foto de aula dos banners das turmas.
+- Imagens: `img/cartaz-em-pe.webp` é o cartaz da campanha (cópia de `public/images/desengasgo/` do Palácio). Os outros
+  três banners levam **fotos reais de aulas na sede**, as mesmas da página de matrícula (autorização de imagem confirmada
+  pelo Matheus em 05/10/2026): `aula-engasgo-bebe-instrutor.jpg` (estabelecimento), `aula-salao-cruz.jpg` (apoio) e
+  `aula-manobra-heimlich.jpg` (passo a passo). Os originais não vão pelo Git: antes de rodar o `render.js`, baixe-os de
+  `https://cruzvermelhariodejaneiro.org/assets/<nome>.jpg` para `img/`.
