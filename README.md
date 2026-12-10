@@ -129,7 +129,10 @@ então o texto daqui mudou junto:
   Vermelha": diz que a autoridade de costume é a FreeTSA e que há reserva, ensina a ver no próprio
   arquivo quem emitiu (`openssl ts -reply ... -token_out` e `openssl pkcs7 -print_certs`) e dá os dois
   comandos de conferência: o da FreeTSA, como antes, e o das reservas, com as raízes do sistema
-  operacional (`-CAfile /etc/ssl/certs/ca-certificates.crt`).
+  operacional (`-CAfile /etc/ssl/certs/ca-certificates.crt`). Para macOS e Windows, onde esse arquivo não
+  fica nesse lugar, a página ensina a baixar a raiz da própria autoridade (DigiCert Trusted Root G4;
+  USERTrust RSA Certification Authority, para a Sectigo, convertida de DER para PEM) e usar o arquivo em
+  `-CAfile` (acréscimo de 10/12, apontado na revisão do PR 214).
 - **`/gestao/`** (`scripts/gerar_gestao.py`): o selo "Relógio independente" diz "pela FreeTSA, com
   DigiCert e Sectigo de reserva". O gerador também atualizou os números da corrente (77 lotes).
 
