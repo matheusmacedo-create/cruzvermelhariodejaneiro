@@ -1,0 +1,14 @@
+# Carimbo de tempo com autoridade de reserva (10/12/2026): o texto de /verificar/ e de /gestao/ passa a dizer que,
+# com a FreeTSA fora do ar, o carimbo RFC 3161 sai da DigiCert ou da Sectigo, e ensina a conferir os dois casos.
+# Motivo e detalhes: README, "Carimbo de tempo com autoridade de reserva".
+# ESTADO: NÃO PUBLICADO. Publicar só depois que o Palácio estiver com a reserva em produção
+# (lib/auditoria/tsa.ts de lá) e com a autorização do responsável.
+# ATENÇÃO: site/gestao/index.html leva os números da corrente do dia em que foi gerado. Se passaram dias, gerar de
+# novo (scripts/gerar_gestao.py e, por último, scripts/chat_widget.py) antes de publicar.
+# Antes, a cópia do ar:
+#   scripts/publicar_hostinger.sh --copiar-do-ar /tmp/no-ar-carimbo $(grep -vE '^(#|$)' scripts/publicacao-carimbo-reserva.txt)
+# Publicar: scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-carimbo-reserva.txt)
+# Depois: limpar o cache e conferir com scripts/conferir_publicacao.sh scripts/publicacao-carimbo-reserva.txt.
+# Desfazer: scripts/desfazer_publicacao.sh <commit anterior> scripts/publicacao-carimbo-reserva.txt e limpar o cache.
+site/verificar/index.html
+site/gestao/index.html
