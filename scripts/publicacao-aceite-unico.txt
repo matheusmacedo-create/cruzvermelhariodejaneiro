@@ -2,7 +2,15 @@
 # esses aceite para um só em todos os formularios"). Uma caixa obrigatória vale para o e-mail e, com o celular informado,
 # para o WhatsApp; o pedido leva aceite=unico. Motivo e contrato: docs/rastreamento.md ("Aceite único") e
 # docs/voluntariado.md. Commit e04be93 (PR 212 do site); o lado do Palácio é o PR 444, já mesclado.
-# ESTADO: NÃO PUBLICADO. Lista montada em 08/12/2026. Publicar só com o OK do Matheus e credencial temporária.
+# ESTADO: PUBLICADO em 10/12/2026, por volta das 17h24 (Brasília), com o OK do Matheus ("publique o aceite único
+#   também"): 69 arquivos, cache limpo. Antes, o ar estava como o descrito abaixo (64 iguais ao Git anterior, os 4
+#   conhecidos e a home, que já levava os banners do Desengasgo publicados no mesmo dia). conferir_publicacao.sh: tudo
+#   igual ao repositório, menos site/gestao/index.html, DE PROPÓSITO: o do repositório já traz o texto do carimbo de
+#   reserva (scripts/publicacao-carimbo-reserva.txt, ainda não publicado), então foi enviado o do commit e04be93, em
+#   que só muda a tag do popup.js. Conferido no ar em 390 px: uma caixa só na home, num guia (/kit-de-emergencia/) e no
+#   cadastro de voluntário; política com revisão de 06/12/2026; popup.js igual ao do repositório. Não conferido: o
+#   convite em janela aberto na tela e um envio de formulário de verdade (não foi feito cadastro de teste).
+# Lista montada em 08/12/2026.
 #   A ordem com o Palácio é livre: sem aceite=unico o Palácio trata o pedido como o de uma página antiga (duas caixas),
 #   então página antiga com Palácio novo e página nova com Palácio novo funcionam as duas.
 # O AR EM 08/12/2026, comparado com o Git anterior à mudança (3da2317): dos 69 arquivos desta lista,

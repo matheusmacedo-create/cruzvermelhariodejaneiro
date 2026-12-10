@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;600;700&display=block" rel="stylesheet">
+<style>
+:root{--red:#e30613;--ink:#141414}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,Arial,sans-serif;background:#111}
+.b{position:relative;overflow:hidden;color:#fff;background:#151515;margin-bottom:40px}
+.foto{position:absolute;top:0;bottom:0;right:0;background-size:cover;background-repeat:no-repeat}
+.foto::after{content:"";position:absolute;inset:0}
+.txt{position:relative;z-index:2}
+.logo{background:#fff;display:inline-block;border-radius:0 0 22px 0;position:absolute;top:0;left:0;z-index:3}
+.logo img{display:block}
+.tag{display:inline-block;background:var(--red);font:700 1em/1 Inter;letter-spacing:.32em;padding:.55em .8em .55em 1em;border-radius:6px;text-transform:uppercase}
+h1{font-family:"Barlow Condensed";font-weight:800;line-height:.86;text-transform:uppercase;letter-spacing:-.005em}
+h1 span{display:block;color:var(--red)}
+.sub{line-height:1.3;color:#e9e9e9}
+.sub b{color:#fff}
+.det{list-style:none;display:grid}
+.det li{display:flex;align-items:center}
+.ic{background:var(--red);border-radius:10px;display:grid;place-items:center;flex:none}
+.ic svg{fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.det b{display:block;font-family:"Barlow Condensed";font-weight:700;text-transform:uppercase;line-height:1}
+.det small{display:block;letter-spacing:.14em;text-transform:uppercase;color:#cfcfcf;font-weight:600}
+.cta{display:inline-flex;align-items:center;background:#fff;color:var(--ink);font-weight:700;border-radius:999px;text-transform:uppercase;letter-spacing:.04em}
+.cta i{background:var(--red);border-radius:50%;display:grid;place-items:center;font-style:normal;color:#fff}
+
+/* ---------- computador 1920x640 ---------- */
+.d{width:1920px;height:640px}
+.d .foto{width:760px}
+.d .foto::after{background:linear-gradient(90deg,#151515 0%,rgba(21,21,21,.6) 18%,rgba(21,21,21,0) 45%)}
+.d .logo{padding:26px 44px 26px 120px}.d .logo img{height:62px}
+.d .txt{padding:150px 0 0 120px;display:grid;grid-template-columns:620px 470px;column-gap:56px}
+.d .tag{font-size:17px}
+.d h1{font-size:128px;margin-top:22px}
+.d h1.tres{font-size:80px;line-height:.9}
+.d .sub{font-size:24px;margin-top:22px;max-width:600px}
+.d .det{gap:22px;align-self:start;margin-top:62px;padding-left:46px;border-left:2px solid rgba(255,255,255,.18)}
+.d .ic{width:64px;height:64px;margin-right:20px}.d .ic svg{width:34px;height:34px}
+.d .det b{font-size:36px}.d .det small{font-size:15px;margin-top:6px}
+.d .cta{font-size:19px;padding:10px 10px 10px 30px;gap:18px;margin-top:34px}
+.d .cta i{width:46px;height:46px;font-size:26px}
+.d .barra{position:absolute;left:0;bottom:0;height:10px;width:100%;background:var(--red);z-index:4}
+
+/* ---------- celular 1080x1420 ---------- */
+.m{width:1080px;height:1420px}
+.m .foto{left:0;height:720px;bottom:auto}
+.m .foto::after{background:linear-gradient(180deg,rgba(21,21,21,0) 45%,#151515 100%)}
+.m .logo{padding:30px 48px 30px 64px}.m .logo img{height:76px}
+.m .txt{padding:520px 64px 0;display:flex;flex-direction:column}
+.m .tag{font-size:24px}
+.m h1{font-size:140px;margin-top:24px}
+.m h1.tres{font-size:92px;line-height:.9}
+.m .sub{font-size:31px;margin-top:24px}
+.m .det{gap:20px;margin-top:40px;order:2}
+.m .ic{width:76px;height:76px;margin-right:24px}.m .ic svg{width:40px;height:40px}
+.m .det b{font-size:44px}.m .det small{font-size:19px;margin-top:6px}
+.m .cta{font-size:26px;padding:12px 12px 12px 38px;gap:22px;margin-top:40px}
+.m .cta i{width:60px;height:60px;font-size:34px}
+.m .barra{position:absolute;left:0;bottom:0;height:14px;width:100%;background:var(--red)}
+
+/* ---------- Campanha do Desengasgo: além da foto, o cartaz e as ilustrações ---------- */
+.quadro{position:absolute;z-index:1;border-radius:28px;background:#f3f5f8 center/cover no-repeat;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.quadro::before{content:"";position:absolute;z-index:-1;border-radius:28px;background:var(--red);inset:0;transform:translate(22px,22px)}
+.quadro i{position:absolute;inset:0;border-radius:28px;background:inherit}
+.folha{position:absolute;z-index:1;background:#fff top center/100% auto no-repeat;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.brilho{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(227,6,19,.55),rgba(227,6,19,0) 68%)}
+.d .txt{grid-template-columns:640px 450px}
+.d h1{font-size:112px}
+.d .sub{font-size:23px;max-width:620px}
+.d .quadro{left:1350px;top:84px;width:450px;height:450px}
+.d .folha{left:1392px;top:44px;width:386px;height:545px;transform:rotate(4deg);border-radius:6px}
+.d .brilho{left:1230px;top:-40px;width:720px;height:720px}
+.d.com-folha .txt{grid-template-columns:640px 420px}
+.d.com-foto .foto::after{background:linear-gradient(90deg,#151515 0%,rgba(21,21,21,.82) 22%,rgba(21,21,21,0) 58%)}
+.m .txt{padding-top:612px}
+.m h1{font-size:120px;margin-top:20px}
+.m .sub{font-size:30px;margin-top:20px}
+.m .det{gap:16px;margin-top:30px}
+.m .ic{width:68px;height:68px}.m .ic svg{width:36px;height:36px}
+.m .det b{font-size:42px}
+.m .cta{margin-top:30px}
+.m .foto{height:620px}
+.m .foto::after{background:linear-gradient(180deg,rgba(21,21,21,0) 50%,#151515 100%)}
+.m .quadro{left:64px;top:168px;width:930px;height:400px}
+.m .folha{left:240px;top:160px;width:600px;height:420px;border-radius:10px 10px 0 0}
+.m .folha::after{content:"";position:absolute;left:-240px;right:-240px;bottom:-2px;height:150px;background:linear-gradient(180deg,rgba(21,21,21,0),#151515 85%)}
+.m .brilho{left:140px;top:0;width:800px;height:800px}
+</style></head><body>
+<template id="t">
+  <div class="logo"><img src="img/logo.png" alt=""></div>
+  <div class="txt">
+    <div>
+      <span class="tag">Campanha do Desengasgo</span>
+      <h1></h1>
+      <p class="sub"></p>
+      <a class="cta"><span></span> <i>→</i></a>
+    </div>
+    <ul class="det"></ul>
+  </div>
+  <div class="barra"></div>
+</template>
+<script>
+// Um banner por assunto da campanha. "visual": 'folha' (o cartaz), 'quadro' (ilustração) ou 'foto' (foto real de aula
+// na sede, das que já estão no site, com "d" e "m" para a posição no computador e no celular). "det": três linhas, cada uma com ícone, título e legenda. Os textos repetem o que a
+// página /desengasgo/ e o cartaz dizem: mudou lá, muda aqui.
+const IC = {
+  baixar:'<path d="M12 3v12M7 10l5 5 5-5M4 20h16"/>',
+  folha:'<path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6M8 13h8M8 17h5"/>',
+  fone:'<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>',
+  data:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+  qr:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v0M20 20v0M17 20v0M20 17v0"/>',
+  mapa:'<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
+  gente:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/>',
+  contas:'<path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/>',
+  mao:'<path d="M7 11V5a1.5 1.5 0 0 1 3 0v5V4a1.5 1.5 0 0 1 3 0v6V5a1.5 1.5 0 0 1 3 0v7l1.2-2a1.5 1.5 0 0 1 2.6 1.4L17.5 18a5 5 0 0 1-4.5 3h-1a6 6 0 0 1-5-3z"/>',
+  aperto:'<circle cx="12" cy="12" r="8"/><path d="M12 8v8M8 12h8"/>',
+};
+const BANNERS = [
+  {id:'cartaz', visual:'folha', img:'img/cartaz-em-pe.webp', h1:'Cartaz de<span>desengasgo</span>',
+   sub:'Baixe de graça e imprima. Serve para o bar, o restaurante, a escola, o condomínio ou <b>a cozinha de casa.</b>',
+   cta:'Baixar o cartaz grátis',
+   det:[['baixar','Grátis, em PDF','A4 e A3 · em pé ou deitado'],['folha','4 passos ilustrados','Adulto, criança e bebê'],['fone','192 e 193','SAMU · Bombeiros']]},
+  {id:'estabelecimento', visual:'foto', img:'img/aula-engasgo-bebe-instrutor.jpg', d:'50% 58%', m:'50% 55%', h1:'Tem bar ou<span>restaurante?</span>',
+   sub:'A Lei nº 15.556/2026 pede o cartaz de desengasgo à vista. Cadastre o estabelecimento e receba o cartaz <b>com um QR só seu.</b>',
+   cta:'Cadastrar estabelecimento',
+   det:[['data','Maio de 2027','Previsão de início da lei'],['qr','QR só seu','Acompanhe as leituras'],['mapa','Mapa da campanha','Só se você autorizar']]},
+  {id:'apoio', visual:'foto', img:'img/aula-salao-cruz.jpg', d:'72% 50%', m:'68% 50%', h1:'Sua empresa<span>pode apoiar</span>',
+   sub:'O apoio leva o cartaz impresso e o treinamento a bares, restaurantes, escolas e comunidades <b>do estado do Rio.</b>',
+   cta:'Pedir uma proposta',
+   det:[['folha','Cartaz impresso','Entregue de graça'],['gente','Treinamento','Aulas de desengasgo'],['contas','Contas abertas','Prestação pública']]},
+  {id:'passo-a-passo', visual:'foto', img:'img/aula-manobra-heimlich.jpg', d:'50% 22%', m:'50% 21%', h1:'Alguém<span>engasgou?</span>',
+   sub:'Se a pessoa não fala, não tosse e não respira, peça ajuda e aja. Veja o passo a passo ilustrado, <b>também para bebês.</b>',
+   cta:'Ver o passo a passo',
+   det:[['fone','Ligue 192 ou 193','SAMU · Bombeiros'],['mao','5 tapas nas costas','Com a base da mão'],['aperto','5 apertos na barriga','Acima do umbigo']]},
+];
+for (const b of BANNERS) for (const v of ['d','m']) {
+  const el = document.createElement('div'); el.className = 'b ' + v + ' com-' + b.visual; el.id = b.id + '-' + v;
+  el.append(document.getElementById('t').content.cloneNode(true));
+  const vis = document.createElement('div'); vis.className = b.visual; vis.style.backgroundImage = `url(${b.img})`;
+  if (b.visual === 'foto') vis.style.backgroundPosition = b[v];
+  if (b.visual === 'quadro') { vis.style.backgroundPosition = b.pos; vis.append(document.createElement('i')); }
+  if (b.visual !== 'foto') { const g = document.createElement('div'); g.className = 'brilho'; el.prepend(g); }
+  el.querySelector('.logo').before(vis);
+  el.querySelector('h1').innerHTML = b.h1; el.querySelector('.sub').innerHTML = b.sub;
+  el.querySelector('.cta span').textContent = b.cta;
+  el.querySelector('.det').innerHTML = b.det.map(([ic, t, s]) =>
+    `<li><span class="ic"><svg viewBox="0 0 24 24">${IC[ic]}</svg></span><span><b>${t}</b><small>${s}</small></span></li>`).join('');
+  document.body.append(el);
+}
+</script>
+</body></html>
