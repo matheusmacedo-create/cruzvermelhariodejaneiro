@@ -141,6 +141,24 @@ Conferido: os dois comandos novos rodados aqui com carimbos de verdade da DigiCe
 `scripts/publicacao-carimbo-reserva.txt`. **Publicar só depois que o Palácio estiver com a reserva em
 produção**; antes disso o texto promete o que o sistema ainda não faz.
 
+## Banners da Campanha do Desengasgo na home, em rodízio semanal (10/12/2026) — NÃO publicado
+
+Pedido do Matheus: "faça alguns banners da campanha de desengasgo e vá alterando no decorrer das próximas semanas".
+
+- **Quatro banners**, no desenho dos banners das turmas: o cartaz grátis (`/desengasgo/#cartaz`), "Tem bar ou
+  restaurante?" (`/desengasgo/#participar`), "Sua empresa pode apoiar" (`/desengasgo/#apoiar`) e "Alguém engasgou?"
+  (`/rcp-e-manobra-de-heimlich/#engasgo`). Artes, fonte e calendário em `docs/criativos/banners-desengasgo/`.
+- **Rodízio automático:** os quatro levam `data-rodizio` no carrossel da home (`#hp-banners`), e o script deixa só o da
+  vez, na frente dos banners das turmas. A vez muda a cada 7 dias, contados de 10/12/2026, sem publicar de novo.
+- O script do carrossel também passa a marcar o primeiro banner que sobra como `eager` e `fetchpriority="high"` (antes,
+  vencido o primeiro, o da frente ficava `lazy`), e os botões dizem "Banner", não "Curso". Saiu da página o banner da
+  Lei Lucas de 09/12, vencido.
+- Os textos repetem a página `/desengasgo/`, que é do Palácio: mudou lá (prazo da lei, regulamento, tamanhos do
+  cartaz), muda nas artes.
+- Conferido no Chromium, a 390 px e 1366 px, com o relógio em 10/12, 17/12, 24/12, 31/12, 07/01 e 10/02: um banner da
+  campanha por semana, na ordem, nenhuma imagem faltando, sem erro de JavaScript e sem rolagem lateral.
+- Publicação: `scripts/publicacao-banners-desengasgo.txt` (17 arquivos). **Espera o OK do Matheus.**
+
 ## Banners das turmas de janeiro de 2027 na home (publicado em 05/12/2026)
 
 Pedido do Matheus, com a lista de próximas turmas do painel do Palácio: "atualize todos os banners do site".

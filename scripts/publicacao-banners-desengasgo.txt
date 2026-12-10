@@ -1,0 +1,27 @@
+# Banners da Campanha do Desengasgo no carrossel da home (10/12/2026, pedido do Matheus: "faça alguns banners da
+# campanha de desengasgo e vá alterando no decorrer das próximas semanas").
+# Quatro banners (cartaz grátis, cadastro de estabelecimento, apoio de empresas, passo a passo), um por semana, em
+# rodízio automático a partir de 10/12/2026: a troca é feita pelo script da home, sem nova publicação.
+# Sai da página o banner da Lei Lucas de 09/12 (já vencido; as imagens dele ficam no servidor).
+# Artes e fonte em docs/criativos/banners-desengasgo/ (o LEIAME traz o calendário do rodízio).
+# NÃO PUBLICADO: espera o OK do Matheus.
+# Republicar: scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-banners-desengasgo.txt)
+# 1) as imagens, antes da página que as pede
+site/matricula-cursos-presenciais/img/banner-desengasgo-apoio-1920.webp
+site/matricula-cursos-presenciais/img/banner-desengasgo-apoio-960.webp
+site/matricula-cursos-presenciais/img/banner-desengasgo-apoio-celular-1080.webp
+site/matricula-cursos-presenciais/img/banner-desengasgo-apoio-celular-540.webp
+site/matricula-cursos-presenciais/img/banner-desengasgo-cartaz-1920.webp
+site/matricula-cursos-presenciais/img/banner-desengasgo-cartaz-960.webp
+site/matricula-cursos-presenciais/img/banner-desengasgo-cartaz-celular-1080.webp
+site/matricula-cursos-presenciais/img/banner-desengasgo-cartaz-celular-540.webp
+site/matricula-cursos-presenciais/img/banner-desengasgo-estabelecimento-1920.webp
+site/matricula-cursos-presenciais/img/banner-desengasgo-estabelecimento-960.webp
+site/matricula-cursos-presenciais/img/banner-desengasgo-estabelecimento-celular-1080.webp
+site/matricula-cursos-presenciais/img/banner-desengasgo-estabelecimento-celular-540.webp
+site/matricula-cursos-presenciais/img/banner-desengasgo-passo-a-passo-1920.webp
+site/matricula-cursos-presenciais/img/banner-desengasgo-passo-a-passo-960.webp
+site/matricula-cursos-presenciais/img/banner-desengasgo-passo-a-passo-celular-1080.webp
+site/matricula-cursos-presenciais/img/banner-desengasgo-passo-a-passo-celular-540.webp
+# 2) a home
+site/index.html
