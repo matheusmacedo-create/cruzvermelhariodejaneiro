@@ -117,6 +117,27 @@ as três telas do checkout (`noindex`) e a API; e `/verificar/`, escondida de pr
    o sitemap da escola.
 3. Publicar no Instagram/Facebook e na bio o atalho `cruzvermelhariodejaneiro.org/escola`.
 
+## Carimbo de tempo com autoridade de reserva em `/verificar/` e `/gestao/` (10/12/2026) — NÃO publicado
+
+A FreeTSA passou a responder 500 a todo pedido de carimbo, e os lotes de 06 a 09/12 da trilha ficaram
+sem o `.tsr` (o resto de cada lote, assinatura, Bitcoin e arquivos, saiu normalmente). O Palácio ganhou
+reserva: tenta a FreeTSA e, se ela falhar, a DigiCert e depois a Sectigo (`lib/auditoria/tsa.ts` e
+`docs/auditoria-publica.md` de lá). Um carimbo de reserva não se confere com os certificados da FreeTSA,
+então o texto daqui mudou junto:
+
+- **`/verificar/`** (`scripts/gerar_verificar.py`), passo 3 de "Como conferir sem depender da Cruz
+  Vermelha": diz que a autoridade de costume é a FreeTSA e que há reserva, ensina a ver no próprio
+  arquivo quem emitiu (`openssl ts -reply ... -token_out` e `openssl pkcs7 -print_certs`) e dá os dois
+  comandos de conferência: o da FreeTSA, como antes, e o das reservas, com as raízes do sistema
+  operacional (`-CAfile /etc/ssl/certs/ca-certificates.crt`).
+- **`/gestao/`** (`scripts/gerar_gestao.py`): o selo "Relógio independente" diz "pela FreeTSA, com
+  DigiCert e Sectigo de reserva". O gerador também atualizou os números da corrente (77 lotes).
+
+Conferido: os dois comandos novos rodados aqui com carimbos de verdade da DigiCert e da Sectigo
+(`Verification: OK`), e as duas páginas em 390 px. Lista de publicação:
+`scripts/publicacao-carimbo-reserva.txt`. **Publicar só depois que o Palácio estiver com a reserva em
+produção**; antes disso o texto promete o que o sistema ainda não faz.
+
 ## Banners das turmas de janeiro de 2027 na home (publicado em 05/12/2026)
 
 Pedido do Matheus, com a lista de próximas turmas do painel do Palácio: "atualize todos os banners do site".

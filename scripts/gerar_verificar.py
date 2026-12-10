@@ -169,9 +169,14 @@ ots verify -d IMPRESSAO-DIGITAL CODIGO.ots</code></pre>
         <details class="faq-item">
           <summary>3. O manifesto do dia recebeu o carimbo de tempo (RFC 3161)</summary>
           <div class="faq-answer">
-            <p>O manifesto (<code>manifesto.json</code>) resume o dia: a raiz dos registros, as cabeças da cadeia e o compromisso, preso ao do dia anterior. Ele não lista registro nenhum. O carimbo de tempo (<code>manifesto.json.tsr</code>) foi emitido pela FreeTSA, uma autoridade de carimbo de tempo independente, e prova que o manifesto já existia naquele horário. Baixe os certificados da FreeTSA (<code>cacert.pem</code> e <code>tsa.crt</code>) em <a href="https://freetsa.org/" target="_blank" rel="noopener noreferrer">freetsa.org</a> e rode:</p>
+            <p>O manifesto (<code>manifesto.json</code>) resume o dia: a raiz dos registros, as cabeças da cadeia e o compromisso, preso ao do dia anterior. Ele não lista registro nenhum. O carimbo de tempo (<code>manifesto.json.tsr</code>) foi emitido por uma autoridade de carimbo de tempo independente e prova que o manifesto já existia naquele horário. A autoridade de costume é a FreeTSA. Quando ela está fora do ar, o carimbo do dia sai de uma autoridade de reserva, a DigiCert ou a Sectigo. O próprio arquivo diz quem emitiu:</p>
+            <pre class="vf-cmd"><code>openssl ts -reply -in manifesto.json.tsr -token_out -out carimbo.p7
+openssl pkcs7 -inform DER -in carimbo.p7 -print_certs -noout</code></pre>
+            <p>Se o carimbo é da FreeTSA, baixe os certificados dela (<code>cacert.pem</code> e <code>tsa.crt</code>) em <a href="https://freetsa.org/" target="_blank" rel="noopener noreferrer">freetsa.org</a> e rode:</p>
             <pre class="vf-cmd"><code>openssl ts -verify -data manifesto.json -in manifesto.json.tsr -CAfile cacert.pem -untrusted tsa.crt</code></pre>
-            <p>A resposta esperada é <code>Verification: OK</code>.</p>
+            <p>Se é da DigiCert ou da Sectigo, não há o que baixar: o certificado raiz delas já vem no sistema operacional. No Debian e no Ubuntu, por exemplo:</p>
+            <pre class="vf-cmd"><code>openssl ts -verify -data manifesto.json -in manifesto.json.tsr -CAfile /etc/ssl/certs/ca-certificates.crt</code></pre>
+            <p>Nos dois casos, a resposta esperada é <code>Verification: OK</code>.</p>
           </div>
         </details>
         <details class="faq-item">

@@ -5,7 +5,7 @@ Pedido do Matheus: explicar, com gráfico e imagens, como funciona hoje a gestã
 a inteligência artificial tornaram isso possível. Tudo o que a página afirma tem lastro no que está no ar:
 
 - a trilha pública de auditoria (Redação): cada documento oficial registrado com impressão digital SHA-256, um
-  lote por dia com carimbo de tempo RFC 3161 (FreeTSA), âncora no Bitcoin (OpenTimestamps) e manifesto assinado
+  lote por dia com carimbo de tempo RFC 3161 (FreeTSA, com DigiCert e Sectigo de reserva), âncora no Bitcoin (OpenTimestamps) e manifesto assinado
   (Ed25519); os arquivos de prova ficam em /verificar/lotes/ (README, seção da verificação);
 - o gráfico lê /verificar/lotes/indice.json no navegador (mesma origem). O gerador grava uma cópia do índice do dia
   da geração na página, que vale se a leitura falhar; o encadeamento ("anterior" de um dia = "compromisso" do dia
@@ -426,7 +426,7 @@ def main() -> int:
         <h2 id="gs-selos-titulo">Três provas que não dependem da filial</h2>
         <p class="lead">No fim de cada dia, todos os registros viram um único código de resumo. Esse resumo recebe três selos, cada um de uma fonte diferente. Para fraudar a trilha, seria preciso enganar as três ao mesmo tempo.</p>
         <div class="gs-selos">
-          <article class="gs-selo"><span class="gs-icone"><i class="fa-solid fa-clock" aria-hidden="true"></i></span><h3>Relógio independente</h3><p>Uma autoridade de carimbo de tempo externa atesta o momento exato em que o resumo existia.</p><small>Padrão RFC 3161, pela FreeTSA.</small></article>
+          <article class="gs-selo"><span class="gs-icone"><i class="fa-solid fa-clock" aria-hidden="true"></i></span><h3>Relógio independente</h3><p>Uma autoridade de carimbo de tempo externa atesta o momento exato em que o resumo existia.</p><small>Padrão RFC 3161, pela FreeTSA, com DigiCert e Sectigo de reserva.</small></article>
           <article class="gs-selo"><span class="gs-icone"><i class="fa-solid fa-link" aria-hidden="true"></i></span><h3>Âncora no Bitcoin</h3><p>O resumo é gravado num bloco público do Bitcoin, um registro mundial que ninguém consegue reescrever, nem a filial.</p><small>Pelo OpenTimestamps.</small></article>
           <article class="gs-selo"><span class="gs-icone"><i class="fa-solid fa-certificate" aria-hidden="true"></i></span><h3>Assinatura da filial</h3><p>A filial assina digitalmente o manifesto do dia. A chave pública fica no site, e qualquer pessoa confere quem fechou o lote.</p><small>Assinatura Ed25519.</small></article>
         </div>
