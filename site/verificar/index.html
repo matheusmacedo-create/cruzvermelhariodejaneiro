@@ -326,7 +326,12 @@ openssl pkcs7 -inform DER -in carimbo.p7 -print_certs -noout</code></pre>
             <pre class="vf-cmd"><code>openssl ts -verify -data manifesto.json -in manifesto.json.tsr -CAfile cacert.pem -untrusted tsa.crt</code></pre>
             <p>Se é da DigiCert ou da Sectigo, não há o que baixar: o certificado raiz delas já vem no sistema operacional. No Debian e no Ubuntu, por exemplo:</p>
             <pre class="vf-cmd"><code>openssl ts -verify -data manifesto.json -in manifesto.json.tsr -CAfile /etc/ssl/certs/ca-certificates.crt</code></pre>
-            <p>Nos dois casos, a resposta esperada é <code>Verification: OK</code>.</p>
+            <p>No macOS e no Windows esse arquivo não fica nesse lugar. Neles, ou em qualquer sistema, baixe o certificado raiz no endereço da própria autoridade e passe o arquivo baixado em <code>-CAfile</code>. Para a DigiCert, a raiz é a DigiCert Trusted Root G4, que já vem pronta em <a href="https://cacerts.digicert.com/DigiCertTrustedRootG4.crt.pem" target="_blank" rel="noopener noreferrer">cacerts.digicert.com</a>:</p>
+            <pre class="vf-cmd"><code>openssl ts -verify -data manifesto.json -in manifesto.json.tsr -CAfile DigiCertTrustedRootG4.crt.pem</code></pre>
+            <p>Para a Sectigo, a raiz é a USERTrust RSA Certification Authority, em <a href="http://crt.usertrust.com/USERTrustRSACertificationAuthority.crt" target="_blank" rel="noopener noreferrer">crt.usertrust.com</a>. Ela vem em outro formato, então converta antes de conferir:</p>
+            <pre class="vf-cmd"><code>openssl x509 -inform DER -in USERTrustRSACertificationAuthority.crt -out usertrust.pem
+openssl ts -verify -data manifesto.json -in manifesto.json.tsr -CAfile usertrust.pem</code></pre>
+            <p>Em todos os casos, a resposta esperada é <code>Verification: OK</code>.</p>
           </div>
         </details>
         <details class="faq-item">
