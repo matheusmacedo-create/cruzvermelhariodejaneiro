@@ -13,6 +13,7 @@
 #   home que estava no ar com só o diff dos banners por cima (git diff 4ee2a3a 785ee3e -- site/index.html). Por isso
 #   conferir_publicacao.sh acusa site/index.html como diferente até o aceite único ser publicado; a lista do aceite
 #   único já leva a home com os banners.
+#   RESOLVIDO no mesmo dia, 17h24: o aceite único foi publicado e a home do ar passou a ser a do repositório.
 # Republicar: scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-banners-desengasgo.txt)
 # 1) as imagens, antes da página que as pede
 site/matricula-cursos-presenciais/img/banner-desengasgo-apoio-1920.webp

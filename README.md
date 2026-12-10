@@ -141,6 +141,14 @@ Conferido: os dois comandos novos rodados aqui com carimbos de verdade da DigiCe
 `scripts/publicacao-carimbo-reserva.txt`. **Publicar só depois que o Palácio estiver com a reserva em
 produção**; antes disso o texto promete o que o sistema ainda não faz.
 
+## Aceite único publicado (10/12/2026)
+
+Com o OK do Matheus, os 69 arquivos de `scripts/publicacao-aceite-unico.txt` foram ao ar por volta das 17h24: uma caixa
+só em todos os formulários do site, política de 06/12/2026 e `politicas.json` atualizado no servidor. A home do ar voltou
+a ser a do repositório. Exceção: `/gestao/` foi enviada na versão do commit `e04be93` (só a tag do convite), porque a do
+repositório já traz o texto do carimbo de reserva, que espera a publicação de `scripts/publicacao-carimbo-reserva.txt`.
+O cabeçalho da lista traz o que foi e o que não foi conferido.
+
 ## Banners da Campanha do Desengasgo na home, em rodízio semanal (publicado em 10/12/2026)
 
 Pedido do Matheus: "faça alguns banners da campanha de desengasgo e vá alterando no decorrer das próximas semanas".
