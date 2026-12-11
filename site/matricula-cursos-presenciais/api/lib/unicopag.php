@@ -552,3 +552,32 @@ function mcp_unicopag_estornar(array $inscricao, string $quem): array
     mcp_registrar($id, 'estorno_pedido', mb_substr($quem, 0, 120) . ' · ' . mb_substr((string) ($r['payment_status'] ?? ''), 0, 40));
     return ['ok' => true, 'mensagem' => 'Estorno pedido. A Unicopag confirma pelo aviso de pagamento; o status muda para Estornada quando ela confirmar.'];
 }
+
+/**
+ * Mensagem da recusa do cartão (11/12/2026): o motivo, quando há um que a pessoa entende, e sempre que nada foi cobrado
+ * e que dá para pagar por PIX. Sem motivo (ou com o genérico "tente novamente"), as causas mais comuns.
+ */
+function mcp_recusa_cartao_mensagem(?string $motivo): string
+{
+    $motivo = trim((string) $motivo);
+    $generico = $motivo === '' || stripos($motivo, 'Não foi possível processar') === 0;
+    $inicio = $generico
+        ? 'O banco do cartão recusou o pagamento. Os motivos mais comuns são limite, dado do cartão digitado errado ou compra pela internet bloqueada no app do banco.'
+        : 'O pagamento no cartão não passou: ' . rtrim($motivo, '. ') . '.';
+    return $inicio . ' Nada foi cobrado. Você pode tentar outro cartão ou pagar por PIX, que é confirmado na hora.';
+}
+
+/** O motivo da recusa na resposta da cobrança, se a Unicopag mandar um (texto curto, sem dado do cartão). */
+function mcp_recusa_motivo_da_transacao(array $cobranca): ?string
+{
+    foreach (['refused_reason', 'refuse_reason', 'status_reason', 'acquirer_message', 'reason'] as $chave) {
+        $valor = $cobranca[$chave] ?? null;
+        if (is_array($valor)) {
+            $valor = $valor['message'] ?? $valor['description'] ?? null;
+        }
+        if (is_string($valor) && trim($valor) !== '' && mb_strlen($valor) <= 160 && !preg_match('/\d{6,}/', $valor)) {
+            return trim($valor);
+        }
+    }
+    return null;
+}

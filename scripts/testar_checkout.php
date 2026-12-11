@@ -111,6 +111,13 @@ $erro = new McpUnicopagErro(422, 'The given data was invalid.', ['customer.docum
 verificar('erro campo', $erro->paraOAluno(), 'O campo documento é obrigatório.');
 verificar('erro 402 geral', (new McpUnicopagErro(402, 'Cartão recusado'))->paraOAluno(), 'Cartão recusado');
 verificar('erro 500 genérico', (new McpUnicopagErro(500, 'stack trace'))->paraOAluno(), 'Não foi possível processar o pagamento. Tente novamente.');
+// Recusa do cartão com o motivo e a saída pelo PIX (11/12/2026).
+verificar('recusa com motivo', mcp_recusa_cartao_mensagem('Cartão recusado'), 'O pagamento no cartão não passou: Cartão recusado. Nada foi cobrado. Você pode tentar outro cartão ou pagar por PIX, que é confirmado na hora.');
+verificar('recusa sem motivo', str_starts_with(mcp_recusa_cartao_mensagem(null), 'O banco do cartão recusou o pagamento. Os motivos mais comuns'), true);
+verificar('recusa genérica vira causas comuns', str_starts_with(mcp_recusa_cartao_mensagem('Não foi possível processar o pagamento. Tente novamente.'), 'O banco do cartão recusou'), true);
+verificar('motivo da transação', mcp_recusa_motivo_da_transacao(['payment_status' => 'refused', 'refused_reason' => 'Saldo insuficiente']), 'Saldo insuficiente');
+verificar('motivo ausente', mcp_recusa_motivo_da_transacao(['payment_status' => 'refused']), null);
+verificar('motivo com número longo fica de fora', mcp_recusa_motivo_da_transacao(['refused_reason' => 'Cartão 4111111111111111 recusado']), null);
 
 // Visão pública: nunca CPF, hash, IP ou dado de cartão além de bandeira e final.
 $inscricao = [

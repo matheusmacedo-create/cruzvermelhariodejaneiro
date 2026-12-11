@@ -382,3 +382,13 @@ do que está no ar, do envio, do cache e de como desfazer. Pontos de atenção:
   `git status --short site` na hora de publicar (marcadores na lista);
 - depois: limpar o cache da Hostinger, conferir por HTTP a página do formulário, as três políticas e um
   `POST` de teste na API (com a armadilha preenchida, que não grava nada), e rodar `gerar_sitemaps.py`.
+
+## Selfie em qualquer formato (11/12/2026)
+
+A selfie foi o erro mais comum do cadastro de 11/11 a 10/12 (17 recusas, 12 pessoas; 57 das 63 pessoas que viram algum
+erro concluíram depois). O `cadastro.js` já reduzia a foto para JPG de até 800 px no navegador, mas antes recusava HEIC
+(as fotos do iPhone) e arquivos acima de 10 MB sem tentar abrir. Agora o campo aceita `image/*,.heic,.heif`, o
+`cadastro.js` tenta abrir qualquer imagem (o Safari abre HEIC), recusa só o que não é imagem, o que passa de 40 MB e o
+que o navegador não abre, com mensagem que sugere tirar a selfie pela câmera, e manda o motivo ao GA4 em
+`selfie_recusada` (`tipo`, `tamanho`, `heic`, `abrir`), nunca a foto. Sem JavaScript, o servidor segue aceitando só JPG
+e PNG (`mcp_voluntario_selfie_entrada`).

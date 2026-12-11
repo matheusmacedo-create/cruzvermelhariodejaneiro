@@ -387,11 +387,13 @@ def formulario() -> str:
     ]) + "</div>")
     # Selfie obrigatória (27/10/2026; nasceu opcional no mesmo dia): só para a equipe reconhecer a pessoa na entrevista e no CBFI. Sem JavaScript vai como
     # arquivo (o formulário é multipart); com ele, cadastro.js reduz a foto no navegador e manda junto do JSON.
+    # 11/12/2026: o campo aceita qualquer imagem (HEIC do iPhone incluído) e não fala mais em JPG, PNG nem 10 MB: com
+    # JavaScript, cadastro.js converte e reduz no navegador. Sem JavaScript, o servidor continua aceitando só JPG e PNG.
     selfie = cartao("vc-selfie-cartao", "Sua selfie", "Mande uma foto do seu rosto. Ela é obrigatória para enviar o cadastro.",
                     '<div class="vc-campo vc-campo-largo" data-campo="selfie">'
                     '<label for="vc-selfie">Selfie <span class="vc-obrig" aria-hidden="true">*</span></label>'
-                    '<input type="file" id="vc-selfie" name="selfie" accept="image/jpeg,image/png" required aria-required="true" aria-describedby="vc-selfie-dica">'
-                    '<p class="vc-dica" id="vc-selfie-dica">Uma foto de frente, em JPG ou PNG, de até 10 MB. Serve só para a equipe '
+                    '<input type="file" id="vc-selfie" name="selfie" accept="image/*,.heic,.heif" required aria-required="true" aria-describedby="vc-selfie-dica">'
+                    '<p class="vc-dica" id="vc-selfie-dica">Uma foto de frente. Pode tirar agora, pela câmera do celular. Serve só para a equipe '
                     'reconhecer você na entrevista e no CBFI: fica no portal da equipe, não é publicada e é apagada junto com a ficha.</p>'
                     '<div class="vc-selfie-previa" id="vc-selfie-previa" hidden><img id="vc-selfie-img" alt="Prévia da sua selfie">'
                     '<button type="button" class="btn btn-outline" id="vc-selfie-remover">Remover a selfie</button></div>'

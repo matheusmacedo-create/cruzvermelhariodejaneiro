@@ -1032,8 +1032,27 @@
         erro(r.erro || 'Você já pagou este curso. Não pague de novo.', null, '<div>' + botaoChat('Falar com a secretaria', 'pagamento', slug) + '</div>');
         return;
       }
+      if (r.sugerir_pix && dados.metodo === 'cartao') {
+        // Cartão recusado (11/12/2026): a mensagem traz o motivo, e o botão troca para o PIX sem apagar o que foi preenchido.
+        erro(r.erro || 'O pagamento no cartão não passou. Nada foi cobrado.', null,
+          '<div class="cta-row"><button type="button" class="btn btn-red" data-trocar-pix>Pagar por PIX</button></div>');
+        return;
+      }
       erro(r.erro || 'Não foi possível processar. Tente novamente.', ['plano', 'parcelas', 'total', 'indisponivel', 'cupom'].indexOf(r.campo) >= 0 ? null : r.campo);
     }
+
+    /* "Pagar por PIX", depois de uma recusa do cartão: marca o PIX, apaga a mensagem e leva ao botão de pagar. */
+    erroEl.addEventListener('click', function (e) {
+      var alvo = e.target && e.target.closest ? e.target.closest('[data-trocar-pix]') : null;
+      if (!alvo) return;
+      var pix = form.querySelector('input[name=metodo][value=pix]');
+      if (!pix) return;
+      pix.checked = true;
+      pix.dispatchEvent(new Event('change', { bubbles: true }));
+      rastrear(null, null, 'checkout_trocar_pix', { curso: sel.value });
+      btn.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      try { btn.focus({ preventScroll: true }); } catch (x) { /* sem foco */ }
+    });
 
     function enviar(e) {
       e.preventDefault();
@@ -1172,7 +1191,7 @@
       if (d.status === 'pendente' && (d.pix_turma_fechada || d.pix_ja_pago)) { pixTurmaFechada(d, card); return; }
       var textos = {
         expirado: ['Este código PIX venceu', 'Nenhum valor foi cobrado. Gere um novo código para continuar a inscrição em <b>' + esc(d.curso.nome) + '</b>.', 'Gerar novo PIX', 'btn-red'],
-        recusado: ['O pagamento não passou', 'O banco recusou a cobrança. Tente outro cartão. Nenhum valor foi cobrado.', 'Tentar de novo', 'btn-red'],
+        recusado: ['O pagamento não passou', 'O banco do cartão recusou a cobrança. Nenhum valor foi cobrado. Você pode tentar outro cartão ou pagar por PIX, que é confirmado na hora.', 'Tentar de novo', 'btn-red'],
         estornado: ['Valor devolvido', 'Esta inscrição foi estornada. Se quiser fazer a inscrição de novo, use o botão abaixo.', 'Nova inscrição', 'btn-outline']
       };
       var t = textos[d.status] || textos.estornado;

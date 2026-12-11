@@ -9,6 +9,7 @@
    - aplica máscaras simples de telefone e CPF;
    - selfie obrigatória (27/10/2026): mostra a prévia e reduz a foto no navegador (até 800 px, JPG, sem os metadados da câmera) antes
      de mandar junto do JSON, no campo "selfie" (data URL). O servidor confere e regrava de novo;
+     aceita qualquer imagem que o navegador abra, HEIC do iPhone e fotos grandes incluídas (11/12/2026);
    - aceite único (06/12/2026): a ficha tem uma caixa só, obrigatória, que reúne a Política de Privacidade, a
      veracidade, o contato sobre o cadastro e as novidades por e-mail e WhatsApp. Para a API do site ela vale por
      consentimento, veracidade e aceita_contato;
@@ -187,7 +188,7 @@
     ['experiencia', 'habilidades'].forEach(function (c) { if (valor(c).length > 1000) erro(c, 'Esse texto pode ter até 1000 caracteres.'); });
     if (!valor('como_conheceu')) erro('como_conheceu', 'Escolha como você conheceu a Cruz Vermelha RJ.');
     // A selfie é obrigatória; a redução ainda em curso conta como enviada (o envio espera por ela).
-    if (selfieCampo && !selfieDados && !(selfieCampo.files && selfieCampo.files.length)) erro('selfie', 'Envie uma selfie: uma foto do seu rosto, em JPG ou PNG.');
+    if (selfieCampo && !selfieDados && !(selfieCampo.files && selfieCampo.files.length)) erro('selfie', 'Envie uma selfie: uma foto do seu rosto. Pode tirar agora, pela câmera.');
     if (!marcado('consentimento')) erro('consentimento', 'Para seguir, marque a autorização no fim do formulário.');
     return erros;
   }
@@ -216,6 +217,10 @@
       img.src = url;
     });
   }
+  function recusarSelfie(motivo, texto) {
+    ga('selfie_recusada', { form_id: FORM_ID, motivo: motivo });
+    marcarErro('selfie', texto);
+  }
   function reduzir(arquivo) {
     return carregarImagem(arquivo).then(function (img) {
       var w = img.width, h = img.height, escala = Math.min(1, 800 / Math.max(w, h));
@@ -239,15 +244,23 @@
       var arquivo = selfieCampo.files && selfieCampo.files[0];
       selfieDados = null;
       if (!arquivo) { limparSelfie(); return; }
-      if (!/^image\/(jpeg|png)$/.test(arquivo.type)) { limparSelfie(); marcarErro('selfie', 'A selfie precisa ser uma foto em JPG ou PNG.'); return; }
-      if (arquivo.size > 10 * 1024 * 1024) { limparSelfie(); marcarErro('selfie', 'A selfie pode ter até 10 MB. Tire outra foto.'); return; }
+      /* 11/12/2026: a foto é sempre reduzida aqui para JPG de até 800 px, então o formato e o tamanho do arquivo original
+         não importam para o servidor. Antes, a página recusava HEIC (o formato das fotos do iPhone) e fotos acima de 10 MB
+         (as de 48 MP passam disso) sem nem tentar abrir. Agora tenta abrir qualquer imagem; o Safari abre HEIC. Recusa só
+         o que não é imagem, o que passa de 40 MB (memória do celular) e o que o navegador não consegue abrir. O motivo
+         (nunca a foto) vai para o GA4 em selfie_recusada. */
+      var tipo = String(arquivo.type || '').toLowerCase(), heic = /hei[cf]/.test(tipo) || /\.hei[cf]$/i.test(arquivo.name || '');
+      if (tipo && tipo.indexOf('image/') !== 0 && !heic) { limparSelfie(); recusarSelfie('tipo', 'Escolha uma foto: este arquivo não é uma imagem.'); return; }
+      if (arquivo.size > 40 * 1024 * 1024) { limparSelfie(); recusarSelfie('tamanho', 'Essa foto é grande demais para enviar. Tire uma selfie nova pela câmera.'); return; }
       selfiePronta = reduzir(arquivo).then(function (dados) {
         selfieDados = dados;
         if (selfieImg) selfieImg.src = dados;
         if (selfiePrevia) selfiePrevia.hidden = false;
       }).catch(function () {
         limparSelfie();
-        marcarErro('selfie', 'Não consegui abrir essa foto. Tente outra, em JPG ou PNG.');
+        recusarSelfie(heic ? 'heic' : 'abrir', heic
+          ? 'Este navegador não abre fotos em HEIC, o formato do iPhone. Tire uma selfie nova pela câmera ou mande um print da foto.'
+          : 'Não consegui abrir essa foto. Tire uma selfie nova pela câmera ou escolha outra foto.');
       });
     });
   }
@@ -502,7 +515,7 @@
       motivacao: 'A motivação precisa ter de 20 a 1500 caracteres.',
       consentimento: 'Para seguir, marque a autorização no fim do formulário.',
       veracidade: 'Confirme que as informações são verdadeiras.',
-      selfie: 'Envie uma selfie: uma foto do seu rosto, em JPG ou PNG, de até 10 MB.'
+      selfie: 'Envie uma selfie: uma foto do seu rosto. Pode tirar agora, pela câmera.'
     };
     // Só nomes de campo conhecidos viram seletor: qualquer outro valor cai na mensagem genérica abaixo.
     if (/^[a-z_]{1,30}$/.test(erroUrl) && caixa(erroUrl)) {

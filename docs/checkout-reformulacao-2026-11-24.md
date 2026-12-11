@@ -234,3 +234,17 @@ parcelado pago de verdade.
 `SELECT criado_em, tipo, detalhe FROM mcp_eventos WHERE criado_em >= '2026-11-25' AND tipo IN ('unicopag_recusou', 'cobranca_criada') ORDER BY id;`
 Se a mensagem da Unicopag não for de limite de valor ou de parcelamento (por exemplo, bandeira do cartão), o ajuste é
 na conta da Unicopag; a mudança 2 continua valendo como saída para a pessoa.
+
+## Recusa do cartão com motivo e PIX (11/12/2026)
+
+Pedido do Matheus depois da leitura do GA4 de 11/11 a 10/12: 22 pessoas viram erro no checkout e só 6 pagaram depois.
+
+- Recusa da Unicopag na criação (400, 402, 422, no 1× no cartão): a mensagem leva o motivo que ela devolveu, diz que nada
+  foi cobrado e oferece outro cartão ou PIX (`mcp_recusa_cartao_mensagem`, em `api/lib/unicopag.php`). A resposta leva
+  `sugerir_pix`; o parcelado recusado (30/11) também.
+- Cobrança criada e recusada pelo banco (201 com `refused`): a API pública não documenta campo de motivo. Se a resposta
+  trouxer um (`refused_reason`, `status_reason`, `acquirer_message`, `reason`, texto curto e sem número longo), ele vai à
+  pessoa; sem ele, as causas mais comuns (limite, dado digitado, compra pela internet bloqueada no app do banco).
+- Na página, `sugerir_pix` mostra o botão "Pagar por PIX", que marca o PIX sem apagar o formulário e leva ao botão de
+  pagar (GA4: `checkout_trocar_pix`). A tela Pendente do cartão recusado depois da análise também sugere o PIX.
+- O aceite da escolaridade já tinha destaque e rolagem desde 24/11; depois disso, foram 4 recusas de 4 pessoas até 10/12.
