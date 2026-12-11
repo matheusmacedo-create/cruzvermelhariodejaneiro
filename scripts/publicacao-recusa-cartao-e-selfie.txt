@@ -1,0 +1,20 @@
+# Recusa do cartão com motivo e saída pelo PIX; selfie do voluntariado em qualquer formato (11/12/2026, pedido do Matheus).
+# Registro: docs/checkout-reformulacao-2026-11-24.md, "Recusa do cartão com motivo e PIX", e docs/voluntariado.md,
+# "Selfie em qualquer formato". ESTADO: NÃO PUBLICADO.
+# Antes: scripts/publicar_hostinger.sh --copiar-do-ar /tmp/no-ar $(grep -vE '^(#|$)' scripts/publicacao-recusa-cartao-e-selfie.txt)
+# Publicar (a biblioteca antes do endpoint; os estáticos antes das páginas que os citam pelo hash):
+#   scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-recusa-cartao-e-selfie.txt)
+# Depois: limpar o cache e scripts/conferir_publicacao.sh scripts/publicacao-recusa-cartao-e-selfie.txt. No celular:
+# mandar uma ficha de teste com uma foto HEIC do iPhone (e apagá-la pelo portal).
+# Desfazer: republicar a cópia do ar (RAIZ=/tmp/no-ar scripts/publicar_hostinger.sh /tmp/no-ar/...) e limpar o cache.
+site/matricula-cursos-presenciais/api/lib/unicopag.php
+site/matricula-cursos-presenciais/api/pagamentos.php
+site/matricula-cursos-presenciais/static/checkout.js
+site/matricula-cursos-presenciais/checkout/index.html
+site/matricula-cursos-presenciais/pendente/index.html
+site/matricula-cursos-presenciais/parabens/index.html
+site/matricula-cursos-presenciais/horarios/index.html
+site/matricula-cursos-presenciais/comparecimento/index.html
+site/matricula-cursos-presenciais/conferir/index.html
+site/voluntariado/cadastro/cadastro.js
+site/voluntariado/cadastro/index.html

@@ -423,7 +423,11 @@ try {
         // A Unicopag não aceitou o parcelado (30/11/2026: recusas sem transação em 28 e 29/11). Nada foi cobrado: a página
         // fica só com o 1× e a pessoa paga à vista com o mesmo cartão, sem recomeçar. Não conta no freio de recusas.
         mcp_falhar(422, 'O parcelamento não foi aceito para este cartão agora. Nada foi cobrado. Você pode pagar à vista no cartão ou por PIX.',
-            ['campo' => 'parcelas', 'motivo' => $motivo, 'opcoes' => [mcp_parcela_opcao($cobrar, 1, $cobrar)]]);
+            ['campo' => 'parcelas', 'motivo' => $motivo, 'opcoes' => [mcp_parcela_opcao($cobrar, 1, $cobrar)], 'sugerir_pix' => true]);
+    }
+    if ($aluno['metodo'] === 'cartao' && in_array($e->status, [400, 402, 422], true)) {
+        // 11/12/2026: o motivo que a Unicopag devolveu vai à pessoa, com a saída pelo PIX (a página mostra o botão).
+        mcp_falhar(422, mcp_recusa_cartao_mensagem($e->paraOAluno()), ['motivo' => $motivo, 'sugerir_pix' => true]);
     }
     mcp_falhar(in_array($e->status, [400, 402, 422], true) ? 422 : 502, $e->paraOAluno(), ['motivo' => $motivo]);
 } finally {
@@ -506,7 +510,11 @@ if ($status === 'pago') {
 }
 if ($status === 'recusado') {
     // ok = false de verdade (antes, o "+" não trocava o ok = true da visão pública): a página mostra a mensagem em #ck-erro.
-    mcp_json(array_replace(mcp_publico_completo($inscricao), ['ok' => false, 'erro' => 'O pagamento não passou. O banco recusou a cobrança. Tente outro cartão.']), 402);
+    // 11/12/2026: com o motivo, quando a Unicopag manda um (a API pública não documenta campo de motivo na recusa), e
+    // com a saída pelo PIX. Sem motivo, as causas mais comuns, para a pessoa saber o que conferir.
+    $motivoBanco = mcp_recusa_motivo_da_transacao($cobranca);
+    mcp_json(array_replace(mcp_publico_completo($inscricao), ['ok' => false, 'sugerir_pix' => true, 'motivo' => 'cartao_recusado',
+        'erro' => mcp_recusa_cartao_mensagem($motivoBanco)]), 402);
 }
 // Cartão em análise: a página acompanha pelo status.
 mcp_json(mcp_publico_completo($inscricao) + $avisoDiferenca, 201);
