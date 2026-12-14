@@ -4771,6 +4771,23 @@ cache limpo e `conferir_publicacao.sh` "Tudo certo.".
 Conferido: `testar_checkout.php` (907, 0 falhas), `validar_jsonld.py` (0 erros). `conferir_links.py --local` acusa os
 links para `/desengasgo/` e `/noticias/`, que são pastas do Palácio e não existem neste repositório.
 
+## Foto do cartaz no comprovante da Campanha do Desengasgo (14/12/2026) — NÃO publicado
+
+Pedido do Matheus: no comprovante de participação (`/desengasgo/p/<código>`), pedir ao dono do estabelecimento uma
+foto de onde colou o cartaz, para divulgar a casa como participante e incentivar outros. O envio, a conferência pela
+equipe e a galeria "O cartaz na parede de quem participa" são do Palácio Virtual (ARQUITETURA §7.41 de lá,
+"A foto do cartaz no lugar"). Neste repositório:
+
+- **Política de Privacidade** (`site/politicas.json`, pt, en e es; revisão 14/12/2026): no bloco "Cadastro de
+  estabelecimento e mapa", o que fica da foto (o arquivo sem os dados da câmera, o texto da autorização, a data e o
+  IP), que a equipe confere antes de publicar e apaga a que não é publicada, onde a foto aparece (página da campanha,
+  com nome, bairro e cidade, sem o endereço, e canais oficiais da filial), que a autorização é própria e não depende
+  da do mapa, como retirar, a base legal (consentimento) e a guarda.
+- **Lista**: `scripts/publicacao-foto-do-cartaz.txt` (as três páginas de privacidade). Publicar só depois que o envio
+  da foto estiver no ar no Palácio; se o dia for outro, acertar a data no texto.
+
+Conferido: `gerar_politicas.py` e `chat_widget.py` (só as três páginas mudaram), `validar_jsonld.py` (0 erro).
+
 ## Pontos de atenção encontrados
 
 - **Checkout, pendências para fechar**: (1) aviso de inscrição paga à secretaria **desligado**

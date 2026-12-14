@@ -1,0 +1,13 @@
+# Política de Privacidade: a foto do cartaz no lugar, enviada pelo comprovante da Campanha do Desengasgo
+# (14/12/2026, pedido do Matheus: "pedir para o lojista enviar uma foto de onde ele colocou o cartaz para incentivar
+# outras pessoas e divulgar seu estabelecimento como participante").
+# O envio e a galeria são do Palácio Virtual (rotas /api/publico/campanha/participante/<código>/foto e
+# /api/publico/campanha/foto/<id>). Daqui, só a política muda, em português, inglês e espanhol: o que fica da foto,
+# onde ela aparece, a autorização própria e como retirar.
+# NÃO PUBLICADO. Publicar só depois que o envio da foto estiver no ar no Palácio (migração cvrj_captacao_fotos
+# aplicada e o código publicado), para a política não descrever o que ainda não existe. A data "14/12/2026" do texto
+# é a do envio da foto: se o Palácio publicar em outro dia, acerte a data em site/politicas.json e gere de novo.
+# Publicar: scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-foto-do-cartaz.txt)
+site/privacidade/index.html
+site/en/privacy/index.html
+site/es/privacidad/index.html
