@@ -4,9 +4,8 @@
 # O envio e a galeria são do Palácio Virtual (rotas /api/publico/campanha/participante/<código>/foto e
 # /api/publico/campanha/foto/<id>). Daqui, só a política muda, em português, inglês e espanhol: o que fica da foto,
 # onde ela aparece, a autorização própria e como retirar.
-# NÃO PUBLICADO. Publicar só depois que o envio da foto estiver no ar no Palácio (migração cvrj_captacao_fotos
-# aplicada e o código publicado), para a política não descrever o que ainda não existe. A data "14/12/2026" do texto
-# é a do envio da foto: se o Palácio publicar em outro dia, acerte a data em site/politicas.json e gere de novo.
+# PUBLICADO em 15/12/2026, por volta das 18h40, junto da inscrição na newsletter pela conversa do WhatsApp
+# (scripts/publicacao-newsletter-whatsapp.txt, que tem o roteiro e o desfazer): as mesmas três páginas.
 # Publicar: scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-foto-do-cartaz.txt)
 site/privacidade/index.html
 site/en/privacy/index.html

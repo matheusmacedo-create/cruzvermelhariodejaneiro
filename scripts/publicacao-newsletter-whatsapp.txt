@@ -8,9 +8,11 @@
 # mensagens, como sair e a Kapso entre os intermediários do WhatsApp e nas transferências para fora do Brasil.
 # As mesmas três páginas levam a foto do cartaz da Campanha do Desengasgo (scripts/publicacao-foto-do-cartaz.txt),
 # que já está no ar no Palácio desde 14/12/2026 e ainda não tinha ido para o site: as duas mudanças sobem juntas.
-# NÃO PUBLICADO. Publicar logo depois que a inscrição pela conversa estiver no ar no Palácio (migração
-# cvrj_newsletter_so_whatsapp aplicada e o código publicado). Se for em outro dia, acerte a data "15/12/2026" do texto
-# em site/politicas.json e gere de novo (gerar_politicas.py e chat_widget.py).
+# PUBLICADO em 15/12/2026, por volta das 18h40, com o OK do Matheus, logo depois do merge do Palácio (PR #460;
+# migração cvrj_newsletter_so_whatsapp aplicada antes): credencial temporária pela API da Hostinger, sem ecoar valores;
+# as três páginas copiadas do ar antes (eram a versão de e04be93, sem a foto do cartaz), enviadas, cache limpo e
+# scripts/conferir_publicacao.sh deu "Tudo certo.". Para desfazer: scripts/desfazer_publicacao.sh e04be93 com esta lista
+# (volta também o texto da foto do cartaz).
 # Publicar: scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-newsletter-whatsapp.txt)
 site/privacidade/index.html
 site/en/privacy/index.html

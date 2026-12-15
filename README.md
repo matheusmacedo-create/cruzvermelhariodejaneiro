@@ -117,6 +117,23 @@ as três telas do checkout (`noindex`) e a API; e `/verificar/`, escondida de pr
    o sitemap da escola.
 3. Publicar no Instagram/Facebook e na bio o atalho `cruzvermelhariodejaneiro.org/escola`.
 
+## Política de Privacidade: inscrição na newsletter pela conversa do WhatsApp (publicado em 15/12/2026)
+
+Pedido do Matheus: "ter os dois fluxos, um de disparo e outro de nutrição de leads que entraram em contato e se
+cadastram para receber mais mensagens", com a inscrição só pelo WhatsApp, sem pedir e-mail.
+
+- **O que é do Palácio** (PR #460 de lá, migração `cvrj_newsletter_so_whatsapp`): quem escreve ao número da
+  newsletter e não está na lista recebe o convite, cujo texto é a autorização e aponta para `/privacidade/`; o toque
+  em "Quero receber" inscreve só com o número.
+- **O que mudou aqui:** a seção "Newsletter" da Política de Privacidade, em português, inglês e espanhol (o que fica
+  da inscrição pela conversa, o registro dos botões tocados, a entrega e a leitura, como sair) e a Kapso entre os
+  intermediários do WhatsApp e nas transferências para fora do Brasil. Revisão da privacidade: 15/12/2026.
+- **Publicado em 15/12/2026, por volta das 18h40**, com o OK do Matheus: `scripts/publicacao-newsletter-whatsapp.txt`
+  (o cabeçalho tem o roteiro e o desfazer). As mesmas páginas levaram o texto da foto do cartaz da Campanha do
+  Desengasgo (`scripts/publicacao-foto-do-cartaz.txt`), que estava pronto desde 14/12 e não tinha ido ao ar.
+- **Contrato com o Palácio:** mudou o texto do convite (`CONVITES_DA_NEWSLETTER` em
+  `lib/newsletter/whatsapp-regras.ts` de lá) no que ele promete ou coleta, muda a seção "Newsletter" daqui.
+
 ## Carimbo de tempo com autoridade de reserva em `/verificar/` e `/gestao/` (10/12/2026) — NÃO publicado
 
 A FreeTSA passou a responder 500 a todo pedido de carimbo, e os lotes de 06 a 09/12 da trilha ficaram
