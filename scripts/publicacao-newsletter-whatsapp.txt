@@ -1,0 +1,17 @@
+# Política de Privacidade: a inscrição na newsletter pela conversa do WhatsApp da newsletter (15/12/2026, pedido do
+# Matheus: "ter os dois fluxos, um de disparo e outro de nutrição de leads que entraram em contato e se cadastram para
+# receber mais mensagens"; inscrição só com o WhatsApp, sem pedir e-mail).
+# A conversa é do Palácio Virtual (lib/newsletter/whatsapp.ts de lá): quem escreve ao número da newsletter e não está
+# na lista recebe o convite, cujo texto é a autorização e aponta para /privacidade/; o toque em "Quero receber"
+# inscreve só com o número. Daqui, só a política muda, em português, inglês e espanhol: o que fica da inscrição pela
+# conversa (número, nome do perfil, texto aceito, data), o registro dos botões tocados, a entrega e a leitura das
+# mensagens, como sair e a Kapso entre os intermediários do WhatsApp e nas transferências para fora do Brasil.
+# As mesmas três páginas levam a foto do cartaz da Campanha do Desengasgo (scripts/publicacao-foto-do-cartaz.txt),
+# que já está no ar no Palácio desde 14/12/2026 e ainda não tinha ido para o site: as duas mudanças sobem juntas.
+# NÃO PUBLICADO. Publicar logo depois que a inscrição pela conversa estiver no ar no Palácio (migração
+# cvrj_newsletter_so_whatsapp aplicada e o código publicado). Se for em outro dia, acerte a data "15/12/2026" do texto
+# em site/politicas.json e gere de novo (gerar_politicas.py e chat_widget.py).
+# Publicar: scripts/publicar_hostinger.sh $(grep -vE '^(#|$)' scripts/publicacao-newsletter-whatsapp.txt)
+site/privacidade/index.html
+site/en/privacy/index.html
+site/es/privacidad/index.html
